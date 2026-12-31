@@ -1,0 +1,69 @@
+{
+ "id": "2026-dwars-door-vlaanderen",
+ "nom": "Dwars door Vlaanderen 2026",
+ "stages": {},
+ "finals": {},
+ "result": [
+  {
+   "rank": 1,
+   "pcs_id": "Filippo_Ganna",
+   "nom": "Filippo Ganna",
+   "equipe": "INEOS Grenadiers"
+  },
+  {
+   "rank": 2,
+   "pcs_id": "Wout_van_Aert",
+   "nom": "Wout van Aert",
+   "equipe": "Visma–Lease a Bike"
+  },
+  {
+   "rank": 3,
+   "pcs_id": "Søren_Wærenskjold",
+   "nom": "Søren Wærenskjold",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "rank": 4,
+   "pcs_id": "Biniam_Girmay",
+   "nom": "Biniam Girmay",
+   "equipe": "NSN Cycling Team"
+  },
+  {
+   "rank": 5,
+   "pcs_id": "Laurence_Pithie",
+   "nom": "Laurence Pithie",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "rank": 6,
+   "pcs_id": "Orluis_Aular",
+   "nom": "Orluis Aular",
+   "equipe": "Movistar Team"
+  },
+  {
+   "rank": 7,
+   "pcs_id": "Christophe_Laporte",
+   "nom": "Christophe Laporte",
+   "equipe": "Visma–Lease a Bike"
+  },
+  {
+   "rank": 8,
+   "pcs_id": "Jasper_Philipsen",
+   "nom": "Jasper Philipsen",
+   "equipe": "Alpecin–Premier Tech"
+  },
+  {
+   "rank": 9,
+   "pcs_id": "Vito_Braet",
+   "nom": "Vito Braet",
+   "equipe": "Lotto–Intermarché"
+  },
+  {
+   "rank": 10,
+   "pcs_id": "Mads_Pedersen_(cyclist)",
+   "nom": "Mads Pedersen",
+   "equipe": "Lidl–Trek"
+  }
+ ],
+ "startlist": []
+}

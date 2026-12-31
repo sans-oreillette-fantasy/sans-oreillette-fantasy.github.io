@@ -1,0 +1,69 @@
+{
+ "id": "2026-liege-bastogne-liege",
+ "nom": "Liège-Bastogne-Liège 2026",
+ "stages": {},
+ "finals": {},
+ "result": [
+  {
+   "rank": 1,
+   "pcs_id": "Tadej_Pogačar",
+   "nom": "Tadej Pogačar",
+   "equipe": "UAE Team Emirates XRG"
+  },
+  {
+   "rank": 2,
+   "pcs_id": "Paul_Seixas",
+   "nom": "Paul Seixas",
+   "equipe": "Decathlon CMA CGM"
+  },
+  {
+   "rank": 3,
+   "pcs_id": "Remco_Evenepoel",
+   "nom": "Remco Evenepoel",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "rank": 4,
+   "pcs_id": "Emiel_Verstrynge",
+   "nom": "Emiel Verstrynge",
+   "equipe": "Alpecin–Premier Tech"
+  },
+  {
+   "rank": 5,
+   "pcs_id": "Egan_Bernal",
+   "nom": "Egan Bernal",
+   "equipe": "INEOS Grenadiers"
+  },
+  {
+   "rank": 6,
+   "pcs_id": "Pello_Bilbao",
+   "nom": "Pello Bilbao",
+   "equipe": "Team Bahrain Victorious"
+  },
+  {
+   "rank": 7,
+   "pcs_id": "Romain_Grégoire",
+   "nom": "Romain Grégoire",
+   "equipe": "Groupama–FDJ United"
+  },
+  {
+   "rank": 8,
+   "pcs_id": "Christian_Scaroni",
+   "nom": "Christian Scaroni",
+   "equipe": "XDS Astana Team"
+  },
+  {
+   "rank": 9,
+   "pcs_id": "Tobias_Halland_Johannessen",
+   "nom": "Tobias Halland Johannessen",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "rank": 10,
+   "pcs_id": "Filippo_Zana",
+   "nom": "Filippo Zana",
+   "equipe": "Soudal–Quick-Step"
+  }
+ ],
+ "startlist": []
+}

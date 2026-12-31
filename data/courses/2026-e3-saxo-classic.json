@@ -1,0 +1,69 @@
+{
+ "id": "2026-e3-saxo-classic",
+ "nom": "E3 Saxo Classic 2026",
+ "stages": {},
+ "finals": {},
+ "result": [
+  {
+   "rank": 1,
+   "pcs_id": "Mathieu_van_der_Poel",
+   "nom": "Mathieu van der Poel",
+   "equipe": "Alpecin–Premier Tech"
+  },
+  {
+   "rank": 2,
+   "pcs_id": "Per_Strand_Hagenes",
+   "nom": "Per Strand Hagenes",
+   "equipe": "Visma–Lease a Bike"
+  },
+  {
+   "rank": 3,
+   "pcs_id": "Florian_Vermeersch",
+   "nom": "Florian Vermeersch",
+   "equipe": "UAE Team Emirates XRG"
+  },
+  {
+   "rank": 4,
+   "pcs_id": "Stan_Dewulf",
+   "nom": "Stan Dewulf",
+   "equipe": "Decathlon CMA CGM"
+  },
+  {
+   "rank": 5,
+   "pcs_id": "Jonas_Abrahamsen",
+   "nom": "Jonas Abrahamsen",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "rank": 6,
+   "pcs_id": "Tobias_Lund_Andresen",
+   "nom": "Tobias Lund Andresen",
+   "equipe": "Decathlon CMA CGM"
+  },
+  {
+   "rank": 7,
+   "pcs_id": "Christophe_Laporte",
+   "nom": "Christophe Laporte",
+   "equipe": "Visma–Lease a Bike"
+  },
+  {
+   "rank": 8,
+   "pcs_id": "Gianni_Vermeersch",
+   "nom": "Gianni Vermeersch",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "rank": 9,
+   "pcs_id": "Mads_Pedersen_(cyclist)",
+   "nom": "Mads Pedersen",
+   "equipe": "Lidl–Trek"
+  },
+  {
+   "rank": 10,
+   "pcs_id": "Matteo_Trentin",
+   "nom": "Matteo Trentin",
+   "equipe": "Tudor Pro Cycling Team"
+  }
+ ],
+ "startlist": []
+}

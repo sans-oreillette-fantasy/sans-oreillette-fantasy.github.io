@@ -1,0 +1,69 @@
+{
+ "id": "2026-gent-wevelgem",
+ "nom": "Gand-Wevelgem 2026",
+ "stages": {},
+ "finals": {},
+ "result": [
+  {
+   "rank": 1,
+   "pcs_id": "Jasper_Philipsen",
+   "nom": "Jasper Philipsen",
+   "equipe": "Alpecin–Premier Tech"
+  },
+  {
+   "rank": 2,
+   "pcs_id": "Tobias_Lund_Andresen",
+   "nom": "Tobias Lund Andresen",
+   "equipe": "Decathlon CMA CGM"
+  },
+  {
+   "rank": 3,
+   "pcs_id": "Christophe_Laporte",
+   "nom": "Christophe Laporte",
+   "equipe": "Visma–Lease a Bike"
+  },
+  {
+   "rank": 4,
+   "pcs_id": "Arnaud_De_Lie",
+   "nom": "Arnaud De Lie",
+   "equipe": "Lotto–Intermarché"
+  },
+  {
+   "rank": 5,
+   "pcs_id": "Bob_Donaldson_(cyclist)",
+   "nom": "Robert Donaldson",
+   "equipe": "Team Jayco–AlUla"
+  },
+  {
+   "rank": 6,
+   "pcs_id": "Matteo_Trentin",
+   "nom": "Matteo Trentin",
+   "equipe": "Tudor Pro Cycling Team"
+  },
+  {
+   "rank": 7,
+   "pcs_id": "Luca_Mozzato",
+   "nom": "Luca Mozzato",
+   "equipe": "Tudor Pro Cycling Team"
+  },
+  {
+   "rank": 8,
+   "pcs_id": "Aimé_De_Gendt",
+   "nom": "Aimé De Gendt",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+  },
+  {
+   "rank": 9,
+   "pcs_id": "Jonas_Abrahamsen",
+   "nom": "Jonas Abrahamsen",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "rank": 10,
+   "pcs_id": "Jasper_Stuyven",
+   "nom": "Jasper Stuyven",
+   "equipe": "Soudal–Quick-Step"
+  }
+ ],
+ "startlist": []
+}

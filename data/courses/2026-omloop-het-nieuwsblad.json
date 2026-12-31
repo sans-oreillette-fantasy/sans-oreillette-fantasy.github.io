@@ -1,0 +1,69 @@
+{
+ "id": "2026-omloop-het-nieuwsblad",
+ "nom": "Omloop Het Nieuwsblad 2026",
+ "stages": {},
+ "finals": {},
+ "result": [
+  {
+   "rank": 1,
+   "pcs_id": "Mathieu_van_der_Poel",
+   "nom": "Mathieu van der Poel",
+   "equipe": "Alpecin–Premier Tech"
+  },
+  {
+   "rank": 2,
+   "pcs_id": "Tim_van_Dijke",
+   "nom": "Tim van Dijke",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "rank": 3,
+   "pcs_id": "Florian_Vermeersch",
+   "nom": "Florian Vermeersch",
+   "equipe": "UAE Team Emirates XRG"
+  },
+  {
+   "rank": 4,
+   "pcs_id": "Christophe_Laporte",
+   "nom": "Christophe Laporte",
+   "equipe": "Visma–Lease a Bike"
+  },
+  {
+   "rank": 5,
+   "pcs_id": "Aimé_De_Gendt",
+   "nom": "Aimé De Gendt",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+  },
+  {
+   "rank": 6,
+   "pcs_id": "Tobias_Lund_Andresen",
+   "nom": "Tobias Lund Andresen",
+   "equipe": "Decathlon CMA CGM"
+  },
+  {
+   "rank": 7,
+   "pcs_id": "Jordi_Meeus",
+   "nom": "Jordi Meeus",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "rank": 8,
+   "pcs_id": "Anthony_Turgis",
+   "nom": "Anthony Turgis",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "rank": 9,
+   "pcs_id": "Alexis_Renard",
+   "nom": "Alexis Renard",
+   "equipe": "Cofidis"
+  },
+  {
+   "rank": 10,
+   "pcs_id": "Luke_Lamperti",
+   "nom": "Luke Lamperti",
+   "equipe": "EF Education–EasyPost"
+  }
+ ],
+ "startlist": []
+}

@@ -1,0 +1,69 @@
+{
+ "id": "2026-grand-prix-cycliste-de-montreal",
+ "nom": "Grand Prix Cycliste de Montréal 2026",
+ "stages": {},
+ "finals": {},
+ "result": [
+  {
+   "rank": 1,
+   "pcs_id": "Isaac_del_Toro",
+   "nom": "Isaac del Toro",
+   "equipe": "UAE Team Emirates XRG"
+  },
+  {
+   "rank": 2,
+   "pcs_id": "Paul_Seixas",
+   "nom": "Paul Seixas",
+   "equipe": "Decathlon CMA CGM"
+  },
+  {
+   "rank": 3,
+   "pcs_id": "Brandon_McNulty",
+   "nom": "Brandon McNulty",
+   "equipe": "UAE Team Emirates XRG"
+  },
+  {
+   "rank": 4,
+   "pcs_id": "Quinn_Simmons",
+   "nom": "Quinn Simmons",
+   "equipe": "Lidl–Trek"
+  },
+  {
+   "rank": 5,
+   "pcs_id": "Remco_Evenepoel",
+   "nom": "Remco Evenepoel",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "rank": 6,
+   "pcs_id": "Tom_Pidcock",
+   "nom": "Tom Pidcock",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+  },
+  {
+   "rank": 7,
+   "pcs_id": "Giulio_Ciccone",
+   "nom": "Giulio Ciccone",
+   "equipe": "Lidl–Trek"
+  },
+  {
+   "rank": 8,
+   "pcs_id": "Ben_Healy_(cyclist)",
+   "nom": "Ben Healy",
+   "equipe": "EF Education–EasyPost"
+  },
+  {
+   "rank": 9,
+   "pcs_id": "Afonso_Eulálio",
+   "nom": "Afonso Eulálio",
+   "equipe": "Team Bahrain Victorious"
+  },
+  {
+   "rank": 10,
+   "pcs_id": "Lennert_van_Eetvelt",
+   "nom": "Lennert van Eetvelt",
+   "equipe": "Lotto–Intermarché"
+  }
+ ],
+ "startlist": []
+}

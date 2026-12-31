@@ -1,0 +1,888 @@
+{
+ "id": "2026-tour-de-romandie",
+ "nom": "Tour de Romandie 2026",
+ "stages": {
+  "1": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Tadej_Pogačar",
+     "nom": "Tadej Pogačar",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Florian_Lipowitz",
+     "nom": "Florian Lipowitz",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Lenny_Martinez_(cyclist)",
+     "nom": "Lenny Martinez",
+     "equipe": "Team Bahrain Victorious"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Jørgen_Nordhagen",
+     "nom": "Jørgen Nordhagen",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Albert_Withen_Philipsen",
+     "nom": "Albert Withen Philipsen",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Sergio_Higuita",
+     "nom": "Sergio Higuita",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Antonio_Tiberi",
+     "nom": "Antonio Tiberi",
+     "equipe": "Team Bahrain Victorious"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Junior_Lecerf",
+     "nom": "Junior Lecerf",
+     "equipe": "Soudal–Quick-Step"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Luke_Plapp",
+     "nom": "Luke Plapp",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Jefferson_Alveiro_Cepeda",
+     "nom": "Jefferson Alveiro Cepeda",
+     "equipe": "Movistar Team"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Tadej_Pogačar",
+     "nom": "Tadej Pogačar",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Florian_Lipowitz",
+     "nom": "Florian Lipowitz",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Lenny_Martinez_(cyclist)",
+     "nom": "Lenny Martinez",
+     "equipe": "Team Bahrain Victorious"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Jørgen_Nordhagen",
+     "nom": "Jørgen Nordhagen",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Albert_Withen_Philipsen",
+     "nom": "Albert Withen Philipsen",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Primož_Roglič",
+     "nom": "Primož Roglič",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Antonio_Tiberi",
+     "nom": "Antonio Tiberi",
+     "equipe": "Team Bahrain Victorious"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Carlos_Rodríguez_(cyclist)",
+     "nom": "Carlos Rodríguez",
+     "equipe": "INEOS Grenadiers"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Luke_Plapp",
+     "nom": "Luke Plapp",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Luke_Tuckwell",
+     "nom": "Luke Tuckwell",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    }
+   ]
+  },
+  "2": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Tadej_Pogačar",
+     "nom": "Tadej Pogačar",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Dorian_Godon",
+     "nom": "Dorian Godon",
+     "equipe": "INEOS Grenadiers"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Finn_Fisher-Black",
+     "nom": "Finn Fisher-Black",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Clément_Champoussin",
+     "nom": "Clément Champoussin",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Valentin_Paret-Peintre",
+     "nom": "Valentin Paret-Peintre",
+     "equipe": "Soudal–Quick-Step"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Albert_Withen_Philipsen",
+     "nom": "Albert Withen Philipsen",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Davide_Toneatti",
+     "nom": "Davide Toneatti",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Yannis_Voisard",
+     "nom": "Yannis Voisard",
+     "equipe": "Tudor Pro Cycling Team"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Georg_Steinhauser",
+     "nom": "Georg Steinhauser",
+     "equipe": "EF Education–EasyPost"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Nairo_Quintana",
+     "nom": "Nairo Quintana",
+     "equipe": "Movistar Team"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Tadej_Pogačar",
+     "nom": "Tadej Pogačar",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Florian_Lipowitz",
+     "nom": "Florian Lipowitz",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Lenny_Martinez_(cyclist)",
+     "nom": "Lenny Martinez",
+     "equipe": "Team Bahrain Victorious"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Jørgen_Nordhagen",
+     "nom": "Jørgen Nordhagen",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Albert_Withen_Philipsen",
+     "nom": "Albert Withen Philipsen",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Antonio_Tiberi",
+     "nom": "Antonio Tiberi",
+     "equipe": "Team Bahrain Victorious"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Carlos_Rodríguez_(cyclist)",
+     "nom": "Carlos Rodríguez",
+     "equipe": "INEOS Grenadiers"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Luke_Plapp",
+     "nom": "Luke Plapp",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Luke_Tuckwell",
+     "nom": "Luke Tuckwell",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Jefferson_Alveiro_Cepeda",
+     "nom": "Jefferson Alveiro Cepeda",
+     "equipe": "Movistar Team"
+    }
+   ]
+  },
+  "3": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Dorian_Godon",
+     "nom": "Dorian Godon",
+     "equipe": "INEOS Grenadiers"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Finn_Fisher-Black",
+     "nom": "Finn Fisher-Black",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Valentin_Paret-Peintre",
+     "nom": "Valentin Paret-Peintre",
+     "equipe": "Soudal–Quick-Step"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Tadej_Pogačar",
+     "nom": "Tadej Pogačar",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Sergio_Higuita",
+     "nom": "Sergio Higuita",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Albert_Withen_Philipsen",
+     "nom": "Albert Withen Philipsen",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Junior_Lecerf",
+     "nom": "Junior Lecerf",
+     "equipe": "Soudal–Quick-Step"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Clément_Champoussin",
+     "nom": "Clément Champoussin",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Clément_Berthet",
+     "nom": "Clément Berthet",
+     "equipe": "Groupama–FDJ United"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Luke_Plapp",
+     "nom": "Luke Plapp",
+     "equipe": "Team Jayco–AlUla"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Tadej_Pogačar",
+     "nom": "Tadej Pogačar",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Florian_Lipowitz",
+     "nom": "Florian Lipowitz",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Lenny_Martinez_(cyclist)",
+     "nom": "Lenny Martinez",
+     "equipe": "Team Bahrain Victorious"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Jørgen_Nordhagen",
+     "nom": "Jørgen Nordhagen",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Albert_Withen_Philipsen",
+     "nom": "Albert Withen Philipsen",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Carlos_Rodríguez_(cyclist)",
+     "nom": "Carlos Rodríguez",
+     "equipe": "INEOS Grenadiers"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Luke_Plapp",
+     "nom": "Luke Plapp",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Luke_Tuckwell",
+     "nom": "Luke Tuckwell",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Jefferson_Alveiro_Cepeda",
+     "nom": "Jefferson Alveiro Cepeda",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Clément_Berthet",
+     "nom": "Clément Berthet",
+     "equipe": "Groupama–FDJ United"
+    }
+   ]
+  },
+  "4": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Tadej_Pogačar",
+     "nom": "Tadej Pogačar",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Florian_Lipowitz",
+     "nom": "Florian Lipowitz",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Pablo_Castrillo",
+     "nom": "Pablo Castrillo",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Lorenzo_Fortunato",
+     "nom": "Lorenzo Fortunato",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Sergio_Higuita",
+     "nom": "Sergio Higuita",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Yannis_Voisard",
+     "nom": "Yannis Voisard",
+     "equipe": "Tudor Pro Cycling Team"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Luke_Tuckwell",
+     "nom": "Luke Tuckwell",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Junior_Lecerf",
+     "nom": "Junior Lecerf",
+     "equipe": "Soudal–Quick-Step"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Jefferson_Alveiro_Cepeda",
+     "nom": "Jefferson Alveiro Cepeda",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Jefferson_Alexander_Cepeda",
+     "nom": "Jefferson Alexander Cepeda",
+     "equipe": "EF Education–EasyPost"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Tadej_Pogačar",
+     "nom": "Tadej Pogačar",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Florian_Lipowitz",
+     "nom": "Florian Lipowitz",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Lenny_Martinez_(cyclist)",
+     "nom": "Lenny Martinez",
+     "equipe": "Team Bahrain Victorious"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Jørgen_Nordhagen",
+     "nom": "Jørgen Nordhagen",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Luke_Plapp",
+     "nom": "Luke Plapp",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Luke_Tuckwell",
+     "nom": "Luke Tuckwell",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Jefferson_Alveiro_Cepeda",
+     "nom": "Jefferson Alveiro Cepeda",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Junior_Lecerf",
+     "nom": "Junior Lecerf",
+     "equipe": "Soudal–Quick-Step"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Albert_Withen_Philipsen",
+     "nom": "Albert Withen Philipsen",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Lorenzo_Fortunato",
+     "nom": "Lorenzo Fortunato",
+     "equipe": "XDS Astana Team"
+    }
+   ]
+  },
+  "5": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Tadej_Pogačar",
+     "nom": "Tadej Pogačar",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Florian_Lipowitz",
+     "nom": "Florian Lipowitz",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Primož_Roglič",
+     "nom": "Primož Roglič",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Lorenzo_Fortunato",
+     "nom": "Lorenzo Fortunato",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Jørgen_Nordhagen",
+     "nom": "Jørgen Nordhagen",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Lenny_Martinez_(cyclist)",
+     "nom": "Lenny Martinez",
+     "equipe": "Team Bahrain Victorious"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Albert_Philipsen",
+     "nom": "Albert Philipsen",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Yannis_Voisard",
+     "nom": "Yannis Voisard",
+     "equipe": "Tudor Pro Cycling Team"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Luke_Tuckwell",
+     "nom": "Luke Tuckwell",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Luke_Plapp",
+     "nom": "Luke Plapp",
+     "equipe": "Team Jayco–AlUla"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Tadej_Pogačar",
+     "nom": "Tadej Pogačar",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Florian_Lipowitz",
+     "nom": "Florian Lipowitz",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Lenny_Martinez_(cyclist)",
+     "nom": "Lenny Martinez",
+     "equipe": "Team Bahrain Victorious"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Jørgen_Nordhagen",
+     "nom": "Jørgen Nordhagen",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Luke_Plapp",
+     "nom": "Luke Plapp",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Luke_Tuckwell",
+     "nom": "Luke Tuckwell",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Jefferson_Alveiro_Cepeda",
+     "nom": "Jefferson Alveiro Cepeda",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Albert_Withen_Philipsen",
+     "nom": "Albert Withen Philipsen",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Lorenzo_Fortunato",
+     "nom": "Lorenzo Fortunato",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Junior_Lecerf",
+     "nom": "Junior Lecerf",
+     "equipe": "Soudal–Quick-Step"
+    }
+   ]
+  }
+ },
+ "finals": {
+  "cg": [
+   {
+    "rank": 1,
+    "pcs_id": "Dorian_Godon",
+    "nom": "Dorian Godon",
+    "equipe": "INEOS Grenadiers"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Jakob_Söderqvist",
+    "nom": "Jakob Söderqvist",
+    "equipe": "Lidl–Trek"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Ivo_Oliveira",
+    "nom": "Ivo Oliveira",
+    "equipe": "UAE Team Emirates XRG"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Mauro_Schmid",
+    "nom": "Mauro Schmid",
+    "equipe": "Team Jayco–AlUla"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Axel_Zingle",
+    "nom": "Axel Zingle",
+    "equipe": "Visma–Lease a Bike"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Tadej_Pogačar",
+    "nom": "Tadej Pogačar",
+    "equipe": "UAE Team Emirates XRG"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Albert_Withen_Philipsen",
+    "nom": "Albert Withen Philipsen",
+    "equipe": "Lidl–Trek"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Primož_Roglič",
+    "nom": "Primož Roglič",
+    "equipe": "Red Bull–Bora–Hansgrohe"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Finn_Fisher-Black",
+    "nom": "Finn Fisher-Black",
+    "equipe": "Red Bull–Bora–Hansgrohe"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Florian_Lipowitz",
+    "nom": "Florian Lipowitz",
+    "equipe": "Red Bull–Bora–Hansgrohe"
+   }
+  ],
+  "pts": [
+   {
+    "rank": 1,
+    "pcs_id": "Tadej_Pogačar",
+    "nom": "Tadej Pogačar",
+    "equipe": "UAE Team Emirates XRG"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Dorian_Godon",
+    "nom": "Dorian Godon",
+    "equipe": "INEOS Grenadiers"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Florian_Lipowitz",
+    "nom": "Florian Lipowitz",
+    "equipe": "Red Bull–Bora–Hansgrohe"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Albert_Withen_Philipsen",
+    "nom": "Albert Withen Philipsen",
+    "equipe": "Lidl–Trek"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Finn_Fisher-Black",
+    "nom": "Finn Fisher-Black",
+    "equipe": "Red Bull–Bora–Hansgrohe"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Lenny_Martinez_(cyclist)",
+    "nom": "Lenny Martinez",
+    "equipe": "Team Bahrain Victorious"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Valentin_Paret-Peintre",
+    "nom": "Valentin Paret-Peintre",
+    "equipe": "Soudal–Quick-Step"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Sergio_Higuita",
+    "nom": "Sergio Higuita",
+    "equipe": "XDS Astana Team"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Jakob_Söderqvist",
+    "nom": "Jakob Söderqvist",
+    "equipe": "Lidl–Trek"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Primož_Roglič",
+    "nom": "Primož Roglič",
+    "equipe": "Red Bull–Bora–Hansgrohe"
+   }
+  ],
+  "mont": [
+   {
+    "rank": 1,
+    "pcs_id": "Roland_Thalmann",
+    "nom": "Roland Thalmann",
+    "equipe": "Tudor Pro Cycling Team"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Tadej_Pogačar",
+    "nom": "Tadej Pogačar",
+    "equipe": "UAE Team Emirates XRG"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Florian_Lipowitz",
+    "nom": "Florian Lipowitz",
+    "equipe": "Red Bull–Bora–Hansgrohe"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Lenny_Martinez_(cyclist)",
+    "nom": "Lenny Martinez",
+    "equipe": "Team Bahrain Victorious"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Louis_Vervaeke",
+    "nom": "Louis Vervaeke",
+    "equipe": "Soudal–Quick-Step"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Jørgen_Nordhagen",
+    "nom": "Jørgen Nordhagen",
+    "equipe": "Visma–Lease a Bike"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Georg_Steinhauser",
+    "nom": "Georg Steinhauser",
+    "equipe": "EF Education–EasyPost"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Damiano_Caruso",
+    "nom": "Damiano Caruso",
+    "equipe": "Team Bahrain Victorious"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Jan_Tratnik",
+    "nom": "Jan Tratnik",
+    "equipe": "Red Bull–Bora–Hansgrohe"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Valentin_Paret-Peintre",
+    "nom": "Valentin Paret-Peintre",
+    "equipe": "Soudal–Quick-Step"
+   }
+  ],
+  "jeunes": [
+   {
+    "rank": 1,
+    "pcs_id": "Lenny_Martinez_(cyclist)",
+    "nom": "Lenny Martinez",
+    "equipe": "Team Bahrain Victorious"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Jørgen_Nordhagen",
+    "nom": "Jørgen Nordhagen",
+    "equipe": "Visma–Lease a Bike"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Luke_Tuckwell",
+    "nom": "Luke Tuckwell",
+    "equipe": "Red Bull–Bora–Hansgrohe"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Albert_Withen_Philipsen",
+    "nom": "Albert Withen Philipsen",
+    "equipe": "Lidl–Trek"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Junior_Lecerf",
+    "nom": "Junior Lecerf",
+    "equipe": "Soudal–Quick-Step"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Michael_Leonard_(cyclist)",
+    "nom": "Michael Leonard",
+    "equipe": "EF Education–EasyPost"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "AJ_August",
+    "nom": "Andrew August",
+    "equipe": "INEOS Grenadiers"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Tijmen_Graat",
+    "nom": "Tijmen Graat",
+    "equipe": "Visma–Lease a Bike"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Robbe_Dhondt",
+    "nom": "Robbe Dhondt",
+    "equipe": "Team Picnic–PostNL"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Maxime_Decomble",
+    "nom": "Maxime Decomble",
+    "equipe": "Groupama–FDJ United"
+   }
+  ]
+ },
+ "result": [],
+ "startlist": []
+}

@@ -1,0 +1,1140 @@
+{
+ "id": "2026-tirreno-adriatico",
+ "nom": "Tirreno-Adriatico 2026",
+ "stages": {
+  "1": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Filippo_Ganna",
+     "nom": "Filippo Ganna",
+     "equipe": "INEOS Grenadiers"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Thymen_Arensman",
+     "nom": "Thymen Arensman",
+     "equipe": "INEOS Grenadiers"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Max_Walscheid",
+     "nom": "Max Walscheid",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Magnus_Sheffield",
+     "nom": "Magnus Sheffield",
+     "equipe": "INEOS Grenadiers"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Jonathan_Milan",
+     "nom": "Jonathan Milan",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Alan_Hatherly",
+     "nom": "Alan Hatherly",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Primož_Roglič",
+     "nom": "Primož Roglič",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Ethan_Hayter",
+     "nom": "Ethan Hayter",
+     "equipe": "Soudal–Quick-Step"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Antonio_Tiberi",
+     "nom": "Antonio Tiberi",
+     "equipe": "Team Bahrain Victorious"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Isaac_del_Toro",
+     "nom": "Isaac del Toro",
+     "equipe": "UAE Team Emirates XRG"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Filippo_Ganna",
+     "nom": "Filippo Ganna",
+     "equipe": "INEOS Grenadiers"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Thymen_Arensman",
+     "nom": "Thymen Arensman",
+     "equipe": "INEOS Grenadiers"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Max_Walscheid",
+     "nom": "Max Walscheid",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Magnus_Sheffield",
+     "nom": "Magnus Sheffield",
+     "equipe": "INEOS Grenadiers"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Jonathan_Milan",
+     "nom": "Jonathan Milan",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Alan_Hatherly",
+     "nom": "Alan Hatherly",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Primož_Roglič",
+     "nom": "Primož Roglič",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Ethan_Hayter",
+     "nom": "Ethan Hayter",
+     "equipe": "Soudal–Quick-Step"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Antonio_Tiberi",
+     "nom": "Antonio Tiberi",
+     "equipe": "Team Bahrain Victorious"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Isaac_del_Toro",
+     "nom": "Isaac del Toro",
+     "equipe": "UAE Team Emirates XRG"
+    }
+   ]
+  },
+  "2": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Mathieu_van_der_Poel",
+     "nom": "Mathieu van der Poel",
+     "equipe": "Alpecin–Premier Tech"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Isaac_del_Toro",
+     "nom": "Isaac del Toro",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Giulio_Pellizzari",
+     "nom": "Giulio Pellizzari",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Tobias_Halland_Johannessen",
+     "nom": "Tobias Halland Johannessen",
+     "equipe": "Uno-X Mobility"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Andrea_Vendrame",
+     "nom": "Andrea Vendrame",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Alessandro_Pinarello",
+     "nom": "Alessandro Pinarello",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Giulio_Ciccone",
+     "nom": "Giulio Ciccone",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Andreas_Kron",
+     "nom": "Andreas Kron",
+     "equipe": "Uno-X Mobility"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Clément_Champoussin",
+     "nom": "Clément Champoussin",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Paul_Lapeira",
+     "nom": "Paul Lapeira",
+     "equipe": "Decathlon CMA CGM"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Isaac_del_Toro",
+     "nom": "Isaac del Toro",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Giulio_Pellizzari",
+     "nom": "Giulio Pellizzari",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Magnus_Sheffield",
+     "nom": "Magnus Sheffield",
+     "equipe": "INEOS Grenadiers"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Alan_Hatherly",
+     "nom": "Alan Hatherly",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Primož_Roglič",
+     "nom": "Primož Roglič",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Antonio_Tiberi",
+     "nom": "Antonio Tiberi",
+     "equipe": "Team Bahrain Victorious"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Matteo_Jorgenson",
+     "nom": "Matteo Jorgenson",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Filippo_Ganna",
+     "nom": "Filippo Ganna",
+     "equipe": "INEOS Grenadiers"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Javier_Romo",
+     "nom": "Javier Romo",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Ben_Healy_(cyclist)",
+     "nom": "Ben Healy",
+     "equipe": "EF Education–EasyPost"
+    }
+   ]
+  },
+  "3": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Tobias_Lund_Andresen",
+     "nom": "Tobias Lund Andresen",
+     "equipe": "Decathlon CMA CGM"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Arnaud_De_Lie",
+     "nom": "Arnaud De Lie",
+     "equipe": "Lotto–Intermarché"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Jasper_Philipsen",
+     "nom": "Jasper Philipsen",
+     "equipe": "Alpecin–Premier Tech"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Paul_Magnier",
+     "nom": "Paul Magnier",
+     "equipe": "Soudal–Quick-Step"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Iván_García_Cortina",
+     "nom": "Iván García Cortina",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Sam_Welsford",
+     "nom": "Sam Welsford",
+     "equipe": "INEOS Grenadiers"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Jonathan_Milan",
+     "nom": "Jonathan Milan",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Oded_Kogut",
+     "nom": "Oded Kogut",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Madis_Mihkels",
+     "nom": "Madis Mihkels",
+     "equipe": "EF Education–EasyPost"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Pavel_Bittner",
+     "nom": "Pavel Bittner",
+     "equipe": "Team Picnic–PostNL"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Isaac_del_Toro",
+     "nom": "Isaac del Toro",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Giulio_Pellizzari",
+     "nom": "Giulio Pellizzari",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Magnus_Sheffield",
+     "nom": "Magnus Sheffield",
+     "equipe": "INEOS Grenadiers"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Alan_Hatherly",
+     "nom": "Alan Hatherly",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Primož_Roglič",
+     "nom": "Primož Roglič",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Antonio_Tiberi",
+     "nom": "Antonio Tiberi",
+     "equipe": "Team Bahrain Victorious"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Matteo_Jorgenson",
+     "nom": "Matteo Jorgenson",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Javier_Romo",
+     "nom": "Javier Romo",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Ben_Healy_(cyclist)",
+     "nom": "Ben Healy",
+     "equipe": "EF Education–EasyPost"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Santiago_Buitrago",
+     "nom": "Santiago Buitrago",
+     "equipe": "Team Bahrain Victorious"
+    }
+   ]
+  },
+  "4": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Mathieu_van_der_Poel",
+     "nom": "Mathieu van der Poel",
+     "equipe": "Alpecin–Premier Tech"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Giulio_Pellizzari",
+     "nom": "Giulio Pellizzari",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Tobias_Halland_Johannessen",
+     "nom": "Tobias Halland Johannessen",
+     "equipe": "Uno-X Mobility"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Clément_Champoussin",
+     "nom": "Clément Champoussin",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Wout_van_Aert",
+     "nom": "Wout van Aert",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Ben_Healy_(cyclist)",
+     "nom": "Ben Healy",
+     "equipe": "EF Education–EasyPost"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Andrea_Vendrame",
+     "nom": "Andrea Vendrame",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Alessandro_Pinarello",
+     "nom": "Alessandro Pinarello",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Filippo_Ganna",
+     "nom": "Filippo Ganna",
+     "equipe": "INEOS Grenadiers"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Isaac_del_Toro",
+     "nom": "Isaac del Toro",
+     "equipe": "UAE Team Emirates XRG"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Giulio_Pellizzari",
+     "nom": "Giulio Pellizzari",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Isaac_del_Toro",
+     "nom": "Isaac del Toro",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Primož_Roglič",
+     "nom": "Primož Roglič",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Matteo_Jorgenson",
+     "nom": "Matteo Jorgenson",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Ben_Healy_(cyclist)",
+     "nom": "Ben Healy",
+     "equipe": "EF Education–EasyPost"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Andrea_Vendrame",
+     "nom": "Andrea Vendrame",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Magnus_Sheffield",
+     "nom": "Magnus Sheffield",
+     "equipe": "INEOS Grenadiers"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Giulio_Ciccone",
+     "nom": "Giulio Ciccone",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Alan_Hatherly",
+     "nom": "Alan Hatherly",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Antonio_Tiberi",
+     "nom": "Antonio Tiberi",
+     "equipe": "Team Bahrain Victorious"
+    }
+   ]
+  },
+  "5": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Michael_Valgren",
+     "nom": "Michael Valgren",
+     "equipe": "EF Education–EasyPost"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Isaac_del_Toro",
+     "nom": "Isaac del Toro",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Matteo_Jorgenson",
+     "nom": "Matteo Jorgenson",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Tobias_Halland_Johannessen",
+     "nom": "Tobias Halland Johannessen",
+     "equipe": "Uno-X Mobility"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Giulio_Ciccone",
+     "nom": "Giulio Ciccone",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Giulio_Pellizzari",
+     "nom": "Giulio Pellizzari",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Primož_Roglič",
+     "nom": "Primož Roglič",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Alessandro_Pinarello",
+     "nom": "Alessandro Pinarello",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Michael_Storer",
+     "nom": "Michael Storer",
+     "equipe": "Tudor Pro Cycling Team"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Santiago_Buitrago",
+     "nom": "Santiago Buitrago",
+     "equipe": "Team Bahrain Victorious"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Isaac_del_Toro",
+     "nom": "Isaac del Toro",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Giulio_Pellizzari",
+     "nom": "Giulio Pellizzari",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Matteo_Jorgenson",
+     "nom": "Matteo Jorgenson",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Primož_Roglič",
+     "nom": "Primož Roglič",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Giulio_Ciccone",
+     "nom": "Giulio Ciccone",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Tobias_Halland_Johannessen",
+     "nom": "Tobias Halland Johannessen",
+     "equipe": "Uno-X Mobility"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Alessandro_Pinarello",
+     "nom": "Alessandro Pinarello",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Ben_Healy_(cyclist)",
+     "nom": "Ben Healy",
+     "equipe": "EF Education–EasyPost"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Magnus_Sheffield",
+     "nom": "Magnus Sheffield",
+     "equipe": "INEOS Grenadiers"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Santiago_Buitrago",
+     "nom": "Santiago Buitrago",
+     "equipe": "Team Bahrain Victorious"
+    }
+   ]
+  },
+  "6": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Isaac_del_Toro",
+     "nom": "Isaac del Toro",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Tobias_Halland_Johannessen",
+     "nom": "Tobias Halland Johannessen",
+     "equipe": "Uno-X Mobility"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Matteo_Jorgenson",
+     "nom": "Matteo Jorgenson",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Giulio_Pellizzari",
+     "nom": "Giulio Pellizzari",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Giulio_Ciccone",
+     "nom": "Giulio Ciccone",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Santiago_Buitrago",
+     "nom": "Santiago Buitrago",
+     "equipe": "Team Bahrain Victorious"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Ben_Healy_(cyclist)",
+     "nom": "Ben Healy",
+     "equipe": "EF Education–EasyPost"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Magnus_Sheffield",
+     "nom": "Magnus Sheffield",
+     "equipe": "INEOS Grenadiers"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Primož_Roglič",
+     "nom": "Primož Roglič",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Andrea_Vendrame",
+     "nom": "Andrea Vendrame",
+     "equipe": "Team Jayco–AlUla"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Isaac_del_Toro",
+     "nom": "Isaac del Toro",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Giulio_Pellizzari",
+     "nom": "Giulio Pellizzari",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Matteo_Jorgenson",
+     "nom": "Matteo Jorgenson",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Tobias_Halland_Johannessen",
+     "nom": "Tobias Halland Johannessen",
+     "equipe": "Uno-X Mobility"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Primož_Roglič",
+     "nom": "Primož Roglič",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Giulio_Ciccone",
+     "nom": "Giulio Ciccone",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Santiago_Buitrago",
+     "nom": "Santiago Buitrago",
+     "equipe": "Team Bahrain Victorious"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Ben_Healy_(cyclist)",
+     "nom": "Ben Healy",
+     "equipe": "EF Education–EasyPost"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Magnus_Sheffield",
+     "nom": "Magnus Sheffield",
+     "equipe": "INEOS Grenadiers"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Alessandro_Pinarello",
+     "nom": "Alessandro Pinarello",
+     "equipe": "NSN Cycling Team"
+    }
+   ]
+  },
+  "7": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Jonathan_Milan",
+     "nom": "Jonathan Milan",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Sam_Welsford",
+     "nom": "Sam Welsford",
+     "equipe": "INEOS Grenadiers"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Laurenz_Rex",
+     "nom": "Laurenz Rex",
+     "equipe": "Soudal–Quick-Step"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Oded_Kogut",
+     "nom": "Oded Kogut",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Pavel_Bittner",
+     "nom": "Pavel Bittner",
+     "equipe": "Team Picnic–PostNL"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Tobias_Lund_Andresen",
+     "nom": "Tobias Lund Andresen",
+     "equipe": "Decathlon CMA CGM"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Anders_Foldager",
+     "nom": "Anders Foldager",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Arnaud_De_Lie",
+     "nom": "Arnaud De Lie",
+     "equipe": "Lotto–Intermarché"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Giovanni_Lonardi",
+     "nom": "Giovanni Lonardi",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Iván_García_Cortina",
+     "nom": "Iván García Cortina",
+     "equipe": "Movistar Team"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Isaac_del_Toro",
+     "nom": "Isaac del Toro",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Matteo_Jorgenson",
+     "nom": "Matteo Jorgenson",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Giulio_Pellizzari",
+     "nom": "Giulio Pellizzari",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Tobias_Halland_Johannessen",
+     "nom": "Tobias Halland Johannessen",
+     "equipe": "Uno-X Mobility"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Primož_Roglič",
+     "nom": "Primož Roglič",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Giulio_Ciccone",
+     "nom": "Giulio Ciccone",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Santiago_Buitrago",
+     "nom": "Santiago Buitrago",
+     "equipe": "Team Bahrain Victorious"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Ben_Healy_(cyclist)",
+     "nom": "Ben Healy",
+     "equipe": "EF Education–EasyPost"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Magnus_Sheffield",
+     "nom": "Magnus Sheffield",
+     "equipe": "INEOS Grenadiers"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Alessandro_Pinarello",
+     "nom": "Alessandro Pinarello",
+     "equipe": "NSN Cycling Team"
+    }
+   ]
+  }
+ },
+ "finals": {
+  "cg": [
+   {
+    "rank": 1,
+    "pcs_id": "Isaac_del_Toro",
+    "nom": "Isaac del Toro",
+    "equipe": "UAE Team Emirates XRG"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Matteo_Jorgenson",
+    "nom": "Matteo Jorgenson",
+    "equipe": "Visma–Lease a Bike"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Giulio_Pellizzari",
+    "nom": "Giulio Pellizzari",
+    "equipe": "Red Bull–Bora–Hansgrohe"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Tobias_Halland_Johannessen",
+    "nom": "Tobias Halland Johannessen",
+    "equipe": "Uno-X Mobility"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Primož_Roglič",
+    "nom": "Primož Roglič",
+    "equipe": "Red Bull–Bora–Hansgrohe"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Giulio_Ciccone",
+    "nom": "Giulio Ciccone",
+    "equipe": "Lidl–Trek"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Santiago_Buitrago",
+    "nom": "Santiago Buitrago",
+    "equipe": "Team Bahrain Victorious"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Ben_Healy_(cyclist)",
+    "nom": "Ben Healy",
+    "equipe": "EF Education–EasyPost"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Magnus_Sheffield",
+    "nom": "Magnus Sheffield",
+    "equipe": "INEOS Grenadiers"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Alessandro_Pinarello",
+    "nom": "Alessandro Pinarello",
+    "equipe": "NSN Cycling Team"
+   }
+  ],
+  "pts": [
+   {
+    "rank": 1,
+    "pcs_id": "Isaac_del_Toro",
+    "nom": "Isaac del Toro",
+    "equipe": "UAE Team Emirates XRG"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Tobias_Halland_Johannessen",
+    "nom": "Tobias Halland Johannessen",
+    "equipe": "Uno-X Mobility"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Giulio_Pellizzari",
+    "nom": "Giulio Pellizzari",
+    "equipe": "Red Bull–Bora–Hansgrohe"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Mathieu_van_der_Poel",
+    "nom": "Mathieu van der Poel",
+    "equipe": "Alpecin–Premier Tech"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Matteo_Jorgenson",
+    "nom": "Matteo Jorgenson",
+    "equipe": "Visma–Lease a Bike"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Jonathan_Milan",
+    "nom": "Jonathan Milan",
+    "equipe": "Lidl–Trek"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Filippo_Ganna",
+    "nom": "Filippo Ganna",
+    "equipe": "INEOS Grenadiers"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Tobias_Lund_Andresen",
+    "nom": "Tobias Lund Andresen",
+    "equipe": "Decathlon CMA CGM"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Giulio_Ciccone",
+    "nom": "Giulio Ciccone",
+    "equipe": "Lidl–Trek"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Sam_Welsford",
+    "nom": "Sam Welsford",
+    "equipe": "INEOS Grenadiers"
+   }
+  ],
+  "mont": [
+   {
+    "rank": 1,
+    "pcs_id": "Diego_Pablo_Sevilla",
+    "nom": "Diego Pablo Sevilla",
+    "equipe": "Team Polti VisitMalta"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Joan_Bou",
+    "nom": "Joan Bou",
+    "equipe": "Caja Rural–Seguros RGA"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Isaac_del_Toro",
+    "nom": "Isaac del Toro",
+    "equipe": "UAE Team Emirates XRG"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Timo_Kielich",
+    "nom": "Timo Kielich",
+    "equipe": "Visma–Lease a Bike"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Michael_Valgren",
+    "nom": "Michael Valgren",
+    "equipe": "EF Education–EasyPost"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Jack_Haig_(cyclist)",
+    "nom": "Jack Haig",
+    "equipe": "INEOS Grenadiers"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Mathieu_van_der_Poel",
+    "nom": "Mathieu van der Poel",
+    "equipe": "Alpecin–Premier Tech"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Gregor_Mühlberger",
+    "nom": "Gregor Mühlberger",
+    "equipe": "Decathlon CMA CGM"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Filippo_Ganna",
+    "nom": "Filippo Ganna",
+    "equipe": "INEOS Grenadiers"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Clément_Braz_Afonso",
+    "nom": "Clément Braz Afonso",
+    "equipe": "Groupama–FDJ United"
+   }
+  ],
+  "jeunes": [
+   {
+    "rank": 1,
+    "pcs_id": "Isaac_del_Toro",
+    "nom": "Isaac del Toro",
+    "equipe": "UAE Team Emirates XRG"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Giulio_Pellizzari",
+    "nom": "Giulio Pellizzari",
+    "equipe": "Red Bull–Bora–Hansgrohe"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Magnus_Sheffield",
+    "nom": "Magnus Sheffield",
+    "equipe": "INEOS Grenadiers"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Alessandro_Pinarello",
+    "nom": "Alessandro Pinarello",
+    "equipe": "NSN Cycling Team"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Guillermo_Thomas_Silva",
+    "nom": "Guillermo Thomas Silva",
+    "equipe": "XDS Astana Team"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Brieuc_Rolland",
+    "nom": "Brieuc Rolland",
+    "equipe": "Groupama–FDJ United"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Ludovico_Crescioli",
+    "nom": "Ludovico Crescioli",
+    "equipe": "Team Polti VisitMalta"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Edoardo_Zambanini",
+    "nom": "Edoardo Zambanini",
+    "equipe": "Team Bahrain Victorious"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Jan_Christen",
+    "nom": "Jan Christen",
+    "equipe": "UAE Team Emirates XRG"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Antonio_Tiberi",
+    "nom": "Antonio Tiberi",
+    "equipe": "Team Bahrain Victorious"
+   }
+  ]
+ },
+ "result": [],
+ "startlist": []
+}
