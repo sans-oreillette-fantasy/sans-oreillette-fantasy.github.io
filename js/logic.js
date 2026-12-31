@@ -216,6 +216,62 @@
     return { riders: riders, errors: errors };
   }
 
+  /* ---------- Classement PCS copié-collé ---------- */
+
+  var PARTICLES = ' van der den de da di del della la le von ten ter dos du des ';
+
+  // "VAN DER POEL Mathieu" -> "Mathieu van der Poel" ; null si ce n'est pas "NOM Prénom"
+  function fromUpperName(s) {
+    var w = String(s || '').replace(/[\s\u00a0]+/g, ' ').trim().split(' '), last = [];
+    while (w.length && w[0].length > 1 && w[0] === w[0].toUpperCase() && w[0] !== w[0].toLowerCase() && !/\d/.test(w[0])) last.push(w.shift());
+    if (!last.length || !w.length || w.length > 4 || !/^[^\d]+$/.test(w.join(''))) return null;
+    if (w[0] === w[0].toLowerCase()) return null;
+    var fam = last.map(function (x, i) {
+      var low = x.toLowerCase();
+      if (i < last.length - 1 && PARTICLES.indexOf(' ' + low + ' ') >= 0) return low;
+      return low.replace(/(^|[-'’])([^-'’])/g, function (m, a, b) { return a + b.toUpperCase(); });
+    }).join(' ');
+    return w.join(' ') + ' ' + fam;
+  }
+
+  // Tableau copié depuis une page web : cellules séparées par des tabulations (ou une par ligne).
+  function parseRanking(text) {
+    var cells = String(text || '').split(/[\t\r\n]+/).map(function (c) { return c.trim(); }).filter(Boolean);
+    var riders = [], cur = null, seen = {};
+    function flush() {
+      if (cur && cur.pts !== null) {
+        var k = normName(cur.nom);
+        if (!seen[k]) {
+          seen[k] = true;
+          riders.push({ id: uid('r'), nom: cur.nom, equipe: cur.equipe || '—', categorie: 'Autre', points_base: cur.pts });
+        }
+      }
+      cur = null;
+    }
+    cells.forEach(function (c) {
+      // Une équipe tout en majuscules ne doit pas être prise pour un coureur : elle suit toujours le nom.
+      var nom = (cur && !cur.equipe) ? null : fromUpperName(c);
+      if (nom) { flush(); cur = { nom: nom, equipe: '', pts: null }; return; }
+      if (!cur) return;
+      if (/^\d[\d\s.,]*$/.test(c)) { if (cur.pts === null) cur.pts = parseFloat(c.replace(/\s/g, '').replace(',', '.')); }
+      else if (!cur.equipe && /[a-zA-Z]{2}/.test(c)) cur.equipe = c;
+    });
+    flush();
+    return riders;
+  }
+
+  // Ajoute les coureurs, ou met à jour équipe et points de ceux déjà présents (catégorie conservée).
+  function mergeRiders(current, incoming) {
+    var out = current.map(function (r) { return JSON.parse(JSON.stringify(r)); });
+    var idx = indexRiders(out);
+    incoming.forEach(function (n) {
+      var old = idx.byName[normName(n.nom)];
+      if (old) { old.points_base = n.points_base; if (n.equipe !== '—') old.equipe = n.equipe; }
+      else out.push(n);
+    });
+    return out;
+  }
+
   function ridersToCSV(riders) {
     function q(s) { s = String(s == null ? '' : s); return /[;"\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; }
     return ['nom;equipe;categorie;points_base'].concat(riders.map(function (r) {
@@ -223,7 +279,7 @@
     })).join('\n');
   }
 
-  /* ---------- Données automatiques (PCS) : coureurs et points ---------- */
+  /* ---------- Données automatiques (Wikipédia) : coureurs et points ---------- */
 
   var DEFAULT_SCALE = [50, 30, 20, 15, 12, 10, 8, 6, 4, 2];
   var DEFAULT_SCALE_GC = [100, 70, 50, 40, 30, 25, 20, 15, 10, 5];
@@ -256,7 +312,7 @@
 
   // Transforme la startlist automatique en coureurs du jeu.
   // Si un coureur existait déjà dans la liste actuelle, on garde sa catégorie et ses points de base.
-  function ridersFromFeed(feed, existing) {
+  function ridersFromFeed(feed, existing, dropOldPoints) {
     var idx = indexRiders(existing || []);
     return feed.map(function (f) {
       var old = (f.pcs_id && idx.byPcs[f.pcs_id]) || idx.byName[normName(f.nom)] || null;
@@ -265,7 +321,7 @@
         nom: f.nom,
         equipe: f.equipe || '—',
         categorie: old ? old.categorie : 'Autre',
-        points_base: old ? old.points_base : 50,
+        points_base: isFinite(f.points) ? f.points : (old && !dropOldPoints ? old.points_base : 50),
         pcs_id: f.pcs_id || ''
       };
     });
@@ -290,6 +346,7 @@
     DEFAULT_SCALE: DEFAULT_SCALE, DEFAULT_SCALE_GC: DEFAULT_SCALE_GC,
     normName: normName, parseScale: parseScale,
     ridersFromFeed: ridersFromFeed, pointsFromResults: pointsFromResults,
+    parseRanking: parseRanking, mergeRiders: mergeRiders,
     uid: uid, shuffle: shuffle,
     totalPicks: totalPicks, isDone: isDone, roundOf: roundOf,
     playerAtPick: playerAtPick, currentPlayerId: currentPlayerId,

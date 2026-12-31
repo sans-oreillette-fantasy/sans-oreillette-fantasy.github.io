@@ -517,7 +517,7 @@
         var cs = (idx && idx.courses) || [];
         if (!cs.length) { body.innerHTML = '<p class="muted">Aucune course dans les données automatiques pour l’instant.</p>'; return; }
         body.innerHTML =
-          '<p class="muted">Choisis une course et une étape : les points sont calculés d’après la place à l’arrivée et le barème ci-dessous.' + (idx.generated_at ? ' Données du ' + esc(fmtDate(idx.generated_at)) + '.' : '') + '</p>' +
+          '<p class="muted">Choisis une course et une étape : les points sont calculés d’après la place à l’arrivée et le barème ci-dessous.' + (idx.generated_at ? ' Données du ' + esc(fmtDate(idx.generated_at)) + (idx.source ? ', source : ' + esc(idx.source) : '') + '.' : '') + '</p>' +
           '<div class="add-form" style="margin-bottom:10px">' +
           '<div><label>Course</label><select id="frCourse">' + cs.map(function (c) { return '<option value="' + esc(c.id) + '">' + esc(c.nom) + '</option>'; }).join('') + '</select></div>' +
           '<div><label>Étape</label><select id="frStage"></select></div></div>' +
@@ -529,7 +529,7 @@
         function stagesOf(cid) { return cs.filter(function (c) { return c.id === cid; })[0].stages || []; }
         function fillStages() {
           $('#frStage').innerHTML = stagesOf($('#frCourse').value).map(function (s) {
-            return '<option value="' + esc(s.id) + '"' + (s.has_results ? '' : ' disabled') + '>' + esc(s.nom) + (s.has_results ? '' : ' (pas encore de résultat)') + '</option>';
+            return '<option value="' + esc(s.id) + '"' + (s.has_results ? '' : ' disabled') + '>' + esc(s.nom) + (s.has_results ? '' : ' (' + esc(s.note || 'pas encore de résultat') + ')') + '</option>';
           }).join('');
           var firstOk = stagesOf($('#frCourse').value).filter(function (s) { return s.has_results; });
           if (firstOk.length) $('#frStage').value = firstOk[firstOk.length - 1].id;
@@ -582,7 +582,11 @@
 
       app.innerHTML =
         '<h1>Coureurs</h1><p class="sub" style="margin-bottom:16px">' + state.riders.length + ' coureurs · liste utilisée pour les <strong>nouveaux</strong> lobbies (un lobby existant garde sa propre copie).</p>' +
-        '<div class="notice"><strong>Données d’exemple.</strong> Les équipes et les points ci-dessous sont indicatifs : remplace-les par ta vraie startlist avec l’import CSV.</div>' +
+        (state.autoInfo && !state.listMode
+          ? '<div class="notice"><strong>Liste automatique.</strong> ' + esc(state.autoInfo) + ' Elle se met à jour toute seule.</div>'
+          : state.listMode
+            ? '<div class="notice"><strong>Liste ' + (state.listMode === 'startlist' ? 'd’une course' : 'personnalisée') + '.</strong> Elle n’est plus mise à jour automatiquement. <button class="link" id="autoBack">Revenir à la liste automatique</button></div>'
+            : '<div class="notice"><strong>Données d’exemple.</strong> Elles seront remplacées par la liste automatique dès que le site en ligne l’aura récupérée.</div>') +
         '<details class="panel"><summary>Ajouter un coureur</summary><form id="addRider" class="add-form">' +
         '<div><label>Nom *</label><input type="text" name="nom" required></div><div><label>Équipe</label><input type="text" name="equipe"></div>' +
         '<div><label>Catégorie</label><input type="text" name="categorie" placeholder="GC, Sprint…"></div>' +
@@ -593,9 +597,37 @@
         '<div class="tools" style="margin-top:10px"><label class="btn small ghost" style="margin:0;cursor:pointer">Choisir un fichier<input type="file" id="csvFile" accept=".csv,.txt,text/csv" hidden></label>' +
         '<button class="btn small" id="csvReplace">Importer et remplacer la liste</button><button class="btn small ghost" id="csvAdd">Importer et ajouter</button>' +
         '<button class="btn small ghost" id="csvExport">Exporter en CSV</button></div></details>' +
+        '<details class="panel" id="rankPanel"><summary>Coller le classement PCS</summary>' +
+        '<p class="muted">Sur ProCyclingStats, ouvre « Rankings », sélectionne le tableau à la souris, copie (Ctrl+C) et colle ici (Ctrl+V). Tu peux coller plusieurs pages à la suite.</p>' +
+        '<textarea id="rankText" placeholder="1   1   -   POGAČAR Tadej   UAE Team Emirates - XRG   …"></textarea><p class="hint" id="rankInfo"></p>' +
+        '<div class="tools" style="margin-top:10px"><button class="btn small" id="rankReplace">Remplacer la liste</button><button class="btn small ghost" id="rankMerge">Ajouter / mettre à jour</button></div></details>' +
         '<details class="panel" id="feedList"><summary>Importer la startlist automatique</summary><div id="feedListBody"><p class="muted">Chargement…</p></div></details>' +
         '<div class="panel"><div class="table-wrap"><table><thead><tr><th>Nom</th><th>Équipe</th><th>Catégorie</th><th class="num">Points</th><th></th></tr></thead><tbody>' + rows + '</tbody></table></div>' +
         '<p style="margin-top:12px"><button class="link danger" id="resetRiders">Remettre la liste d’exemple</button></p></div>';
+
+      if ($('#autoBack')) $('#autoBack').onclick = function () { state.listMode = ''; state.autoKey = ''; S.save(); loadAutoRiders(true); };
+      $('#rankText').oninput = function () {
+        var r = L.parseRanking(this.value);
+        $('#rankInfo').textContent = !this.value.trim() ? '' : r.length
+          ? r.length + ' coureurs reconnus. Premier : ' + r[0].nom + ' (' + r[0].equipe + ', ' + r[0].points_base + ' pts).'
+          : 'Aucun coureur reconnu : sélectionne bien les lignes du tableau, avec les noms et les points.';
+      };
+      function importRanking(replace) {
+        var r = L.parseRanking($('#rankText').value);
+        if (!r.length) return toast('Aucun coureur reconnu dans le texte collé.');
+        function apply() {
+          // La catégorie déjà saisie d'un coureur connu est conservée dans les deux cas.
+          var known = {};
+          state.riders.forEach(function (x) { known[L.normName(x.nom)] = x.categorie; });
+          r.forEach(function (x) { x.categorie = known[L.normName(x.nom)] || x.categorie; });
+          state.riders = replace ? r : L.mergeRiders(state.riders, r); state.listMode = 'manuel';
+          S.save(); toast(r.length + ' coureurs importés.'); render();
+        }
+        if (!replace) return apply();
+        ask('Remplacer les ' + state.riders.length + ' coureurs actuels par ' + r.length + ' coureurs du classement ?', 'Remplacer').then(function (ok) { if (ok) apply(); });
+      }
+      $('#rankReplace').onclick = function () { importRanking(true); };
+      $('#rankMerge').onclick = function () { importRanking(false); };
 
       var feedListLoaded = false;
       $('#feedList').addEventListener('toggle', function () {
@@ -606,7 +638,7 @@
           var cs = ((idx && idx.courses) || []).filter(function (c) { return c.startlist_count > 0; });
           if (!cs.length) { body.innerHTML = '<p class="muted">Aucune startlist dans les données automatiques pour l’instant.</p>'; return; }
           body.innerHTML =
-            '<p class="muted">Remplace la liste par les coureurs engagés. Les catégories et points de base déjà saisis sont conservés pour les coureurs reconnus.' + (idx.generated_at ? ' Données du ' + esc(fmtDate(idx.generated_at)) + '.' : '') + '</p>' +
+            '<p class="muted">Remplace la liste par les coureurs engagés. Les catégories et points de base déjà saisis sont conservés pour les coureurs reconnus.' + (idx.generated_at ? ' Données du ' + esc(fmtDate(idx.generated_at)) + (idx.source ? ', source : ' + esc(idx.source) : '') + '.' : '') + '</p>' +
             '<label>Course</label><select id="flCourse">' + cs.map(function (c) { return '<option value="' + esc(c.id) + '">' + esc(c.nom) + ' (' + c.startlist_count + ' coureurs)</option>'; }).join('') + '</select>' +
             '<div class="tools" style="margin-top:12px"><button class="btn small" id="flGo">Charger la startlist</button></div>';
           $('#flGo').onclick = function () {
@@ -615,7 +647,7 @@
               var riders = L.ridersFromFeed(list, state.riders);
               ask('Remplacer les ' + state.riders.length + ' coureurs actuels par ' + riders.length + ' coureurs de la startlist ?', 'Remplacer').then(function (ok) {
                 if (!ok) return;
-                state.riders = riders; S.save();
+                state.riders = riders; state.listMode = 'startlist'; S.save();
                 toast(riders.length + ' coureurs importés.'); render();
               });
             }).catch(function () { toast('Startlist introuvable.'); });
@@ -634,7 +666,7 @@
         var res = L.parseRidersCSV($('#csvText').value);
         if (!res.riders.length) return toast(res.errors[0] || 'Rien à importer.');
         function apply() {
-          state.riders = replace ? res.riders : state.riders.concat(res.riders);
+          state.riders = replace ? res.riders : state.riders.concat(res.riders); state.listMode = 'manuel';
           S.save();
           toast(res.riders.length + ' coureurs importés' + (res.errors.length ? ' (' + res.errors.length + ' ligne(s) ignorée(s))' : '') + '.');
           render();
@@ -660,6 +692,22 @@
     render();
   }
 
+  /* Liste automatique : chargée à l'ouverture, sauf si une autre liste a été choisie à la main. */
+  function loadAutoRiders(asked) {
+    F.riders().then(function (d) {
+      var list = (d && d.coureurs) || [];
+      if (state.listMode || list.length < 100) { if (asked) toast('Liste automatique pas encore disponible.'); return; }
+      var key = list.length + ':' + JSON.stringify(list).split('').reduce(function (h, c) { return (h * 31 + c.charCodeAt(0)) | 0; }, 7);
+      if (state.autoKey === key) return;
+      state.riders = L.ridersFromFeed(list, state.riders, true);
+      state.autoKey = key;
+      state.autoInfo = list.length + ' coureurs, saison ' + d.saison + ', source : ' + d.source + '.';
+      S.save();
+      if (/^#\/(coureurs)?$/.test(location.hash || '#/')) route();
+    }).catch(function () { if (asked) { toast('Liste automatique indisponible ici : elle marche sur le site en ligne.'); route(); } });
+  }
+
   window.addEventListener('hashchange', route);
   route();
+  loadAutoRiders();
 })();

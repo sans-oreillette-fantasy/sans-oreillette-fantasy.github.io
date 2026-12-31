@@ -1,9 +1,16 @@
 {
   "courses": [
     {
+      "id": "tdf-2026",
+      "nom": "Tour de France 2026",
+      "page": "2026 Tour de France",
+      "type": "stages",
+      "stages": 21
+    },
+    {
       "id": "paris-roubaix-2026",
       "nom": "Paris-Roubaix 2026",
-      "pcs_race": "race/paris-roubaix/2026",
+      "page": "2026 Paris–Roubaix",
       "type": "oneday"
     }
   ]

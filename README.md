@@ -14,7 +14,7 @@ js/store.js       stockage des données (navigateur)  ← sera remplacé pour le
 js/app.js         les pages (accueil, création, draft, classement, coureurs)
 js/feed.js        lecture des données automatiques (dossier data/)
 data/             startlists et résultats récupérés automatiquement (générés)
-scripts/          fetch_pcs.py (collecte) + courses.json (courses suivies)
+scripts/          fetch_data.py (collecte) + courses.json (courses suivies)
 .github/workflows/update-data.yml   mise à jour planifiée (GitHub Actions)
 ```
 
@@ -49,9 +49,11 @@ Pour une adresse du type `sansoreillette.fr`, achète un domaine chez un registr
 
 ## Données automatiques (coureurs et résultats)
 
-Le site peut importer la **startlist** et les **classements d'étape** sans saisie : un script récupère les données sur ProCyclingStats (PCS), les range dans `data/`, et le site les lit.
+Le site peut importer la **startlist** et les **classements d'étape** sans saisie : un script récupère les données sur Wikipédia (en anglais, API publique), les range dans `data/`, et le site les lit.
 
+- Page **Coureurs** : la liste des coureurs WorldTour et leurs points au classement UCI (pour ceux que Wikipédia classe) se chargent **toutes seules** à l'ouverture du site. Si tu choisis une startlist ou un import, un bouton permet de revenir à la liste automatique.
 - Page **Coureurs** → « Importer la startlist automatique » : remplace la liste par les coureurs engagés (les catégories et points de base déjà saisis sont conservés pour les coureurs reconnus).
+- Page **Coureurs** → « Coller le classement PCS » : copie le tableau « Rankings » de ProCyclingStats à la main et colle-le ; noms, équipes et points de base sont remplis.
 - Page **Classement** → « Importer des résultats automatiques » : choisis la course, l'étape et le **barème** (points par place). Les points sont calculés et ajoutés. Réimporter une étape la met à jour sans doublon.
 
 ### Mise en place (une seule fois)
@@ -70,22 +72,25 @@ Ensuite, le script tourne tout seul 3 fois par jour. Si l'exécution est rouge d
 ```json
 {
   "courses": [
-    { "id": "tdf-2027", "nom": "Tour de France 2027", "pcs_race": "race/tour-de-france/2027",
-      "type": "stages", "stages": 21, "classement_general": true },
-    { "id": "paris-roubaix-2027", "nom": "Paris-Roubaix 2027", "pcs_race": "race/paris-roubaix/2027",
-      "type": "oneday" }
+    { "id": "tdf-2027", "nom": "Tour de France 2027",
+      "page": "2027 Tour de France", "type": "stages", "stages": 21 },
+    { "id": "paris-roubaix-2027", "nom": "Paris-Roubaix 2027",
+      "page": "2027 Paris–Roubaix", "type": "oneday" }
   ]
 }
 ```
 
-`pcs_race` est la fin de l'adresse PCS de la course (`procyclingstats.com/race/…/année`). `id` est libre (lettres, chiffres, tirets).
+`page` est le titre exact de l'article sur en.wikipedia.org (copie-le depuis la page : le tiret de « Paris–Roubaix » est un tiret long). `id` est libre (lettres, chiffres, tirets).
 
 ### À savoir
 
-- **Je n'ai pas pu tester le script sur le vrai PCS** (accès bloqué depuis mon environnement) : il est testé avec une source simulée. Le premier lancement chez toi est le vrai test ; s'il échoue, envoie-moi le message d'erreur de l'onglet Actions.
-- **PCS interdit les outils automatiques dans ses conditions d'utilisation.** Le script limite son empreinte (pause entre requêtes, une étape n'est jamais redemandée, arrêt à la première étape sans résultat). Garde un usage personnel, pour quelques courses. Si PCS bloque ou si le jeu grandit, la source est remplaçable par une API payante (seul `scripts/fetch_pcs.py` change).
-- La startlist ne donne ni catégorie ni points de base : les nouveaux coureurs arrivent en « Autre » à 50 points. Modifie-les via l'import CSV si tu veux filtrer par profil.
-- Le classement général (`gc`) n'est récupéré qu'après la dernière étape.
+- Wikipédia donne le **top 10** de chaque étape : un barème au-delà de 10 places n'a pas d'effet.
+- La **liste des coureurs** existe surtout pour les Grands Tours. Pour les classiques, utilise l'import CSV.
+- Les **contre-la-montre par équipes** ne sont pas importés : saisis ces points à la main.
+- Les résultats sont ajoutés par des bénévoles : ils peuvent arriver avec un délai ou être corrigés. Réimporte l'étape pour la mettre à jour.
+- Le workflow s'appelle encore « Mise à jour des données PCS » : c'est seulement un nom, PCS n'est plus utilisé.
+- Les nouveaux coureurs arrivent en « Autre » à 50 points. Modifie-les via l'import CSV si tu veux filtrer par profil.
+- Contenu Wikipédia sous licence CC BY-SA.
 
 ## Limite de la V1 (important)
 

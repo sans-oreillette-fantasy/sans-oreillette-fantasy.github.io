@@ -1,6 +1,6 @@
 /* ============================================================
    Lecture des données automatiques (fichiers JSON du dossier data/).
-   Ces fichiers sont produits par scripts/fetch_pcs.py.
+   Ces fichiers sont produits par scripts/fetch_data.py.
    Ça ne marche que sur le site hébergé (pas en double-cliquant index.html).
    ============================================================ */
 (function (root) {
@@ -14,6 +14,7 @@
   }
 
   root.CFFeed = {
+    riders: function () { return getJSON('riders.json'); },
     index: function () { return getJSON('index.json'); },
     startlist: function (courseId) { return getJSON(encodeURIComponent(courseId) + '/startlist.json'); },
     results: function (courseId, stageId) {
