@@ -47,14 +47,13 @@ Adresse en `xxxx.pages.dev`.
 ### Nom de domaine (facultatif)
 Pour une adresse du type `sansoreillette.fr`, achète un domaine chez un registrar (de l'ordre d'une dizaine d'euros par an), puis ajoute-le dans les réglages de ton hébergeur (*Domain management* chez Netlify, *Custom domains* chez Cloudflare ou GitHub). L'hébergeur affiche les enregistrements DNS à copier chez le registrar.
 
-## Données automatiques (coureurs et résultats)
+## Données automatiques
 
-Le site peut importer la **startlist** et les **classements d'étape** sans saisie : un script récupère les données sur Wikipédia (en anglais, API publique), les range dans `data/`, et le site les lit.
+Un script lit Wikipédia 3 fois par jour et range tout dans `data/` ; le site s'en sert sans rien demander :
 
-- Page **Coureurs** : la liste des coureurs WorldTour et leurs points au classement UCI (pour ceux que Wikipédia classe) se chargent **toutes seules** à l'ouverture du site. Si tu choisis une startlist ou un import, un bouton permet de revenir à la liste automatique.
-- Page **Coureurs** → « Importer la startlist automatique » : remplace la liste par les coureurs engagés (les catégories et points de base déjà saisis sont conservés pour les coureurs reconnus).
-- Page **Coureurs** → « Coller le classement PCS » : copie le tableau « Rankings » de ProCyclingStats à la main et colle-le ; noms, équipes et points de base sont remplis.
-- Page **Classement** → « Importer des résultats automatiques » : choisis la course, l'étape et le **barème** (points par place). Les points sont calculés et ajoutés. Réimporter une étape la met à jour sans doublon.
+- **Courses** : tout le calendrier WorldTour est proposé à la création d'un lobby.
+- **Coureurs** : la liste WorldTour se charge seule. Pour les Grands Tours, seuls les partants sont proposés dès qu'ils sont publiés.
+- **Points** : la page Classement d'un lobby se met à jour à chaque ouverture, selon le barème et les multiplicateurs du lobby.
 
 ### Mise en place (une seule fois)
 
@@ -62,31 +61,29 @@ Il faut que le site soit hébergé **depuis un dépôt GitHub** (option C ci-des
 
 1. Mets **tous** les fichiers du dossier dans un dépôt GitHub, y compris `.github/workflows/update-data.yml` (dossier caché : sur github.com, « Add file » → « Create new file », tape le chemin `.github/workflows/update-data.yml` et colle le contenu).
 2. Dans le dépôt : **Settings → Actions → General → Workflow permissions → « Read and write permissions »**, puis Save.
-3. Ouvre **scripts/courses.json** et mets tes courses (exemples ci-dessous).
+3. Rien à faire pour les courses : le calendrier WorldTour est lu tout seul.
 4. Onglet **Actions** → « Mise à jour des données PCS » → **Run workflow**. Au bout d'une minute, le dossier `data/` se remplit et le site publié se met à jour.
 
 Ensuite, le script tourne tout seul 3 fois par jour. Si l'exécution est rouge dans l'onglet Actions, ouvre-la : le message dit ce qui a échoué.
 
-### Choisir les courses (`scripts/courses.json`)
+### Ajouter une course hors WorldTour (`scripts/courses.json`)
 
 ```json
 {
   "courses": [
-    { "id": "tdf-2027", "nom": "Tour de France 2027",
-      "page": "2027 Tour de France", "type": "stages", "stages": 21 },
-    { "id": "paris-roubaix-2027", "nom": "Paris-Roubaix 2027",
-      "page": "2027 Paris–Roubaix", "type": "oneday" }
+    { "page": "2027 Tro-Bro Léon", "nom": "Tro-Bro Léon 2027", "type": "oneday" }
   ]
 }
 ```
 
-`page` est le titre exact de l'article sur en.wikipedia.org (copie-le depuis la page : le tiret de « Paris–Roubaix » est un tiret long). `id` est libre (lettres, chiffres, tirets).
+`page` est le titre exact de l'article sur en.wikipedia.org. `type` vaut `oneday` pour une course d'un jour ; ne mets rien pour une course par étapes.
 
 ### À savoir
 
+- **Points de base** : points officiels du classement UCI pour les premiers (Wikipédia ne publie que le haut du classement) ; pour les autres, estimation à partir des top 10 dans les courses WorldTour de la saison. 0 = aucun top 10.
 - Wikipédia donne le **top 10** de chaque étape : un barème au-delà de 10 places n'a pas d'effet.
 - La **liste des coureurs** existe surtout pour les Grands Tours. Pour les classiques, utilise l'import CSV.
-- Les **contre-la-montre par équipes** ne sont pas importés : saisis ces points à la main.
+- **À compléter à la main** (page Classement) : places 11 à 15, combativité, maillots distinctifs du jour, coureur lâché par son équipe en contre-la-montre par équipes. Tes corrections ne sont pas écrasées.
 - Les résultats sont ajoutés par des bénévoles : ils peuvent arriver avec un délai ou être corrigés. Réimporte l'étape pour la mettre à jour.
 - Le workflow s'appelle encore « Mise à jour des données PCS » : c'est seulement un nom, PCS n'est plus utilisé.
 - Les nouveaux coureurs arrivent en « Autre » à 50 points. Modifie-les via l'import CSV si tu veux filtrer par profil.

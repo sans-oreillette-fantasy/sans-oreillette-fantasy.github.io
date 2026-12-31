@@ -93,6 +93,14 @@
 
   function num(v) { var n = Number(v); return isFinite(n) ? n : 0; }
 
+  // Multiplicateur du n-ième coureur choisi par un joueur (index à partir de 0). 1 par défaut.
+  function multAt(l, i) {
+    var m = l.mults && l.mults[i];
+    return (m === undefined || m === null || m === '' || !isFinite(Number(m))) ? 1 : Number(m);
+  }
+
+  function round2(n) { return Math.round(n * 100) / 100; }
+
   function riderTotal(l, riderId) {
     return l.courses.reduce(function (s, c) { return s + num(c.points[riderId]); }, 0);
   }
@@ -101,9 +109,9 @@
     var rows = l.order.map(function (pid) {
       var team = teamOf(l, pid);
       var perCourse = l.courses.map(function (c) {
-        return team.reduce(function (s, t) { return s + num(c.points[t.pick.riderId]); }, 0);
+        return round2(team.reduce(function (s, t, i) { return s + num(c.points[t.pick.riderId]) * multAt(l, i); }, 0));
       });
-      var total = perCourse.reduce(function (a, b) { return a + b; }, 0);
+      var total = round2(perCourse.reduce(function (a, b) { return a + b; }, 0));
       return { playerId: pid, perCourse: perCourse, total: total, rank: 0 };
     });
     rows.sort(function (a, b) { return b.total - a.total; });
@@ -135,6 +143,17 @@
     return players;
   }
 
+  /* mode : 'hasard' (tous), 'liste' (tel quel), 'partiel' (seuls les joueurs de `tossed` sont tirés au sort :
+     leur place est tirée au hasard, les autres gardent leur ordre entre eux). */
+  function orderPlayers(ids, mode, tossed) {
+    if (mode === 'hasard') return shuffle(ids);
+    if (mode !== 'partiel') return ids.slice();
+    var drawn = shuffle(ids.filter(function (x) { return tossed.indexOf(x) >= 0; }));
+    var fixed = ids.filter(function (x) { return tossed.indexOf(x) < 0; });
+    var slots = shuffle(ids.map(function (_, i) { return i; })).slice(0, drawn.length);
+    return ids.map(function (_, i) { return slots.indexOf(i) >= 0 ? drawn.shift() : fixed.shift(); });
+  }
+
   function createLobby(opts, riders) {
     var players = opts.players;
     var ids = players.map(function (p) { return p.id; });
@@ -148,7 +167,10 @@
       snake: !!opts.snake,
       status: 'draft',
       players: players,
-      order: opts.random ? shuffle(ids) : ids,
+      order: opts.order || (opts.random ? shuffle(ids) : ids),
+      raceId: opts.raceId || '',
+      mults: opts.mults || [],
+      rules: opts.rules || null,
       riders: riders.map(function (r) { return JSON.parse(JSON.stringify(r)); }),
       picks: [],
       turnStartedAt: Date.now(),
@@ -314,6 +336,8 @@
   // Si un coureur existait déjà dans la liste actuelle, on garde sa catégorie et ses points de base.
   function ridersFromFeed(feed, existing, dropOldPoints) {
     var idx = indexRiders(existing || []);
+    // Coureur inconnu : niveau le plus bas de la liste actuelle, sans dépasser 50.
+    var low = (existing || []).reduce(function (m, r) { return Math.min(m, num(r.points_base)); }, 50);
     return feed.map(function (f) {
       var old = (f.pcs_id && idx.byPcs[f.pcs_id]) || idx.byName[normName(f.nom)] || null;
       return {
@@ -321,7 +345,7 @@
         nom: f.nom,
         equipe: f.equipe || '—',
         categorie: old ? old.categorie : 'Autre',
-        points_base: isFinite(f.points) ? f.points : (old && !dropOldPoints ? old.points_base : 50),
+        points_base: isFinite(f.points) ? f.points : (old && !dropOldPoints ? old.points_base : (dropOldPoints ? 50 : low)),
         pcs_id: f.pcs_id || ''
       };
     });
@@ -342,7 +366,77 @@
     return { points: points, matched: matched, unmatched: unmatched };
   }
 
+  /* ---------- Barème ---------- */
+
+  var MAILLOT = [20, 15, 12, 10, 7];
+  var BASE_RULES = {
+    etape: [50, 40, 32, 24, 20, 16, 14, 12, 10, 8, 5, 4, 3, 2, 1],
+    cgjour: [15, 12, 10, 8, 6, 5, 4, 3, 2, 1],
+    ttt: [25, 20, 15, 12, 10, 8, 6, 4, 2, 1]
+  };
+  var RULE_LABELS = {
+    etape: 'Étape', cgjour: 'Classement général du jour', ttt: 'Contre-la-montre par équipes (chaque coureur de l’équipe)',
+    cg: 'Classement général final', pts: 'Maillot à points final', mont: 'Maillot de la montagne final',
+    jeunes: 'Maillot du meilleur jeune final', course: 'Classement de la course'
+  };
+
+  // type : 'gt' (Grand Tour), 'etapes' (autre course par étapes), 'jour' (classique)
+  function defaultRules(type) {
+    var autre = [100, 75, 50, 40, 30, 25, 20, 15, 12, 10], r;
+    if (type === 'jour') return { course: autre };
+    r = JSON.parse(JSON.stringify(BASE_RULES));
+    if (type === 'gt') {
+      r.cg = [150, 120, 100, 75, 60, 50, 45, 40, 35, 30];
+      r.pts = [50, 25, 20, 15, 10]; r.mont = [50, 25, 20, 15, 10]; r.jeunes = [50, 25, 20, 12, 10];
+    } else { r.cg = autre; r.pts = MAILLOT.slice(); r.mont = MAILLOT.slice(); r.jeunes = MAILLOT.slice(); }
+    return r;
+  }
+
+  function rulesOf(l) { return l.rules || defaultRules('gt'); }
+
+  /* Met à jour les points du lobby à partir du fichier d'une course.
+     Une valeur corrigée à la main (c.manual) n'est jamais écrasée. Renvoie le nombre d'étapes à jour. */
+  function syncRace(l, race) {
+    var rules = rulesOf(l), done = 0;
+    function put(key, nom, parts) {
+      var points = {}, any = false;
+      parts.forEach(function (x) {
+        var list = x[0], scale = x[1] || [];
+        if (!list || !list.length) return;
+        any = true;
+        var got = pointsFromResults(l, list, scale).points;
+        Object.keys(got).forEach(function (id) { points[id] = round2((points[id] || 0) + got[id]); });
+      });
+      if (!any) return;
+      done++;
+      var feed = race.id + '/' + key;
+      var c = l.courses.filter(function (x) { return x.feed === feed; })[0];
+      if (!c) { c = { id: uid('c'), nom: nom, points: {}, feed: feed }; l.courses.push(c); }
+      Object.keys(c.manual || {}).forEach(function (id) { points[id] = c.manual[id]; });
+      c.points = points;
+    }
+    function ttt(list) {
+      var out = [];
+      (list || []).forEach(function (t) {
+        l.riders.forEach(function (r) {
+          if (normName(r.equipe) === normName(t.equipe)) out.push({ rank: t.rank, pcs_id: r.pcs_id, nom: r.nom });
+        });
+      });
+      return out;
+    }
+    Object.keys(race.stages || {}).map(Number).sort(function (a, b) { return a - b; }).forEach(function (n) {
+      var st = race.stages[n];
+      put('stage-' + n, 'Étape ' + n, [[st.res, rules.etape], [ttt(st.ttt), rules.ttt], [st.cg, rules.cgjour]]);
+    });
+    var f = race.finals || {};
+    put('final', 'Classements finaux', [[f.cg, rules.cg], [f.pts, rules.pts], [f.mont, rules.mont], [f.jeunes, rules.jeunes]]);
+    put('result', 'Résultat', [[race.result, rules.course || rules.cg]]);
+    return done;
+  }
+
   var api = {
+    multAt: multAt, orderPlayers: orderPlayers, defaultRules: defaultRules, rulesOf: rulesOf,
+    RULE_LABELS: RULE_LABELS, syncRace: syncRace,
     DEFAULT_SCALE: DEFAULT_SCALE, DEFAULT_SCALE_GC: DEFAULT_SCALE_GC,
     normName: normName, parseScale: parseScale,
     ridersFromFeed: ridersFromFeed, pointsFromResults: pointsFromResults,

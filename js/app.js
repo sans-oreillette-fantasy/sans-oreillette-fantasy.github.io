@@ -74,6 +74,63 @@
     });
   }
 
+  // Même boîte, avec plusieurs choix : options = [[valeur, libellé, explication]]
+  function choose(message, options) {
+    return new Promise(function (resolve) {
+      var ov = document.createElement('div');
+      ov.className = 'modal';
+      ov.innerHTML = '<div class="modal-box" role="dialog" aria-modal="true"><p>' + esc(message) + '</p>' +
+        options.map(function (o) { return '<button class="choice" data-v="' + esc(o[0]) + '"><strong>' + esc(o[1]) + '</strong><span>' + esc(o[2]) + '</span></button>'; }).join('') +
+        '<div class="modal-actions"><button class="btn ghost small" data-v="">Continuer le draft</button></div></div>';
+      function close(v) { document.removeEventListener('keydown', onKey); ov.remove(); resolve(v); }
+      function onKey(e) { if (e.key === 'Escape') close(''); }
+      ov.addEventListener('click', function (e) {
+        var b = e.target.closest('[data-v]');
+        if (b) close(b.getAttribute('data-v')); else if (e.target === ov) close('');
+      });
+      document.addEventListener('keydown', onKey);
+      document.body.appendChild(ov);
+    });
+  }
+
+  /* ---------- Courses disponibles ---------- */
+
+  function today() { var d = new Date(); return new Date(d - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10); }
+  function dm(iso) { return iso.slice(8, 10) + '/' + iso.slice(5, 7); }
+  function raceType(c) { return c.gt ? 'gt' : c.oneday ? 'jour' : 'etapes'; }
+
+  function raceOptions(cs) {
+    var t = today();
+    function opt(c) {
+      var when = c.start ? ' · ' + dm(c.start) + (c.end !== c.start ? ' → ' + dm(c.end) : '') : '';
+      return '<option value="' + esc(c.id) + '">' + esc(c.nom + when) + '</option>';
+    }
+    var next = cs.filter(function (c) { return !c.end || c.end >= t; });
+    var past = cs.filter(function (c) { return c.end && c.end < t; }).reverse();
+    return (next.length ? '<optgroup label="En cours et à venir">' + next.map(opt).join('') + '</optgroup>' : '') +
+      (past.length ? '<optgroup label="Terminées (pour tester)">' + past.map(opt).join('') + '</optgroup>' : '');
+  }
+
+  function loadRaces() {
+    return F.index().then(function (i) { return ((i && i.courses) || []).filter(function (c) { return c.page; }); }).catch(function () { return []; });
+  }
+
+  // Règles des points, lisibles par tous les joueurs
+  function rulesHTML(l) {
+    var r = L.rulesOf(l), html = '';
+    Object.keys(L.RULE_LABELS).forEach(function (k) {
+      if (!r[k] || !r[k].length) return;
+      html += '<div class="rule"><h4>' + esc(L.RULE_LABELS[k]) + '</h4><div class="places">' + r[k].map(function (v, i) {
+        return '<span><b>' + (i + 1) + (i ? 'e' : 'er') + '</b>' + esc(v) + '</span>';
+      }).join('') + '</div></div>';
+    });
+    var m = [];
+    for (var i = 0; i < l.maxPicks; i++) m.push('<span><b>' + (i + 1) + (i ? 'e' : 'er') + ' choix</b>×' + esc(L.multAt(l, i)) + '</span>');
+    return '<div class="rule"><h4>Multiplicateur selon l’ordre de tes choix</h4><div class="places">' + m.join('') + '</div></div>' + html +
+      '<p class="hint">Exemple : ton 2e choix gagne ' + (r.etape ? 'une étape' : 'la course') + ' = ' + ((r.etape || r.course || r.cg)[0]) + ' × ' + L.multAt(l, 1) + ' = <strong>' +
+      Math.round((r.etape || r.course || r.cg)[0] * L.multAt(l, 1) * 100) / 100 + ' points</strong>.</p>';
+  }
+
   function readFile(file, cb) {
     var fr = new FileReader();
     fr.onload = function () { cb(String(fr.result || '')); };
@@ -152,7 +209,7 @@
 
     app.innerHTML =
       '<section class="hero"><h1>Le fantasy cyclisme entre potes</h1>' +
-      '<p>Crée un lobby, drafte tes coureurs à tour de rôle (ordre serpent) et suis le classement course après course.</p>' +
+      '<p>Crée un lobby, drafte tes coureurs à tour de rôle (ordre serpent) et suis le classement étape après étape.</p>' +
       '<a class="btn" href="#/nouveau">+ Créer un lobby</a></section>' +
       '<h2>Mes lobbies</h2>' +
       (cards ? '<div class="grid">' + cards + '</div>'
@@ -199,36 +256,168 @@
     app.onclick = null;
     app.innerHTML =
       '<h1>Créer un lobby</h1><p class="sub" style="margin-bottom:16px">Les joueurs draftent chacun leur tour sur cet appareil.</p>' +
-      '<form id="newForm" class="panel">' +
-      '<div class="row2"><div class="field"><label for="f_nom">Nom du lobby *</label><input type="text" id="f_nom" required maxlength="60" placeholder="Ex. Les Grimpeurs"></div>' +
-      '<div class="field"><label for="f_course">Course</label><input type="text" id="f_course" maxlength="60" placeholder="Ex. Tour de France 2027"></div></div>' +
-      '<div class="field"><label for="f_players">Joueurs * (un par ligne, 2 à 12)</label>' +
+      '<form id="newForm">' +
+      '<section class="panel"><h2>1. La course</h2>' +
+      '<div class="row2"><div class="field"><label for="f_race">Course</label><select id="f_race"><option value="">Autre course (écrire le nom)</option></select>' +
+      '<p class="hint" id="raceInfo">Chargement des courses…</p></div>' +
+      '<div class="field" id="courseBox"><label for="f_course">Nom de la course</label><input type="text" id="f_course" maxlength="60" placeholder="Ex. Tour de France 2027"></div></div>' +
+      '<div class="field"><label for="f_nom">Nom du lobby *</label><input type="text" id="f_nom" required maxlength="60" placeholder="Ex. Les Grimpeurs"></div></section>' +
+
+      '<section class="panel"><h2>2. Les joueurs</h2>' +
+      '<div class="field"><label for="f_players">Joueurs * (un par ligne, 2 à 15)</label>' +
       '<textarea id="f_players" required placeholder="Kévin&#10;Max&#10;Julie | https://exemple.fr/julie.jpg"></textarea>' +
-      '<p class="hint">Option : ajoute « | » puis l’adresse d’une photo pour avoir un avatar. Sans photo, ce sont les initiales qui s’affichent.</p></div>' +
-      '<div class="row2"><div class="field"><label for="f_picks">Coureurs par joueur</label><input type="number" id="f_picks" min="1" max="20" value="' + CFG.defaultMaxPicks + '"></div>' +
+      '<p class="hint">Option : ajoute « | » puis l’adresse d’une photo pour avoir un avatar.</p></div>' +
+      '<div class="field"><label for="f_order">Ordre de passage</label><select id="f_order">' +
+      '<option value="hasard">Tiré au hasard (tout le monde)</option>' +
+      '<option value="liste">Dans l’ordre de la liste</option>' +
+      '<option value="manuel">Je le définis moi-même</option>' +
+      '<option value="partiel">Seulement certains joueurs tirés au hasard</option></select>' +
+      '<p class="hint" id="orderHint"></p></div><div id="orderList"></div>' +
+      '<label class="check"><input type="checkbox" id="f_snake" checked><span>Ordre serpent (1→2→3 puis 3→2→1…)</span></label></section>' +
+
+      '<section class="panel"><h2>3. Le draft</h2>' +
+      '<div class="row2"><div class="field"><label for="f_picks">Nombre de coureurs par joueur</label>' +
+      '<div class="stepper"><button type="button" data-step="-1" aria-label="Moins">−</button><input type="number" id="f_picks" min="1" max="30" value="' + CFG.defaultMaxPicks + '"><button type="button" data-step="1" aria-label="Plus">+</button></div></div>' +
       '<div class="field"><label for="f_timer">Temps par pick (secondes)</label><input type="number" id="f_timer" min="0" max="600" value="' + CFG.defaultTimer + '">' +
       '<p class="hint">0 = sans limite. À la fin du temps, le coureur sélectionné (ou à défaut le meilleur disponible) est pris automatiquement.</p></div></div>' +
-      '<label class="check"><input type="checkbox" id="f_snake" checked><span>Ordre serpent (1→2→3 puis 3→2→1…)</span></label>' +
-      '<label class="check"><input type="checkbox" id="f_random" checked><span>Tirer l’ordre de passage au hasard</span></label>' +
-      '<p class="hint" style="margin-bottom:14px">Liste de coureurs utilisée : ' + state.riders.length + ' (modifiable dans l’onglet Coureurs).</p>' +
+      '<label>Multiplicateur de points pour chaque choix</label><div class="mults" id="mults"></div>' +
+      '<p class="hint">Les points du coureur sont multipliés selon son rang dans tes choix. ×1 partout = pas d’effet.</p></section>' +
+
+      '<details class="panel" id="rulesBox"><summary>4. Barème des points (modifiable)</summary><p class="muted" id="rulesNote"></p><div id="rulesForm"></div></details>' +
+      '<p class="hint" id="poolInfo" style="margin-bottom:14px"></p>' +
       '<button class="btn" type="submit">Lancer le draft</button></form>';
+
+    var races = [], race = null, startlist = null, req = 0, order = [], tossed = {}, mults = [];
+    var rulesDirty = false;
+
+    function key(p) { return p.pseudo.toLowerCase(); }
+
+    /* Course */
+    function pool() { return startlist && startlist.length ? L.ridersFromFeed(startlist, state.riders) : state.riders; }
+    function renderPool() {
+      $('#poolInfo').textContent = startlist && startlist.length
+        ? 'Coureurs proposés : les ' + startlist.length + ' partants de la course.'
+        : 'Coureurs proposés : les ' + state.riders.length + ' de la page Coureurs.';
+    }
+    function pickRace() {
+      race = races.filter(function (c) { return c.id === $('#f_race').value; })[0] || null;
+      startlist = null;
+      $('#courseBox').style.display = race ? 'none' : '';
+      var info = $('#raceInfo'), mine = ++req;
+      if (!race) info.textContent = races.length ? 'Résultats à saisir à la main pour une course hors liste.' : 'La liste des courses est disponible sur le site en ligne.';
+      else if (race.partants) {
+        info.textContent = 'Chargement des partants…';
+        F.race(race.id).then(function (d) {
+          if (mine !== req) return;
+          startlist = d.startlist || []; info.textContent = startlist.length + ' partants. Points importés automatiquement.'; renderPool();
+        }).catch(function () { if (mine === req) info.textContent = 'Partants indisponibles pour le moment : la liste complète sera utilisée.'; });
+      } else info.textContent = 'Partants pas (encore) publiés : tous les coureurs seront proposés. Points importés automatiquement.';
+      if (!rulesDirty) fillRules();
+      renderPool();
+    }
+    $('#f_race').onchange = pickRace;
+    loadRaces().then(function (cs) {
+      if (!$('#f_race')) return;
+      races = cs;
+      if (cs.length) {
+        $('#f_race').innerHTML = raceOptions(cs) + '<option value="">Autre course (écrire le nom)</option>';
+      }
+      pickRace();
+    });
+
+    /* Ordre des joueurs */
+    var HINTS = {
+      hasard: 'Le tirage est fait au lancement du draft.',
+      liste: 'Le premier de la liste choisit en premier.',
+      manuel: 'Utilise les flèches pour placer chaque joueur.',
+      partiel: 'Coche les joueurs à tirer au sort : leur place sera tirée au hasard. Les autres gardent leur ordre entre eux.'
+    };
+    function renderOrder() {
+      var mode = $('#f_order').value, ps = L.parsePlayers($('#f_players').value);
+      var keys = ps.map(key);
+      order = order.filter(function (k) { return keys.indexOf(k) >= 0; });
+      keys.forEach(function (k) { if (order.indexOf(k) < 0) order.push(k); });
+      $('#orderHint').textContent = HINTS[mode];
+      if (mode !== 'manuel' && mode !== 'partiel') { $('#orderList').innerHTML = ''; return; }
+      $('#orderList').innerHTML = !ps.length ? '<p class="muted">Écris d’abord les joueurs ci-dessus.</p>' : order.map(function (k, i) {
+        var p = ps[keys.indexOf(k)];
+        return '<div class="orow"><span class="num">' + (i + 1) + '</span><span class="oname">' + esc(p.pseudo) + '</span>' +
+          (mode === 'partiel' ? '<label class="toss"><input type="checkbox" data-toss="' + i + '"' + (tossed[k] ? ' checked' : '') + '> au hasard</label>' : '') +
+          '<button type="button" data-up="' + i + '" aria-label="Monter ' + esc(p.pseudo) + '"' + (i ? '' : ' disabled') + '>▲</button>' +
+          '<button type="button" data-down="' + i + '" aria-label="Descendre ' + esc(p.pseudo) + '"' + (i < order.length - 1 ? '' : ' disabled') + '>▼</button></div>';
+      }).join('');
+    }
+    $('#f_order').onchange = $('#f_players').oninput = renderOrder;
+    $('#orderList').onclick = function (e) {
+      var b = e.target.closest('[data-up],[data-down]'); if (!b) return;
+      var up = b.hasAttribute('data-up'), i = Number(b.getAttribute(up ? 'data-up' : 'data-down')), j = up ? i - 1 : i + 1;
+      var t = order[i]; order[i] = order[j]; order[j] = t; renderOrder();
+    };
+    $('#orderList').onchange = function (e) {
+      if (e.target.hasAttribute('data-toss')) tossed[order[Number(e.target.getAttribute('data-toss'))]] = e.target.checked;
+    };
+
+    /* Nombre de coureurs et multiplicateurs */
+    function nbPicks() { return Math.max(1, Math.min(30, parseInt($('#f_picks').value, 10) || CFG.defaultMaxPicks)); }
+    function renderMults() {
+      var html = '';
+      for (var i = 0; i < nbPicks(); i++) {
+        if (mults[i] === undefined) mults[i] = 1;
+        html += '<label><span>' + (i + 1) + (i ? 'e' : 'er') + ' choix</span><span class="x">×<input type="number" min="0" max="100" step="any" inputmode="decimal" data-m="' + i + '" value="' + esc(mults[i]) + '"></span></label>';
+      }
+      $('#mults').innerHTML = html;
+    }
+    $('#f_picks').oninput = renderMults;
+    $('.stepper').onclick = function (e) {
+      var b = e.target.closest('[data-step]'); if (!b) return;
+      $('#f_picks').value = Math.max(1, Math.min(30, nbPicks() + Number(b.getAttribute('data-step')))); renderMults();
+    };
+    $('#mults').oninput = function (e) { mults[Number(e.target.getAttribute('data-m'))] = e.target.value; };
+
+    /* Barème */
+    function fillRules() {
+      var type = race ? raceType(race) : 'gt', r = L.defaultRules(type);
+      $('#rulesNote').textContent = 'Barème ' + { gt: 'des Grands Tours', etapes: 'des autres courses par étapes', jour: 'des classiques' }[type] + ' de votre ligue. Points de la 1re place, puis de la 2e, etc., séparés par des virgules. Case vide = pas de points.';
+      $('#rulesForm').innerHTML = Object.keys(r).map(function (k) {
+        return '<div class="field"><label>' + esc(L.RULE_LABELS[k]) + '</label><input type="text" data-rule="' + k + '" value="' + r[k].join(', ') + '"></div>';
+      }).join('');
+    }
+    $('#rulesForm').oninput = function () { rulesDirty = true; };
+
+    fillRules(); renderOrder(); renderMults(); renderPool();
 
     $('#newForm').onsubmit = function (e) {
       e.preventDefault();
-      var players = L.parsePlayers($('#f_players').value);
-      var maxPicks = parseInt($('#f_picks').value, 10) || CFG.defaultMaxPicks;
-      var timer = parseInt($('#f_timer').value, 10);
+      var players = L.parsePlayers($('#f_players').value), maxPicks = nbPicks(), mode = $('#f_order').value;
+      var timer = parseInt($('#f_timer').value, 10), riders = pool();
       if (!isFinite(timer) || timer < 0) timer = 0;
       if (players.length < 2) return toast('Il faut au moins 2 joueurs.');
-      if (players.length > 12) return toast('12 joueurs maximum.');
-      if (players.length * maxPicks > state.riders.length) {
-        return toast('Pas assez de coureurs (' + state.riders.length + ') pour ' + players.length + ' × ' + maxPicks + ' picks.');
+      if (players.length > 15) return toast('15 joueurs maximum.');
+      if (players.length * maxPicks > riders.length) {
+        return toast('Pas assez de coureurs (' + riders.length + ') pour ' + players.length + ' joueurs × ' + maxPicks + '.');
       }
+      var byKey = {}; players.forEach(function (p) { byKey[key(p)] = p.id; });
+      var ids = (mode === 'manuel' || mode === 'partiel' ? order : players.map(key)).map(function (k) { return byKey[k]; });
+      var toss = order.filter(function (k) { return tossed[k]; }).map(function (k) { return byKey[k]; });
+      if (mode === 'partiel' && (!toss.length || toss.length >= ids.length)) {
+        return toast('Coche au moins un joueur à tirer au hasard, mais pas tous.');
+      }
+      var bad = false, m = mults.slice(0, maxPicks).map(function (v) {
+        var n = Number(String(v).replace(',', '.')); if (v === '' || !isFinite(n) || n < 0) bad = true; return n;
+      });
+      if (bad) return toast('Multiplicateur invalide : écris un nombre, par exemple 1 ou 1.5.');
+      var rules = {}, wrong = '';
+      $$('[data-rule]').forEach(function (inp) {
+        var k = inp.getAttribute('data-rule'), v = inp.value.trim() ? L.parseScale(inp.value) : [];
+        if (!v) wrong = L.RULE_LABELS[k]; else rules[k] = v;
+      });
+      if (wrong) { $('#rulesBox').open = true; return toast('Barème invalide pour « ' + wrong + ' ».'); }
+      if (!(rules.etape || rules.course || rules.cg || []).length) return toast('Le barème doit donner des points au moins au vainqueur.');
       var lobby = L.createLobby({
-        nom: $('#f_nom').value.trim(), course: $('#f_course').value.trim(),
-        players: players, maxPicks: maxPicks, timerSec: timer,
-        snake: $('#f_snake').checked, random: $('#f_random').checked
-      }, state.riders);
+        nom: $('#f_nom').value.trim(), course: race ? race.nom : $('#f_course').value.trim(), raceId: race ? race.id : '',
+        players: players, maxPicks: maxPicks, timerSec: timer, snake: $('#f_snake').checked,
+        order: L.orderPlayers(ids, mode, toss), mults: m, rules: rules
+      }, riders);
       state.lobbies.push(lobby);
       S.save();
       location.hash = '#/draft/' + lobby.id;
@@ -243,20 +432,22 @@
     if (!l) return viewNotFound();
     app.onclick = null;
 
-    var selected = null, filter = 'Tous', query = '', viewPid = null;
-    var total = L.totalPicks(l);
+    var selected = null, filter = 'Tous', query = '', viewPid = null, view = 'equipe', closed = {};
+    var total = L.totalPicks(l), paused = false;
     if (!L.isDone(l)) { l.turnStartedAt = Date.now(); S.save(); }
 
     var cats = ['Tous'].concat(Array.from(new Set(l.riders.map(function (r) { return r.categorie; }))).sort());
 
     app.innerHTML =
-      '<div class="draft-head"><div><h1>' + esc(l.nom) + '</h1><p class="sub" id="sub"></p></div>' +
+      '<div class="draft-head"><div><h1>' + esc(l.nom) + '</h1><p class="sub" id="sub"></p><button class="btn ghost small cancel-draft" id="cancelDraft">Annuler la draft</button></div>' +
       '<div class="timer" id="timer"><span class="tval" id="tval"></span><span class="tbar"><span class="tfill" id="tfill"></span></span></div></div>' +
+      '<details class="panel rules"><summary>Règles des points</summary>' + rulesHTML(l) + '</details>' +
       '<div class="banner" id="banner"></div>' +
       '<div class="draft-grid">' +
       '<section class="panel p-order"><h2>Ordre de draft</h2><div id="order"></div><div class="upcoming" id="upcoming"></div></section>' +
       '<section class="panel p-riders"><h2>Coureurs disponibles <span class="count" id="count"></span></h2>' +
       '<input type="search" id="search" placeholder="Rechercher un coureur ou une équipe…" autocomplete="off">' +
+      '<div class="seg" id="seg"><button data-view="equipe">Par équipe</button><button data-view="points">Par points</button></div>' +
       '<div class="filters" id="filters"></div><div class="rider-list" id="riders"></div></section>' +
       '<section class="panel p-team"><h2 id="teamTitle">Équipe</h2><div id="team"></div></section>' +
       '</div>' +
@@ -265,7 +456,7 @@
     var el = {
       sub: $('#sub'), timer: $('#timer'), tval: $('#tval'), tfill: $('#tfill'), banner: $('#banner'),
       order: $('#order'), upcoming: $('#upcoming'), count: $('#count'), filters: $('#filters'),
-      riders: $('#riders'), team: $('#team'), teamTitle: $('#teamTitle'), bar: $('#bar'), search: $('#search')
+      riders: $('#riders'), seg: $('#seg'), team: $('#team'), teamTitle: $('#teamTitle'), bar: $('#bar'), search: $('#search')
     };
 
     function renderHead() {
@@ -299,6 +490,8 @@
     }
 
     function renderFilters() {
+      el.filters.style.display = cats.length > 2 ? '' : 'none';
+      $$('button', el.seg).forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-view') === view); });
       el.filters.innerHTML = cats.map(function (c) {
         return '<button class="pill' + (c === filter ? ' on' : '') + '" data-cat="' + esc(c) + '">' + esc(c) + '</button>';
       }).join('');
@@ -312,11 +505,22 @@
         return (filter === 'Tous' || r.categorie === filter) && (!q || norm(r.nom + ' ' + r.equipe).indexOf(q) >= 0);
       }).sort(function (a, b) { return (b.points_base - a.points_base) || a.nom.localeCompare(b.nom); });
       el.count.textContent = '(' + list.length + ')';
-      el.riders.innerHTML = list.length ? list.map(function (r) {
+      function row(r) {
         return '<button class="rider' + (r.id === selected ? ' sel' : '') + '" data-id="' + esc(r.id) + '">' +
-          '<span class="r-main"><span class="r-name">' + esc(r.nom) + '</span><span class="r-team">' + esc(r.equipe) + '</span>' +
-          '<span class="tag">' + esc(r.categorie) + '</span></span><span class="r-pts">' + esc(r.points_base) + ' pts</span></button>';
-      }).join('') : '<div class="empty">Aucun coureur ne correspond.</div>';
+          '<span class="r-main"><span class="r-name">' + esc(r.nom) + '</span>' + (view === 'equipe' ? '' : '<span class="r-team">' + esc(r.equipe) + '</span>') +
+          (r.categorie && r.categorie !== 'Autre' ? '<span class="tag">' + esc(r.categorie) + '</span>' : '') + '</span><span class="r-pts">' + esc(r.points_base) + ' pts</span></button>';
+      }
+      var html = '';
+      if (view === 'equipe') {
+        var groups = {};
+        list.forEach(function (r) { (groups[r.equipe] = groups[r.equipe] || []).push(r); });
+        html = Object.keys(groups).sort(function (a, b) { return a.localeCompare(b, 'fr'); }).map(function (t) {
+          var shut = closed[t] && !q;
+          return '<button class="team-h" data-team="' + esc(t) + '" aria-expanded="' + !shut + '"><span>' + (shut ? '▸' : '▾') + ' ' + esc(t) + '</span><span>' + groups[t].length + '</span></button>' +
+            (shut ? '' : groups[t].map(row).join(''));
+        }).join('');
+      } else html = list.map(row).join('');
+      el.riders.innerHTML = html || '<div class="empty">Aucun coureur ne correspond.</div>';
     }
 
     function renderTeam() {
@@ -327,8 +531,8 @@
         var t = team[i];
         html += t
           ? '<div class="slot"><span class="num">' + (i + 1) + '</span><span class="s-name">' + esc(t.rider.nom) +
-            '<span class="s-team">' + esc(t.rider.equipe) + ' · ' + esc(t.rider.categorie) + '</span></span></div>'
-          : '<div class="slot empty"><span class="num">' + (i + 1) + '</span>Slot vide</div>';
+            '<span class="s-team">' + esc(t.rider.equipe) + '</span></span><span class="mult">×' + esc(L.multAt(l, i)) + '</span></div>'
+          : '<div class="slot empty"><span class="num">' + (i + 1) + '</span><span class="s-name">À choisir</span><span class="mult">×' + esc(L.multAt(l, i)) + '</span></div>';
       }
       el.team.innerHTML = html;
     }
@@ -344,7 +548,7 @@
       var r = selected ? L.riderById(l, selected) : null;
       el.bar.innerHTML =
         '<div class="bar-info">' + (r
-          ? '<strong>' + esc(r.nom) + '</strong><span>' + esc(r.equipe) + ' · ' + esc(r.categorie) + ' · ' + esc(r.points_base) + ' pts</span>'
+          ? '<strong>' + esc(r.nom) + '</strong><span>' + esc(r.equipe) + ' · ' + esc(r.points_base) + ' pts · compte ×' + esc(L.multAt(l, L.teamOf(l, cur).length)) + '</span>'
           : '<span>Sélectionne un coureur pour <strong>' + esc(pseudoOf(l, cur)) + '</strong></span>') + '</div>' +
         '<div class="bar-actions">' + (l.picks.length ? '<button class="btn ghost small" id="undo">Annuler le dernier pick</button>' : '') +
         '<button class="btn" id="choose"' + (r ? '' : ' disabled') + '>' + (r ? 'Choisir ' + esc(r.nom) : 'Choisir') + '</button></div>';
@@ -370,6 +574,7 @@
     }
 
     function tick() {
+      if (paused) return;
       if (L.isDone(l)) { el.timer.classList.add('hidden'); return; }
       el.timer.classList.remove('hidden');
       if (!l.timerSec) { el.tval.textContent = '∞'; el.tfill.style.width = '100%'; el.timer.classList.remove('urgent'); return; }
@@ -382,9 +587,28 @@
     }
 
     el.riders.onclick = function (e) {
+      var h = e.target.closest('.team-h');
+      if (h) { var t = h.getAttribute('data-team'); closed[t] = !closed[t]; renderRiders(); return; }
       var b = e.target.closest('.rider'); if (!b) return;
       selected = (selected === b.getAttribute('data-id')) ? null : b.getAttribute('data-id');
       renderRiders(); renderBar();
+    };
+    el.seg.onclick = function (e) {
+      var b = e.target.closest('[data-view]'); if (!b) return;
+      view = b.getAttribute('data-view'); el.riders.scrollTop = 0; renderFilters(); renderRiders();
+    };
+    $('#cancelDraft').onclick = function () {
+      var since = Date.now(); paused = true;
+      choose('Annuler la draft « ' + l.nom + ' » ?', [
+        ['zero', 'Recommencer à zéro', 'Efface tous les choix, garde les joueurs, l’ordre et les règles.'],
+        ['suppr', 'Supprimer le lobby', 'Tout est effacé définitivement.']
+      ]).then(function (v) {
+        paused = false;
+        if (v === 'suppr') { state.lobbies = state.lobbies.filter(function (x) { return x.id !== l.id; }); S.save(); location.hash = '#/'; toast('Draft annulée.'); return; }
+        if (v === 'zero') { l.picks = []; l.status = 'draft'; l.turnStartedAt = Date.now(); selected = null; viewPid = null; toast('Le draft repart à zéro.'); }
+        else l.turnStartedAt += Date.now() - since;      // le chrono était en pause
+        S.save(); renderAll();
+      });
     };
     el.filters.onclick = function (e) {
       var b = e.target.closest('.pill'); if (!b) return;
@@ -414,14 +638,6 @@
   /* ============================================================
      CLASSEMENT / RÉSULTATS
      ============================================================ */
-  // Message affiché quand les données automatiques ne sont pas disponibles
-  var FEED_UNAVAILABLE = '<p class="muted">Les données automatiques ne sont pas disponibles ici. Elles fonctionnent sur le site hébergé, une fois la mise à jour planifiée activée (voir le README).</p>';
-
-  function fmtDate(iso) {
-    var d = iso ? new Date(iso) : null;
-    return d && !isNaN(d) ? d.toLocaleString('fr-FR', { dateStyle: 'short', timeStyle: 'short' }) : '';
-  }
-
   function viewResults(id) {
     var l = findLobby(id);
     if (!l) return viewNotFound();
@@ -434,9 +650,11 @@
       (L.isDone(l) ? '' : '<div class="notice">Draft en cours : ' + l.picks.length + '/' + total + ' picks. Le classement se base sur les picks déjà faits.</div>') +
       '<section class="panel"><h2>Classement</h2><div id="ranking"></div></section>' +
       '<section class="panel"><h2>Équipes</h2><div class="teams" id="teams"></div></section>' +
-      '<details class="panel" id="feedRes"><summary>Importer des résultats automatiques</summary><div id="feedResBody"><p class="muted">Chargement…</p></div></details>' +
+      '<section class="panel" id="feedRes"><h2>Résultats automatiques</h2><div class="inline-form"><select id="frCourse" aria-label="Course"><option value="">Chargement…</option></select>' +
+      '<button class="btn small" id="frGo" type="button">Mettre à jour</button></div><p class="hint" id="frInfo"></p></section>' +
+      '<details class="panel rules"><summary>Règles des points</summary>' + rulesHTML(l) + '</details>' +
       '<section class="panel"><h2>Courses et points</h2>' +
-      '<p class="muted">Ajoute une course (ou une étape), puis saisis les points marqués par chaque coureur. Les totaux se mettent à jour automatiquement.</p>' +
+      '<p class="muted">Points avant multiplicateur. Tu peux corriger ou compléter un coureur (combativité, maillots du jour, places 11 à 15…) : ta valeur est gardée lors des mises à jour.</p>' +
       '<form class="inline-form" id="addCourse"><input type="text" name="nom" placeholder="Ex. Étape 1 – Barcelone" maxlength="60" required><button class="btn small" type="submit">Ajouter</button></form>' +
       '<div id="courses"></div></section>';
 
@@ -456,11 +674,11 @@
     function renderTeams() {
       $('#teams').innerHTML = l.order.map(function (pid) {
         var team = L.teamOf(l, pid), sum = 0;
-        var items = team.map(function (t) {
-          var pts = L.riderTotal(l, t.pick.riderId); sum += pts;
-          return '<li><span>' + esc(t.rider.nom) + '</span><strong>' + pts + '</strong></li>';
+        var items = team.map(function (t, i) {
+          var base = L.riderTotal(l, t.pick.riderId), k = L.multAt(l, i), pts = Math.round(base * k * 100) / 100; sum += pts;
+          return '<li><span>' + esc(t.rider.nom) + (k !== 1 ? ' <small>' + base + ' ×' + k + '</small>' : '') + '</span><strong>' + pts + '</strong></li>';
         }).join('') || '<li class="muted"><span>Aucun coureur</span></li>';
-        return '<div class="team-card"><header>' + avatar(l, pid, 34) + '<strong>' + esc(pseudoOf(l, pid)) + '</strong><span class="total">' + sum + '</span></header><ul>' + items + '</ul></div>';
+        return '<div class="team-card"><header>' + avatar(l, pid, 34) + '<strong>' + esc(pseudoOf(l, pid)) + '</strong><span class="total">' + Math.round(sum * 100) / 100 + '</span></header><ul>' + items + '</ul></div>';
       }).join('');
     }
 
@@ -494,7 +712,8 @@
       var inp = e.target.closest('input[data-c]'); if (!inp) return;
       var c = l.courses.filter(function (x) { return x.id === inp.getAttribute('data-c'); })[0]; if (!c) return;
       var rid = inp.getAttribute('data-r');
-      if (inp.value === '') delete c.points[rid]; else c.points[rid] = Number(inp.value);
+      if (inp.value === '') { delete c.points[rid]; if (c.manual) delete c.manual[rid]; }
+      else { c.points[rid] = Number(inp.value); if (c.feed) (c.manual = c.manual || {})[rid] = c.points[rid]; }
       S.save(); refresh();
     };
     $('#courses').onclick = function (e) {
@@ -507,63 +726,29 @@
       });
     };
 
-    /* ----- Import automatique des résultats ----- */
-    var feedLoaded = false;
-    $('#feedRes').addEventListener('toggle', function () {
-      if (!this.open || feedLoaded) return;
-      feedLoaded = true;
-      var body = $('#feedResBody');
-      F.index().then(function (idx) {
-        var cs = (idx && idx.courses) || [];
-        if (!cs.length) { body.innerHTML = '<p class="muted">Aucune course dans les données automatiques pour l’instant.</p>'; return; }
-        body.innerHTML =
-          '<p class="muted">Choisis une course et une étape : les points sont calculés d’après la place à l’arrivée et le barème ci-dessous.' + (idx.generated_at ? ' Données du ' + esc(fmtDate(idx.generated_at)) + (idx.source ? ', source : ' + esc(idx.source) : '') + '.' : '') + '</p>' +
-          '<div class="add-form" style="margin-bottom:10px">' +
-          '<div><label>Course</label><select id="frCourse">' + cs.map(function (c) { return '<option value="' + esc(c.id) + '">' + esc(c.nom) + '</option>'; }).join('') + '</select></div>' +
-          '<div><label>Étape</label><select id="frStage"></select></div></div>' +
-          '<label>Barème (points par place : 1re, 2e, 3e…)</label><input type="text" id="frScale" inputmode="text">' +
-          '<p class="hint">Séparés par des virgules ; décimales avec un point. Au-delà de la dernière valeur : 0 point.</p>' +
-          '<div class="tools" style="margin-top:12px"><button class="btn small" id="frGo">Importer les points</button></div>';
-
-        var scaleDirty = false;
-        function stagesOf(cid) { return cs.filter(function (c) { return c.id === cid; })[0].stages || []; }
-        function fillStages() {
-          $('#frStage').innerHTML = stagesOf($('#frCourse').value).map(function (s) {
-            return '<option value="' + esc(s.id) + '"' + (s.has_results ? '' : ' disabled') + '>' + esc(s.nom) + (s.has_results ? '' : ' (' + esc(s.note || 'pas encore de résultat') + ')') + '</option>';
-          }).join('');
-          var firstOk = stagesOf($('#frCourse').value).filter(function (s) { return s.has_results; });
-          if (firstOk.length) $('#frStage').value = firstOk[firstOk.length - 1].id;
-          fillScale();
-        }
-        function fillScale() {
-          if (scaleDirty) return;
-          $('#frScale').value = ($('#frStage').value === 'gc' ? L.DEFAULT_SCALE_GC : L.DEFAULT_SCALE).join(', ');
-        }
-        $('#frCourse').onchange = fillStages;
-        $('#frStage').onchange = fillScale;
-        $('#frScale').oninput = function () { scaleDirty = true; };
-        fillStages();
-
-        $('#frGo').onclick = function () {
-          var cid = $('#frCourse').value, sid = $('#frStage').value;
-          var scale = L.parseScale($('#frScale').value);
-          if (!sid) return toast('Aucune étape avec résultat à importer.');
-          if (!scale) return toast('Barème invalide : écris des nombres séparés par des virgules.');
-          var course = cs.filter(function (c) { return c.id === cid; })[0];
-          var stage = course.stages.filter(function (s) { return s.id === sid; })[0];
-          F.results(cid, sid).then(function (results) {
-            var r = L.pointsFromResults(l, results, scale);
-            if (!r.matched) return toast('Aucun coureur de ta liste dans le top ' + scale.length + '. Charge d’abord la startlist automatique dans « Coureurs ».');
-            var key = cid + '/' + sid;
-            var existing = l.courses.filter(function (c) { return c.feed === key; })[0];
-            if (existing) existing.points = r.points;
-            else l.courses.push({ id: L.uid('c'), nom: course.nom + ' – ' + stage.nom, points: r.points, feed: key });
-            S.save(); renderCourses(); refresh();
-            toast(r.matched + ' coureur(s) marquent des points' + (existing ? ' (étape mise à jour)' : '') + (r.unmatched.length ? ' · ' + r.unmatched.length + ' du top sans correspondance dans ta liste' : '') + '.');
-          }).catch(function () { toast('Résultats introuvables pour cette étape.'); });
-        };
-      }).catch(function () { body.innerHTML = FEED_UNAVAILABLE; });
+    /* ----- Résultats automatiques : mis à jour à chaque ouverture de la page ----- */
+    function sync(asked) {
+      var id = $('#frCourse').value, info = $('#frInfo');
+      if (!id) { info.textContent = 'Choisis la course de ce lobby pour importer ses points.'; return; }
+      info.textContent = 'Mise à jour…';
+      F.race(id).then(function (d) {
+        if (!$('#frInfo')) return;
+        if (l.raceId && l.raceId !== id) l.courses = l.courses.filter(function (c) { return !c.feed; });
+        l.raceId = id;
+        var n = L.syncRace(l, d);
+        S.save(); renderCourses(); refresh();
+        info.textContent = n ? n + ' résultat(s) à jour. Source : Wikipédia (top 10 uniquement).' : 'Pas encore de résultat pour cette course.';
+        if (asked) toast(n ? 'Points mis à jour.' : 'Pas encore de résultat.');
+      }).catch(function () { if ($('#frInfo')) info.textContent = 'Pas encore de résultat pour cette course.'; });
+    }
+    loadRaces().then(function (cs) {
+      if (!$('#frCourse')) return;
+      if (!cs.length) { $('#frCourse').innerHTML = '<option value="">Aucune course</option>'; $('#frInfo').textContent = 'Les résultats automatiques sont disponibles sur le site en ligne.'; return; }
+      $('#frCourse').innerHTML = '<option value="">Choisir la course…</option>' + raceOptions(cs);
+      $('#frCourse').value = cs.some(function (c) { return c.id === l.raceId; }) ? l.raceId : '';
+      sync(false);
     });
+    $('#frGo').onclick = function () { sync(true); };
 
     renderCourses(); refresh();
   }
@@ -601,7 +786,6 @@
         '<p class="muted">Sur ProCyclingStats, ouvre « Rankings », sélectionne le tableau à la souris, copie (Ctrl+C) et colle ici (Ctrl+V). Tu peux coller plusieurs pages à la suite.</p>' +
         '<textarea id="rankText" placeholder="1   1   -   POGAČAR Tadej   UAE Team Emirates - XRG   …"></textarea><p class="hint" id="rankInfo"></p>' +
         '<div class="tools" style="margin-top:10px"><button class="btn small" id="rankReplace">Remplacer la liste</button><button class="btn small ghost" id="rankMerge">Ajouter / mettre à jour</button></div></details>' +
-        '<details class="panel" id="feedList"><summary>Importer la startlist automatique</summary><div id="feedListBody"><p class="muted">Chargement…</p></div></details>' +
         '<div class="panel"><div class="table-wrap"><table><thead><tr><th>Nom</th><th>Équipe</th><th>Catégorie</th><th class="num">Points</th><th></th></tr></thead><tbody>' + rows + '</tbody></table></div>' +
         '<p style="margin-top:12px"><button class="link danger" id="resetRiders">Remettre la liste d’exemple</button></p></div>';
 
@@ -628,32 +812,6 @@
       }
       $('#rankReplace').onclick = function () { importRanking(true); };
       $('#rankMerge').onclick = function () { importRanking(false); };
-
-      var feedListLoaded = false;
-      $('#feedList').addEventListener('toggle', function () {
-        if (!this.open || feedListLoaded) return;
-        feedListLoaded = true;
-        var body = $('#feedListBody');
-        F.index().then(function (idx) {
-          var cs = ((idx && idx.courses) || []).filter(function (c) { return c.startlist_count > 0; });
-          if (!cs.length) { body.innerHTML = '<p class="muted">Aucune startlist dans les données automatiques pour l’instant.</p>'; return; }
-          body.innerHTML =
-            '<p class="muted">Remplace la liste par les coureurs engagés. Les catégories et points de base déjà saisis sont conservés pour les coureurs reconnus.' + (idx.generated_at ? ' Données du ' + esc(fmtDate(idx.generated_at)) + (idx.source ? ', source : ' + esc(idx.source) : '') + '.' : '') + '</p>' +
-            '<label>Course</label><select id="flCourse">' + cs.map(function (c) { return '<option value="' + esc(c.id) + '">' + esc(c.nom) + ' (' + c.startlist_count + ' coureurs)</option>'; }).join('') + '</select>' +
-            '<div class="tools" style="margin-top:12px"><button class="btn small" id="flGo">Charger la startlist</button></div>';
-          $('#flGo').onclick = function () {
-            F.startlist($('#flCourse').value).then(function (list) {
-              if (!list.length) return toast('Startlist vide.');
-              var riders = L.ridersFromFeed(list, state.riders);
-              ask('Remplacer les ' + state.riders.length + ' coureurs actuels par ' + riders.length + ' coureurs de la startlist ?', 'Remplacer').then(function (ok) {
-                if (!ok) return;
-                state.riders = riders; state.listMode = 'startlist'; S.save();
-                toast(riders.length + ' coureurs importés.'); render();
-              });
-            }).catch(function () { toast('Startlist introuvable.'); });
-          };
-        }).catch(function () { body.innerHTML = FEED_UNAVAILABLE; });
-      });
 
       $('#addRider').onsubmit = function (e) {
         e.preventDefault();

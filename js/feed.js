@@ -16,9 +16,6 @@
   root.CFFeed = {
     riders: function () { return getJSON('riders.json'); },
     index: function () { return getJSON('index.json'); },
-    startlist: function (courseId) { return getJSON(encodeURIComponent(courseId) + '/startlist.json'); },
-    results: function (courseId, stageId) {
-      return getJSON(encodeURIComponent(courseId) + '/' + encodeURIComponent(stageId) + '.json');
-    }
+    race: function (id) { return getJSON('courses/' + encodeURIComponent(id) + '.json'); }
   };
 })(window);
