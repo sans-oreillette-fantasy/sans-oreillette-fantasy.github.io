@@ -1,0 +1,1590 @@
+{
+ "id": "2026-tour-d-andalousie",
+ "nom": "Tour d'Andalousie 2026",
+ "stages": {
+  "1": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Christophe_Laporte",
+     "nom": "Christophe Laporte",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Bastien_Tronchon",
+     "nom": "Bastien Tronchon",
+     "equipe": "Groupama–FDJ United"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Ben_Oliver_(cyclist)",
+     "nom": "Ben Oliver",
+     "equipe": "Modern Adventure Pro Cycling"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Søren_Wærenskjold",
+     "nom": "Søren Wærenskjold",
+     "equipe": "Uno-X Mobility"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Fred_Wright_(cyclist)",
+     "nom": "Fred Wright",
+     "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Nicolò_Buratti",
+     "nom": "Nicolò Buratti",
+     "equipe": "MBH Bank CSB Telecom Fort"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "",
+     "nom": "Michiel Lambrecht",
+     "equipe": "Team Flanders–Baloise"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Sandy_Dujardin",
+     "nom": "Sandy Dujardin",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Jon_Barrenetxea",
+     "nom": "Jon Barrenetxea",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "",
+     "nom": "José María Martín",
+     "equipe": "Equipo Kern Pharma"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Christophe_Laporte",
+     "nom": "Christophe Laporte",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Bastien_Tronchon",
+     "nom": "Bastien Tronchon",
+     "equipe": "Groupama–FDJ United"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Ben_Oliver_(cyclist)",
+     "nom": "Ben Oliver",
+     "equipe": "Modern Adventure Pro Cycling"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Søren_Wærenskjold",
+     "nom": "Søren Wærenskjold",
+     "equipe": "Uno-X Mobility"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Fred_Wright_(cyclist)",
+     "nom": "Fred Wright",
+     "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Nicolò_Buratti",
+     "nom": "Nicolò Buratti",
+     "equipe": "MBH Bank CSB Telecom Fort"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "",
+     "nom": "Michiel Lambrecht",
+     "equipe": "Team Flanders–Baloise"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Sandy_Dujardin",
+     "nom": "Sandy Dujardin",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Jon_Barrenetxea",
+     "nom": "Jon Barrenetxea",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "",
+     "nom": "José María Martín",
+     "equipe": "Equipo Kern Pharma"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Christophe_Laporte",
+     "nom": "Christophe Laporte"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Victor_Campenaerts",
+     "nom": "Victor Campenaerts"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Rayan_Boulahoite",
+     "nom": "Rayan Boulahoite"
+    }
+   }
+  },
+  "2": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Iván_Romeo",
+     "nom": "Iván Romeo",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Andreas_Leknessund",
+     "nom": "Andreas Leknessund",
+     "equipe": "Uno-X Mobility"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Alex_Aranburu",
+     "nom": "Alex Aranburu",
+     "equipe": "Cofidis"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Jan_Christen",
+     "nom": "Jan Christen",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Iván_Cobo",
+     "nom": "Iván Cobo",
+     "equipe": "Equipo Kern Pharma"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Alessandro_Fancellu",
+     "nom": "Alessandro Fancellu",
+     "equipe": "MBH Bank CSB Telecom Fort"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Aleksandr_Vlasov_(cyclist)",
+     "nom": "Aleksandr Vlasov",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Adrien_Boichis",
+     "nom": "Adrien Boichis",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Tim_Wellens",
+     "nom": "Tim Wellens",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Romain_Grégoire",
+     "nom": "Romain Grégoire",
+     "equipe": "Groupama–FDJ United"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Iván_Romeo",
+     "nom": "Iván Romeo",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Andreas_Leknessund",
+     "nom": "Andreas Leknessund",
+     "equipe": "Uno-X Mobility"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Fred_Wright_(cyclist)",
+     "nom": "Fred Wright",
+     "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Bastien_Tronchon",
+     "nom": "Bastien Tronchon",
+     "equipe": "Groupama–FDJ United"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Alex_Aranburu",
+     "nom": "Alex Aranburu",
+     "equipe": "Cofidis"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Christophe_Laporte",
+     "nom": "Christophe Laporte",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Aleksandr_Vlasov_(cyclist)",
+     "nom": "Aleksandr Vlasov",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Alessandro_Fancellu",
+     "nom": "Alessandro Fancellu",
+     "equipe": "MBH Bank CSB Telecom Fort"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Jon_Barrenetxea",
+     "nom": "Jon Barrenetxea",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Adrien_Boichis",
+     "nom": "Adrien Boichis",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Iván_Romeo",
+     "nom": "Iván Romeo"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Iván_Romeo",
+     "nom": "Iván Romeo"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Rayan_Boulahoite",
+     "nom": "Rayan Boulahoite"
+    }
+   }
+  },
+  "3": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Milan_Fretin",
+     "nom": "Milan Fretin",
+     "equipe": "Cofidis"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Paul_Penhoët",
+     "nom": "Paul Penhoët",
+     "equipe": "Groupama–FDJ United"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Christophe_Laporte",
+     "nom": "Christophe Laporte",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Sandy_Dujardin",
+     "nom": "Sandy Dujardin",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Tom_Crabbe",
+     "nom": "Tom Crabbe",
+     "equipe": "Team Flanders–Baloise"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Alex_Aranburu",
+     "nom": "Alex Aranburu",
+     "equipe": "Cofidis"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Nicolò_Buratti",
+     "nom": "Nicolò Buratti",
+     "equipe": "MBH Bank CSB Telecom Fort"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Tom_Pidcock",
+     "nom": "Tom Pidcock",
+     "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Jon_Barrenetxea",
+     "nom": "Jon Barrenetxea",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Fernando_Gaviria",
+     "nom": "Fernando Gaviria",
+     "equipe": "Caja Rural–Seguros RGA"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Iván_Romeo",
+     "nom": "Iván Romeo",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Andreas_Leknessund",
+     "nom": "Andreas Leknessund",
+     "equipe": "Uno-X Mobility"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Christophe_Laporte",
+     "nom": "Christophe Laporte",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Alex_Aranburu",
+     "nom": "Alex Aranburu",
+     "equipe": "Cofidis"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Fred_Wright_(cyclist)",
+     "nom": "Fred Wright",
+     "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Jon_Barrenetxea",
+     "nom": "Jon Barrenetxea",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Alessandro_Fancellu",
+     "nom": "Alessandro Fancellu",
+     "equipe": "MBH Bank CSB Telecom Fort"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Bastien_Tronchon",
+     "nom": "Bastien Tronchon",
+     "equipe": "Groupama–FDJ United"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Aleksandr_Vlasov_(cyclist)",
+     "nom": "Aleksandr Vlasov",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Gotzon_Martín",
+     "nom": "Gotzon Martín",
+     "equipe": "Euskaltel–Euskadi"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Christophe_Laporte",
+     "nom": "Christophe Laporte"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Josh_Burnett",
+     "nom": "Josh Burnett"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Jan_Christen",
+     "nom": "Jan Christen"
+    }
+   }
+  },
+  "4": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Tom_Crabbe",
+     "nom": "Tom Crabbe",
+     "equipe": "Team Flanders–Baloise"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Søren_Wærenskjold",
+     "nom": "Søren Wærenskjold",
+     "equipe": "Uno-X Mobility"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Sandy_Dujardin",
+     "nom": "Sandy Dujardin",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Alex_Aranburu",
+     "nom": "Alex Aranburu",
+     "equipe": "Cofidis"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Christophe_Laporte",
+     "nom": "Christophe Laporte",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Axel_Zingle",
+     "nom": "Axel Zingle",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Nicolò_Buratti",
+     "nom": "Nicolò Buratti",
+     "equipe": "MBH Bank CSB Telecom Fort"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Orluis_Aular",
+     "nom": "Orluis Aular",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Fred_Wright_(cyclist)",
+     "nom": "Fred Wright",
+     "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Paul_Penhoët",
+     "nom": "Paul Penhoët",
+     "equipe": "Groupama–FDJ United"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Iván_Romeo",
+     "nom": "Iván Romeo",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Andreas_Leknessund",
+     "nom": "Andreas Leknessund",
+     "equipe": "Uno-X Mobility"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Romain_Grégoire",
+     "nom": "Romain Grégoire",
+     "equipe": "Groupama–FDJ United"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Christophe_Laporte",
+     "nom": "Christophe Laporte",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Jon_Barrenetxea",
+     "nom": "Jon Barrenetxea",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Tom_Pidcock",
+     "nom": "Tom Pidcock",
+     "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Johannes_Kulset",
+     "nom": "Johannes Kulset",
+     "equipe": "Uno-X Mobility"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Torstein_Træen",
+     "nom": "Torstein Træen",
+     "equipe": "Uno-X Mobility"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Fred_Wright_(cyclist)",
+     "nom": "Fred Wright",
+     "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Alex_Aranburu",
+     "nom": "Alex Aranburu",
+     "equipe": "Cofidis"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Christophe_Laporte",
+     "nom": "Christophe Laporte"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Josh_Burnett",
+     "nom": "Josh Burnett"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Johannes_Kulset",
+     "nom": "Johannes Kulset"
+    }
+   }
+  },
+  "5": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Tom_Pidcock",
+     "nom": "Tom Pidcock",
+     "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Jan_Christen",
+     "nom": "Jan Christen",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Romain_Grégoire",
+     "nom": "Romain Grégoire",
+     "equipe": "Groupama–FDJ United"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Alex_Aranburu",
+     "nom": "Alex Aranburu",
+     "equipe": "Cofidis"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Aleksandr_Vlasov_(cyclist)",
+     "nom": "Aleksandr Vlasov",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Iván_Romeo",
+     "nom": "Iván Romeo",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Andreas_Leknessund",
+     "nom": "Andreas Leknessund",
+     "equipe": "Uno-X Mobility"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Clément_Braz_Afonso",
+     "nom": "Clément Braz Afonso",
+     "equipe": "Groupama–FDJ United"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Tim_Wellens",
+     "nom": "Tim Wellens",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Axel_Zingle",
+     "nom": "Axel Zingle",
+     "equipe": "Visma–Lease a Bike"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Alex_Aranburu",
+     "nom": "Alex Aranburu"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Josh_Burnett",
+     "nom": "Josh Burnett"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Jan_Christen",
+     "nom": "Jan Christen"
+    }
+   }
+  }
+ },
+ "finals": {
+  "cg": [
+   {
+    "rank": 1,
+    "pcs_id": "Iván_Romeo",
+    "nom": "Iván Romeo",
+    "equipe": "Movistar Team"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Andreas_Leknessund",
+    "nom": "Andreas Leknessund",
+    "equipe": "Uno-X Mobility"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Tom_Pidcock",
+    "nom": "Tom Pidcock",
+    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Jan_Christen",
+    "nom": "Jan Christen",
+    "equipe": "UAE Team Emirates XRG"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Romain_Grégoire",
+    "nom": "Romain Grégoire",
+    "equipe": "Groupama–FDJ United"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Alex_Aranburu",
+    "nom": "Alex Aranburu",
+    "equipe": "Cofidis"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Aleksandr_Vlasov_(cyclist)",
+    "nom": "Aleksandr Vlasov",
+    "equipe": "Red Bull–Bora–Hansgrohe"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Clément_Braz_Afonso",
+    "nom": "Clément Braz Afonso",
+    "equipe": "Groupama–FDJ United"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Tim_Wellens",
+    "nom": "Tim Wellens",
+    "equipe": "UAE Team Emirates XRG"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Jon_Barrenetxea",
+    "nom": "Jon Barrenetxea",
+    "equipe": "Movistar Team"
+   }
+  ],
+  "pts": [
+   {
+    "rank": 1,
+    "pcs_id": "Alex_Aranburu",
+    "nom": "Alex Aranburu",
+    "equipe": "Cofidis"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Sandy_Dujardin",
+    "nom": "Sandy Dujardin",
+    "equipe": "Team TotalEnergies"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Tom_Crabbe",
+    "nom": "Tom Crabbe",
+    "equipe": "Team Flanders–Baloise"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Iván_Romeo",
+    "nom": "Iván Romeo",
+    "equipe": "Movistar Team"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Jan_Christen",
+    "nom": "Jan Christen",
+    "equipe": "UAE Team Emirates XRG"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Søren_Wærenskjold",
+    "nom": "Søren Wærenskjold",
+    "equipe": "Uno-X Mobility"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Tom_Pidcock",
+    "nom": "Tom Pidcock",
+    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Andreas_Leknessund",
+    "nom": "Andreas Leknessund",
+    "equipe": "Uno-X Mobility"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Nicolò_Buratti",
+    "nom": "Nicolò Buratti",
+    "equipe": "MBH Bank CSB Telecom Fort"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Paul_Penhoët",
+    "nom": "Paul Penhoët",
+    "equipe": "Groupama–FDJ United"
+   }
+  ],
+  "mont": [
+   {
+    "rank": 1,
+    "pcs_id": "Josh_Burnett",
+    "nom": "Josh Burnett",
+    "equipe": "Burgos Burpellet BH"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Iván_Romeo",
+    "nom": "Iván Romeo",
+    "equipe": "Movistar Team"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Andreas_Leknessund",
+    "nom": "Andreas Leknessund",
+    "equipe": "Uno-X Mobility"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Victor_Campenaerts",
+    "nom": "Victor Campenaerts",
+    "equipe": "Visma–Lease a Bike"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Jesús_Herrada",
+    "nom": "Jesús Herrada",
+    "equipe": "Burgos Burpellet BH"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Tom_Pidcock",
+    "nom": "Tom Pidcock",
+    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Geoffrey_Bouchard",
+    "nom": "Geoffrey Bouchard",
+    "equipe": "Team TotalEnergies"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Juan_Pedro_López",
+    "nom": "Juan Pedro López",
+    "equipe": "Movistar Team"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Aleksandr_Vlasov_(cyclist)",
+    "nom": "Aleksandr Vlasov",
+    "equipe": "Red Bull–Bora–Hansgrohe"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "",
+    "nom": "Samuel Flórez",
+    "equipe": "Modern Adventure Pro Cycling"
+   }
+  ],
+  "jeunes": [
+   {
+    "rank": 1,
+    "pcs_id": "Jan_Christen",
+    "nom": "Jan Christen",
+    "equipe": "UAE Team Emirates XRG"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Johannes_Kulset",
+    "nom": "Johannes Kulset",
+    "equipe": "Uno-X Mobility"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "",
+    "nom": "Lorenzo Nespoli",
+    "equipe": "MBH Bank CSB Telecom Fort"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Rayan_Boulahoite",
+    "nom": "Rayan Boulahoite",
+    "equipe": "Team TotalEnergies"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "",
+    "nom": "Juan Diego Quintero",
+    "equipe": "Petrolike"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Matisse_Van_Kerckhove",
+    "nom": "Matisse Van Kerckhove",
+    "equipe": "Visma–Lease a Bike"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Luke_Tuckwell",
+    "nom": "Luke Tuckwell",
+    "equipe": "Red Bull–Bora–Hansgrohe"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "",
+    "nom": "Ibai Azanza",
+    "equipe": "Equipo Kern Pharma"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "William_Smith_(cyclist,_born_2004)",
+    "nom": "William Smith",
+    "equipe": "Visma–Lease a Bike"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Maxime_Decomble",
+    "nom": "Maxime Decomble",
+    "equipe": "Groupama–FDJ United"
+   }
+  ]
+ },
+ "result": [],
+ "startlist": [
+  {
+   "pcs_id": "Tim_Wellens",
+   "nom": "Tim Wellens",
+   "equipe": "UAE Team Emirates XRG"
+  },
+  {
+   "pcs_id": "Jan_Christen",
+   "nom": "Jan Christen",
+   "equipe": "UAE Team Emirates XRG"
+  },
+  {
+   "pcs_id": "Benoît_Cosnefroy",
+   "nom": "Benoît Cosnefroy",
+   "equipe": "UAE Team Emirates XRG"
+  },
+  {
+   "pcs_id": "Julius_Johansen",
+   "nom": "Julius Johansen",
+   "equipe": "UAE Team Emirates XRG"
+  },
+  {
+   "pcs_id": "Domen_Novak",
+   "nom": "Domen Novak",
+   "equipe": "UAE Team Emirates XRG"
+  },
+  {
+   "pcs_id": "Pavel_Sivakov",
+   "nom": "Pavel Sivakov",
+   "equipe": "UAE Team Emirates XRG"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Fabio Baldato, Manuele Mori",
+   "equipe": "UAE Team Emirates XRG"
+  },
+  {
+   "pcs_id": "Søren_Wærenskjold",
+   "nom": "Søren Wærenskjold",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "pcs_id": "Torstein_Træen",
+   "nom": "Torstein Træen",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "pcs_id": "Andreas_Leknessund",
+   "nom": "Andreas Leknessund",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "pcs_id": "Johannes_Kulset",
+   "nom": "Johannes Kulset",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "pcs_id": "Alexander_Kamp",
+   "nom": "Alexander Kamp",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "pcs_id": "Sven_Erik_Bystrøm",
+   "nom": "Sven Erik Bystrøm",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "pcs_id": "Markus_Hoelgaard",
+   "nom": "Markus Hoelgaard",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Emil Vinjebo, Max Emil Kørner",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "pcs_id": "Jorge_Arcas",
+   "nom": "Jorge Arcas",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "Orluis_Aular",
+   "nom": "Orluis Aular",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "Jon_Barrenetxea",
+   "nom": "Jon Barrenetxea",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jefferson Cepeda",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "Juan_Pedro_López",
+   "nom": "Juan Pedro López",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "Filip_Maciejuk",
+   "nom": "Filip Maciejuk",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "Iván_Romeo",
+   "nom": "Iván Romeo",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Geoffrey Bouchard",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Rayan Boulahoite",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mathieu Burgaudeau",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sandy Dujardin",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Thomas Gachignard",
+   "equipe": "Team TotalEnergies",
+   "out": 2
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alan Jousseaume",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "pcs_id": "Mattéo_Vercher",
+   "nom": "Mattéo Vercher",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Lylian Lebreton, Cyril Lemoine",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "pcs_id": "Tom_Pidcock",
+   "nom": "Tom Pidcock",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+  },
+  {
+   "pcs_id": "Quinten_Hermans",
+   "nom": "Quinten Hermans",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team",
+   "out": 3
+  },
+  {
+   "pcs_id": "",
+   "nom": "Kamil Małecki",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+  },
+  {
+   "pcs_id": "Xandro_Meurisse",
+   "nom": "Xandro Meurisse",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Brent Van Moer",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Milan Vader",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Fred Wright",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Laurent Pichon, Piotr Wadecki",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+  },
+  {
+   "pcs_id": "Haimar_Etxeberria",
+   "nom": "Haimar Etxeberria",
+   "equipe": "Red Bull–Bora–Hansgrohe",
+   "out": 3
+  },
+  {
+   "pcs_id": "Adrien_Boichis",
+   "nom": "Adrien Boichis",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "pcs_id": "Alexander_Hajek",
+   "nom": "Alexander Hajek",
+   "equipe": "Red Bull–Bora–Hansgrohe",
+   "out": 6
+  },
+  {
+   "pcs_id": "Luke_Tuckwell",
+   "nom": "Luke Tuckwell",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Romet Pajur",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "pcs_id": "Aleksandr_Vlasov_(cyclist)",
+   "nom": "Aleksandr Vlasov",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "pcs_id": "Frederik_Wandahl",
+   "nom": "Frederik Wandahl",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Sven Vanthourenhout, Pello Olaberria",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "pcs_id": "",
+   "nom": "José Manuel Díaz",
+   "equipe": "Burgos-Burpellet-BH"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mario Aparicio",
+   "equipe": "Burgos-Burpellet-BH"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Josh Burnett",
+   "equipe": "Burgos-Burpellet-BH"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sergio Chumil",
+   "equipe": "Burgos-Burpellet-BH"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jesús Herrada",
+   "equipe": "Burgos-Burpellet-BH"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ander Okamika",
+   "equipe": "Burgos-Burpellet-BH"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Geórgios Boúglas",
+   "equipe": "Burgos-Burpellet-BH"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Damien Garcia",
+   "equipe": "Burgos-Burpellet-BH"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ibai Azanza",
+   "equipe": "Kern Pharma"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Pablo Carrascosa",
+   "equipe": "Kern Pharma",
+   "out": 5
+  },
+  {
+   "pcs_id": "",
+   "nom": "Nil Gimeno",
+   "equipe": "Kern Pharma"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Iker Gómez",
+   "equipe": "Kern Pharma"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Iván Cobo",
+   "equipe": "Kern Pharma"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Unai Iribar",
+   "equipe": "Kern Pharma",
+   "out": 2
+  },
+  {
+   "pcs_id": "",
+   "nom": "José María Martín",
+   "equipe": "Kern Pharma"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Mikel Ezkieta, Daniel Navarro",
+   "equipe": "Kern Pharma"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Joan Bou",
+   "equipe": "Caja Rural–Seguros RGA"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sergi Darder",
+   "equipe": "Caja Rural–Seguros RGA"
+  },
+  {
+   "pcs_id": "Fernando_Gaviria",
+   "nom": "Fernando Gaviria",
+   "equipe": "Caja Rural–Seguros RGA"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Javier Ibáñez",
+   "equipe": "Caja Rural–Seguros RGA"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ellande Larronde",
+   "equipe": "Caja Rural–Seguros RGA"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Joel Nicolau",
+   "equipe": "Caja Rural–Seguros RGA",
+   "out": 4
+  },
+  {
+   "pcs_id": "José_Félix_Parra",
+   "nom": "José Félix Parra",
+   "equipe": "Caja Rural–Seguros RGA",
+   "out": 4
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jon Agirre",
+   "equipe": "Groupama–FDJ United"
+  },
+  {
+   "pcs_id": "Guillaume_Martin",
+   "nom": "Guillaume Martin",
+   "equipe": "Groupama–FDJ United"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Iker Mintegi",
+   "equipe": "Groupama–FDJ United",
+   "out": 2
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mikel Bizkarra",
+   "equipe": "Groupama–FDJ United"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Gari Ugarte",
+   "equipe": "Groupama–FDJ United"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jokin Murguialday",
+   "equipe": "Groupama–FDJ United",
+   "out": 3
+  },
+  {
+   "pcs_id": "",
+   "nom": "Nicolás Alustiza",
+   "equipe": "Groupama–FDJ United"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Jorge Azanza, Rubén Pérez",
+   "equipe": "Groupama–FDJ United"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Tom Crabbe",
+   "equipe": "Team Flanders-Baloise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Michiel Lambrecht",
+   "equipe": "Team Flanders-Baloise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Milan Lanhove",
+   "equipe": "Team Flanders-Baloise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Senne Thonnon",
+   "equipe": "Team Flanders-Baloise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Vincent Van Hemelen",
+   "equipe": "Team Flanders-Baloise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Henri Vandenabeele",
+   "equipe": "Team Flanders-Baloise",
+   "out": 2
+  },
+  {
+   "pcs_id": "",
+   "nom": "Dylan Vandenstorme",
+   "equipe": "Team Flanders-Baloise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Hans De Clercq, Dirk Demol",
+   "equipe": "Team Flanders-Baloise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jonathan Caicedo",
+   "equipe": "Petrolike",
+   "out": 2
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alejandro Callejas",
+   "equipe": "Petrolike",
+   "out": 3
+  },
+  {
+   "pcs_id": "",
+   "nom": "Andrii Ponomar",
+   "equipe": "Petrolike",
+   "out": 3
+  },
+  {
+   "pcs_id": "",
+   "nom": "Giosuè Epis",
+   "equipe": "Petrolike"
+  },
+  {
+   "pcs_id": "",
+   "nom": "José Antonio Prieto",
+   "equipe": "Petrolike"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Michael Zarate",
+   "equipe": "Petrolike"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Juan Diego Quintero",
+   "equipe": "Petrolike"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Omar Mendoza, Andrea Peschi",
+   "equipe": "Petrolike"
+  },
+  {
+   "pcs_id": "Clément_Braz_Afonso",
+   "nom": "Clément Braz Afonso",
+   "equipe": "Groupama–FDJ United"
+  },
+  {
+   "pcs_id": "Maxime_Decomble",
+   "nom": "Maxime Decomble",
+   "equipe": "Groupama–FDJ United"
+  },
+  {
+   "pcs_id": "Romain_Grégoire",
+   "nom": "Romain Grégoire",
+   "equipe": "Groupama–FDJ United"
+  },
+  {
+   "pcs_id": "Valentin_Madouas",
+   "nom": "Valentin Madouas",
+   "equipe": "Groupama–FDJ United"
+  },
+  {
+   "pcs_id": "Paul_Penhoët",
+   "nom": "Paul Penhoët",
+   "equipe": "Groupama–FDJ United"
+  },
+  {
+   "pcs_id": "Clément_Russo",
+   "nom": "Clément Russo",
+   "equipe": "Groupama–FDJ United"
+  },
+  {
+   "pcs_id": "Bastien_Tronchon",
+   "nom": "Bastien Tronchon",
+   "equipe": "Groupama–FDJ United"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Yvon Caër",
+   "equipe": "Groupama–FDJ United"
+  },
+  {
+   "pcs_id": "Alex_Aranburu",
+   "nom": "Alex Aranburu",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "Milan_Fretin",
+   "nom": "Milan Fretin",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alex Kirsch",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Piet Allegaert",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Dylan Teuns",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "Ion_Izagirre",
+   "nom": "Ion Izagirre",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sylvain Moniquet",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Bingen Fernández, Jean-Luc Jonrond",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "Christophe_Laporte",
+   "nom": "Christophe Laporte",
+   "equipe": "Visma–Lease a Bike",
+   "out": 6
+  },
+  {
+   "pcs_id": "Axel_Zingle",
+   "nom": "Axel Zingle",
+   "equipe": "Visma–Lease a Bike"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Will Smith",
+   "equipe": "Visma–Lease a Bike"
+  },
+  {
+   "pcs_id": "Filippo_Fiorelli",
+   "nom": "Filippo Fiorelli",
+   "equipe": "Visma–Lease a Bike"
+  },
+  {
+   "pcs_id": "Victor_Campenaerts",
+   "nom": "Victor Campenaerts",
+   "equipe": "Visma–Lease a Bike"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Matisse Van Kerckhove",
+   "equipe": "Visma–Lease a Bike"
+  },
+  {
+   "pcs_id": "Loe_van_Belle",
+   "nom": "Loe van Belle",
+   "equipe": "Visma–Lease a Bike"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Modern Adventure Pro Cycling",
+   "equipe": "Visma–Lease a Bike"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sam Boardman",
+   "equipe": "Modern Adventure Pro Cycling",
+   "out": 3
+  },
+  {
+   "pcs_id": "",
+   "nom": "Samuel Flórez",
+   "equipe": "Modern Adventure Pro Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Kieran Haug",
+   "equipe": "Modern Adventure Pro Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ben Oliver",
+   "equipe": "Modern Adventure Pro Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Hugo Scala Jr.",
+   "equipe": "Modern Adventure Pro Cycling",
+   "out": 2
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lucas Towers",
+   "equipe": "Modern Adventure Pro Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Paul Wright",
+   "equipe": "Modern Adventure Pro Cycling",
+   "out": 3
+  },
+  {
+   "pcs_id": "",
+   "nom": "Matteo Ambrosini",
+   "equipe": "MBH Bank CSB Telecom Fort"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Luca Cretti",
+   "equipe": "MBH Bank CSB Telecom Fort"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Nicolò Buratti",
+   "equipe": "MBH Bank CSB Telecom Fort"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Márton Dina",
+   "equipe": "MBH Bank CSB Telecom Fort"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Marcin Budziński",
+   "equipe": "MBH Bank CSB Telecom Fort"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lorenzo Nespoli",
+   "equipe": "MBH Bank CSB Telecom Fort"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alessandro Fancellu",
+   "equipe": "MBH Bank CSB Telecom Fort"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Notes et références",
+   "equipe": "MBH Bank CSB Telecom Fort"
+  }
+ ]
+}

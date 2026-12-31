@@ -1,0 +1,69 @@
+{
+ "id": "2026-circuit-franco-belge",
+ "nom": "Circuit franco-belge 2026",
+ "stages": {},
+ "finals": {},
+ "result": [
+  {
+   "rank": 1,
+   "pcs_id": "Corbin_Strong",
+   "nom": "Corbin Strong",
+   "equipe": "NSN Cycling Team"
+  },
+  {
+   "rank": 2,
+   "pcs_id": "Anders_Foldager",
+   "nom": "Anders Foldager",
+   "equipe": "Team Jayco–AlUla"
+  },
+  {
+   "rank": 3,
+   "pcs_id": "Paul_Magnier",
+   "nom": "Paul Magnier",
+   "equipe": "Soudal–Quick-Step"
+  },
+  {
+   "rank": 4,
+   "pcs_id": "Rick_Pluimers",
+   "nom": "Rick Pluimers",
+   "equipe": "Tudor Pro Cycling Team"
+  },
+  {
+   "rank": 5,
+   "pcs_id": "Jenno_Berckmoes",
+   "nom": "Jenno Berckmoes",
+   "equipe": "Lotto–Intermarché"
+  },
+  {
+   "rank": 6,
+   "pcs_id": "Francisco_Joel_Peñuela",
+   "nom": "Francisco Joel Peñuela",
+   "equipe": "Caja Rural–Seguros RGA"
+  },
+  {
+   "rank": 7,
+   "pcs_id": "Clément_Venturini",
+   "nom": "Clément Venturini",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "rank": 8,
+   "pcs_id": "Eduard_Prades",
+   "nom": "Eduard Prades",
+   "equipe": "Caja Rural–Seguros RGA"
+  },
+  {
+   "rank": 9,
+   "pcs_id": "Marijn_van_den_Berg",
+   "nom": "Marijn van den Berg",
+   "equipe": "EF Education–EasyPost"
+  },
+  {
+   "rank": 10,
+   "pcs_id": "Alexandre_Delettre",
+   "nom": "Alexandre Delettre",
+   "equipe": "Team TotalEnergies"
+  }
+ ],
+ "startlist": []
+}

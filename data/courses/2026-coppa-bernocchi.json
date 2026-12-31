@@ -1,0 +1,69 @@
+{
+ "id": "2026-coppa-bernocchi",
+ "nom": "Coppa Bernocchi 2026",
+ "stages": {},
+ "finals": {},
+ "result": [
+  {
+   "rank": 1,
+   "pcs_id": "Noa_Isidore",
+   "nom": "Noa Isidore",
+   "equipe": "Decathlon CMA CGM"
+  },
+  {
+   "rank": 2,
+   "pcs_id": "Tommaso_Dati",
+   "nom": "Tommaso Dati",
+   "equipe": "Team UKYO"
+  },
+  {
+   "rank": 3,
+   "pcs_id": "Orluis_Aular",
+   "nom": "Orluis Aular",
+   "equipe": "Movistar Team"
+  },
+  {
+   "rank": 4,
+   "pcs_id": "Alessandro_Romele",
+   "nom": "Alessandro Romele",
+   "equipe": "XDS Astana Team"
+  },
+  {
+   "rank": 5,
+   "pcs_id": "Dorian_Godon",
+   "nom": "Dorian Godon",
+   "equipe": "Netcompany INEOS"
+  },
+  {
+   "rank": 6,
+   "pcs_id": "Pepijn_Reinderink",
+   "nom": "Pepijn Reinderink",
+   "equipe": "Soudal–Quick-Step"
+  },
+  {
+   "rank": 7,
+   "pcs_id": "Davide_Donati_(cyclist)",
+   "nom": "Davide Donati",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "rank": 8,
+   "pcs_id": "Andrea_Vendrame",
+   "nom": "Andrea Vendrame",
+   "equipe": "Team Jayco–AlUla"
+  },
+  {
+   "rank": 9,
+   "pcs_id": "Filippo_Baroncini",
+   "nom": "Filippo Baroncini",
+   "equipe": "UAE Team Emirates XRG"
+  },
+  {
+   "rank": 10,
+   "pcs_id": "Sakarias_Koller_Løland",
+   "nom": "Sakarias Koller Løland",
+   "equipe": "Uno-X Mobility"
+  }
+ ],
+ "startlist": []
+}

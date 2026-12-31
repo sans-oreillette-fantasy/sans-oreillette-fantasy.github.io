@@ -1,0 +1,615 @@
+{
+ "id": "2026-vuelta-cv-feminas",
+ "nom": "Vuelta CV Feminas 2026",
+ "stages": {},
+ "finals": {},
+ "result": [
+  {
+   "rank": 1,
+   "nom": "1",
+   "equipe": "Movistar Team",
+   "pcs_id": ""
+  },
+  {
+   "rank": 2,
+   "nom": "2",
+   "equipe": "AG Insurance-Soudal Team",
+   "pcs_id": ""
+  },
+  {
+   "rank": 3,
+   "nom": "3",
+   "equipe": "Movistar Team",
+   "pcs_id": ""
+  },
+  {
+   "rank": 4,
+   "nom": "4",
+   "equipe": "UAE Team ADQ",
+   "pcs_id": ""
+  },
+  {
+   "rank": 5,
+   "nom": "5",
+   "equipe": "Lidl-Trek",
+   "pcs_id": ""
+  },
+  {
+   "rank": 6,
+   "nom": "6",
+   "equipe": "Mayenne Monbana My Pie",
+   "pcs_id": ""
+  },
+  {
+   "rank": 7,
+   "nom": "7",
+   "equipe": "Human Powered Health",
+   "pcs_id": ""
+  },
+  {
+   "rank": 8,
+   "nom": "8",
+   "equipe": "VolkerWessels Cycling Team",
+   "pcs_id": ""
+  },
+  {
+   "rank": 9,
+   "nom": "9",
+   "equipe": "Human Powered Health",
+   "pcs_id": ""
+  },
+  {
+   "rank": 10,
+   "nom": "10",
+   "equipe": "Lidl-Trek",
+   "pcs_id": ""
+  },
+  {
+   "rank": 11,
+   "nom": "11",
+   "equipe": "VolkerWessels Cycling Team",
+   "pcs_id": ""
+  },
+  {
+   "rank": 12,
+   "nom": "12",
+   "equipe": "Laboral Kutxa-Fundación Euskadi",
+   "pcs_id": ""
+  },
+  {
+   "rank": 13,
+   "nom": "13",
+   "equipe": "Laboral Kutxa-Fundación Euskadi",
+   "pcs_id": ""
+  },
+  {
+   "rank": 14,
+   "nom": "14",
+   "equipe": "Human Powered Health",
+   "pcs_id": ""
+  },
+  {
+   "rank": 15,
+   "nom": "15",
+   "equipe": "Cofidis",
+   "pcs_id": ""
+  }
+ ],
+ "startlist": [
+  {
+   "pcs_id": "",
+   "nom": "Cat Ferguson",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sheyla Gutiérrez",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Liane Lippert",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ana Vitória Magalhães",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sara Martín",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Laura Ruiz Pérez",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Human Powered Health",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Thalita de Jong",
+   "equipe": "Human Powered Health"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Kathrin Schweinberger",
+   "equipe": "Human Powered Health"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lily Williams",
+   "equipe": "Human Powered Health"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Yurani Blanco",
+   "equipe": "Human Powered Health"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Marta Jaskulska",
+   "equipe": "Human Powered Health"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Titia Ryo",
+   "equipe": "Human Powered Health"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lidl-Trek",
+   "equipe": "Human Powered Health"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Clara Copponi",
+   "equipe": "Lidl-Trek"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Anna Henderson",
+   "equipe": "Lidl-Trek"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ava Holmgren",
+   "equipe": "Lidl-Trek"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Riejanne Markus",
+   "equipe": "Lidl-Trek"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Marine Lenehan",
+   "equipe": "Lidl-Trek"
+  },
+  {
+   "pcs_id": "",
+   "nom": "AG Insurance-Soudal Team",
+   "equipe": "Lidl-Trek"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Shari Bossuyt",
+   "equipe": "AG Insurance-Soudal Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alana Castrique",
+   "equipe": "AG Insurance-Soudal Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lore De Schepper",
+   "equipe": "AG Insurance-Soudal Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Helena Jones",
+   "equipe": "AG Insurance-Soudal Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Luca Vierstraete",
+   "equipe": "AG Insurance-Soudal Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Urška Žigart",
+   "equipe": "AG Insurance-Soudal Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "UAE Team ADQ",
+   "equipe": "AG Insurance-Soudal Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Pauliena Rooijakkers",
+   "equipe": "UAE Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Eleonora Gasparrini",
+   "equipe": "UAE Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Maëva Squiban",
+   "equipe": "UAE Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Febe Jooris",
+   "equipe": "UAE Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sofie van Rooijen",
+   "equipe": "UAE Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Greta Marturano",
+   "equipe": "UAE Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Nadia Quagliotto",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Victoire Berteau",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Julie Bego",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Malwina Mul",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Hannah Ludwig",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Špela Kern",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Laboral Kutxa-Fundación Euskadi",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Catalina Soto",
+   "equipe": "Laboral Kutxa-Fundación Euskadi"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Arianna Fidanza",
+   "equipe": "Laboral Kutxa-Fundación Euskadi"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Tiril Jørgensen",
+   "equipe": "Laboral Kutxa-Fundación Euskadi"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Usoa Ostolaza",
+   "equipe": "Laboral Kutxa-Fundación Euskadi"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Debora Silvestri",
+   "equipe": "Laboral Kutxa-Fundación Euskadi"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Cristina Tonetti",
+   "equipe": "Laboral Kutxa-Fundación Euskadi"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ma Petite Entreprise",
+   "equipe": "Laboral Kutxa-Fundación Euskadi"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Noémie Abgrall",
+   "equipe": "Ma Petite Entreprise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alison Avoine",
+   "equipe": "Ma Petite Entreprise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Morgane Coston",
+   "equipe": "Ma Petite Entreprise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Margot Marasco",
+   "equipe": "Ma Petite Entreprise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ilona Rouat",
+   "equipe": "Ma Petite Entreprise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Océane Mahé",
+   "equipe": "Ma Petite Entreprise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "VolkerWessels Cycling Team",
+   "equipe": "Ma Petite Entreprise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Anne Knijnenburg",
+   "equipe": "VolkerWessels Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Maud Rijnbeek",
+   "equipe": "VolkerWessels Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Laura Molenaar",
+   "equipe": "VolkerWessels Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Esmée Peperkamp",
+   "equipe": "VolkerWessels Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sabrina Stultiens",
+   "equipe": "VolkerWessels Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mayenne Monbana My Pie",
+   "equipe": "VolkerWessels Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Marine Allione",
+   "equipe": "Mayenne Monbana My Pie"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Justine Gegu",
+   "equipe": "Mayenne Monbana My Pie"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Kiara Lylyk",
+   "equipe": "Mayenne Monbana My Pie"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Fiona Mangan",
+   "equipe": "Mayenne Monbana My Pie"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alice Coutinho",
+   "equipe": "Mayenne Monbana My Pie"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Léa Rondel",
+   "equipe": "Mayenne Monbana My Pie"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Vini Fantini-BePink",
+   "equipe": "Mayenne Monbana My Pie"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Elisa Valtulini",
+   "equipe": "Vini Fantini-BePink"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Silvia Milesi",
+   "equipe": "Vini Fantini-BePink"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Linda Ferrari",
+   "equipe": "Vini Fantini-BePink"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Irene Cagnazzo",
+   "equipe": "Vini Fantini-BePink"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Marina Garau Roca",
+   "equipe": "Vini Fantini-BePink"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Team Abadie Magnan",
+   "equipe": "Vini Fantini-BePink"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Agua Marina Espínola",
+   "equipe": "Team Abadie Magnan"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Margaux Martinez",
+   "equipe": "Team Abadie Magnan"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lise Ménage",
+   "equipe": "Team Abadie Magnan"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Julia Aubry",
+   "equipe": "Team Abadie Magnan"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Laury Milette",
+   "equipe": "Team Abadie Magnan"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Liv-AlUla-Jayco Women's Continental Team",
+   "equipe": "Team Abadie Magnan"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Emma Jeffers",
+   "equipe": "Liv-AlUla-Jayco Women's Continental Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Hélène Hesters",
+   "equipe": "Liv-AlUla-Jayco Women's Continental Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Anabelle Thomas",
+   "equipe": "Liv-AlUla-Jayco Women's Continental Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sidney Swierenga",
+   "equipe": "Liv-AlUla-Jayco Women's Continental Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Erin Boothman",
+   "equipe": "Liv-AlUla-Jayco Women's Continental Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sophie Marr",
+   "equipe": "Liv-AlUla-Jayco Women's Continental Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Hitec Products-Fluid Control",
+   "equipe": "Liv-AlUla-Jayco Women's Continental Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Stine Marie Snortheim",
+   "equipe": "Hitec Products-Fluid Control"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alma Walther Møller Rasmussen",
+   "equipe": "Hitec Products-Fluid Control"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Karin Söderqvist",
+   "equipe": "Hitec Products-Fluid Control"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Oda Aune Gissinger",
+   "equipe": "Hitec Products-Fluid Control"
+  },
+  {
+   "pcs_id": "",
+   "nom": "O'Shea Red Chilli Bikes",
+   "equipe": "Hitec Products-Fluid Control"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Connie Hayes",
+   "equipe": "O'Shea Red Chilli Bikes"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ella Wahlström",
+   "equipe": "O'Shea Red Chilli Bikes"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Karlijn Koops",
+   "equipe": "O'Shea Red Chilli Bikes"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Kaia Schmid",
+   "equipe": "O'Shea Red Chilli Bikes"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ida Krickau Ketelsen",
+   "equipe": "O'Shea Red Chilli Bikes"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Citymesh-Customm Pro Cycling Team",
+   "equipe": "O'Shea Red Chilli Bikes"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ilse Grit",
+   "equipe": "Citymesh-Customm Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Femke van Goethem",
+   "equipe": "Citymesh-Customm Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Eline Van Rooijen",
+   "equipe": "Citymesh-Customm Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Britt Knaven",
+   "equipe": "Citymesh-Customm Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Yonna Van Dam",
+   "equipe": "Citymesh-Customm Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lova Dierick",
+   "equipe": "Citymesh-Customm Pro Cycling Team"
+  }
+ ]
+}

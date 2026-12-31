@@ -1,0 +1,640 @@
+{
+ "id": "2026-tour-de-kyushu",
+ "nom": "Tour de Kyushu 2026",
+ "stages": {
+  "1": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Matteo_Malucelli_(cyclist)",
+     "nom": "Matteo Malucelli",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Luke_Mudgway",
+     "nom": "Luke Mudgway",
+     "equipe": "Li-Ning Star"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "",
+     "nom": "Alessio Delle Vedove",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Davide_Stella",
+     "nom": "Davide Stella",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Lucas_Carstensen",
+     "nom": "Lucas Carstensen",
+     "equipe": "Kinan Racing Team"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "",
+     "nom": "Haruhi Honda",
+     "equipe": "VC Fukuoka"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Thomas_Bonnet",
+     "nom": "Thomas Bonnet",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Atsushi_Oka",
+     "nom": "Atsushi Oka",
+     "equipe": "Astemo Utsunomiya Blitzen"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Nikiforos_Arvanitou",
+     "nom": "Nikiforos Arvanitou",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Jeroen_Meijers",
+     "nom": "Jeroen Meijers",
+     "equipe": "Victoria Sports Pro Cycling"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Matteo_Malucelli_(cyclist)",
+     "nom": "Matteo Malucelli",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Luke_Mudgway",
+     "nom": "Luke Mudgway",
+     "equipe": "Li-Ning Star"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Ivo_Oliveira",
+     "nom": "Ivo Oliveira",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "",
+     "nom": "Alessio Delle Vedove",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Mathias_Bregnhøj",
+     "nom": "Mathias Bregnhøj",
+     "equipe": "Terengganu Cycling Team"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Tommaso_Dati",
+     "nom": "Tommaso Dati",
+     "equipe": "Team UKYO"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Ben_Granger",
+     "nom": "Ben Granger",
+     "equipe": "Solution Tech NIPPO Rali"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Jordan_Jegat",
+     "nom": "Jordan Jegat",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Davide_Stella",
+     "nom": "Davide Stella",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Lucas_Carstensen",
+     "nom": "Lucas Carstensen",
+     "equipe": "Kinan Racing Team"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Matteo_Malucelli_(cyclist)",
+     "nom": "Matteo Malucelli"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Ivo_Oliveira",
+     "nom": "Ivo Oliveira"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Alessio Delle Vedove"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "Mathias_Bregnhøj",
+     "nom": "Mathias Bregnhøj"
+    }
+   }
+  },
+  "2": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Ivo_Oliveira",
+     "nom": "Ivo Oliveira",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "",
+     "nom": "William Heffernan",
+     "equipe": "CCACHE x BODYWRAP"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Luke_Mudgway",
+     "nom": "Luke Mudgway",
+     "equipe": "Li-Ning Star"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Benjamín_Prades",
+     "nom": "Benjamín Prades",
+     "equipe": "VC Fukuoka"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Jordan_Jegat",
+     "nom": "Jordan Jegat",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Nicolò_Garibbo",
+     "nom": "Nicolò Garibbo",
+     "equipe": "Team UKYO"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "",
+     "nom": "Federico Iacomoni",
+     "equipe": "Team UKYO"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Alexandre_Balmer",
+     "nom": "Alexandre Balmer",
+     "equipe": "Solution Tech NIPPO Rali"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Hayato_Okamoto_(cyclist)",
+     "nom": "Hayato Okamoto",
+     "equipe": "Aisan Racing Team"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Tommaso_Dati",
+     "nom": "Tommaso Dati",
+     "equipe": "Team UKYO"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Ivo_Oliveira",
+     "nom": "Ivo Oliveira",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Luke_Mudgway",
+     "nom": "Luke Mudgway",
+     "equipe": "Li-Ning Star"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "",
+     "nom": "William Heffernan",
+     "equipe": "CCACHE x BODYWRAP"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "",
+     "nom": "Gerard Ledesma",
+     "equipe": "VC Fukuoka"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "",
+     "nom": "Alessio Delle Vedove",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Jordan_Jegat",
+     "nom": "Jordan Jegat",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Mathias_Bregnhøj",
+     "nom": "Mathias Bregnhøj",
+     "equipe": "Terengganu Cycling Team"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Tommaso_Dati",
+     "nom": "Tommaso Dati",
+     "equipe": "Team UKYO"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "",
+     "nom": "Matteo Regnanti",
+     "equipe": "Solution Tech NIPPO Rali"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Ben_Granger",
+     "nom": "Ben Granger",
+     "equipe": "Solution Tech NIPPO Rali"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Luke_Mudgway",
+     "nom": "Luke Mudgway"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Gerard Ledesma"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "William Heffernan"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "Adne_van_Engelen",
+     "nom": "Adne van Engelen"
+    }
+   }
+  },
+  "3": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Ivo_Oliveira",
+     "nom": "Ivo Oliveira",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Alexandre_Delettre",
+     "nom": "Alexandre Delettre",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Luke_Mudgway",
+     "nom": "Luke Mudgway",
+     "equipe": "Li-Ning Star"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "",
+     "nom": "Matteo Regnanti",
+     "equipe": "Solution Tech NIPPO Rali"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "",
+     "nom": "Alessio Delle Vedove",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Atsushi_Oka",
+     "nom": "Atsushi Oka",
+     "equipe": "Astemo Utsunomiya Blitzen"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Eduardo_Sepulveda",
+     "nom": "Eduardo Sepulveda",
+     "equipe": "Li-Ning Star"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Baptiste_Vadic",
+     "nom": "Baptiste Vadic",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Jordan_Jegat",
+     "nom": "Jordan Jegat",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Ben_Granger",
+     "nom": "Ben Granger",
+     "equipe": "Solution Tech NIPPO Rali"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Ivo_Oliveira",
+     "nom": "Ivo Oliveira"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Gerard Ledesma"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Alessio Delle Vedove"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "Jordan_Jegat",
+     "nom": "Jordan Jegat"
+    }
+   }
+  }
+ },
+ "finals": {
+  "cg": [
+   {
+    "rank": 1,
+    "pcs_id": "Ivo_Oliveira",
+    "nom": "Ivo Oliveira",
+    "equipe": "UAE Team Emirates XRG"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Luke_Mudgway",
+    "nom": "Luke Mudgway",
+    "equipe": "Li-Ning Star"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Alexandre_Delettre",
+    "nom": "Alexandre Delettre",
+    "equipe": "Team TotalEnergies"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "",
+    "nom": "Alessio Delle Vedove",
+    "equipe": "XDS Astana Team"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Alessandro_Iacchi",
+    "nom": "Alessandro Iacchi",
+    "equipe": "Solution Tech NIPPO Rali"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Jordan_Jegat",
+    "nom": "Jordan Jegat",
+    "equipe": "Team TotalEnergies"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Mathias_Bregnhøj",
+    "nom": "Mathias Bregnhøj",
+    "equipe": "Terengganu Cycling Team"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Yuma_Koishi",
+    "nom": "Yuma Koishi",
+    "equipe": "Kinan Racing Team"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "",
+    "nom": "Matteo Regnanti",
+    "equipe": "Solution Tech NIPPO Rali"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Ben_Granger",
+    "nom": "Ben Granger",
+    "equipe": "Solution Tech NIPPO Rali"
+   }
+  ],
+  "pts": [
+   {
+    "rank": 1,
+    "pcs_id": "Ivo_Oliveira",
+    "nom": "Ivo Oliveira",
+    "equipe": "UAE Team Emirates XRG"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Luke_Mudgway",
+    "nom": "Luke Mudgway",
+    "equipe": "Li-Ning Star"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "",
+    "nom": "Alessio Delle Vedove",
+    "equipe": "XDS Astana Team"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Alexandre_Delettre",
+    "nom": "Alexandre Delettre",
+    "equipe": "Team TotalEnergies"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "",
+    "nom": "William Heffernan",
+    "equipe": "CCACHE x BODYWRAP"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Jordan_Jegat",
+    "nom": "Jordan Jegat",
+    "equipe": "Team TotalEnergies"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Atsushi_Oka",
+    "nom": "Atsushi Oka",
+    "equipe": "Astemo Utsunomiya Blitzen"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "",
+    "nom": "Matteo Regnanti",
+    "equipe": "Solution Tech NIPPO Rali"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Benjamín_Prades",
+    "nom": "Benjamín Prades",
+    "equipe": "VC Fukuoka"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Davide_Stella",
+    "nom": "Davide Stella",
+    "equipe": "UAE Team Emirates XRG"
+   }
+  ],
+  "mont": [
+   {
+    "rank": 1,
+    "pcs_id": "",
+    "nom": "Gerard Ledesma",
+    "equipe": "VC Fukuoka"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Adne_van_Engelen",
+    "nom": "Adne van Engelen",
+    "equipe": "Terengganu Cycling Team"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Jordan_Jegat",
+    "nom": "Jordan Jegat",
+    "equipe": "Team TotalEnergies"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "",
+    "nom": "Yun Jaebin",
+    "equipe": "Roojai Insurance Winspace"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Ivo_Oliveira",
+    "nom": "Ivo Oliveira",
+    "equipe": "UAE Team Emirates XRG"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Marco_Schrettl",
+    "nom": "Marco Schrettl",
+    "equipe": "XDS Astana Team"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Nils_Sinschek",
+    "nom": "Nils Sinschek",
+    "equipe": "Li-Ning Star"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "",
+    "nom": "William Heffernan",
+    "equipe": "CCACHE x BODYWRAP"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "",
+    "nom": "Federico Iacomoni",
+    "equipe": "Team UKYO"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Baptiste_Vadic",
+    "nom": "Baptiste Vadic",
+    "equipe": "Team TotalEnergies"
+   }
+  ],
+  "jeunes": [
+   {
+    "rank": 1,
+    "pcs_id": "",
+    "nom": "Alessio Delle Vedove",
+    "equipe": "XDS Astana Team"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "",
+    "nom": "Ludovico Mellano",
+    "equipe": "XDS Astana Team"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "",
+    "nom": "William Heffernan",
+    "equipe": "CCACHE x BODYWRAP"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "",
+    "nom": "Masao Shimazaki",
+    "equipe": "Japan"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "",
+    "nom": "Koki Kamada",
+    "equipe": "Solution Tech NIPPO Rali"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "",
+    "nom": "Zenshin Nozaki",
+    "equipe": "Japan"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Adrià_Pericas",
+    "nom": "Adrià Pericas",
+    "equipe": "UAE Team Emirates XRG"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "",
+    "nom": "Enea Sambinello",
+    "equipe": "UAE Team Emirates XRG"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "",
+    "nom": "George Matsui",
+    "equipe": "Aisan Racing Team"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "",
+    "nom": "Gen Abe",
+    "equipe": "VC Fukuoka"
+   }
+  ]
+ },
+ "result": [],
+ "startlist": []
+}

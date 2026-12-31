@@ -1,0 +1,1575 @@
+{
+ "id": "2026-tour-de-grande-bretagne",
+ "nom": "Tour de Grande-Bretagne 2026",
+ "stages": {
+  "1": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Lewis_Askey",
+     "nom": "Lewis Askey",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Filippo_Ganna",
+     "nom": "Filippo Ganna",
+     "equipe": "Netcompany INEOS"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Tim_Wellens",
+     "nom": "Tim Wellens",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Jasper_Stuyven",
+     "nom": "Jasper Stuyven",
+     "equipe": "Soudal–Quick-Step"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Daan_Hoole",
+     "nom": "Daan Hoole",
+     "equipe": "Decathlon CMA CGM"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Matteo_Trentin",
+     "nom": "Matteo Trentin",
+     "equipe": "Tudor Pro Cycling Team"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Florian_Vermeersch",
+     "nom": "Florian Vermeersch",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Elliot_Rowe",
+     "nom": "Elliot Rowe",
+     "equipe": "Great Britain"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Rick_Pluimers",
+     "nom": "Rick Pluimers",
+     "equipe": "Tudor Pro Cycling Team"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Paul_Wright_(New_Zealand_cyclist)",
+     "nom": "Paul Wright",
+     "equipe": "Modern Adventure Pro Cycling"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Lewis_Askey",
+     "nom": "Lewis Askey",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Filippo_Ganna",
+     "nom": "Filippo Ganna",
+     "equipe": "Netcompany INEOS"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Tim_Wellens",
+     "nom": "Tim Wellens",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Daan_Hoole",
+     "nom": "Daan Hoole",
+     "equipe": "Decathlon CMA CGM"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Matteo_Trentin",
+     "nom": "Matteo Trentin",
+     "equipe": "Tudor Pro Cycling Team"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Jasper_Stuyven",
+     "nom": "Jasper Stuyven",
+     "equipe": "Soudal–Quick-Step"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Florian_Vermeersch",
+     "nom": "Florian Vermeersch",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Elliot_Rowe",
+     "nom": "Elliot Rowe",
+     "equipe": "Great Britain"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Rick_Pluimers",
+     "nom": "Rick Pluimers",
+     "equipe": "Tudor Pro Cycling Team"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Paul_Wright_(New_Zealand_cyclist)",
+     "nom": "Paul Wright",
+     "equipe": "Modern Adventure Pro Cycling"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Lewis_Askey",
+     "nom": "Lewis Askey"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Michal Schuran"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Elliot_Rowe",
+     "nom": "Elliot Rowe"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Adam Lewis"
+    }
+   }
+  },
+  "2": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Tim_Merlier",
+     "nom": "Tim Merlier",
+     "equipe": "Soudal–Quick-Step"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Olav_Kooij",
+     "nom": "Olav Kooij",
+     "equipe": "Decathlon CMA CGM"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Sam_Bennett_(cyclist)",
+     "nom": "Sam Bennett",
+     "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Matteo_Moschetti",
+     "nom": "Matteo Moschetti",
+     "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Ethan_Vernon",
+     "nom": "Ethan Vernon",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Riley_Pickrell",
+     "nom": "Riley Pickrell",
+     "equipe": "Modern Adventure Pro Cycling"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Rick_Pluimers",
+     "nom": "Rick Pluimers",
+     "equipe": "Tudor Pro Cycling Team"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Matteo_Trentin",
+     "nom": "Matteo Trentin",
+     "equipe": "Tudor Pro Cycling Team"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Jake_Stewart_(cyclist)",
+     "nom": "Jake Stewart",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "",
+     "nom": "Brody McDonald",
+     "equipe": "Modern Adventure Pro Cycling"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Lewis_Askey",
+     "nom": "Lewis Askey",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Tim_Wellens",
+     "nom": "Tim Wellens",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Matteo_Trentin",
+     "nom": "Matteo Trentin",
+     "equipe": "Tudor Pro Cycling Team"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Daan_Hoole",
+     "nom": "Daan Hoole",
+     "equipe": "Decathlon CMA CGM"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Jasper_Stuyven",
+     "nom": "Jasper Stuyven",
+     "equipe": "Soudal–Quick-Step"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Florian_Vermeersch",
+     "nom": "Florian Vermeersch",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Rick_Pluimers",
+     "nom": "Rick Pluimers",
+     "equipe": "Tudor Pro Cycling Team"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Elliot_Rowe",
+     "nom": "Elliot Rowe",
+     "equipe": "Great Britain"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Paul_Wright_(New_Zealand_cyclist)",
+     "nom": "Paul Wright",
+     "equipe": "Modern Adventure Pro Cycling"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Filippo_Ganna",
+     "nom": "Filippo Ganna",
+     "equipe": "Netcompany INEOS"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Lewis_Askey",
+     "nom": "Lewis Askey"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Michal Schuran"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Elliot_Rowe",
+     "nom": "Elliot Rowe"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Jonah Killy"
+    }
+   }
+  },
+  "3": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Olav_Kooij",
+     "nom": "Olav Kooij",
+     "equipe": "Decathlon CMA CGM"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Tim_Wellens",
+     "nom": "Tim Wellens",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "",
+     "nom": "Axel Källberg",
+     "equipe": "Lucky Sport Cycling Team"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Timothy_Dupont",
+     "nom": "Timothy Dupont",
+     "equipe": "Tarteletto–Isorex"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Matteo_Moschetti",
+     "nom": "Matteo Moschetti",
+     "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "",
+     "nom": "Arne Santy",
+     "equipe": "Tarteletto–Isorex"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Ethan_Vernon",
+     "nom": "Ethan Vernon",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Boas Lysgaard",
+     "equipe": "BHS–PL Beton Bornholm"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "",
+     "nom": "Axel Bouquet",
+     "equipe": "St. Michel–Preference Home–Auber93"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "",
+     "nom": "Brody McDonald",
+     "equipe": "Modern Adventure Pro Cycling"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Lewis_Askey",
+     "nom": "Lewis Askey",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Tim_Wellens",
+     "nom": "Tim Wellens",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Matteo_Trentin",
+     "nom": "Matteo Trentin",
+     "equipe": "Tudor Pro Cycling Team"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Jasper_Stuyven",
+     "nom": "Jasper Stuyven",
+     "equipe": "Soudal–Quick-Step"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Daan_Hoole",
+     "nom": "Daan Hoole",
+     "equipe": "Decathlon CMA CGM"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Florian_Vermeersch",
+     "nom": "Florian Vermeersch",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Elliot_Rowe",
+     "nom": "Elliot Rowe",
+     "equipe": "Great Britain"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Rick_Pluimers",
+     "nom": "Rick Pluimers",
+     "equipe": "Tudor Pro Cycling Team"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Paul_Wright_(New_Zealand_cyclist)",
+     "nom": "Paul Wright",
+     "equipe": "Modern Adventure Pro Cycling"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Filippo_Ganna",
+     "nom": "Filippo Ganna",
+     "equipe": "Netcompany INEOS"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Lewis_Askey",
+     "nom": "Lewis Askey"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Michal Schuran"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Elliot_Rowe",
+     "nom": "Elliot Rowe"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Yorben Lauryssen"
+    }
+   }
+  },
+  "4": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Cees_Bol",
+     "nom": "Cees Bol",
+     "equipe": "Decathlon CMA CGM"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Tim_Wellens",
+     "nom": "Tim Wellens",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Fabio_Christen",
+     "nom": "Fabio Christen",
+     "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Filippo_Ganna",
+     "nom": "Filippo Ganna",
+     "equipe": "Netcompany INEOS"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Lewis_Askey",
+     "nom": "Lewis Askey",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Rick_Pluimers",
+     "nom": "Rick Pluimers",
+     "equipe": "Tudor Pro Cycling Team"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "",
+     "nom": "Axel Källberg",
+     "equipe": "Lucky Sport Cycling Team"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Matteo_Trentin",
+     "nom": "Matteo Trentin",
+     "equipe": "Tudor Pro Cycling Team"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Elliot_Rowe",
+     "nom": "Elliot Rowe",
+     "equipe": "Great Britain"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Jasper_Stuyven",
+     "nom": "Jasper Stuyven",
+     "equipe": "Soudal–Quick-Step"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Tim_Wellens",
+     "nom": "Tim Wellens",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Lewis_Askey",
+     "nom": "Lewis Askey",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Matteo_Trentin",
+     "nom": "Matteo Trentin",
+     "equipe": "Tudor Pro Cycling Team"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Jasper_Stuyven",
+     "nom": "Jasper Stuyven",
+     "equipe": "Soudal–Quick-Step"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Daan_Hoole",
+     "nom": "Daan Hoole",
+     "equipe": "Decathlon CMA CGM"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Rick_Pluimers",
+     "nom": "Rick Pluimers",
+     "equipe": "Tudor Pro Cycling Team"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Elliot_Rowe",
+     "nom": "Elliot Rowe",
+     "equipe": "Great Britain"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Filippo_Ganna",
+     "nom": "Filippo Ganna",
+     "equipe": "Netcompany INEOS"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Mark_Donovan_(cyclist)",
+     "nom": "Mark Donovan",
+     "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Florian_Vermeersch",
+     "nom": "Florian Vermeersch",
+     "equipe": "UAE Team Emirates XRG"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Lewis_Askey",
+     "nom": "Lewis Askey"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Michal Schuran"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Elliot_Rowe",
+     "nom": "Elliot Rowe"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "Tim_Wellens",
+     "nom": "Tim Wellens"
+    }
+   }
+  },
+  "5": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Nils_Politt",
+     "nom": "Nils Politt",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Florian_Vermeersch",
+     "nom": "Florian Vermeersch",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Filippo_Ganna",
+     "nom": "Filippo Ganna",
+     "equipe": "Netcompany INEOS"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Benoît_Cosnefroy",
+     "nom": "Benoît Cosnefroy",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Marcus_Sander_Hansen",
+     "nom": "Marcus Sander Hansen",
+     "equipe": "BHS–PL Beton Bornholm"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Ben_Wiggins",
+     "nom": "Ben Wiggins",
+     "equipe": "Great Britain"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Mikkel_Bjerg",
+     "nom": "Mikkel Bjerg",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Tim_Wellens",
+     "nom": "Tim Wellens",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Rick_Pluimers",
+     "nom": "Rick Pluimers",
+     "equipe": "Tudor Pro Cycling Team"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Artem_Shmidt",
+     "nom": "Artem Shmidt",
+     "equipe": "Netcompany INEOS"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Filippo_Ganna",
+     "nom": "Filippo Ganna"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Michal Schuran"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Elliot_Rowe",
+     "nom": "Elliot Rowe"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "Ben_Wiggins",
+     "nom": "Ben Wiggins"
+    }
+   }
+  }
+ },
+ "finals": {
+  "cg": [
+   {
+    "rank": 1,
+    "pcs_id": "Tim_Wellens",
+    "nom": "Tim Wellens",
+    "equipe": "UAE Team Emirates XRG"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Lewis_Askey",
+    "nom": "Lewis Askey",
+    "equipe": "NSN Cycling Team"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Jasper_Stuyven",
+    "nom": "Jasper Stuyven",
+    "equipe": "Soudal–Quick-Step"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Daan_Hoole",
+    "nom": "Daan Hoole",
+    "equipe": "Decathlon CMA CGM"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Rick_Pluimers",
+    "nom": "Rick Pluimers",
+    "equipe": "Tudor Pro Cycling Team"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Elliot_Rowe",
+    "nom": "Elliot Rowe",
+    "equipe": "Great Britain"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Filippo_Ganna",
+    "nom": "Filippo Ganna",
+    "equipe": "Netcompany INEOS"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Florian_Vermeersch",
+    "nom": "Florian Vermeersch",
+    "equipe": "UAE Team Emirates XRG"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Mark_Donovan_(cyclist)",
+    "nom": "Mark Donovan",
+    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Ben_Wiggins",
+    "nom": "Ben Wiggins",
+    "equipe": "Great Britain"
+   }
+  ],
+  "super": [
+   {
+    "rank": 1,
+    "pcs_id": "",
+    "nom": "Michal Schuran"
+   }
+  ],
+  "pts": [
+   {
+    "rank": 1,
+    "nom": "1",
+    "equipe": "Netcompany INEOS",
+    "pcs_id": ""
+   },
+   {
+    "rank": 2,
+    "nom": "2",
+    "equipe": "NSN Cycling Team",
+    "pcs_id": ""
+   },
+   {
+    "rank": 3,
+    "nom": "3",
+    "equipe": "UAE Team Emirates XRG",
+    "pcs_id": ""
+   },
+   {
+    "rank": 4,
+    "nom": "4",
+    "equipe": "Decathlon CMA CGM Team",
+    "pcs_id": ""
+   },
+   {
+    "rank": 5,
+    "nom": "5",
+    "equipe": "Soudal Quick-Step",
+    "pcs_id": ""
+   },
+   {
+    "rank": 6,
+    "nom": "6",
+    "equipe": "Decathlon CMA CGM Team",
+    "pcs_id": ""
+   },
+   {
+    "rank": 7,
+    "nom": "7",
+    "equipe": "UAE Team Emirates XRG",
+    "pcs_id": ""
+   },
+   {
+    "rank": 8,
+    "nom": "8",
+    "equipe": "Tudor Pro Cycling Team",
+    "pcs_id": ""
+   },
+   {
+    "rank": 9,
+    "nom": "9",
+    "equipe": "UAE Team Emirates XRG",
+    "pcs_id": ""
+   },
+   {
+    "rank": 10,
+    "nom": "10",
+    "equipe": "Lucky Sport Cycling Team",
+    "pcs_id": ""
+   }
+  ],
+  "jeunes": [
+   {
+    "rank": 1,
+    "nom": "1",
+    "equipe": "Grande-Bretagne",
+    "pcs_id": ""
+   },
+   {
+    "rank": 2,
+    "nom": "2",
+    "equipe": "Grande-Bretagne",
+    "pcs_id": ""
+   },
+   {
+    "rank": 3,
+    "nom": "3",
+    "equipe": "Grande-Bretagne",
+    "pcs_id": ""
+   },
+   {
+    "rank": 4,
+    "nom": "4",
+    "equipe": "Team United Shipping",
+    "pcs_id": ""
+   },
+   {
+    "rank": 5,
+    "nom": "5",
+    "equipe": "Modern Adventure Pro Cycling",
+    "pcs_id": ""
+   },
+   {
+    "rank": 6,
+    "nom": "6",
+    "equipe": "St. Michel-Preference Home-Auber 93",
+    "pcs_id": ""
+   },
+   {
+    "rank": 7,
+    "nom": "7",
+    "equipe": "Lucky Sport Cycling Team",
+    "pcs_id": ""
+   },
+   {
+    "rank": 8,
+    "nom": "8",
+    "equipe": "Grande-Bretagne",
+    "pcs_id": ""
+   },
+   {
+    "rank": 9,
+    "nom": "9",
+    "equipe": "BHS-PL Beton Bornholm",
+    "pcs_id": ""
+   },
+   {
+    "rank": 10,
+    "nom": "10",
+    "equipe": "Lucky Sport Cycling Team",
+    "pcs_id": ""
+   }
+  ],
+  "mont": [
+   {
+    "rank": 1,
+    "nom": "1",
+    "equipe": "Team United Shipping",
+    "pcs_id": ""
+   },
+   {
+    "rank": 2,
+    "nom": "2",
+    "equipe": "Pinarello-Q36.5 Pro Cycling Team",
+    "pcs_id": ""
+   },
+   {
+    "rank": 3,
+    "nom": "3",
+    "equipe": "Modern Adventure Pro Cycling",
+    "pcs_id": ""
+   },
+   {
+    "rank": 4,
+    "nom": "4",
+    "equipe": "UAE Team Emirates XRG",
+    "pcs_id": ""
+   },
+   {
+    "rank": 5,
+    "nom": "5",
+    "equipe": "Decathlon CMA CGM Team",
+    "pcs_id": ""
+   },
+   {
+    "rank": 6,
+    "nom": "6",
+    "equipe": "Team Flanders-Baloise",
+    "pcs_id": ""
+   },
+   {
+    "rank": 7,
+    "nom": "7",
+    "equipe": "Tarteletto-Isorex",
+    "pcs_id": ""
+   },
+   {
+    "rank": 8,
+    "nom": "8",
+    "equipe": "Netcompany INEOS",
+    "pcs_id": ""
+   },
+   {
+    "rank": 9,
+    "nom": "9",
+    "equipe": "UAE Team Emirates XRG",
+    "pcs_id": ""
+   },
+   {
+    "rank": 10,
+    "nom": "10",
+    "equipe": "UAE Team Emirates XRG",
+    "pcs_id": ""
+   }
+  ]
+ },
+ "result": [],
+ "startlist": [
+  {
+   "pcs_id": "Mikkel_Bjerg",
+   "nom": "Mikkel Bjerg",
+   "equipe": "UAE Team Emirates XRG"
+  },
+  {
+   "pcs_id": "Benoît_Cosnefroy",
+   "nom": "Benoît Cosnefroy",
+   "equipe": "UAE Team Emirates XRG"
+  },
+  {
+   "pcs_id": "Felix_Großschartner",
+   "nom": "Felix Großschartner",
+   "equipe": "UAE Team Emirates XRG"
+  },
+  {
+   "pcs_id": "Nils_Politt",
+   "nom": "Nils Politt",
+   "equipe": "UAE Team Emirates XRG"
+  },
+  {
+   "pcs_id": "Tim_Wellens",
+   "nom": "Tim Wellens",
+   "equipe": "UAE Team Emirates XRG"
+  },
+  {
+   "pcs_id": "Florian_Vermeersch",
+   "nom": "Florian Vermeersch",
+   "equipe": "UAE Team Emirates XRG"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Fabrizio Guidi",
+   "equipe": "UAE Team Emirates XRG"
+  },
+  {
+   "pcs_id": "Cees_Bol",
+   "nom": "Cees Bol",
+   "equipe": "Decathlon CMA CGM"
+  },
+  {
+   "pcs_id": "Stan_Dewulf",
+   "nom": "Stan Dewulf",
+   "equipe": "Decathlon CMA CGM"
+  },
+  {
+   "pcs_id": "Robbe_Ghys",
+   "nom": "Robbe Ghys",
+   "equipe": "Decathlon CMA CGM"
+  },
+  {
+   "pcs_id": "Daan_Hoole",
+   "nom": "Daan Hoole",
+   "equipe": "Decathlon CMA CGM"
+  },
+  {
+   "pcs_id": "Émilien_Jacquelin",
+   "nom": "Émilien Jacquelin",
+   "equipe": "Decathlon CMA CGM"
+  },
+  {
+   "pcs_id": "Olav_Kooij",
+   "nom": "Olav Kooij",
+   "equipe": "Decathlon CMA CGM"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Artūras Kasputis, Luke Rowe",
+   "equipe": "Decathlon CMA CGM"
+  },
+  {
+   "pcs_id": "Filippo_Ganna",
+   "nom": "Filippo Ganna",
+   "equipe": "Netcompany INEOS"
+  },
+  {
+   "pcs_id": "Kim_Heiduk",
+   "nom": "Kim Heiduk",
+   "equipe": "Netcompany INEOS",
+   "out": 6
+  },
+  {
+   "pcs_id": "Artem_Shmidt",
+   "nom": "Artem Shmidt",
+   "equipe": "Netcompany INEOS"
+  },
+  {
+   "pcs_id": "Ben_Swift",
+   "nom": "Ben Swift",
+   "equipe": "Netcompany INEOS"
+  },
+  {
+   "pcs_id": "Connor_Swift",
+   "nom": "Connor Swift",
+   "equipe": "Netcompany INEOS"
+  },
+  {
+   "pcs_id": "Sam_Welsford",
+   "nom": "Sam Welsford",
+   "equipe": "Netcompany INEOS"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Ian Stannard, Daryl Impey",
+   "equipe": "Netcompany INEOS"
+  },
+  {
+   "pcs_id": "Jasper_Stuyven",
+   "nom": "Jasper Stuyven",
+   "equipe": "Soudal–Quick-Step"
+  },
+  {
+   "pcs_id": "Tim_Merlier",
+   "nom": "Tim Merlier",
+   "equipe": "Soudal–Quick-Step"
+  },
+  {
+   "pcs_id": "Dylan_van_Baarle",
+   "nom": "Dylan van Baarle",
+   "equipe": "Soudal–Quick-Step"
+  },
+  {
+   "pcs_id": "Laurenz_Rex",
+   "nom": "Laurenz Rex",
+   "equipe": "Soudal–Quick-Step"
+  },
+  {
+   "pcs_id": "Ilan_Van_Wilder",
+   "nom": "Ilan Van Wilder",
+   "equipe": "Soudal–Quick-Step"
+  },
+  {
+   "pcs_id": "Pascal_Eenkhoorn",
+   "nom": "Pascal Eenkhoorn",
+   "equipe": "Soudal–Quick-Step"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Geert Van Bondt, Iljo Keisse",
+   "equipe": "Soudal–Quick-Step"
+  },
+  {
+   "pcs_id": "Lewis_Askey",
+   "nom": "Lewis Askey",
+   "equipe": "NSN Cycling Team"
+  },
+  {
+   "pcs_id": "Ryan_Mullen",
+   "nom": "Ryan Mullen",
+   "equipe": "NSN Cycling Team"
+  },
+  {
+   "pcs_id": "Alessandro_Pinarello",
+   "nom": "Alessandro Pinarello",
+   "equipe": "NSN Cycling Team",
+   "out": 6
+  },
+  {
+   "pcs_id": "Dion_Smith",
+   "nom": "Dion Smith",
+   "equipe": "NSN Cycling Team"
+  },
+  {
+   "pcs_id": "Jake_Stewart_(cyclist)",
+   "nom": "Jake Stewart",
+   "equipe": "NSN Cycling Team"
+  },
+  {
+   "pcs_id": "Ethan_Vernon",
+   "nom": "Ethan Vernon",
+   "equipe": "NSN Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Rene Mandri, Eric Van Lancker",
+   "equipe": "NSN Cycling Team"
+  },
+  {
+   "pcs_id": "Sam_Bennett_(cyclist)",
+   "nom": "Sam Bennett",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+  },
+  {
+   "pcs_id": "Mark_Donovan_(cyclist)",
+   "nom": "Mark Donovan",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+  },
+  {
+   "pcs_id": "Fabio_Christen",
+   "nom": "Fabio Christen",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Kamil Małecki",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+  },
+  {
+   "pcs_id": "Xandro_Meurisse",
+   "nom": "Xandro Meurisse",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+  },
+  {
+   "pcs_id": "Matteo_Moschetti",
+   "nom": "Matteo Moschetti",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Michael Albasini, Laurent Pichon",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+  },
+  {
+   "pcs_id": "Matteo_Trentin",
+   "nom": "Matteo Trentin",
+   "equipe": "Tudor Pro Cycling Team"
+  },
+  {
+   "pcs_id": "Rick_Pluimers",
+   "nom": "Rick Pluimers",
+   "equipe": "Tudor Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Petr Kelemen",
+   "equipe": "Tudor Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jacob Eriksson",
+   "equipe": "Tudor Pro Cycling Team"
+  },
+  {
+   "pcs_id": "Yannis_Voisard",
+   "nom": "Yannis Voisard",
+   "equipe": "Tudor Pro Cycling Team",
+   "out": 3
+  },
+  {
+   "pcs_id": "",
+   "nom": "Robin Donzé",
+   "equipe": "Tudor Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Boris Zimine",
+   "equipe": "Tudor Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Samuel Flórez",
+   "equipe": "Modern Adventure Pro Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ian Lopez de San Roman",
+   "equipe": "Modern Adventure Pro Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Brody McDonald",
+   "equipe": "Modern Adventure Pro Cycling"
+  },
+  {
+   "pcs_id": "Riley_Pickrell",
+   "nom": "Riley Pickrell",
+   "equipe": "Modern Adventure Pro Cycling"
+  },
+  {
+   "pcs_id": "Mark_Stewart_(cyclist)",
+   "nom": "Mark Stewart",
+   "equipe": "Modern Adventure Pro Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Paul Wright",
+   "equipe": "Modern Adventure Pro Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Joey Rosskopf",
+   "equipe": "Modern Adventure Pro Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Siebe Deweirdt",
+   "equipe": "Team Flanders-Baloise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Brem Deman",
+   "equipe": "Team Flanders-Baloise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Elias Maris",
+   "equipe": "Team Flanders-Baloise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Henri Vandenabeele",
+   "equipe": "Team Flanders-Baloise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Dylan Vandenstorme",
+   "equipe": "Team Flanders-Baloise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ward Vanhoof",
+   "equipe": "Team Flanders-Baloise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Hans De Clercq, Andy Missotten",
+   "equipe": "Team Flanders-Baloise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ben Wiggins",
+   "equipe": "Grande-Bretagne"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Elliot Rowe",
+   "equipe": "Grande-Bretagne"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Will Smith",
+   "equipe": "Grande-Bretagne"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jacob Bush",
+   "equipe": "Grande-Bretagne"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Matthew Bostock",
+   "equipe": "Grande-Bretagne"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Oliver Wood",
+   "equipe": "Grande-Bretagne"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Matthew Brammeier, Daniel McLay",
+   "equipe": "Grande-Bretagne"
+  },
+  {
+   "pcs_id": "",
+   "nom": "János Pelikán",
+   "equipe": "Team United Shipping"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Erik Fetter",
+   "equipe": "Team United Shipping",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Veljko Stojnić",
+   "equipe": "Team United Shipping"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Tomáš Přidal",
+   "equipe": "Team United Shipping"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Michal Schuran",
+   "equipe": "Team United Shipping"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Adrienn Szabo",
+   "equipe": "Team United Shipping"
+  },
+  {
+   "pcs_id": "Nikiforos_Arvanitou",
+   "nom": "Nikiforos Arvanitou",
+   "equipe": "XDS Astana Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Tarteletto-Isorex",
+   "equipe": "XDS Astana Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Timothy Dupont",
+   "equipe": "Tarteletto-Isorex"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Yorben Lauryssen",
+   "equipe": "Tarteletto-Isorex"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lennert Teugels",
+   "equipe": "Tarteletto-Isorex"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Gianni Marchand",
+   "equipe": "Tarteletto-Isorex"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jonah Killy",
+   "equipe": "Tarteletto-Isorex"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Arne Santy",
+   "equipe": "Tarteletto-Isorex"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Peter Bauwens",
+   "equipe": "Tarteletto-Isorex"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Oliver Mattheis",
+   "equipe": "Bike Aid"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Kristiāns Belohvoščiks",
+   "equipe": "Bike Aid"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lennard Sternsdorff",
+   "equipe": "Bike Aid"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Victor Vidal",
+   "equipe": "Bike Aid",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Oscar Schempp",
+   "equipe": "Bike Aid"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Yan Gras",
+   "equipe": "Bike Aid"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Axel Källberg",
+   "equipe": "Lucky Sport Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Teodor de Luca",
+   "equipe": "Lucky Sport Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Simen Evertsen-Hegreberg",
+   "equipe": "Lucky Sport Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Hjalmar Klyver",
+   "equipe": "Lucky Sport Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Vilmer Ekman",
+   "equipe": "Lucky Sport Cycling Team",
+   "out": 3
+  },
+  {
+   "pcs_id": "",
+   "nom": "Frank Aron Ragilo",
+   "equipe": "Lucky Sport Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Erik Ekman, Oskar Ekman",
+   "equipe": "Lucky Sport Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Matthew Walls",
+   "equipe": "Team Storck-Metropol Cycling",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Edgar Cadena",
+   "equipe": "Team Storck-Metropol Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Álvaro Sagrado",
+   "equipe": "Team Storck-Metropol Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Noé Ury",
+   "equipe": "Team Storck-Metropol Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Robin Kull",
+   "equipe": "Team Storck-Metropol Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jakob Neumann",
+   "equipe": "Team Storck-Metropol Cycling",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lucas Bénéteau",
+   "equipe": "St. Michel-Preference Home-Auber 93"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Axel Bouquet",
+   "equipe": "St. Michel-Preference Home-Auber 93"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Thomas Champion",
+   "equipe": "St. Michel-Preference Home-Auber 93"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Théo Delacroix",
+   "equipe": "St. Michel-Preference Home-Auber 93"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Romain Cardis",
+   "equipe": "St. Michel-Preference Home-Auber 93",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Yohann Simon",
+   "equipe": "St. Michel-Preference Home-Auber 93"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Léo Peters",
+   "equipe": "St. Michel-Preference Home-Auber 93"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Adam Lewis",
+   "equipe": "___"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Conn McDunphy",
+   "equipe": "___"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ethan Dunham",
+   "equipe": "___"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ronan O'Connor",
+   "equipe": "___"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Andrew Lydic",
+   "equipe": "___",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Cian Keogh",
+   "equipe": "___",
+   "out": 5
+  },
+  {
+   "pcs_id": "",
+   "nom": "Marcus Sander Hansen",
+   "equipe": "BHS-PL Beton Bornholm"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Emil Schandorff Iwersen",
+   "equipe": "BHS-PL Beton Bornholm"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Asger Røjbek Sørensen",
+   "equipe": "BHS-PL Beton Bornholm"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sebastian Bjerregaard Vestergaard",
+   "equipe": "BHS-PL Beton Bornholm"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Boas Lysgaard",
+   "equipe": "BHS-PL Beton Bornholm"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Victor Johannsen",
+   "equipe": "BHS-PL Beton Bornholm"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Birk Udengaard Hansen",
+   "equipe": "BHS-PL Beton Bornholm"
+  }
+ ]
+}

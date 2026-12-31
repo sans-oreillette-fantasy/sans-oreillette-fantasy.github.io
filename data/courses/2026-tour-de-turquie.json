@@ -1,0 +1,2212 @@
+{
+ "id": "2026-tour-de-turquie",
+ "nom": "Tour de Turquie 2026",
+ "stages": {
+  "1": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Tom_Crabbe",
+     "nom": "Tom Crabbe",
+     "equipe": "Team Flanders–Baloise"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Simon_Dehairs",
+     "nom": "Simon Dehairs",
+     "equipe": "Alpecin–Premier Tech"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Davide_Persico",
+     "nom": "Davide Persico",
+     "equipe": "MBH Bank CSB Telecom Fort"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "",
+     "nom": "Ramazan Yilmaz",
+     "equipe": "Konya Büyükşehir Belediyespor"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Jason_Tesson",
+     "nom": "Jason Tesson",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Fernando_Gaviria",
+     "nom": "Fernando Gaviria",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Paul_Hennequin",
+     "nom": "Paul Hennequin",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Filippo Cettolin",
+     "equipe": "Bardiani–CSF 7 Saber"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Giovanni_Lonardi",
+     "nom": "Giovanni Lonardi",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Timothy_Dupont",
+     "nom": "Timothy Dupont",
+     "equipe": "Tarteletto–Isorex"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Tom_Crabbe",
+     "nom": "Tom Crabbe",
+     "equipe": "Team Flanders–Baloise"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Simon_Dehairs",
+     "nom": "Simon Dehairs",
+     "equipe": "Alpecin–Premier Tech"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Davide_Persico",
+     "nom": "Davide Persico",
+     "equipe": "MBH Bank CSB Telecom Fort"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "",
+     "nom": "Michał Pomorski",
+     "equipe": "ATT Investments"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "",
+     "nom": "Ramazan Yilmaz",
+     "equipe": "Konya Büyükşehir Belediyespor"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Jason_Tesson",
+     "nom": "Jason Tesson",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Fernando_Gaviria",
+     "nom": "Fernando Gaviria",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Paul_Hennequin",
+     "nom": "Paul Hennequin",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "",
+     "nom": "Filippo Cettolin",
+     "equipe": "Bardiani–CSF 7 Saber"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Giovanni_Lonardi",
+     "nom": "Giovanni Lonardi",
+     "equipe": "Team Polti VisitMalta"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Tom_Crabbe",
+     "nom": "Tom Crabbe"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Michał Pomorski"
+    }
+   }
+  },
+  "2": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Tom_Crabbe",
+     "nom": "Tom Crabbe",
+     "equipe": "Team Flanders–Baloise"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Sente_Sentjens",
+     "nom": "Sente Sentjens",
+     "equipe": "Alpecin–Premier Tech"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "César_Macías",
+     "nom": "César Macías",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Davide_Ballerini",
+     "nom": "Davide Ballerini",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Stanisław_Aniołkowski",
+     "nom": "Stanisław Aniołkowski",
+     "equipe": "Cofidis"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Dominik_Neuman",
+     "nom": "Dominik Neuman",
+     "equipe": "ATT Investments"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Lorenzo_Conforti",
+     "nom": "Lorenzo Conforti",
+     "equipe": "Bardiani–CSF 7 Saber"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Stefano_Oldani",
+     "nom": "Stefano Oldani",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "",
+     "nom": "Jelle Vermoote",
+     "equipe": "Tarteletto–Isorex"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Marc_Brustenga",
+     "nom": "Marc Brustenga",
+     "equipe": "Equipo Kern Pharma"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Tom_Crabbe",
+     "nom": "Tom Crabbe",
+     "equipe": "Team Flanders–Baloise"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Sente_Sentjens",
+     "nom": "Sente Sentjens",
+     "equipe": "Alpecin–Premier Tech"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Davide_Persico",
+     "nom": "Davide Persico",
+     "equipe": "MBH Bank CSB Telecom Fort"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "César_Macías",
+     "nom": "César Macías",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Fernando_Gaviria",
+     "nom": "Fernando Gaviria",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Stanisław_Aniołkowski",
+     "nom": "Stanisław Aniołkowski",
+     "equipe": "Cofidis"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Stefano_Oldani",
+     "nom": "Stefano Oldani",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Marc_Brustenga",
+     "nom": "Marc Brustenga",
+     "equipe": "Equipo Kern Pharma"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Scott_McGill_(cyclist)",
+     "nom": "Scott McGill",
+     "equipe": "Modern Adventure Pro Cycling"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Davide_Ballerini",
+     "nom": "Davide Ballerini",
+     "equipe": "XDS Astana Team"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Tom_Crabbe",
+     "nom": "Tom Crabbe"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Michał Pomorski"
+    }
+   }
+  },
+  "3": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Iván_Sosa",
+     "nom": "Iván Sosa",
+     "equipe": "Equipo Kern Pharma"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Sebastian_Berwick",
+     "nom": "Sebastian Berwick",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Nicolas_Breuillard",
+     "nom": "Nicolas Breuillard",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Alessandro_Fancellu",
+     "nom": "Alessandro Fancellu",
+     "equipe": "MBH Bank CSB Telecom Fort"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Kamiel_Bonneu",
+     "nom": "Kamiel Bonneu",
+     "equipe": "Solution Tech NIPPO Rali"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Nicolas_Vinokurov",
+     "nom": "Nicolas Vinokurov",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Matteo_Scalco",
+     "nom": "Matteo Scalco",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Henok_Mulubrhan",
+     "nom": "Henok Mulubrhan",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Jordan_Jegat",
+     "nom": "Jordan Jegat",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Mikel_Bizkarra",
+     "nom": "Mikel Bizkarra",
+     "equipe": "Euskaltel–Euskadi"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Iván_Sosa",
+     "nom": "Iván Sosa",
+     "equipe": "Equipo Kern Pharma"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Sebastian_Berwick",
+     "nom": "Sebastian Berwick",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Nicolas_Breuillard",
+     "nom": "Nicolas Breuillard",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Alessandro_Fancellu",
+     "nom": "Alessandro Fancellu",
+     "equipe": "MBH Bank CSB Telecom Fort"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Kamiel_Bonneu",
+     "nom": "Kamiel Bonneu",
+     "equipe": "Solution Tech NIPPO Rali"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Nicolas_Vinokurov",
+     "nom": "Nicolas Vinokurov",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Henok_Mulubrhan",
+     "nom": "Henok Mulubrhan",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Matteo_Scalco",
+     "nom": "Matteo Scalco",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Jordan_Jegat",
+     "nom": "Jordan Jegat",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "José_Félix_Parra",
+     "nom": "José Félix Parra",
+     "equipe": "Caja Rural–Seguros RGA"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Tom_Crabbe",
+     "nom": "Tom Crabbe"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Iván_Sosa",
+     "nom": "Iván Sosa"
+    }
+   }
+  },
+  "4": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Stanisław_Aniołkowski",
+     "nom": "Stanisław Aniołkowski",
+     "equipe": "Cofidis"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Riley_Pickrell",
+     "nom": "Riley Pickrell",
+     "equipe": "Modern Adventure Pro Cycling"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Davide_Persico",
+     "nom": "Davide Persico",
+     "equipe": "MBH Bank CSB Telecom Fort"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Manuel_Peñalver",
+     "nom": "Manuel Peñalver",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Marc_Brustenga",
+     "nom": "Marc Brustenga",
+     "equipe": "Equipo Kern Pharma"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Davide_Ballerini",
+     "nom": "Davide Ballerini",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Sente_Sentjens",
+     "nom": "Sente Sentjens",
+     "equipe": "Alpecin–Premier Tech"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Marco_Manenti",
+     "nom": "Marco Manenti",
+     "equipe": "Bardiani–CSF 7 Saber"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "César_Macías",
+     "nom": "César Macías",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "",
+     "nom": "Sergio Romeo",
+     "equipe": "Equipo Kern Pharma"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Iván_Sosa",
+     "nom": "Iván Sosa",
+     "equipe": "Equipo Kern Pharma"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Sebastian_Berwick",
+     "nom": "Sebastian Berwick",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Nicolas_Breuillard",
+     "nom": "Nicolas Breuillard",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Alessandro_Fancellu",
+     "nom": "Alessandro Fancellu",
+     "equipe": "MBH Bank CSB Telecom Fort"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Kamiel_Bonneu",
+     "nom": "Kamiel Bonneu",
+     "equipe": "Solution Tech NIPPO Rali"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Nicolas_Vinokurov",
+     "nom": "Nicolas Vinokurov",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Henok_Mulubrhan",
+     "nom": "Henok Mulubrhan",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Matteo_Scalco",
+     "nom": "Matteo Scalco",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Jordan_Jegat",
+     "nom": "Jordan Jegat",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "José_Félix_Parra",
+     "nom": "José Félix Parra",
+     "equipe": "Caja Rural–Seguros RGA"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Tom_Crabbe",
+     "nom": "Tom Crabbe"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Iván_Sosa",
+     "nom": "Iván Sosa"
+    }
+   }
+  },
+  "5": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Casper_van_Uden",
+     "nom": "Casper van Uden",
+     "equipe": "Team Picnic–PostNL"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Marcin_Budziński_(cyclist)",
+     "nom": "Marcin Budziński",
+     "equipe": "MBH Bank CSB Telecom Fort"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Nikita_Tsvetkov",
+     "nom": "Nikita Tsvetkov",
+     "equipe": "Bardiani–CSF 7 Saber"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "",
+     "nom": "Dario Igor Belleta",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Davide_Ballerini",
+     "nom": "Davide Ballerini",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Stefano_Oldani",
+     "nom": "Stefano Oldani",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "César_Macías",
+     "nom": "César Macías",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Lorenzo_Conforti",
+     "nom": "Lorenzo Conforti",
+     "equipe": "Bardiani–CSF 7 Saber"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Jonas_Rickaert",
+     "nom": "Jonas Rickaert",
+     "equipe": "Alpecin–Premier Tech"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Henok_Mulubrhan",
+     "nom": "Henok Mulubrhan",
+     "equipe": "XDS Astana Team"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Iván_Sosa",
+     "nom": "Iván Sosa",
+     "equipe": "Equipo Kern Pharma"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Sebastian_Berwick",
+     "nom": "Sebastian Berwick",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Nicolas_Breuillard",
+     "nom": "Nicolas Breuillard",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Alessandro_Fancellu",
+     "nom": "Alessandro Fancellu",
+     "equipe": "MBH Bank CSB Telecom Fort"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Kamiel_Bonneu",
+     "nom": "Kamiel Bonneu",
+     "equipe": "Solution Tech NIPPO Rali"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Nicolas_Vinokurov",
+     "nom": "Nicolas Vinokurov",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Henok_Mulubrhan",
+     "nom": "Henok Mulubrhan",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Matteo_Scalco",
+     "nom": "Matteo Scalco",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Jordan_Jegat",
+     "nom": "Jordan Jegat",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "José_Félix_Parra",
+     "nom": "José Félix Parra",
+     "equipe": "Caja Rural–Seguros RGA"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Tom_Crabbe",
+     "nom": "Tom Crabbe"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Iván_Sosa",
+     "nom": "Iván Sosa"
+    }
+   }
+  },
+  "6": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Christian_Bagatin",
+     "nom": "Christian Bagatin",
+     "equipe": "MBH Bank CSB Telecom Fort"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Sebastian_Berwick",
+     "nom": "Sebastian Berwick",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Jordan_Jegat",
+     "nom": "Jordan Jegat",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Iván_Sosa",
+     "nom": "Iván Sosa",
+     "equipe": "Equipo Kern Pharma"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Kamiel_Bonneu",
+     "nom": "Kamiel Bonneu",
+     "equipe": "Solution Tech NIPPO Rali"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Jon_Agirre",
+     "nom": "Jon Agirre",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Mikel_Bizkarra",
+     "nom": "Mikel Bizkarra",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Darren_van_Bekkum",
+     "nom": "Darren van Bekkum",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Alessandro_Fancellu",
+     "nom": "Alessandro Fancellu",
+     "equipe": "MBH Bank CSB Telecom Fort"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Henok_Mulubrhan",
+     "nom": "Henok Mulubrhan",
+     "equipe": "XDS Astana Team"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Sebastian_Berwick",
+     "nom": "Sebastian Berwick",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Iván_Sosa",
+     "nom": "Iván Sosa",
+     "equipe": "Equipo Kern Pharma"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Kamiel_Bonneu",
+     "nom": "Kamiel Bonneu",
+     "equipe": "Solution Tech NIPPO Rali"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Jordan_Jegat",
+     "nom": "Jordan Jegat",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Nicolas_Breuillard",
+     "nom": "Nicolas Breuillard",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Alessandro_Fancellu",
+     "nom": "Alessandro Fancellu",
+     "equipe": "MBH Bank CSB Telecom Fort"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Mikel_Bizkarra",
+     "nom": "Mikel Bizkarra",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Henok_Mulubrhan",
+     "nom": "Henok Mulubrhan",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Ibon_Ruiz",
+     "nom": "Ibon Ruiz",
+     "equipe": "Equipo Kern Pharma"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "José_Félix_Parra",
+     "nom": "José Félix Parra",
+     "equipe": "Caja Rural–Seguros RGA"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Tom_Crabbe",
+     "nom": "Tom Crabbe"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Sebastian_Berwick",
+     "nom": "Sebastian Berwick"
+    }
+   }
+  },
+  "7": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Davide_Ballerini",
+     "nom": "Davide Ballerini",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Marceli_Bogusławski",
+     "nom": "Marceli Bogusławski",
+     "equipe": "ATT Investments"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Tom_Crabbe",
+     "nom": "Tom Crabbe",
+     "equipe": "Team Flanders–Baloise"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "",
+     "nom": "Mustafa Tarakcı",
+     "equipe": "Konya Büyükşehir Belediyespor"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Fernando_Gaviria",
+     "nom": "Fernando Gaviria",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Stefano_Oldani",
+     "nom": "Stefano Oldani",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Riley_Pickrell",
+     "nom": "Riley Pickrell",
+     "equipe": "Modern Adventure Pro Cycling"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Tommaso Nencini",
+     "equipe": "Solution Tech NIPPO Rali"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Sean_Flynn_(cyclist)",
+     "nom": "Sean Flynn",
+     "equipe": "Team Picnic–PostNL"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Marco_Manenti",
+     "nom": "Marco Manenti",
+     "equipe": "Bardiani–CSF 7 Saber"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Sebastian_Berwick",
+     "nom": "Sebastian Berwick",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Iván_Sosa",
+     "nom": "Iván Sosa",
+     "equipe": "Equipo Kern Pharma"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Kamiel_Bonneu",
+     "nom": "Kamiel Bonneu",
+     "equipe": "Solution Tech NIPPO Rali"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Jordan_Jegat",
+     "nom": "Jordan Jegat",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Nicolas_Breuillard",
+     "nom": "Nicolas Breuillard",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Alessandro_Fancellu",
+     "nom": "Alessandro Fancellu",
+     "equipe": "MBH Bank CSB Telecom Fort"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Mikel_Bizkarra",
+     "nom": "Mikel Bizkarra",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Henok_Mulubrhan",
+     "nom": "Henok Mulubrhan",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Ibon_Ruiz",
+     "nom": "Ibon Ruiz",
+     "equipe": "Equipo Kern Pharma"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "José_Félix_Parra",
+     "nom": "José Félix Parra",
+     "equipe": "Caja Rural–Seguros RGA"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Davide_Ballerini",
+     "nom": "Davide Ballerini"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Sebastian_Berwick",
+     "nom": "Sebastian Berwick"
+    }
+   }
+  },
+  "8": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Tom_Crabbe",
+     "nom": "Tom Crabbe",
+     "equipe": "Team Flanders–Baloise"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "",
+     "nom": "Jelle Vermoote",
+     "equipe": "Tarteletto–Isorex"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Stanisław_Aniołkowski",
+     "nom": "Stanisław Aniołkowski",
+     "equipe": "Cofidis"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Nicolas_Breuillard",
+     "nom": "Nicolas Breuillard",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Davide_Ballerini",
+     "nom": "Davide Ballerini",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Henok_Mulubrhan",
+     "nom": "Henok Mulubrhan",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Stefano_Oldani",
+     "nom": "Stefano Oldani",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Marc_Brustenga",
+     "nom": "Marc Brustenga",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "",
+     "nom": "Dario Igor Belletta",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "",
+     "nom": "Gabriele Raccagni",
+     "equipe": "Team Polti VisitMalta"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Sebastian_Berwick",
+     "nom": "Sebastian Berwick",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Iván_Sosa",
+     "nom": "Iván Sosa",
+     "equipe": "Equipo Kern Pharma"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Kamiel_Bonneu",
+     "nom": "Kamiel Bonneu",
+     "equipe": "Solution Tech NIPPO Rali"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Jordan_Jegat",
+     "nom": "Jordan Jegat",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Nicolas_Breuillard",
+     "nom": "Nicolas Breuillard",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Alessandro_Fancellu",
+     "nom": "Alessandro Fancellu",
+     "equipe": "MBH Bank CSB Telecom Fort"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Mikel_Bizkarra",
+     "nom": "Mikel Bizkarra",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Henok_Mulubrhan",
+     "nom": "Henok Mulubrhan",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Ibon_Ruiz",
+     "nom": "Ibon Ruiz",
+     "equipe": "Equipo Kern Pharma"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "José_Félix_Parra",
+     "nom": "José Félix Parra",
+     "equipe": "Caja Rural–Seguros RGA"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Tom_Crabbe",
+     "nom": "Tom Crabbe"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Sebastian_Berwick",
+     "nom": "Sebastian Berwick"
+    }
+   }
+  }
+ },
+ "finals": {
+  "cg": [
+   {
+    "rank": 1,
+    "pcs_id": "Sebastian_Berwick",
+    "nom": "Sebastian Berwick",
+    "equipe": "Caja Rural–Seguros RGA"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Iván_Sosa",
+    "nom": "Iván Sosa",
+    "equipe": "Equipo Kern Pharma"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Kamiel_Bonneu",
+    "nom": "Kamiel Bonneu",
+    "equipe": "Solution Tech NIPPO Rali"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Jordan_Jegat",
+    "nom": "Jordan Jegat",
+    "equipe": "Team TotalEnergies"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Nicolas_Breuillard",
+    "nom": "Nicolas Breuillard",
+    "equipe": "Team TotalEnergies"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Alessandro_Fancellu",
+    "nom": "Alessandro Fancellu",
+    "equipe": "MBH Bank CSB Telecom Fort"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Mikel_Bizkarra",
+    "nom": "Mikel Bizkarra",
+    "equipe": "Euskaltel–Euskadi"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Henok_Mulubrhan",
+    "nom": "Henok Mulubrhan",
+    "equipe": "XDS Astana Team"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Ibon_Ruiz",
+    "nom": "Ibon Ruiz",
+    "equipe": "Equipo Kern Pharma"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "José_Félix_Parra",
+    "nom": "José Félix Parra",
+    "equipe": "Caja Rural–Seguros RGA"
+   }
+  ],
+  "pts": [
+   {
+    "rank": 1,
+    "pcs_id": "Tom_Crabbe",
+    "nom": "Tom Crabbe",
+    "equipe": "Team Flanders–Baloise"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Davide_Ballerini",
+    "nom": "Davide Ballerini",
+    "equipe": "XDS Astana Team"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Stanisław_Aniołkowski",
+    "nom": "Stanisław Aniołkowski",
+    "equipe": "Cofidis"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Stefano_Oldani",
+    "nom": "Stefano Oldani",
+    "equipe": "Caja Rural–Seguros RGA"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Henok_Mulubrhan",
+    "nom": "Henok Mulubrhan",
+    "equipe": "XDS Astana Team"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "César_Macías",
+    "nom": "César Macías",
+    "equipe": "Burgos Burpellet BH"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Nicolas_Breuillard",
+    "nom": "Nicolas Breuillard",
+    "equipe": "Team TotalEnergies"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Davide_Persico",
+    "nom": "Davide Persico",
+    "equipe": "MBH Bank CSB Telecom Fort"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Sebastian_Berwick",
+    "nom": "Sebastian Berwick",
+    "equipe": "Caja Rural–Seguros RGA"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Riley_Pickrell",
+    "nom": "Riley Pickrell",
+    "equipe": "Modern Adventure Pro Cycling"
+   }
+  ],
+  "mont": [
+   {
+    "rank": 1,
+    "pcs_id": "Sebastian_Berwick",
+    "nom": "Sebastian Berwick",
+    "equipe": "Caja Rural–Seguros RGA"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Iván_Sosa",
+    "nom": "Iván Sosa",
+    "equipe": "Equipo Kern Pharma"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Christian_Bagatin",
+    "nom": "Christian Bagatin",
+    "equipe": "MBH Bank CSB Telecom Fort"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Jordan_Jegat",
+    "nom": "Jordan Jegat",
+    "equipe": "Team TotalEnergies"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Kamiel_Bonneu",
+    "nom": "Kamiel Bonneu",
+    "equipe": "Solution Tech NIPPO Rali"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Jon_Agirre",
+    "nom": "Jon Agirre",
+    "equipe": "Euskaltel–Euskadi"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "",
+    "nom": "Mustafa Tekin",
+    "equipe": "Spor Toto Cycling Team"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Nicolas_Breuillard",
+    "nom": "Nicolas Breuillard",
+    "equipe": "Team TotalEnergies"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Alessandro_Fancellu",
+    "nom": "Alessandro Fancellu",
+    "equipe": "MBH Bank CSB Telecom Fort"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "",
+    "nom": "Rudolf Remkhi",
+    "equipe": "Muğla Büyükşehir Belediyesi Spor Kulübü"
+   }
+  ]
+ },
+ "result": [],
+ "startlist": [
+  {
+   "pcs_id": "Lev_Gonov",
+   "nom": "Lev Gonov",
+   "equipe": "XDS Astana Team"
+  },
+  {
+   "pcs_id": "Davide_Ballerini",
+   "nom": "Davide Ballerini",
+   "equipe": "XDS Astana Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alessio Delle Vedove",
+   "equipe": "XDS Astana Team"
+  },
+  {
+   "pcs_id": "Henok_Mulubrhan",
+   "nom": "Henok Mulubrhan",
+   "equipe": "XDS Astana Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Matteo Scalco",
+   "equipe": "XDS Astana Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Nicolas Vinokourov",
+   "equipe": "XDS Astana Team"
+  },
+  {
+   "pcs_id": "Darren_van_Bekkum",
+   "nom": "Darren van Bekkum",
+   "equipe": "XDS Astana Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alpecin-Premier Tech",
+   "equipe": "XDS Astana Team"
+  },
+  {
+   "pcs_id": "Simon_Dehairs",
+   "nom": "Simon Dehairs",
+   "equipe": "Alpecin–Premier Tech"
+  },
+  {
+   "pcs_id": "Tim_Marsman",
+   "nom": "Tim Marsman",
+   "equipe": "Alpecin–Premier Tech"
+  },
+  {
+   "pcs_id": "Jonas_Rickaert",
+   "nom": "Jonas Rickaert",
+   "equipe": "Alpecin–Premier Tech"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Simon Goossens",
+   "equipe": "Alpecin–Premier Tech"
+  },
+  {
+   "pcs_id": "Sente_Sentjens",
+   "nom": "Sente Sentjens",
+   "equipe": "Alpecin–Premier Tech"
+  },
+  {
+   "pcs_id": "Lennert_Belmans",
+   "nom": "Lennert Belmans",
+   "equipe": "Alpecin–Premier Tech"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Noah Ramsay",
+   "equipe": "Alpecin–Premier Tech"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Team Picnic-PostNL",
+   "equipe": "Alpecin–Premier Tech"
+  },
+  {
+   "pcs_id": "Sean_Flynn_(cyclist)",
+   "nom": "Sean Flynn",
+   "equipe": "Team Picnic–PostNL"
+  },
+  {
+   "pcs_id": "Timo_de_Jong",
+   "nom": "Timo de Jong",
+   "equipe": "Team Picnic–PostNL"
+  },
+  {
+   "pcs_id": "Juan_Guillermo_Martínez",
+   "nom": "Juan Guillermo Martínez",
+   "equipe": "Team Picnic–PostNL",
+   "out": 4
+  },
+  {
+   "pcs_id": "Tim_Naberman",
+   "nom": "Tim Naberman",
+   "equipe": "Team Picnic–PostNL"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lennes Jacobs",
+   "equipe": "Team Picnic–PostNL"
+  },
+  {
+   "pcs_id": "Casper_van_Uden",
+   "nom": "Casper van Uden",
+   "equipe": "Team Picnic–PostNL"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jurgen Zomermaand",
+   "equipe": "Team Picnic–PostNL"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Burgos-Burpellet-BH",
+   "equipe": "Team Picnic–PostNL"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mario Aparicio",
+   "equipe": "Burgos Burpellet BH"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Vojtěch Kmínek",
+   "equipe": "Burgos Burpellet BH"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Tomoya Koyama",
+   "equipe": "Burgos Burpellet BH",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Merhawi Kudus",
+   "equipe": "Burgos Burpellet BH"
+  },
+  {
+   "pcs_id": "César_Macías",
+   "nom": "César Macías",
+   "equipe": "Burgos Burpellet BH"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Adrián Fajardo",
+   "equipe": "Burgos Burpellet BH"
+  },
+  {
+   "pcs_id": "",
+   "nom": "José Luis Faura",
+   "equipe": "Burgos Burpellet BH"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Caja Rural-Seguros RGA",
+   "equipe": "Burgos Burpellet BH"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Abel Balderstone",
+   "equipe": "Caja Rural–Seguros RGA"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sebastian Berwick",
+   "equipe": "Caja Rural–Seguros RGA"
+  },
+  {
+   "pcs_id": "Fernando_Gaviria",
+   "nom": "Fernando Gaviria",
+   "equipe": "Caja Rural–Seguros RGA"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Stefano Oldani",
+   "equipe": "Caja Rural–Seguros RGA"
+  },
+  {
+   "pcs_id": "José_Félix_Parra",
+   "nom": "José Félix Parra",
+   "equipe": "Caja Rural–Seguros RGA"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Gorka Sorarrain",
+   "equipe": "Caja Rural–Seguros RGA"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Javier Ibáñez",
+   "equipe": "Caja Rural–Seguros RGA"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Kern Pharma",
+   "equipe": "Caja Rural–Seguros RGA"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ibon Ruiz",
+   "equipe": "Equipo Kern Pharma"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Marc Brustenga",
+   "equipe": "Equipo Kern Pharma"
+  },
+  {
+   "pcs_id": "Iván_Sosa",
+   "nom": "Iván Sosa",
+   "equipe": "Equipo Kern Pharma"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Unai Ramos",
+   "equipe": "Equipo Kern Pharma",
+   "out": 7
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sergio Romeo",
+   "equipe": "Equipo Kern Pharma"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Yen Yi Ho",
+   "equipe": "Equipo Kern Pharma"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Euskaltel-Euskadi",
+   "equipe": "Equipo Kern Pharma"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Paul Hennequin",
+   "equipe": "Euskaltel-Euskadi"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Xabier Isasa",
+   "equipe": "Euskaltel-Euskadi"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jokin Murguialday",
+   "equipe": "Euskaltel-Euskadi"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jon Agirre",
+   "equipe": "Euskaltel-Euskadi"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mikel Bizkarra",
+   "equipe": "Euskaltel-Euskadi"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Iker Mintegi",
+   "equipe": "Euskaltel-Euskadi"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Yago Aguirre",
+   "equipe": "Euskaltel-Euskadi"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Team Flanders-Baloise",
+   "equipe": "Euskaltel-Euskadi"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Tom Crabbe",
+   "equipe": "Team Flanders-Baloise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Brem Deman",
+   "equipe": "Team Flanders-Baloise",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ferre Geeraerts",
+   "equipe": "Team Flanders-Baloise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jules Hesters",
+   "equipe": "Team Flanders-Baloise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Senne Thonnon",
+   "equipe": "Team Flanders-Baloise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Artuur Torney",
+   "equipe": "Team Flanders-Baloise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Leander Van Hautegem",
+   "equipe": "Team Flanders-Baloise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Team Novo Nordisk",
+   "equipe": "Team Flanders-Baloise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jacopo Colladon",
+   "equipe": "Team Novo Nordisk",
+   "out": 1
+  },
+  {
+   "pcs_id": "",
+   "nom": "Declan Irvine",
+   "equipe": "Team Novo Nordisk",
+   "out": 9
+  },
+  {
+   "pcs_id": "",
+   "nom": "Andrea Peron",
+   "equipe": "Team Novo Nordisk"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Umberto Poli",
+   "equipe": "Team Novo Nordisk",
+   "out": 3
+  },
+  {
+   "pcs_id": "",
+   "nom": "Antonio Polga",
+   "equipe": "Team Novo Nordisk"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Filippo Ridolfo",
+   "equipe": "Team Novo Nordisk"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sam Brand",
+   "equipe": "Team Novo Nordisk"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Team Polti VisitMalta",
+   "equipe": "Team Novo Nordisk"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Dario Belletta",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Aidan Buttigieg",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Manuel Peñalver",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Fernando Tercero",
+   "equipe": "Team Polti VisitMalta",
+   "out": 9
+  },
+  {
+   "pcs_id": "Giovanni_Lonardi",
+   "nom": "Giovanni Lonardi",
+   "equipe": "Team Polti VisitMalta",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Gabriele Raccagni",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Dario Giuliano",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Solution Tech NIPPO Rali",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Kamiel Bonneu",
+   "equipe": "Solution Tech NIPPO Rali"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Valerio Conti",
+   "equipe": "Solution Tech NIPPO Rali"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Felix James Meo",
+   "equipe": "Solution Tech NIPPO Rali",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Tommaso Nencini",
+   "equipe": "Solution Tech NIPPO Rali"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Matteo Regnanti",
+   "equipe": "Solution Tech NIPPO Rali"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Attilio Viviani",
+   "equipe": "Solution Tech NIPPO Rali"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Michele Gazzoli",
+   "equipe": "Solution Tech NIPPO Rali"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Team TotalEnergies",
+   "equipe": "Solution Tech NIPPO Rali"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Geoffrey Bouchard",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "pcs_id": "Nicolas_Breuillard",
+   "nom": "Nicolas Breuillard",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Fabien Doubey",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Fabien Grellier",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "pcs_id": "Jordan_Jegat",
+   "nom": "Jordan Jegat",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lorrenzo Manzin",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "pcs_id": "Jason_Tesson",
+   "nom": "Jason Tesson",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Unibet Rose Rockets",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jannis Peter",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Eivind Fougner",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Killian Verschuren",
+   "equipe": "Unibet Rose Rockets",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Colin Savioz",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Odd Christian Eiking",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Owen Geleijn",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Bardiani CSF 7 Saber",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Filippo Cettolin",
+   "equipe": "Bardiani CSF 7 Saber"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Luca Colnaghi",
+   "equipe": "Bardiani CSF 7 Saber"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lorenzo Conforti",
+   "equipe": "Bardiani CSF 7 Saber"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Santiago Ferraro",
+   "equipe": "Bardiani CSF 7 Saber"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Marco Manenti",
+   "equipe": "Bardiani CSF 7 Saber"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Nikita Tsvetkov",
+   "equipe": "Bardiani CSF 7 Saber"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Matteo Turconi",
+   "equipe": "Bardiani CSF 7 Saber"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Cofidis",
+   "equipe": "Bardiani CSF 7 Saber"
+  },
+  {
+   "pcs_id": "Stanisław_Aniołkowski",
+   "nom": "Stanisław Aniołkowski",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Camille Charret",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Emanuel Buchmann",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sylvain Moniquet",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "Sergio_Samitier",
+   "nom": "Sergio Samitier",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Nicolas Debeaumarché",
+   "equipe": "Cofidis",
+   "out": 9
+  },
+  {
+   "pcs_id": "",
+   "nom": "Christian Bagatin",
+   "equipe": "MBH Bank CSB Telecom Fort"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Fausto Masnada",
+   "equipe": "MBH Bank CSB Telecom Fort"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alessandro Fancellu",
+   "equipe": "MBH Bank CSB Telecom Fort"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Marcin Budziński",
+   "equipe": "MBH Bank CSB Telecom Fort"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Barnabás Peák",
+   "equipe": "MBH Bank CSB Telecom Fort"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Davide Persico",
+   "equipe": "MBH Bank CSB Telecom Fort"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Zsombor Takács",
+   "equipe": "MBH Bank CSB Telecom Fort"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Modern Adventure Pro Cycling",
+   "equipe": "MBH Bank CSB Telecom Fort"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Scott McGill",
+   "equipe": "Modern Adventure Pro Cycling",
+   "out": 5
+  },
+  {
+   "pcs_id": "",
+   "nom": "Byron Munton",
+   "equipe": "Modern Adventure Pro Cycling"
+  },
+  {
+   "pcs_id": "Riley_Pickrell",
+   "nom": "Riley Pickrell",
+   "equipe": "Modern Adventure Pro Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Hugo Scala Jr.",
+   "equipe": "Modern Adventure Pro Cycling"
+  },
+  {
+   "pcs_id": "Mark_Stewart_(cyclist)",
+   "nom": "Mark Stewart",
+   "equipe": "Modern Adventure Pro Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lucas Towers",
+   "equipe": "Modern Adventure Pro Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Paul Wright",
+   "equipe": "Modern Adventure Pro Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Istanbul Team",
+   "equipe": "Modern Adventure Pro Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Natnael Berhane",
+   "equipe": "Istanbul Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Metkel Eyob",
+   "equipe": "Istanbul Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Yunus Emre Yılmaz",
+   "equipe": "Istanbul Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mewael Girmay",
+   "equipe": "Istanbul Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Tomáš Bárta",
+   "equipe": "Istanbul Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Awet Aman",
+   "equipe": "Istanbul Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Burak Başer",
+   "equipe": "Istanbul Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Konya Büyükşehir Belediye Spor",
+   "equipe": "Istanbul Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Burak Abay",
+   "equipe": "Konya Büyükşehir Belediye Spor"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ahmet Can Akpınar",
+   "equipe": "Konya Büyükşehir Belediye Spor"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ali Egin",
+   "equipe": "Konya Büyükşehir Belediye Spor"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mehmet Çiçek",
+   "equipe": "Konya Büyükşehir Belediye Spor"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Muhammed Erkan",
+   "equipe": "Konya Büyükşehir Belediye Spor"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mustafa Tarakçı",
+   "equipe": "Konya Büyükşehir Belediye Spor"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ramazan Yılmaz",
+   "equipe": "Konya Büyükşehir Belediye Spor"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Muğla Büyükşehir Belediyesi Spor Kulübü",
+   "equipe": "Konya Büyükşehir Belediye Spor"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Halil İbrahim Doğan",
+   "equipe": "Muğla Büyükşehir Belediyesi Spor Kulübü"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Arda Teki̇rdağ",
+   "equipe": "Muğla Büyükşehir Belediyesi Spor Kulübü"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Samet Bulut",
+   "equipe": "Muğla Büyükşehir Belediyesi Spor Kulübü"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Rudolf Remkhi",
+   "equipe": "Muğla Büyükşehir Belediyesi Spor Kulübü"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ismail Aşilioğlu",
+   "equipe": "Muğla Büyükşehir Belediyesi Spor Kulübü"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Talha Tektaş",
+   "equipe": "Muğla Büyükşehir Belediyesi Spor Kulübü",
+   "out": 9
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mehmet Kanat",
+   "equipe": "Muğla Büyükşehir Belediyesi Spor Kulübü"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Spor Toto Cycling Team",
+   "equipe": "Muğla Büyükşehir Belediyesi Spor Kulübü"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ahmet Örken",
+   "equipe": "Spor Toto Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Feritcan Şamlı",
+   "equipe": "Spor Toto Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Doğukan Arıkan",
+   "equipe": "Spor Toto Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mustafa Tekin",
+   "equipe": "Spor Toto Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Tahir Buğra Yiğit",
+   "equipe": "Spor Toto Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Kaan Ozkalbim",
+   "equipe": "Spor Toto Cycling Team",
+   "out": 9
+  },
+  {
+   "pcs_id": "",
+   "nom": "Serdar Anıl Depe",
+   "equipe": "Spor Toto Cycling Team",
+   "out": 5
+  },
+  {
+   "pcs_id": "",
+   "nom": "Norbert Banaszek",
+   "equipe": "Poland"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Piotr Pękala",
+   "equipe": "Poland"
+  },
+  {
+   "pcs_id": "Marceli_Bogusławski",
+   "nom": "Marceli Bogusławski",
+   "equipe": "Poland"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Tobiasz Pawlak",
+   "equipe": "Poland"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Šimon Vaníček",
+   "equipe": "Poland"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Dominik Neuman",
+   "equipe": "Poland"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Michał Pomorski",
+   "equipe": "Poland"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Tarteletto-Isorex",
+   "equipe": "Poland"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Timothy Dupont",
+   "equipe": "Tarteletto-Isorex"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Gianni Marchand",
+   "equipe": "Tarteletto-Isorex"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jonah Killy",
+   "equipe": "Tarteletto-Isorex"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jelle Vermoote",
+   "equipe": "Tarteletto-Isorex"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lennert Teugels",
+   "equipe": "Tarteletto-Isorex"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Zeno Moonen",
+   "equipe": "Tarteletto-Isorex"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Axandre Van Petegem",
+   "equipe": "Tarteletto-Isorex"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Notes et références",
+   "equipe": "Tarteletto-Isorex"
+  }
+ ]
+}

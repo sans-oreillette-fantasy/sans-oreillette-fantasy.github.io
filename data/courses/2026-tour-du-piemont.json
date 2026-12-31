@@ -1,0 +1,69 @@
+{
+ "id": "2026-tour-du-piemont",
+ "nom": "Tour du Piémont 2026",
+ "stages": {},
+ "finals": {},
+ "result": [
+  {
+   "rank": 1,
+   "pcs_id": "Dorian_Godon",
+   "nom": "Dorian Godon",
+   "equipe": "Netcompany INEOS"
+  },
+  {
+   "rank": 2,
+   "pcs_id": "Anthon_Charmig",
+   "nom": "Anthon Charmig",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "rank": 3,
+   "pcs_id": "Alberto_Bettiol",
+   "nom": "Alberto Bettiol",
+   "equipe": "XDS Astana Team"
+  },
+  {
+   "rank": 4,
+   "pcs_id": "Lukas_Nerurkar",
+   "nom": "Lukas Nerurkar",
+   "equipe": "EF Education–EasyPost"
+  },
+  {
+   "rank": 5,
+   "pcs_id": "Quinten_Hermans",
+   "nom": "Quinten Hermans",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+  },
+  {
+   "rank": 6,
+   "pcs_id": "Fred_Wright_(cyclist)",
+   "nom": "Fred Wright",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+  },
+  {
+   "rank": 7,
+   "pcs_id": "Afonso_Eulálio",
+   "nom": "Afonso Eulálio",
+   "equipe": "Team Bahrain Victorious"
+  },
+  {
+   "rank": 8,
+   "pcs_id": "Michael_Matthews_(cyclist)",
+   "nom": "Michael Matthews",
+   "equipe": "Team Jayco–AlUla"
+  },
+  {
+   "rank": 9,
+   "pcs_id": "Jhonatan_Narváez",
+   "nom": "Jhonatan Narváez",
+   "equipe": "UAE Team Emirates XRG"
+  },
+  {
+   "rank": 10,
+   "pcs_id": "Pau_Martí_(cyclist)",
+   "nom": "Pau Martí",
+   "equipe": "NSN Cycling Team"
+  }
+ ],
+ "startlist": []
+}

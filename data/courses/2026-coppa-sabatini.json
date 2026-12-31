@@ -1,0 +1,69 @@
+{
+ "id": "2026-coppa-sabatini",
+ "nom": "Coppa Sabatini 2026",
+ "stages": {},
+ "finals": {},
+ "result": [
+  {
+   "rank": 1,
+   "pcs_id": "Benoît_Cosnefroy",
+   "nom": "Benoît Cosnefroy",
+   "equipe": "UAE Team Emirates XRG"
+  },
+  {
+   "rank": 2,
+   "pcs_id": "Clément_Venturini",
+   "nom": "Clément Venturini",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "rank": 3,
+   "pcs_id": "Romain_Grégoire",
+   "nom": "Romain Grégoire",
+   "equipe": "Groupama–FDJ United"
+  },
+  {
+   "rank": 4,
+   "pcs_id": "Christian_Scaroni",
+   "nom": "Christian Scaroni",
+   "equipe": "XDS Astana Team"
+  },
+  {
+   "rank": 5,
+   "pcs_id": "Alex_Aranburu",
+   "nom": "Alex Aranburu",
+   "equipe": "Cofidis"
+  },
+  {
+   "rank": 6,
+   "pcs_id": "Giulio_Pellizzari",
+   "nom": "Giulio Pellizzari",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "rank": 7,
+   "pcs_id": "Alexandre_Delettre",
+   "nom": "Alexandre Delettre",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "rank": 8,
+   "pcs_id": "Ludovico_Crescioli",
+   "nom": "Ludovico Crescioli",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "rank": 9,
+   "pcs_id": "Markus_Hoelgaard",
+   "nom": "Markus Hoelgaard",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "rank": 10,
+   "pcs_id": "Lukas_Nerurkar",
+   "nom": "Lukas Nerurkar",
+   "equipe": "EF Education–EasyPost"
+  }
+ ],
+ "startlist": []
+}

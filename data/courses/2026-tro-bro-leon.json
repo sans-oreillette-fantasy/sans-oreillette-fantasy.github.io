@@ -1,0 +1,69 @@
+{
+ "id": "2026-tro-bro-leon",
+ "nom": "Tro Bro Leon 2026",
+ "stages": {},
+ "finals": {},
+ "result": [
+  {
+   "rank": 1,
+   "pcs_id": "Filippo_Fiorelli",
+   "nom": "Filippo Fiorelli",
+   "equipe": "Visma–Lease a Bike"
+  },
+  {
+   "rank": 2,
+   "pcs_id": "Alexis_Renard",
+   "nom": "Alexis Renard",
+   "equipe": "Cofidis"
+  },
+  {
+   "rank": 3,
+   "pcs_id": "Lewis_Askey",
+   "nom": "Lewis Askey",
+   "equipe": "Groupama–FDJ United"
+  },
+  {
+   "rank": 4,
+   "pcs_id": "Pierre_Gautherat",
+   "nom": "Pierre Gautherat",
+   "equipe": "Decathlon CMA CGM"
+  },
+  {
+   "rank": 5,
+   "pcs_id": "Rasmus_Tiller",
+   "nom": "Rasmus Tiller",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "rank": 6,
+   "pcs_id": "Benoît_Cosnefroy",
+   "nom": "Benoît Cosnefroy",
+   "equipe": "UAE Team Emirates XRG"
+  },
+  {
+   "rank": 7,
+   "pcs_id": "Axel_Zingle",
+   "nom": "Axel Zingle",
+   "equipe": "Visma–Lease a Bike"
+  },
+  {
+   "rank": 8,
+   "pcs_id": "Clément_Venturini",
+   "nom": "Clément Venturini",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "rank": 9,
+   "pcs_id": "Fred_Wright_(cyclist)",
+   "nom": "Fred Wright",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+  },
+  {
+   "rank": 10,
+   "pcs_id": "Per_Strand_Hagenes",
+   "nom": "Per Strand Hagenes",
+   "equipe": "Visma–Lease a Bike"
+  }
+ ],
+ "startlist": []
+}

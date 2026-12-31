@@ -1,0 +1,850 @@
+{
+ "id": "2026-grand-prix-de-l-escaut",
+ "nom": "Grand Prix de l'Escaut 2026",
+ "stages": {},
+ "finals": {},
+ "result": [
+  {
+   "rank": 1,
+   "pcs_id": "Tim_Merlier",
+   "nom": "Tim Merlier",
+   "equipe": "Soudal–Quick-Step"
+  },
+  {
+   "rank": 2,
+   "pcs_id": "Pavel_Bittner",
+   "nom": "Pavel Bittner",
+   "equipe": "Team Picnic–PostNL"
+  },
+  {
+   "rank": 3,
+   "pcs_id": "Emilien_Jeannière",
+   "nom": "Emilien Jeannière",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "rank": 4,
+   "pcs_id": "Dušan_Rajović",
+   "nom": "Dušan Rajović",
+   "equipe": "Solution Tech NIPPO Rali"
+  },
+  {
+   "rank": 5,
+   "pcs_id": "Žak_Eržen",
+   "nom": "Žak Eržen",
+   "equipe": "Team Bahrain Victorious"
+  },
+  {
+   "rank": 6,
+   "pcs_id": "Hugo_Hofstetter",
+   "nom": "Hugo Hofstetter",
+   "equipe": "NSN Cycling Team"
+  },
+  {
+   "rank": 7,
+   "pcs_id": "David_Dekker",
+   "nom": "David Dekker",
+   "equipe": "BEAT CC p/b Saxo"
+  },
+  {
+   "rank": 8,
+   "pcs_id": "Jasper_Philipsen",
+   "nom": "Jasper Philipsen",
+   "equipe": "Alpecin–Premier Tech"
+  },
+  {
+   "rank": 9,
+   "pcs_id": "Steffen_De_Schuyteneer",
+   "nom": "Steffen De Schuyteneer",
+   "equipe": "Lotto–Intermarché"
+  },
+  {
+   "rank": 10,
+   "pcs_id": "Tom_Crabbe",
+   "nom": "Tom Crabbe",
+   "equipe": "Team Flanders–Baloise"
+  }
+ ],
+ "startlist": [
+  {
+   "pcs_id": "Tim_Merlier",
+   "nom": "Tim Merlier",
+   "equipe": "Soudal–Quick-Step"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Cériel Desal",
+   "equipe": "Soudal–Quick-Step"
+  },
+  {
+   "pcs_id": "Pascal_Eenkhoorn",
+   "nom": "Pascal Eenkhoorn",
+   "equipe": "Soudal–Quick-Step"
+  },
+  {
+   "pcs_id": "Yves_Lampaert",
+   "nom": "Yves Lampaert",
+   "equipe": "Soudal–Quick-Step"
+  },
+  {
+   "pcs_id": "Casper_Pedersen",
+   "nom": "Casper Pedersen",
+   "equipe": "Soudal–Quick-Step"
+  },
+  {
+   "pcs_id": "Fabio_Van_den_Bossche",
+   "nom": "Fabio Van den Bossche",
+   "equipe": "Soudal–Quick-Step"
+  },
+  {
+   "pcs_id": "Bert_Van_Lerberghe",
+   "nom": "Bert Van Lerberghe",
+   "equipe": "Soudal–Quick-Step"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Wilfried Peeters",
+   "equipe": "Soudal–Quick-Step"
+  },
+  {
+   "pcs_id": "Jasper_Philipsen",
+   "nom": "Jasper Philipsen",
+   "equipe": "Alpecin–Premier Tech"
+  },
+  {
+   "pcs_id": "Simon_Dehairs",
+   "nom": "Simon Dehairs",
+   "equipe": "Alpecin–Premier Tech"
+  },
+  {
+   "pcs_id": "Jonas_Geens",
+   "nom": "Jonas Geens",
+   "equipe": "Alpecin–Premier Tech"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Simon Goossens",
+   "equipe": "Alpecin–Premier Tech"
+  },
+  {
+   "pcs_id": "Tim_Marsman",
+   "nom": "Tim Marsman",
+   "equipe": "Alpecin–Premier Tech"
+  },
+  {
+   "pcs_id": "Jonas_Rickaert",
+   "nom": "Jonas Rickaert",
+   "equipe": "Alpecin–Premier Tech"
+  },
+  {
+   "pcs_id": "Sente_Sentjens",
+   "nom": "Sente Sentjens",
+   "equipe": "Alpecin–Premier Tech"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Christoph Roodhooft",
+   "equipe": "Alpecin–Premier Tech"
+  },
+  {
+   "pcs_id": "Steffen_De_Schuyteneer",
+   "nom": "Steffen De Schuyteneer",
+   "equipe": "Lotto–Intermarché"
+  },
+  {
+   "pcs_id": "Milan_Menten",
+   "nom": "Milan Menten",
+   "equipe": "Lotto–Intermarché"
+  },
+  {
+   "pcs_id": "Joshua_Giddings_(cyclist)",
+   "nom": "Joshua Giddings",
+   "equipe": "Lotto–Intermarché"
+  },
+  {
+   "pcs_id": "Sébastien_Grignard",
+   "nom": "Sébastien Grignard",
+   "equipe": "Lotto–Intermarché"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Shunsuke Imamura",
+   "equipe": "Lotto–Intermarché"
+  },
+  {
+   "pcs_id": "Lionel_Taminiaux",
+   "nom": "Lionel Taminiaux",
+   "equipe": "Lotto–Intermarché"
+  },
+  {
+   "pcs_id": "Roel_van_Sintmaartensdijk",
+   "nom": "Roel van Sintmaartensdijk",
+   "equipe": "Lotto–Intermarché"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Zico Waeytens",
+   "equipe": "Lotto–Intermarché"
+  },
+  {
+   "pcs_id": "Phil_Bauhaus",
+   "nom": "Phil Bauhaus",
+   "equipe": "Team Bahrain Victorious"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Leonardo Consolidani",
+   "equipe": "Team Bahrain Victorious"
+  },
+  {
+   "pcs_id": "Žak_Eržen",
+   "nom": "Žak Eržen",
+   "equipe": "Team Bahrain Victorious"
+  },
+  {
+   "pcs_id": "Matevž_Govekar",
+   "nom": "Matevž Govekar",
+   "equipe": "Team Bahrain Victorious"
+  },
+  {
+   "pcs_id": "Daniel_Skerl",
+   "nom": "Daniel Skerl",
+   "equipe": "Team Bahrain Victorious"
+  },
+  {
+   "pcs_id": "Vlad_Van_Mechelen",
+   "nom": "Vlad Van Mechelen",
+   "equipe": "Team Bahrain Victorious"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Nikolas Maes",
+   "equipe": "Team Bahrain Victorious"
+  },
+  {
+   "pcs_id": "Edward_Theuns",
+   "nom": "Edward Theuns",
+   "equipe": "Lidl–Trek"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Héctor Álvarez Martínez",
+   "equipe": "Lidl–Trek"
+  },
+  {
+   "pcs_id": "Simone_Consonni",
+   "nom": "Simone Consonni",
+   "equipe": "Lidl–Trek"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Thor Michielsen",
+   "equipe": "Lidl–Trek"
+  },
+  {
+   "pcs_id": "Tim_Torn_Teutenberg",
+   "nom": "Tim Torn Teutenberg",
+   "equipe": "Lidl–Trek"
+  },
+  {
+   "pcs_id": "Otto_Vergaerde",
+   "nom": "Otto Vergaerde",
+   "equipe": "Lidl–Trek"
+  },
+  {
+   "pcs_id": "Max_Walscheid",
+   "nom": "Max Walscheid",
+   "equipe": "Lidl–Trek"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Bernhard Eisel",
+   "equipe": "Lidl–Trek"
+  },
+  {
+   "pcs_id": "Hugo_Hofstetter",
+   "nom": "Hugo Hofstetter",
+   "equipe": "NSN Cycling Team"
+  },
+  {
+   "pcs_id": "Itamar_Einhorn",
+   "nom": "Itamar Einhorn",
+   "equipe": "NSN Cycling Team"
+  },
+  {
+   "pcs_id": "Oded_Kogut",
+   "nom": "Oded Kogut",
+   "equipe": "NSN Cycling Team"
+  },
+  {
+   "pcs_id": "Rotem_Tene",
+   "nom": "Rotem Tene",
+   "equipe": "NSN Cycling Team"
+  },
+  {
+   "pcs_id": "Floris_Van_Tricht",
+   "nom": "Floris Van Tricht",
+   "equipe": "NSN Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jens Verbrugghe",
+   "equipe": "NSN Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Kiaan Watts",
+   "equipe": "NSN Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : René Andrle",
+   "equipe": "NSN Cycling Team"
+  },
+  {
+   "pcs_id": "Jordi_Meeus",
+   "nom": "Jordi Meeus",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alessio Magagnotti",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "pcs_id": "Mick_van_Dijke",
+   "nom": "Mick van Dijke",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "pcs_id": "Laurence_Pithie",
+   "nom": "Laurence Pithie",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sebastian Putz",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "pcs_id": "Callum_Thornley",
+   "nom": "Callum Thornley",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "pcs_id": "Danny_van_Poppel",
+   "nom": "Danny van Poppel",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Sven Vanthourenhout",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "pcs_id": "Pascal_Ackermann",
+   "nom": "Pascal Ackermann",
+   "equipe": "Team Jayco–AlUla"
+  },
+  {
+   "pcs_id": "Dries_De_Pooter",
+   "nom": "Dries De Pooter",
+   "equipe": "Team Jayco–AlUla"
+  },
+  {
+   "pcs_id": "Robert_Donaldson_(cyclist)",
+   "nom": "Robert Donaldson",
+   "equipe": "Team Jayco–AlUla"
+  },
+  {
+   "pcs_id": "Hamish_McKenzie_(cyclist)",
+   "nom": "Hamish McKenzie",
+   "equipe": "Team Jayco–AlUla"
+  },
+  {
+   "pcs_id": "Luka_Mezgec",
+   "nom": "Luka Mezgec",
+   "equipe": "Team Jayco–AlUla"
+  },
+  {
+   "pcs_id": "Kelland_O'Brien",
+   "nom": "Kelland O'Brien",
+   "equipe": "Team Jayco–AlUla"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jed Smithson",
+   "equipe": "Team Jayco–AlUla"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Mathew Hayman",
+   "equipe": "Team Jayco–AlUla"
+  },
+  {
+   "pcs_id": "Robbe_Dhondt",
+   "nom": "Robbe Dhondt",
+   "equipe": "Team Picnic–PostNL"
+  },
+  {
+   "pcs_id": "Pavel_Bittner",
+   "nom": "Pavel Bittner",
+   "equipe": "Team Picnic–PostNL"
+  },
+  {
+   "pcs_id": "Dillon_Corkery",
+   "nom": "Dillon Corkery",
+   "equipe": "Team Picnic–PostNL"
+  },
+  {
+   "pcs_id": "Niklas_Märkl",
+   "nom": "Niklas Märkl",
+   "equipe": "Team Picnic–PostNL"
+  },
+  {
+   "pcs_id": "Julius_van_den_Berg",
+   "nom": "Julius van den Berg",
+   "equipe": "Team Picnic–PostNL"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Thom van der Werff",
+   "equipe": "Team Picnic–PostNL"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Christiaan van Rees",
+   "equipe": "Team Picnic–PostNL"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Pim Ligthart",
+   "equipe": "Team Picnic–PostNL"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Rodrigo Álvarez",
+   "equipe": "Burgos Burpellet BH"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Geórgios Boúglas",
+   "equipe": "Burgos Burpellet BH"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Daniel Cavia",
+   "equipe": "Burgos Burpellet BH"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Vojtěch Kmínek",
+   "equipe": "Burgos Burpellet BH"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Tomoya Koyama",
+   "equipe": "Burgos Burpellet BH"
+  },
+  {
+   "pcs_id": "César_Macías",
+   "nom": "César Macías",
+   "equipe": "Burgos Burpellet BH"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jambaljamts Sainbayar",
+   "equipe": "Burgos Burpellet BH"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Damien Garcia",
+   "equipe": "Burgos Burpellet BH"
+  },
+  {
+   "pcs_id": "Milan_Fretin",
+   "nom": "Milan Fretin",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "Stanisław_Aniołkowski",
+   "nom": "Stanisław Aniołkowski",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Camille Charret",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Clément Izquierdo",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Edoardo Zamperini",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Sébastien Hinault",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Robin Carpenter",
+   "equipe": "Modern Adventure Pro Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sean Christian",
+   "equipe": "Modern Adventure Pro Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Brody McDonald",
+   "equipe": "Modern Adventure Pro Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Scott McGill",
+   "equipe": "Modern Adventure Pro Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ben Oliver",
+   "equipe": "Modern Adventure Pro Cycling"
+  },
+  {
+   "pcs_id": "Riley_Pickrell",
+   "nom": "Riley Pickrell",
+   "equipe": "Modern Adventure Pro Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Hugo Scala Jr.",
+   "equipe": "Modern Adventure Pro Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Tyler Magner",
+   "equipe": "Modern Adventure Pro Cycling"
+  },
+  {
+   "pcs_id": "Matteo_Moschetti",
+   "nom": "Matteo Moschetti",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Frederik Frison",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Emīls Liepiņš",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Kamil Małecki",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Brent Van Moer",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Fred Wright",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Nickolas Zukowsky",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Jens Zemke",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Attilio Viviani",
+   "equipe": "Solution Tech NIPPO Rali"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Yukiya Arashiro",
+   "equipe": "Solution Tech NIPPO Rali"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Đorđe Đurić",
+   "equipe": "Solution Tech NIPPO Rali"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Tilen Finkšt",
+   "equipe": "Solution Tech NIPPO Rali"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Michele Gazzoli",
+   "equipe": "Solution Tech NIPPO Rali"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Tommaso Nencini",
+   "equipe": "Solution Tech NIPPO Rali"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Dušan Rajović",
+   "equipe": "Solution Tech NIPPO Rali"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Alessandro Spezialetti",
+   "equipe": "Solution Tech NIPPO Rali"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Tom Crabbe",
+   "equipe": "Team Flanders-Baloise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Brem Deman",
+   "equipe": "Team Flanders-Baloise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ferre Geeraerts",
+   "equipe": "Team Flanders-Baloise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jules Hesters",
+   "equipe": "Team Flanders-Baloise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Artuur Torney",
+   "equipe": "Team Flanders-Baloise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Leander Van Hautegem",
+   "equipe": "Team Flanders-Baloise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Noah Vandenbranden",
+   "equipe": "Team Flanders-Baloise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Hans De Clercq",
+   "equipe": "Team Flanders-Baloise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Émilien Jeannière",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Rayan Boulahoite",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Florian Dauphin",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Samuel Leroux",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Nicola Marcerou",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Pierre Thierry",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Dominique Arnould",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Petr Kelemen",
+   "equipe": "Tudor Pro Cycling Team"
+  },
+  {
+   "pcs_id": "Robin_Froidevaux",
+   "nom": "Robin Froidevaux",
+   "equipe": "Tudor Pro Cycling Team"
+  },
+  {
+   "pcs_id": "Sebastian_Kolze_Changizi",
+   "nom": "Sebastian Kolze Changizi",
+   "equipe": "Tudor Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Fabian Lienhard",
+   "equipe": "Tudor Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Marius Mayrhofer",
+   "equipe": "Tudor Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Aivaras Mikutis",
+   "equipe": "Tudor Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Seppe Van den Boer",
+   "equipe": "Tudor Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Bart Leysen",
+   "equipe": "Tudor Pro Cycling Team"
+  },
+  {
+   "pcs_id": "Dylan_Groenewegen",
+   "nom": "Dylan Groenewegen",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Karsten Feldmann",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "pcs_id": "Niklas_Larsen",
+   "nom": "Niklas Larsen",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Wessel Mouris",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Martijn Rasenberg",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Elmar Reinders",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Abram Stockman",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Martijn Budding",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Michiel Coppens",
+   "equipe": "BEAT CC p/b Saxo"
+  },
+  {
+   "pcs_id": "",
+   "nom": "David Dekker",
+   "equipe": "BEAT CC p/b Saxo"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Bram Dissel",
+   "equipe": "BEAT CC p/b Saxo"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Tijmen Eising",
+   "equipe": "BEAT CC p/b Saxo"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Max Kroonen",
+   "equipe": "BEAT CC p/b Saxo"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Joost Nat",
+   "equipe": "BEAT CC p/b Saxo"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Daan van Sintmaartensdijk",
+   "equipe": "BEAT CC p/b Saxo"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Martijn Maaskant",
+   "equipe": "BEAT CC p/b Saxo"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Timothy Dupont",
+   "equipe": "Tarteletto-Isorex"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jelle Harteel",
+   "equipe": "Tarteletto-Isorex"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Zeno Moonen",
+   "equipe": "Tarteletto-Isorex"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jonah Killy",
+   "equipe": "Tarteletto-Isorex"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Iben Rommelaere",
+   "equipe": "Tarteletto-Isorex"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Arne Santy",
+   "equipe": "Tarteletto-Isorex"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jelle Vermoote",
+   "equipe": "Tarteletto-Isorex"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Peter Bauwens",
+   "equipe": "Tarteletto-Isorex"
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "id": "2026-bredene-koksijde-classic",
+ "nom": "Bredene Koksijde Classic 2026",
+ "stages": {},
+ "finals": {},
+ "result": [
+  {
+   "rank": 1,
+   "pcs_id": "Dylan_Groenewegen",
+   "nom": "Dylan Groenewegen",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "rank": 2,
+   "pcs_id": "Pascal_Ackermann",
+   "nom": "Pascal Ackermann",
+   "equipe": "Team Jayco–AlUla"
+  },
+  {
+   "rank": 3,
+   "pcs_id": "Pavel_Bittner",
+   "nom": "Pavel Bittner",
+   "equipe": "Team Picnic–PostNL"
+  },
+  {
+   "rank": 4,
+   "pcs_id": "Steffen_De_Schuyteneer",
+   "nom": "Steffen De Schuyteneer",
+   "equipe": "Lotto–Intermarché"
+  },
+  {
+   "rank": 5,
+   "pcs_id": "Max_Kanter",
+   "nom": "Max Kanter",
+   "equipe": "XDS Astana Team"
+  },
+  {
+   "rank": 6,
+   "pcs_id": "Stanisław_Aniołkowski",
+   "nom": "Stanisław Aniołkowski",
+   "equipe": "Cofidis"
+  },
+  {
+   "rank": 7,
+   "pcs_id": "Luca_Mozzato",
+   "nom": "Luca Mozzato",
+   "equipe": "Tudor Pro Cycling Team"
+  },
+  {
+   "rank": 8,
+   "pcs_id": "Alexis_Renard",
+   "nom": "Alexis Renard",
+   "equipe": "Cofidis"
+  },
+  {
+   "rank": 9,
+   "pcs_id": "Jason_Tesson",
+   "nom": "Jason Tesson",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "rank": 10,
+   "pcs_id": "Gerben_Thijssen",
+   "nom": "Gerben Thijssen",
+   "equipe": "Alpecin–Premier Tech"
+  }
+ ],
+ "startlist": []
+}

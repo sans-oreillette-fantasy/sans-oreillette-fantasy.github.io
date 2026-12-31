@@ -1,0 +1,1216 @@
+{
+ "id": "2026-tour-de-langkawi",
+ "nom": "Tour de Langkawi 2026",
+ "stages": {
+  "1": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Matteo_Malucelli_(cyclist)",
+     "nom": "Matteo Malucelli",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Riley_Pickrell",
+     "nom": "Riley Pickrell",
+     "equipe": "Modern Adventure Pro Cycling"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Fernando_Gaviria",
+     "nom": "Fernando Gaviria",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Ronan_Augé",
+     "nom": "Ronan Augé",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "",
+     "nom": "Iker Villar",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "",
+     "nom": "Rodrigo Álvarez",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "",
+     "nom": "Hijiri Oda",
+     "equipe": "Aisan Racing Team"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Gleb_Syritsa",
+     "nom": "Gleb Syritsa",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "",
+     "nom": "Seppe van den Boer",
+     "equipe": "Tudor Pro Cycling Team"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "",
+     "nom": "Filippo Cettolin",
+     "equipe": "Bardiani–CSF 7 Saber"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Matteo_Malucelli_(cyclist)",
+     "nom": "Matteo Malucelli",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "",
+     "nom": "Javier Ibáñez",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Riley_Pickrell",
+     "nom": "Riley Pickrell",
+     "equipe": "Modern Adventure Pro Cycling"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Fernando_Gaviria",
+     "nom": "Fernando Gaviria",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Andrei_Stepanov_(cyclist)",
+     "nom": "Andrei Stepanov",
+     "equipe": "Wheeltop Rotor Chengdu Team"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Nur_Aiman_Rosli",
+     "nom": "Nur Aiman Rosli",
+     "equipe": "Terengganu Cycling Team"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Petr_Kelemen",
+     "nom": "Petr Kelemen",
+     "equipe": "Tudor Pro Cycling Team"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Ronan_Augé",
+     "nom": "Ronan Augé",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "",
+     "nom": "Iker Villar",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "",
+     "nom": "Rodrigo Álvarez",
+     "equipe": "Burgos Burpellet BH"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Matteo_Malucelli_(cyclist)",
+     "nom": "Matteo Malucelli"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Petr_Rikunov",
+     "nom": "Petr Rikunov"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Javier Ibáñez"
+    }
+   }
+  },
+  "2": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Lennart_Jasch",
+     "nom": "Lennart Jasch",
+     "equipe": "Tudor Pro Cycling Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Abel_Balderstone",
+     "nom": "Abel Balderstone",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Jan_Castellon",
+     "nom": "Jan Castellon",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "José_Manuel_Díaz_(cyclist)",
+     "nom": "José Manuel Díaz",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Cedrik_Bakke_Christophersen",
+     "nom": "Cedrik Bakke Christophersen",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "",
+     "nom": "Eivind Broholt Fougner",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Mattia_Gaffuri",
+     "nom": "Mattia Gaffuri",
+     "equipe": "Team Picnic–PostNL"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Mathis_Le_Berre",
+     "nom": "Mathis Le Berre",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Jorge_Gutiérrez_(cyclist)",
+     "nom": "Jorge Gutiérrez",
+     "equipe": "Equipo Kern Pharma"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Mathias_Bregnhøj",
+     "nom": "Mathias Bregnhøj",
+     "equipe": "Terengganu Cycling Team"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Lennart_Jasch",
+     "nom": "Lennart Jasch",
+     "equipe": "Tudor Pro Cycling Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Abel_Balderstone",
+     "nom": "Abel Balderstone",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Jan_Castellon",
+     "nom": "Jan Castellon",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "José_Manuel_Díaz_(cyclist)",
+     "nom": "José Manuel Díaz",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Cedrik_Bakke_Christophersen",
+     "nom": "Cedrik Bakke Christophersen",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "",
+     "nom": "Eivind Broholt Fougner",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Mattia_Gaffuri",
+     "nom": "Mattia Gaffuri",
+     "equipe": "Team Picnic–PostNL"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Mathis_Le_Berre",
+     "nom": "Mathis Le Berre",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Jorge_Gutiérrez_(cyclist)",
+     "nom": "Jorge Gutiérrez",
+     "equipe": "Equipo Kern Pharma"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Mathias_Bregnhøj",
+     "nom": "Mathias Bregnhøj",
+     "equipe": "Terengganu Cycling Team"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Matteo_Malucelli_(cyclist)",
+     "nom": "Matteo Malucelli"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Lennart_Jasch",
+     "nom": "Lennart Jasch"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Muhamad Iqbal Daniel Mohd Nawawi"
+    }
+   }
+  },
+  "3": {
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Lennart_Jasch",
+     "nom": "Lennart Jasch",
+     "equipe": "Tudor Pro Cycling Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Abel_Balderstone",
+     "nom": "Abel Balderstone",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Jan_Castellon",
+     "nom": "Jan Castellon",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "José_Manuel_Díaz_(cyclist)",
+     "nom": "José Manuel Díaz",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Cedrik_Bakke_Christophersen",
+     "nom": "Cedrik Bakke Christophersen",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "",
+     "nom": "Eivind Broholt Fougner",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Mattia_Gaffuri",
+     "nom": "Mattia Gaffuri",
+     "equipe": "Team Picnic–PostNL"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Mathis_Le_Berre",
+     "nom": "Mathis Le Berre",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Jorge_Gutiérrez_(cyclist)",
+     "nom": "Jorge Gutiérrez",
+     "equipe": "Equipo Kern Pharma"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Mathias_Bregnhøj",
+     "nom": "Mathias Bregnhøj",
+     "equipe": "Terengganu Cycling Team"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Matteo_Malucelli_(cyclist)",
+     "nom": "Matteo Malucelli"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Lennart_Jasch",
+     "nom": "Lennart Jasch"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Muhammad Yusri Shaari"
+    }
+   }
+  },
+  "4": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Petr_Rikunov",
+     "nom": "Petr Rikunov",
+     "equipe": "Wheeltop Rotor Chengdu Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "",
+     "nom": "Javier Ibáñez",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Alan_Jousseaume",
+     "nom": "Alan Jousseaume",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Nil_Gimeno",
+     "nom": "Nil Gimeno",
+     "equipe": "Equipo Kern Pharma"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Mathis_Le_Berre",
+     "nom": "Mathis Le Berre",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Mathias_Bregnhøj",
+     "nom": "Mathias Bregnhøj",
+     "equipe": "Terengganu Cycling Team"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "",
+     "nom": "Mikel Retegi",
+     "equipe": "Equipo Kern Pharma"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Cedrik_Bakke_Christophersen",
+     "nom": "Cedrik Bakke Christophersen",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Lennart_Jasch",
+     "nom": "Lennart Jasch",
+     "equipe": "Tudor Pro Cycling Team"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Luca_Covili",
+     "nom": "Luca Covili",
+     "equipe": "Bardiani–CSF 7 Saber"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Lennart_Jasch",
+     "nom": "Lennart Jasch",
+     "equipe": "Tudor Pro Cycling Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Abel_Balderstone",
+     "nom": "Abel Balderstone",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Jan_Castellon",
+     "nom": "Jan Castellon",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "José_Manuel_Díaz_(cyclist)",
+     "nom": "José Manuel Díaz",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Cedrik_Bakke_Christophersen",
+     "nom": "Cedrik Bakke Christophersen",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "",
+     "nom": "Eivind Broholt Fougner",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Mattia_Gaffuri",
+     "nom": "Mattia Gaffuri",
+     "equipe": "Team Picnic–PostNL"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Mathis_Le_Berre",
+     "nom": "Mathis Le Berre",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Jorge_Gutiérrez_(cyclist)",
+     "nom": "Jorge Gutiérrez",
+     "equipe": "Equipo Kern Pharma"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Mathias_Bregnhøj",
+     "nom": "Mathias Bregnhøj",
+     "equipe": "Terengganu Cycling Team"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Matteo_Malucelli_(cyclist)",
+     "nom": "Matteo Malucelli"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Petr_Rikunov",
+     "nom": "Petr Rikunov"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "Nil_Gimeno",
+     "nom": "Nil Gimeno"
+    }
+   }
+  },
+  "5": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Nicolas_Breuillard",
+     "nom": "Nicolas Breuillard",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Josh_Burnett",
+     "nom": "Josh Burnett",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Lennart_Jasch",
+     "nom": "Lennart Jasch",
+     "equipe": "Tudor Pro Cycling Team"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Jan_Castellon",
+     "nom": "Jan Castellon",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "José_Manuel_Díaz_(cyclist)",
+     "nom": "José Manuel Díaz",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Abel_Balderstone",
+     "nom": "Abel Balderstone",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Jorge_Gutiérrez_(cyclist)",
+     "nom": "Jorge Gutiérrez",
+     "equipe": "Equipo Kern Pharma"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Eivind Broholt Fougner",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Mathias_Bregnhøj",
+     "nom": "Mathias Bregnhøj",
+     "equipe": "Terengganu Cycling Team"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "",
+     "nom": "Julen Arriola-Bengoa",
+     "equipe": "Caja Rural–Seguros RGA"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Lennart_Jasch",
+     "nom": "Lennart Jasch",
+     "equipe": "Tudor Pro Cycling Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Abel_Balderstone",
+     "nom": "Abel Balderstone",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Jan_Castellon",
+     "nom": "Jan Castellon",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "José_Manuel_Díaz_(cyclist)",
+     "nom": "José Manuel Díaz",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "",
+     "nom": "Eivind Broholt Fougner",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Jorge_Gutiérrez_(cyclist)",
+     "nom": "Jorge Gutiérrez",
+     "equipe": "Equipo Kern Pharma"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Josh_Burnett",
+     "nom": "Josh Burnett",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Mathias_Bregnhøj",
+     "nom": "Mathias Bregnhøj",
+     "equipe": "Terengganu Cycling Team"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Mathis_Le_Berre",
+     "nom": "Mathis Le Berre",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Cedrik_Bakke_Christophersen",
+     "nom": "Cedrik Bakke Christophersen",
+     "equipe": "Unibet Rose Rockets"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Matteo_Malucelli_(cyclist)",
+     "nom": "Matteo Malucelli"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Lennart_Jasch",
+     "nom": "Lennart Jasch"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "Nicolas_Breuillard",
+     "nom": "Nicolas Breuillard"
+    }
+   }
+  },
+  "6": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Riley_Pickrell",
+     "nom": "Riley Pickrell",
+     "equipe": "Modern Adventure Pro Cycling"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Matteo_Malucelli_(cyclist)",
+     "nom": "Matteo Malucelli",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "",
+     "nom": "Seppe Van den Boer",
+     "equipe": "Tudor Pro Cycling Team"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Rory_Townsend",
+     "nom": "Rory Townsend",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "",
+     "nom": "Christiaan van Rees",
+     "equipe": "Team Picnic–PostNL"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Mathis_Le_Berre",
+     "nom": "Mathis Le Berre",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "",
+     "nom": "Rodrigo Álvarez",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Daniel_Cavia",
+     "nom": "Daniel Cavia",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "",
+     "nom": "Iker Villar",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "",
+     "nom": "Javier Ibáñez",
+     "equipe": "Caja Rural–Seguros RGA"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Lennart_Jasch",
+     "nom": "Lennart Jasch",
+     "equipe": "Tudor Pro Cycling Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Abel_Balderstone",
+     "nom": "Abel Balderstone",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Jan_Castellon",
+     "nom": "Jan Castellon",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "José_Manuel_Díaz_(cyclist)",
+     "nom": "José Manuel Díaz",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "",
+     "nom": "Eivind Broholt Fougner",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Jorge_Gutiérrez_(cyclist)",
+     "nom": "Jorge Gutiérrez",
+     "equipe": "Equipo Kern Pharma"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Josh_Burnett",
+     "nom": "Josh Burnett",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Mathias_Bregnhøj",
+     "nom": "Mathias Bregnhøj",
+     "equipe": "Terengganu Cycling Team"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Mathis_Le_Berre",
+     "nom": "Mathis Le Berre",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Cedrik_Bakke_Christophersen",
+     "nom": "Cedrik Bakke Christophersen",
+     "equipe": "Unibet Rose Rockets"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Matteo_Malucelli_(cyclist)",
+     "nom": "Matteo Malucelli"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Lennart_Jasch",
+     "nom": "Lennart Jasch"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Mikel Retegi"
+    }
+   }
+  },
+  "7": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Nil_Gimeno",
+     "nom": "Nil Gimeno",
+     "equipe": "Equipo Kern Pharma"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Mario_Aparicio",
+     "nom": "Mario Aparicio",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Andrei_Stepanov_(cyclist)",
+     "nom": "Andrei Stepanov",
+     "equipe": "Wheeltop Rotor Chengdu Team"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Adne_van_Engelen",
+     "nom": "Adne van Engelen",
+     "equipe": "Terengganu Cycling Team"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Riley_Pickrell",
+     "nom": "Riley Pickrell",
+     "equipe": "Modern Adventure Pro Cycling"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Matteo_Malucelli_(cyclist)",
+     "nom": "Matteo Malucelli",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "",
+     "nom": "Christiaan Van Rees",
+     "equipe": "Team Picnic–PostNL"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Filippo Cettolin",
+     "equipe": "Bardiani–CSF 7 Saber"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "",
+     "nom": "Seppe Van den Boer",
+     "equipe": "Tudor Pro Cycling Team"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Gleb_Syritsa",
+     "nom": "Gleb Syritsa",
+     "equipe": "XDS Astana Team"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Lennart_Jasch",
+     "nom": "Lennart Jasch",
+     "equipe": "Tudor Pro Cycling Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Abel_Balderstone",
+     "nom": "Abel Balderstone",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Jan_Castellon",
+     "nom": "Jan Castellon",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "José_Manuel_Díaz_(cyclist)",
+     "nom": "José Manuel Díaz",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "",
+     "nom": "Eivind Broholt Fougner",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Jorge_Gutiérrez_(cyclist)",
+     "nom": "Jorge Gutiérrez",
+     "equipe": "Equipo Kern Pharma"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Josh_Burnett",
+     "nom": "Josh Burnett",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Mathias_Bregnhøj",
+     "nom": "Mathias Bregnhøj",
+     "equipe": "Terengganu Cycling Team"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Mathis_Le_Berre",
+     "nom": "Mathis Le Berre",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Cedrik_Bakke_Christophersen",
+     "nom": "Cedrik Bakke Christophersen",
+     "equipe": "Unibet Rose Rockets"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Matteo_Malucelli_(cyclist)",
+     "nom": "Matteo Malucelli"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Lennart_Jasch",
+     "nom": "Lennart Jasch"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "Adne_van_Engelen",
+     "nom": "Adne van Engelen"
+    }
+   }
+  },
+  "8": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Matteo_Malucelli_(cyclist)",
+     "nom": "Matteo Malucelli",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Riley_Pickrell",
+     "nom": "Riley Pickrell",
+     "equipe": "Modern Adventure Pro Cycling"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "",
+     "nom": "Christiaan Van Rees",
+     "equipe": "Team Picnic–PostNL"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Fernando_Gaviria",
+     "nom": "Fernando Gaviria",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "",
+     "nom": "Filippo Cettolin",
+     "equipe": "Bardiani–CSF 7 Saber"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Rory_Townsend",
+     "nom": "Rory Townsend",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Mathis_Le_Berre",
+     "nom": "Mathis Le Berre",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Daniel_Cavia",
+     "nom": "Daniel Cavia",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Mohamad_Izzat_Hilmi_Abdul_Halil",
+     "nom": "Mohamad Izzat Hilmi Abdul Halil",
+     "equipe": "Malaysia Pro Cycling"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "",
+     "nom": "Muh Imam Arifin",
+     "equipe": "Nusantara Cycling Team"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Matteo_Malucelli_(cyclist)",
+     "nom": "Matteo Malucelli"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Lennart_Jasch",
+     "nom": "Lennart Jasch"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Rui Udagawa"
+    }
+   }
+  }
+ },
+ "finals": {
+  "cg": [
+   {
+    "rank": 1,
+    "pcs_id": "Lennart_Jasch",
+    "nom": "Lennart Jasch",
+    "equipe": "Tudor Pro Cycling Team"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Abel_Balderstone",
+    "nom": "Abel Balderstone",
+    "equipe": "Caja Rural–Seguros RGA"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Jan_Castellon",
+    "nom": "Jan Castellon",
+    "equipe": "Caja Rural–Seguros RGA"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "José_Manuel_Díaz_(cyclist)",
+    "nom": "José Manuel Díaz",
+    "equipe": "Burgos Burpellet BH"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "",
+    "nom": "Eivind Broholt Fougner",
+    "equipe": "Unibet Rose Rockets"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Jorge_Gutiérrez_(cyclist)",
+    "nom": "Jorge Gutiérrez",
+    "equipe": "Equipo Kern Pharma"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Josh_Burnett",
+    "nom": "Josh Burnett",
+    "equipe": "Burgos Burpellet BH"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Mathias_Bregnhøj",
+    "nom": "Mathias Bregnhøj",
+    "equipe": "Terengganu Cycling Team"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Mathis_Le_Berre",
+    "nom": "Mathis Le Berre",
+    "equipe": "Team TotalEnergies"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Cedrik_Bakke_Christophersen",
+    "nom": "Cedrik Bakke Christophersen",
+    "equipe": "Unibet Rose Rockets"
+   }
+  ],
+  "pts": [
+   {
+    "rank": 1,
+    "pcs_id": "Matteo_Malucelli_(cyclist)",
+    "nom": "Matteo Malucelli",
+    "equipe": "XDS Astana Team"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Riley_Pickrell",
+    "nom": "Riley Pickrell",
+    "equipe": "Modern Adventure Pro Cycling"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Nil_Gimeno",
+    "nom": "Nil Gimeno",
+    "equipe": "Equipo Kern Pharma"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "",
+    "nom": "Seppe van den Boer",
+    "equipe": "Tudor Pro Cycling Team"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Andrei_Stepanov_(cyclist)",
+    "nom": "Andrei Stepanov",
+    "equipe": "Wheeltop Rotor Chengdu Team"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Fernando_Gaviria",
+    "nom": "Fernando Gaviria",
+    "equipe": "Caja Rural–Seguros RGA"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "",
+    "nom": "Christiaan van Rees",
+    "equipe": "Team Picnic–PostNL"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Adne_van_Engelen",
+    "nom": "Adne van Engelen",
+    "equipe": "Terengganu Cycling Team"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "",
+    "nom": "Javier Ibáñez",
+    "equipe": "Caja Rural–Seguros RGA"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Mario_Aparicio",
+    "nom": "Mario Aparicio",
+    "equipe": "Burgos Burpellet BH"
+   }
+  ],
+  "mont": [
+   {
+    "rank": 1,
+    "pcs_id": "Lennart_Jasch",
+    "nom": "Lennart Jasch",
+    "equipe": "Tudor Pro Cycling Team"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Petr_Rikunov",
+    "nom": "Petr Rikunov",
+    "equipe": "Wheeltop Rotor Chengdu Team"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Jan_Castellon",
+    "nom": "Jan Castellon",
+    "equipe": "Caja Rural–Seguros RGA"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Nicolas_Breuillard",
+    "nom": "Nicolas Breuillard",
+    "equipe": "Team TotalEnergies"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Abel_Balderstone",
+    "nom": "Abel Balderstone",
+    "equipe": "Caja Rural–Seguros RGA"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Josh_Burnett",
+    "nom": "Josh Burnett",
+    "equipe": "Burgos Burpellet BH"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Alan_Jousseaume",
+    "nom": "Alan Jousseaume",
+    "equipe": "Team TotalEnergies"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "",
+    "nom": "Javier Ibáñez",
+    "equipe": "Caja Rural–Seguros RGA"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "José_Manuel_Díaz_(cyclist)",
+    "nom": "José Manuel Díaz",
+    "equipe": "Burgos Burpellet BH"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Nur_Aiman_Mohd_Zariff",
+    "nom": "Nur Aiman Mohd Zariff",
+    "equipe": "Terengganu Cycling Team"
+   }
+  ]
+ },
+ "result": [],
+ "startlist": []
+}

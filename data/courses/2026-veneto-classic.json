@@ -1,0 +1,69 @@
+{
+ "id": "2026-veneto-classic",
+ "nom": "Veneto Classic 2026",
+ "stages": {},
+ "finals": {},
+ "result": [
+  {
+   "rank": 1,
+   "pcs_id": "Brandon_McNulty",
+   "nom": "Brandon McNulty",
+   "equipe": "UAE Team Emirates XRG"
+  },
+  {
+   "rank": 2,
+   "pcs_id": "Anthon_Charmig",
+   "nom": "Anthon Charmig",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "rank": 3,
+   "pcs_id": "Pavel_Sivakov",
+   "nom": "Pavel Sivakov",
+   "equipe": "UAE Team Emirates XRG"
+  },
+  {
+   "rank": 4,
+   "pcs_id": "Clément_Berthet",
+   "nom": "Clément Berthet",
+   "equipe": "Groupama–FDJ United"
+  },
+  {
+   "rank": 5,
+   "pcs_id": "Marc_Hirschi",
+   "nom": "Marc Hirschi",
+   "equipe": "Tudor Pro Cycling Team"
+  },
+  {
+   "rank": 6,
+   "pcs_id": "Christian_Scaroni",
+   "nom": "Christian Scaroni",
+   "equipe": "XDS Astana Team"
+  },
+  {
+   "rank": 7,
+   "pcs_id": "Quinten_Hermans",
+   "nom": "Quinten Hermans",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+  },
+  {
+   "rank": 8,
+   "pcs_id": "Marcel_Camprubí",
+   "nom": "Marcel Camprubí",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+  },
+  {
+   "rank": 9,
+   "pcs_id": "Diego_Ulissi",
+   "nom": "Diego Ulissi",
+   "equipe": "XDS Astana Team"
+  },
+  {
+   "rank": 10,
+   "pcs_id": "Benoît_Cosnefroy",
+   "nom": "Benoît Cosnefroy",
+   "equipe": "UAE Team Emirates XRG"
+  }
+ ],
+ "startlist": []
+}

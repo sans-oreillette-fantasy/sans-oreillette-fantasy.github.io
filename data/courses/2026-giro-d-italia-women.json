@@ -1,0 +1,2306 @@
+{
+ "id": "2026-giro-d-italia-women",
+ "nom": "Giro d'Italia Women 2026",
+ "stages": {
+  "1": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Elisa_Balsamo_(cyclist)",
+     "nom": "Elisa Balsamo",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Lara_Gillespie",
+     "nom": "Lara Gillespie",
+     "equipe": "UAE Team ADQ"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Chiara_Consonni",
+     "nom": "Chiara Consonni",
+     "equipe": "Canyon//SRAM"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Georgia_Baker",
+     "nom": "Georgia Baker",
+     "equipe": "Liv AlUla Jayco"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Charlotte_Kool",
+     "nom": "Charlotte Kool",
+     "equipe": "Fenix–Premier Tech"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Linda_Zanetti",
+     "nom": "Linda Zanetti",
+     "equipe": "Uno-X Mobility"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Gladys_Verhulst-Wild",
+     "nom": "Gladys Verhulst-Wild",
+     "equipe": "AG Insurance–Soudal"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Célia_Gery",
+     "nom": "Célia Gery",
+     "equipe": "FDJ United–Suez"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Lily_Williams_(cyclist)",
+     "nom": "Lily Williams",
+     "equipe": "Human Powered Health"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "",
+     "nom": "Alessia Zambelli",
+     "equipe": "Top Girls Fassa Bortolo"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Elisa_Balsamo_(cyclist)",
+     "nom": "Elisa Balsamo",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Lara_Gillespie",
+     "nom": "Lara Gillespie",
+     "equipe": "UAE Team ADQ"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Chiara_Consonni",
+     "nom": "Chiara Consonni",
+     "equipe": "Canyon//SRAM"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Georgia_Baker",
+     "nom": "Georgia Baker",
+     "equipe": "Liv AlUla Jayco"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Charlotte_Kool",
+     "nom": "Charlotte Kool",
+     "equipe": "Fenix–Premier Tech"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Linda_Zanetti",
+     "nom": "Linda Zanetti",
+     "equipe": "Uno-X Mobility"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Gladys_Verhulst-Wild",
+     "nom": "Gladys Verhulst-Wild",
+     "equipe": "AG Insurance–Soudal"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Célia_Gery",
+     "nom": "Célia Gery",
+     "equipe": "FDJ United–Suez"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Lily_Williams_(cyclist)",
+     "nom": "Lily Williams",
+     "equipe": "Human Powered Health"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "",
+     "nom": "Alessia Zambelli",
+     "equipe": "Top Girls Fassa Bortolo"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Elisa_Balsamo_(cyclist)",
+     "nom": "Elisa Balsamo"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Célia_Gery",
+     "nom": "Célia Gery"
+    }
+   }
+  },
+  "2": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Elisa_Balsamo_(cyclist)",
+     "nom": "Elisa Balsamo",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Lara_Gillespie",
+     "nom": "Lara Gillespie",
+     "equipe": "UAE Team ADQ"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Chiara_Consonni",
+     "nom": "Chiara Consonni",
+     "equipe": "Canyon//SRAM"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Charlotte_Kool",
+     "nom": "Charlotte Kool",
+     "equipe": "Fenix–Premier Tech"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Barbara_Guarischi",
+     "nom": "Barbara Guarischi",
+     "equipe": "Team SD Worx–Protime"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Arlenis_Sierra",
+     "nom": "Arlenis Sierra",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Maggie_Coles-Lyster",
+     "nom": "Maggie Coles-Lyster",
+     "equipe": "Human Powered Health"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Alessia Zambelli",
+     "equipe": "Top Girls Fassa Bortolo"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Nienke_Veenhoven",
+     "nom": "Nienke Veenhoven",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Linda_Zanetti",
+     "nom": "Linda Zanetti",
+     "equipe": "Uno-X Mobility"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Elisa_Balsamo_(cyclist)",
+     "nom": "Elisa Balsamo",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Lara_Gillespie",
+     "nom": "Lara Gillespie",
+     "equipe": "UAE Team ADQ"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Chiara_Consonni",
+     "nom": "Chiara Consonni",
+     "equipe": "Canyon//SRAM"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Charlotte_Kool",
+     "nom": "Charlotte Kool",
+     "equipe": "Fenix–Premier Tech"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Linda_Zanetti",
+     "nom": "Linda Zanetti",
+     "equipe": "Uno-X Mobility"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Georgia_Baker",
+     "nom": "Georgia Baker",
+     "equipe": "Liv AlUla Jayco"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "",
+     "nom": "Alessia Zambelli",
+     "equipe": "Top Girls Fassa Bortolo"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Arlenis_Sierra",
+     "nom": "Arlenis Sierra",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Gladys_Verhulst-Wild",
+     "nom": "Gladys Verhulst-Wild",
+     "equipe": "AG Insurance–Soudal"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Cristina_Tonetti",
+     "nom": "Cristina Tonetti",
+     "equipe": "Laboral Kutxa–Fundación Euskadi"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Elisa_Balsamo_(cyclist)",
+     "nom": "Elisa Balsamo"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Eleonora La Bella"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Alessia Zambelli"
+    }
+   }
+  },
+  "3": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Elisa_Balsamo_(cyclist)",
+     "nom": "Elisa Balsamo",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Lily_Williams_(cyclist)",
+     "nom": "Lily Williams",
+     "equipe": "Human Powered Health"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Femke_Gerritse",
+     "nom": "Femke Gerritse",
+     "equipe": "Team SD Worx–Protime"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Elisa_Longo_Borghini",
+     "nom": "Elisa Longo Borghini",
+     "equipe": "UAE Team ADQ"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Silvia_Persico",
+     "nom": "Silvia Persico",
+     "equipe": "UAE Team ADQ"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Pfeiffer_Georgi",
+     "nom": "Pfeiffer Georgi",
+     "equipe": "Team Picnic–PostNL"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Marlen_Reusser",
+     "nom": "Marlen Reusser",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Célia_Gery",
+     "nom": "Célia Gery",
+     "equipe": "FDJ United–Suez"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Cecilie_Uttrup_Ludwig",
+     "nom": "Cecilie Uttrup Ludwig",
+     "equipe": "Canyon//SRAM"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "",
+     "nom": "Émilie Morier",
+     "equipe": "St. Michel–Preference Home–Auber93"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Elisa_Balsamo_(cyclist)",
+     "nom": "Elisa Balsamo",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Lily_Williams_(cyclist)",
+     "nom": "Lily Williams",
+     "equipe": "Human Powered Health"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Elisa_Longo_Borghini",
+     "nom": "Elisa Longo Borghini",
+     "equipe": "UAE Team ADQ"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Margaux_Vigié",
+     "nom": "Margaux Vigié",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Célia_Gery",
+     "nom": "Célia Gery",
+     "equipe": "FDJ United–Suez"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Anna_van_der_Breggen",
+     "nom": "Anna van der Breggen",
+     "equipe": "Team SD Worx–Protime"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Niamh_Fisher-Black",
+     "nom": "Niamh Fisher-Black",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Silvia_Persico",
+     "nom": "Silvia Persico",
+     "equipe": "UAE Team ADQ"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Demi_Vollering",
+     "nom": "Demi Vollering",
+     "equipe": "FDJ United–Suez"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Lauren_Dickson",
+     "nom": "Lauren Dickson",
+     "equipe": "FDJ United–Suez"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Elisa_Balsamo_(cyclist)",
+     "nom": "Elisa Balsamo"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Anna_van_der_Breggen",
+     "nom": "Anna van der Breggen"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Célia_Gery",
+     "nom": "Célia Gery"
+    }
+   }
+  },
+  "4": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Anna_van_der_Breggen",
+     "nom": "Anna van der Breggen",
+     "equipe": "Team SD Worx–Protime"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Marlen_Reusser",
+     "nom": "Marlen Reusser",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Demi_Vollering",
+     "nom": "Demi Vollering",
+     "equipe": "FDJ United–Suez"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Antonia_Niedermaier",
+     "nom": "Antonia Niedermaier",
+     "equipe": "Canyon//SRAM"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Monica_Trinca_Colonel",
+     "nom": "Monica Trinca Colonel",
+     "equipe": "Liv AlUla Jayco"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Lauren_Dickson",
+     "nom": "Lauren Dickson",
+     "equipe": "FDJ United–Suez"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Femke_de_Vries",
+     "nom": "Femke de Vries",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Elisa_Longo_Borghini",
+     "nom": "Elisa Longo Borghini",
+     "equipe": "UAE Team ADQ"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Urška_Žigart",
+     "nom": "Urška Žigart",
+     "equipe": "AG Insurance–Soudal"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Isabella_Holmgren",
+     "nom": "Isabella Holmgren",
+     "equipe": "Lidl–Trek"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Anna_van_der_Breggen",
+     "nom": "Anna van der Breggen",
+     "equipe": "Team SD Worx–Protime"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Marlen_Reusser",
+     "nom": "Marlen Reusser",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Demi_Vollering",
+     "nom": "Demi Vollering",
+     "equipe": "FDJ United–Suez"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Antonia_Niedermaier",
+     "nom": "Antonia Niedermaier",
+     "equipe": "Canyon//SRAM"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Monica_Trinca_Colonel",
+     "nom": "Monica Trinca Colonel",
+     "equipe": "Liv AlUla Jayco"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Lauren_Dickson",
+     "nom": "Lauren Dickson",
+     "equipe": "FDJ United–Suez"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Femke_de_Vries",
+     "nom": "Femke de Vries",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Elisa_Longo_Borghini",
+     "nom": "Elisa Longo Borghini",
+     "equipe": "UAE Team ADQ"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Urška_Žigart",
+     "nom": "Urška Žigart",
+     "equipe": "AG Insurance–Soudal"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Isabella_Holmgren",
+     "nom": "Isabella Holmgren",
+     "equipe": "Lidl–Trek"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Elisa_Balsamo_(cyclist)",
+     "nom": "Elisa Balsamo"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Anna_van_der_Breggen",
+     "nom": "Anna van der Breggen"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Isabella_Holmgren",
+     "nom": "Isabella Holmgren"
+    }
+   }
+  },
+  "5": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Demi_Vollering",
+     "nom": "Demi Vollering",
+     "equipe": "FDJ United–Suez"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Anna_van_der_Breggen",
+     "nom": "Anna van der Breggen",
+     "equipe": "Team SD Worx–Protime"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Antonia_Niedermaier",
+     "nom": "Antonia Niedermaier",
+     "equipe": "Canyon//SRAM"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Isabella_Holmgren",
+     "nom": "Isabella Holmgren",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Elisa_Longo_Borghini",
+     "nom": "Elisa Longo Borghini",
+     "equipe": "UAE Team ADQ"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Niamh_Fisher-Black",
+     "nom": "Niamh Fisher-Black",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Marlen_Reusser",
+     "nom": "Marlen Reusser",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Magdeleine_Vallieres",
+     "nom": "Magdeleine Vallieres",
+     "equipe": "EF Education–Oatly"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Femke_de_Vries",
+     "nom": "Femke de Vries",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Lore_De_Schepper",
+     "nom": "Lore De Schepper",
+     "equipe": "AG Insurance–Soudal"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Anna_van_der_Breggen",
+     "nom": "Anna van der Breggen",
+     "equipe": "Team SD Worx–Protime"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Demi_Vollering",
+     "nom": "Demi Vollering",
+     "equipe": "FDJ United–Suez"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Antonia_Niedermaier",
+     "nom": "Antonia Niedermaier",
+     "equipe": "Canyon//SRAM"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Isabella_Holmgren",
+     "nom": "Isabella Holmgren",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Marlen_Reusser",
+     "nom": "Marlen Reusser",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Elisa_Longo_Borghini",
+     "nom": "Elisa Longo Borghini",
+     "equipe": "UAE Team ADQ"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Niamh_Fisher-Black",
+     "nom": "Niamh Fisher-Black",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Femke_de_Vries",
+     "nom": "Femke de Vries",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Monica_Trinca_Colonel",
+     "nom": "Monica Trinca Colonel",
+     "equipe": "Liv AlUla Jayco"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Urška_Žigart",
+     "nom": "Urška Žigart",
+     "equipe": "AG Insurance–Soudal"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Elisa_Balsamo_(cyclist)",
+     "nom": "Elisa Balsamo"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Anna_van_der_Breggen",
+     "nom": "Anna van der Breggen"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Isabella_Holmgren",
+     "nom": "Isabella Holmgren"
+    }
+   }
+  },
+  "6": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Elisa_Balsamo_(cyclist)",
+     "nom": "Elisa Balsamo",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Maggie_Coles-Lyster",
+     "nom": "Maggie Coles-Lyster",
+     "equipe": "Human Powered Health"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Georgia_Baker",
+     "nom": "Georgia Baker",
+     "equipe": "Liv AlUla Jayco"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Célia_Gery",
+     "nom": "Célia Gery",
+     "equipe": "FDJ United–Suez"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Chiara_Consonni",
+     "nom": "Chiara Consonni",
+     "equipe": "Canyon//SRAM"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Gladys_Verhulst-Wild",
+     "nom": "Gladys Verhulst-Wild",
+     "equipe": "AG Insurance–Soudal"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Lara_Gillespie",
+     "nom": "Lara Gillespie",
+     "equipe": "UAE Team ADQ"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Lily_Williams_(cyclist)",
+     "nom": "Lily Williams",
+     "equipe": "Human Powered Health"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "",
+     "nom": "Alessia Zambelli",
+     "equipe": "Top Girls Fassa Bortolo"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Alexandra_Volstad",
+     "nom": "Alexandra Volstad",
+     "equipe": "EF Education–Oatly"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Anna_van_der_Breggen",
+     "nom": "Anna van der Breggen",
+     "equipe": "Team SD Worx–Protime"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Demi_Vollering",
+     "nom": "Demi Vollering",
+     "equipe": "FDJ United–Suez"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Antonia_Niedermaier",
+     "nom": "Antonia Niedermaier",
+     "equipe": "Canyon//SRAM"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Isabella_Holmgren",
+     "nom": "Isabella Holmgren",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Marlen_Reusser",
+     "nom": "Marlen Reusser",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Elisa_Longo_Borghini",
+     "nom": "Elisa Longo Borghini",
+     "equipe": "UAE Team ADQ"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Niamh_Fisher-Black",
+     "nom": "Niamh Fisher-Black",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Femke_de_Vries",
+     "nom": "Femke de Vries",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Monica_Trinca_Colonel",
+     "nom": "Monica Trinca Colonel",
+     "equipe": "Liv AlUla Jayco"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Urška_Žigart",
+     "nom": "Urška Žigart",
+     "equipe": "AG Insurance–Soudal"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Elisa_Balsamo_(cyclist)",
+     "nom": "Elisa Balsamo"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Anna_van_der_Breggen",
+     "nom": "Anna van der Breggen"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Isabella_Holmgren",
+     "nom": "Isabella Holmgren"
+    }
+   }
+  },
+  "7": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Célia_Gery",
+     "nom": "Célia Gery",
+     "equipe": "FDJ United–Suez"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Lucinda_Brand",
+     "nom": "Lucinda Brand",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "",
+     "nom": "Chantal Pegolo",
+     "equipe": "Isolmant–Premac–Vittoria"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Alison_Jackson_(cyclist)",
+     "nom": "Alison Jackson",
+     "equipe": "St. Michel–Preference Home–Auber93"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Elisa_Longo_Borghini",
+     "nom": "Elisa Longo Borghini",
+     "equipe": "UAE Team ADQ"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "",
+     "nom": "Gaia Segato",
+     "equipe": "Vini Fantini–BePink"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Lara_Gillespie",
+     "nom": "Lara Gillespie",
+     "equipe": "UAE Team ADQ"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Chiara_Consonni",
+     "nom": "Chiara Consonni",
+     "equipe": "Canyon//SRAM"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Millie_Couzens",
+     "nom": "Millie Couzens",
+     "equipe": "Fenix–Premier Tech"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Josie_Nelson",
+     "nom": "Josie Nelson",
+     "equipe": "Team Picnic–PostNL"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Anna_van_der_Breggen",
+     "nom": "Anna van der Breggen",
+     "equipe": "Team SD Worx–Protime"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Demi_Vollering",
+     "nom": "Demi Vollering",
+     "equipe": "FDJ United–Suez"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Antonia_Niedermaier",
+     "nom": "Antonia Niedermaier",
+     "equipe": "Canyon//SRAM"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Isabella_Holmgren",
+     "nom": "Isabella Holmgren",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Marlen_Reusser",
+     "nom": "Marlen Reusser",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Elisa_Longo_Borghini",
+     "nom": "Elisa Longo Borghini",
+     "equipe": "UAE Team ADQ"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Niamh_Fisher-Black",
+     "nom": "Niamh Fisher-Black",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Femke_de_Vries",
+     "nom": "Femke de Vries",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Monica_Trinca_Colonel",
+     "nom": "Monica Trinca Colonel",
+     "equipe": "Liv AlUla Jayco"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Urška_Žigart",
+     "nom": "Urška Žigart",
+     "equipe": "AG Insurance–Soudal"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Elisa_Balsamo_(cyclist)",
+     "nom": "Elisa Balsamo"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Anna_van_der_Breggen",
+     "nom": "Anna van der Breggen"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Isabella_Holmgren",
+     "nom": "Isabella Holmgren"
+    }
+   }
+  },
+  "8": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Demi_Vollering",
+     "nom": "Demi Vollering",
+     "equipe": "FDJ United–Suez"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Isabella_Holmgren",
+     "nom": "Isabella Holmgren",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Antonia_Niedermaier",
+     "nom": "Antonia Niedermaier",
+     "equipe": "Canyon//SRAM"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Anna_van_der_Breggen",
+     "nom": "Anna van der Breggen",
+     "equipe": "Team SD Worx–Protime"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Femke_de_Vries",
+     "nom": "Femke de Vries",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Marlen_Reusser",
+     "nom": "Marlen Reusser",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Lauren_Dickson",
+     "nom": "Lauren Dickson",
+     "equipe": "FDJ United–Suez"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Elisa_Longo_Borghini",
+     "nom": "Elisa Longo Borghini",
+     "equipe": "UAE Team ADQ"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Niamh_Fisher-Black",
+     "nom": "Niamh Fisher-Black",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Valentina_Cavallar",
+     "nom": "Valentina Cavallar",
+     "equipe": "Team SD Worx–Protime"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Anna_van_der_Breggen",
+     "nom": "Anna van der Breggen",
+     "equipe": "Team SD Worx–Protime"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Demi_Vollering",
+     "nom": "Demi Vollering",
+     "equipe": "FDJ United–Suez"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Antonia_Niedermaier",
+     "nom": "Antonia Niedermaier",
+     "equipe": "Canyon//SRAM"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Isabella_Holmgren",
+     "nom": "Isabella Holmgren",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Marlen_Reusser",
+     "nom": "Marlen Reusser",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Femke_de_Vries",
+     "nom": "Femke de Vries",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Elisa_Longo_Borghini",
+     "nom": "Elisa Longo Borghini",
+     "equipe": "UAE Team ADQ"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Niamh_Fisher-Black",
+     "nom": "Niamh Fisher-Black",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Urška_Žigart",
+     "nom": "Urška Žigart",
+     "equipe": "AG Insurance–Soudal"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Valentina_Cavallar",
+     "nom": "Valentina Cavallar",
+     "equipe": "Team SD Worx–Protime"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Elisa_Balsamo_(cyclist)",
+     "nom": "Elisa Balsamo"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Demi_Vollering",
+     "nom": "Demi Vollering"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Isabella_Holmgren",
+     "nom": "Isabella Holmgren"
+    }
+   }
+  },
+  "9": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Elisa_Longo_Borghini",
+     "nom": "Elisa Longo Borghini",
+     "equipe": "UAE Team ADQ"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Niamh_Fisher-Black",
+     "nom": "Niamh Fisher-Black",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Antonia_Niedermaier",
+     "nom": "Antonia Niedermaier",
+     "equipe": "Canyon//SRAM"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Demi_Vollering",
+     "nom": "Demi Vollering",
+     "equipe": "FDJ United–Suez"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Femke_de_Vries",
+     "nom": "Femke de Vries",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Anna_van_der_Breggen",
+     "nom": "Anna van der Breggen",
+     "equipe": "Team SD Worx–Protime"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Sigrid_Ytterhus_Haugset",
+     "nom": "Sigrid Ytterhus Haugset",
+     "equipe": "Uno-X Mobility"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Lauren_Dickson",
+     "nom": "Lauren Dickson",
+     "equipe": "FDJ United–Suez"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Isabella_Holmgren",
+     "nom": "Isabella Holmgren",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Magdeleine_Vallieres",
+     "nom": "Magdeleine Vallieres",
+     "equipe": "EF Education–Oatly"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Demi_Vollering",
+     "nom": "Demi Vollering",
+     "equipe": "FDJ United–Suez"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Antonia_Niedermaier",
+     "nom": "Antonia Niedermaier",
+     "equipe": "Canyon//SRAM"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Anna_van_der_Breggen",
+     "nom": "Anna van der Breggen",
+     "equipe": "Team SD Worx–Protime"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Elisa_Longo_Borghini",
+     "nom": "Elisa Longo Borghini",
+     "equipe": "UAE Team ADQ"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Niamh_Fisher-Black",
+     "nom": "Niamh Fisher-Black",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Femke_de_Vries",
+     "nom": "Femke de Vries",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Isabella_Holmgren",
+     "nom": "Isabella Holmgren",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Urška_Žigart",
+     "nom": "Urška Žigart",
+     "equipe": "AG Insurance–Soudal"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Valentina_Cavallar",
+     "nom": "Valentina Cavallar",
+     "equipe": "Team SD Worx–Protime"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Lore_De_Schepper",
+     "nom": "Lore De Schepper",
+     "equipe": "AG Insurance–Soudal"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Elisa_Balsamo_(cyclist)",
+     "nom": "Elisa Balsamo"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Demi_Vollering",
+     "nom": "Demi Vollering"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Isabella_Holmgren",
+     "nom": "Isabella Holmgren"
+    }
+   }
+  }
+ },
+ "finals": {
+  "cg": [
+   {
+    "rank": 1,
+    "pcs_id": "Demi_Vollering",
+    "nom": "Demi Vollering",
+    "equipe": "FDJ United–Suez"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Antonia_Niedermaier",
+    "nom": "Antonia Niedermaier",
+    "equipe": "Canyon//SRAM"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Anna_van_der_Breggen",
+    "nom": "Anna van der Breggen",
+    "equipe": "Team SD Worx–Protime"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Elisa_Longo_Borghini",
+    "nom": "Elisa Longo Borghini",
+    "equipe": "UAE Team ADQ"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Niamh_Fisher-Black",
+    "nom": "Niamh Fisher-Black",
+    "equipe": "Lidl–Trek"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Femke_de_Vries",
+    "nom": "Femke de Vries",
+    "equipe": "Visma–Lease a Bike"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Isabella_Holmgren",
+    "nom": "Isabella Holmgren",
+    "equipe": "Lidl–Trek"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Urška_Žigart",
+    "nom": "Urška Žigart",
+    "equipe": "AG Insurance–Soudal"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Valentina_Cavallar",
+    "nom": "Valentina Cavallar",
+    "equipe": "Team SD Worx–Protime"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Lore_De_Schepper",
+    "nom": "Lore De Schepper",
+    "equipe": "AG Insurance–Soudal"
+   }
+  ],
+  "pts": [
+   {
+    "rank": 1,
+    "pcs_id": "Elisa_Balsamo_(cyclist)",
+    "nom": "Elisa Balsamo",
+    "equipe": "Lidl–Trek"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Demi_Vollering",
+    "nom": "Demi Vollering",
+    "equipe": "FDJ United–Suez"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Célia_Gery",
+    "nom": "Célia Gery",
+    "equipe": "FDJ United–Suez"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Lara_Gillespie",
+    "nom": "Lara Gillespie",
+    "equipe": "UAE Team ADQ"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Elisa_Longo_Borghini",
+    "nom": "Elisa Longo Borghini",
+    "equipe": "UAE Team ADQ"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Chiara_Consonni",
+    "nom": "Chiara Consonni",
+    "equipe": "Canyon//SRAM"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Antonia_Niedermaier",
+    "nom": "Antonia Niedermaier",
+    "equipe": "Canyon//SRAM"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Anna_van_der_Breggen",
+    "nom": "Anna van der Breggen",
+    "equipe": "Team SD Worx–Protime"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Lucinda_Brand",
+    "nom": "Lucinda Brand",
+    "equipe": "Lidl–Trek"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Lily_Williams_(cyclist)",
+    "nom": "Lily Williams",
+    "equipe": "Human Powered Health"
+   }
+  ],
+  "mont": [
+   {
+    "rank": 1,
+    "pcs_id": "Demi_Vollering",
+    "nom": "Demi Vollering",
+    "equipe": "FDJ United–Suez"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Antonia_Niedermaier",
+    "nom": "Antonia Niedermaier",
+    "equipe": "Canyon//SRAM"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Anna_van_der_Breggen",
+    "nom": "Anna van der Breggen",
+    "equipe": "Team SD Worx–Protime"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Isabella_Holmgren",
+    "nom": "Isabella Holmgren",
+    "equipe": "Lidl–Trek"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Valentina_Cavallar",
+    "nom": "Valentina Cavallar",
+    "equipe": "Team SD Worx–Protime"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Lauren_Dickson",
+    "nom": "Lauren Dickson",
+    "equipe": "FDJ United–Suez"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Caroline_Andersson",
+    "nom": "Caroline Andersson",
+    "equipe": "Liv AlUla Jayco"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Marlen_Reusser",
+    "nom": "Marlen Reusser",
+    "equipe": "Movistar Team"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Femke_de_Vries",
+    "nom": "Femke de Vries",
+    "equipe": "Visma–Lease a Bike"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Niamh_Fisher-Black",
+    "nom": "Niamh Fisher-Black",
+    "equipe": "Lidl–Trek"
+   }
+  ],
+  "jeunes": [
+   {
+    "rank": 1,
+    "pcs_id": "Isabella_Holmgren",
+    "nom": "Isabella Holmgren",
+    "equipe": "Lidl–Trek"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Lore_De_Schepper",
+    "nom": "Lore De Schepper",
+    "equipe": "AG Insurance–Soudal"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Viktória_Chladoňová",
+    "nom": "Viktória Chladoňová",
+    "equipe": "Visma–Lease a Bike"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Rosita_Reijnhout",
+    "nom": "Rosita Reijnhout",
+    "equipe": "Visma–Lease a Bike"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Marion_Bunel",
+    "nom": "Marion Bunel",
+    "equipe": "Visma–Lease a Bike"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Célia_Gery",
+    "nom": "Célia Gery",
+    "equipe": "FDJ United–Suez"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "",
+    "nom": "Gaia Segato",
+    "equipe": "Vini Fantini–BePink"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Justyna_Czapla",
+    "nom": "Justyna Czapla",
+    "equipe": "Canyon//SRAM"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Stina_Kagevi",
+    "nom": "Stina Kagevi",
+    "equipe": "EF Education–Oatly"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Mirre_Knaven",
+    "nom": "Mirre Knaven",
+    "equipe": "EF Education–Oatly"
+   }
+  ]
+ },
+ "result": [],
+ "startlist": [
+  {
+   "pcs_id": "",
+   "nom": "Elisa Longo Borghini",
+   "equipe": "UAE Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alena Amialiusik",
+   "equipe": "UAE Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mavi García",
+   "equipe": "UAE Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Eleonora Gasparrini",
+   "equipe": "UAE Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lara Gillespie",
+   "equipe": "UAE Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Erica Magnaldi",
+   "equipe": "UAE Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Silvia Persico",
+   "equipe": "UAE Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Urška Žigart",
+   "equipe": "AG Insurance-Soudal Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mireia Benito",
+   "equipe": "AG Insurance-Soudal Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lore De Schepper",
+   "equipe": "AG Insurance-Soudal Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Justine Ghekiere",
+   "equipe": "AG Insurance-Soudal Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ilse Pluimers",
+   "equipe": "AG Insurance-Soudal Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Julie Van de Velde",
+   "equipe": "AG Insurance-Soudal Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Gladys Verhulst",
+   "equipe": "AG Insurance-Soudal Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Irene Affolati",
+   "equipe": "Aromitalia Vaiano",
+   "out": 10
+  },
+  {
+   "pcs_id": "",
+   "nom": "Fanny Bonini",
+   "equipe": "Aromitalia Vaiano",
+   "out": 9
+  },
+  {
+   "pcs_id": "",
+   "nom": "Maya Kingma",
+   "equipe": "Aromitalia Vaiano"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Eleonora La Bella",
+   "equipe": "Aromitalia Vaiano",
+   "out": 9
+  },
+  {
+   "pcs_id": "",
+   "nom": "Argyro Milaki",
+   "equipe": "Aromitalia Vaiano",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Valentina Venerucci",
+   "equipe": "Aromitalia Vaiano",
+   "out": 9
+  },
+  {
+   "pcs_id": "",
+   "nom": "Petra Zsanko",
+   "equipe": "Aromitalia Vaiano"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Antonia Niedermaier",
+   "equipe": "Canyon//SRAM"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Chiara Consonni",
+   "equipe": "Canyon//SRAM"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Justyna Czapla",
+   "equipe": "Canyon//SRAM"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Anastasiya Kolesava",
+   "equipe": "Canyon//SRAM"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Cecilie Uttrup Ludwig",
+   "equipe": "Canyon//SRAM"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Soraya Paladin",
+   "equipe": "Canyon//SRAM"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Maike van der Duin",
+   "equipe": "Canyon//SRAM"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Magdeleine Vallieres",
+   "equipe": "EF Education-Oatly"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Nina Berton",
+   "equipe": "EF Education-Oatly"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Kristen Faulkner",
+   "equipe": "EF Education-Oatly",
+   "out": 10
+  },
+  {
+   "pcs_id": "",
+   "nom": "Stina Kagevi",
+   "equipe": "EF Education-Oatly"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mirre Knaven",
+   "equipe": "EF Education-Oatly"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alexis Magner",
+   "equipe": "EF Education-Oatly"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alexandra Volstad",
+   "equipe": "EF Education-Oatly"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Demi Vollering",
+   "equipe": "FDJ United-Suez"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Célia Gery",
+   "equipe": "FDJ United-Suez"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lauren Dickson",
+   "equipe": "FDJ United-Suez"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Vittoria Guazzini",
+   "equipe": "FDJ United-Suez"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Amber Kraak",
+   "equipe": "FDJ United-Suez"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Eva van Agt",
+   "equipe": "FDJ United-Suez"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ally Wollaston",
+   "equipe": "FDJ United-Suez"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Charlotte Kool",
+   "equipe": "Fenix-Premier Tech",
+   "out": 9
+  },
+  {
+   "pcs_id": "",
+   "nom": "Millie Couzens",
+   "equipe": "Fenix-Premier Tech"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mylène de Zoete",
+   "equipe": "Fenix-Premier Tech"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Evy Kuijpers",
+   "equipe": "Fenix-Premier Tech"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Flora Perkins",
+   "equipe": "Fenix-Premier Tech"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Christina Schweinberger",
+   "equipe": "Fenix-Premier Tech"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Marthe Truyen",
+   "equipe": "Fenix-Premier Tech"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Barbara Malcotti",
+   "equipe": "Human Powered Health"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Nina Buysman",
+   "equipe": "Human Powered Health"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Carlotta Cipressi",
+   "equipe": "Human Powered Health"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Maggie Coles-Lyster",
+   "equipe": "Human Powered Health"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Thalita De Jong",
+   "equipe": "Human Powered Health"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Marit Raaijmakers",
+   "equipe": "Human Powered Health"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lily Williams",
+   "equipe": "Human Powered Health"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Anita Baima",
+   "equipe": "Isolmant-Premac-Vittoria",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Giulia Bisso",
+   "equipe": "Isolmant-Premac-Vittoria"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lara Crestanello",
+   "equipe": "Isolmant-Premac-Vittoria"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Valeria Curnis",
+   "equipe": "Isolmant-Premac-Vittoria",
+   "out": 9
+  },
+  {
+   "pcs_id": "",
+   "nom": "Chantal Pegolo",
+   "equipe": "Isolmant-Premac-Vittoria",
+   "out": 10
+  },
+  {
+   "pcs_id": "",
+   "nom": "Martina Silvestri",
+   "equipe": "Isolmant-Premac-Vittoria",
+   "out": 9
+  },
+  {
+   "pcs_id": "",
+   "nom": "Valentina Zanzi",
+   "equipe": "Isolmant-Premac-Vittoria",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Naia Amondarain",
+   "equipe": "Laboral Kutxa-Fundación Euskadi"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Yúliya Biriukova",
+   "equipe": "Laboral Kutxa-Fundación Euskadi"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sara Fiorin",
+   "equipe": "Laboral Kutxa-Fundación Euskadi",
+   "out": 9
+  },
+  {
+   "pcs_id": "",
+   "nom": "Tiril Jørgensen",
+   "equipe": "Laboral Kutxa-Fundación Euskadi"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Debora Silvestri",
+   "equipe": "Laboral Kutxa-Fundación Euskadi"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Cristina Tonetti",
+   "equipe": "Laboral Kutxa-Fundación Euskadi"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Marjolein van 't Geloof",
+   "equipe": "Laboral Kutxa-Fundación Euskadi"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Niamh Fisher-Black",
+   "equipe": "Lidl-Trek"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Elisa Balsamo",
+   "equipe": "Lidl-Trek"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lucinda Brand",
+   "equipe": "Lidl-Trek"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Isabella Holmgren",
+   "equipe": "Lidl-Trek"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Fleur Moors",
+   "equipe": "Lidl-Trek"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Amanda Spratt",
+   "equipe": "Lidl-Trek"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Shirin van Anrooij",
+   "equipe": "Lidl-Trek",
+   "out": 4
+  },
+  {
+   "pcs_id": "",
+   "nom": "Monica Trinca Colonel",
+   "equipe": "Liv AlUla Jayco"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Caroline Andersson",
+   "equipe": "Liv AlUla Jayco"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Georgia Baker",
+   "equipe": "Liv AlUla Jayco",
+   "out": 9
+  },
+  {
+   "pcs_id": "",
+   "nom": "Nadia Gontova",
+   "equipe": "Liv AlUla Jayco"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Silke Smulders",
+   "equipe": "Liv AlUla Jayco",
+   "out": 10
+  },
+  {
+   "pcs_id": "",
+   "nom": "Quinty Ton",
+   "equipe": "Liv AlUla Jayco"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Matilde Vitillo",
+   "equipe": "Liv AlUla Jayco"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Marlen Reusser",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Francesca Barale",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Aude Biannic",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Cat Ferguson",
+   "equipe": "Movistar Team",
+   "out": 2
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ana Vitória Magalhães",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mareille Meijering",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Arlenis Sierra",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Clara Emond",
+   "equipe": "St Michel-Preference Home-Auber 93",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alicia González",
+   "equipe": "St Michel-Preference Home-Auber 93"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alison Jackson",
+   "equipe": "St Michel-Preference Home-Auber 93"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Karolina Kumięga",
+   "equipe": "St Michel-Preference Home-Auber 93",
+   "out": 3
+  },
+  {
+   "pcs_id": "",
+   "nom": "Emilie Morier",
+   "equipe": "St Michel-Preference Home-Auber 93"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Solène Muller",
+   "equipe": "St Michel-Preference Home-Auber 93"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Caroline Wreszin",
+   "equipe": "St Michel-Preference Home-Auber 93"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Camilla Bezzone",
+   "equipe": "Team Mendelspeck E-Work"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Eleonora Deotto",
+   "equipe": "Team Mendelspeck E-Work"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Giulia Giuliani",
+   "equipe": "Team Mendelspeck E-Work"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ilaria Marinetto",
+   "equipe": "Team Mendelspeck E-Work",
+   "out": 9
+  },
+  {
+   "pcs_id": "",
+   "nom": "Katelyn Nicholson",
+   "equipe": "Team Mendelspeck E-Work",
+   "out": 9
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sara Segala",
+   "equipe": "Team Mendelspeck E-Work"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Giorgia Serena",
+   "equipe": "Team Mendelspeck E-Work",
+   "out": 9
+  },
+  {
+   "pcs_id": "",
+   "nom": "Rachele Barbieri",
+   "equipe": "Team Picnic PostNL"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Robyn Clay",
+   "equipe": "Team Picnic PostNL"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Pfeiffer Georgi",
+   "equipe": "Team Picnic PostNL"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Gaia Masetti",
+   "equipe": "Team Picnic PostNL"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Josie Nelson",
+   "equipe": "Team Picnic PostNL"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mara Roldan",
+   "equipe": "Team Picnic PostNL",
+   "out": 4
+  },
+  {
+   "pcs_id": "",
+   "nom": "Becky Storrie",
+   "equipe": "Team Picnic PostNL"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Anna van der Breggen",
+   "equipe": "Team SD Worx-Protime"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Valentina Cavallar",
+   "equipe": "Team SD Worx-Protime"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Elena Cecchini",
+   "equipe": "Team SD Worx-Protime"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Femke Gerritse",
+   "equipe": "Team SD Worx-Protime"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Barbara Guarischi",
+   "equipe": "Team SD Worx-Protime"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mikayla Harvey",
+   "equipe": "Team SD Worx-Protime",
+   "out": 4
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lorena Wiebes",
+   "equipe": "Team SD Worx-Protime",
+   "out": 2
+  },
+  {
+   "pcs_id": "",
+   "nom": "Marion Bunel",
+   "equipe": "Team Visma | Lease a Bike"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Viktória Chladoňová",
+   "equipe": "Team Visma | Lease a Bike"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Femke de Vries",
+   "equipe": "Team Visma | Lease a Bike"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Daniek Hengeveld",
+   "equipe": "Team Visma | Lease a Bike"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Rosita Reijnhout",
+   "equipe": "Team Visma | Lease a Bike"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Nienke Veenhoven",
+   "equipe": "Team Visma | Lease a Bike",
+   "out": 9
+  },
+  {
+   "pcs_id": "",
+   "nom": "Margaux Vigié",
+   "equipe": "Team Visma | Lease a Bike",
+   "out": 7
+  },
+  {
+   "pcs_id": "",
+   "nom": "Elisa De Vallier",
+   "equipe": "Top Girls Fassa Bortolo"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sara Luccon",
+   "equipe": "Top Girls Fassa Bortolo"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Marta Pavesi",
+   "equipe": "Top Girls Fassa Bortolo"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Chiara Reghini",
+   "equipe": "Top Girls Fassa Bortolo"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Irma Siri",
+   "equipe": "Top Girls Fassa Bortolo",
+   "out": 9
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sharon Spimi",
+   "equipe": "Top Girls Fassa Bortolo"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alessia Zambelli",
+   "equipe": "Top Girls Fassa Bortolo"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Susanne Andersen",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Teuntje Beekhuis",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Marte Berg Edseth",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sigrid Ytterhus Haugset",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mie Bjørndal Ottestad",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alessia Vigilia",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Linda Zanetti",
+   "equipe": "Uno-X Mobility",
+   "out": 9
+  },
+  {
+   "pcs_id": "",
+   "nom": "Gaia Segato",
+   "equipe": "Vini Fantini-BePink"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sofia Arici",
+   "equipe": "Vini Fantini-BePink"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Andrea Casagranda",
+   "equipe": "Vini Fantini-BePink"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Marina Garau Roca",
+   "equipe": "Vini Fantini-BePink"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Fariba Hashimi",
+   "equipe": "Vini Fantini-BePink"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Nora Jenčušová",
+   "equipe": "Vini Fantini-BePink",
+   "out": 9
+  },
+  {
+   "pcs_id": "",
+   "nom": "Irene Cagnazzo",
+   "equipe": "Vini Fantini-BePink"
+  }
+ ]
+}

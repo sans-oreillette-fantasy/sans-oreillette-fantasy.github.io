@@ -1,0 +1,565 @@
+{
+ "id": "2026-copenhagen-sprint-women-s-race",
+ "nom": "Copenhagen Sprint 2026 (femmes)",
+ "stages": {},
+ "finals": {},
+ "result": [
+  {
+   "rank": 1,
+   "pcs_id": "Lorena_Wiebes",
+   "nom": "Lorena Wiebes",
+   "equipe": "Team SD Worx–Protime"
+  },
+  {
+   "rank": 2,
+   "pcs_id": "Charlotte_Kool",
+   "nom": "Charlotte Kool",
+   "equipe": "Fenix–Premier Tech"
+  },
+  {
+   "rank": 3,
+   "pcs_id": "Nienke_Veenhoven",
+   "nom": "Nienke Veenhoven",
+   "equipe": "Visma–Lease a Bike"
+  },
+  {
+   "rank": 4,
+   "pcs_id": "Linda_Zanetti",
+   "nom": "Linda Zanetti",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "rank": 5,
+   "pcs_id": "Chiara_Consonni",
+   "nom": "Chiara Consonni",
+   "equipe": "Canyon//SRAM"
+  },
+  {
+   "rank": 6,
+   "pcs_id": "Elisa_Balsamo_(cyclist)",
+   "nom": "Elisa Balsamo",
+   "equipe": "Lidl–Trek"
+  },
+  {
+   "rank": 7,
+   "pcs_id": "Georgia_Baker",
+   "nom": "Georgia Baker",
+   "equipe": "Liv AlUla Jayco"
+  },
+  {
+   "rank": 8,
+   "pcs_id": "Amalie_Dideriksen",
+   "nom": "Amalie Dideriksen",
+   "equipe": "Denmark"
+  },
+  {
+   "rank": 9,
+   "pcs_id": "Maggie_Coles-Lyster",
+   "nom": "Maggie Coles-Lyster",
+   "equipe": "Human Powered Health"
+  },
+  {
+   "rank": 10,
+   "pcs_id": "Kathrin_Schweinberger",
+   "nom": "Kathrin Schweinberger",
+   "equipe": "Human Powered Health"
+  }
+ ],
+ "startlist": [
+  {
+   "pcs_id": "",
+   "nom": "Lorena Wiebes",
+   "equipe": "Team SD Worx-Protime"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Femke Gerritse",
+   "equipe": "Team SD Worx-Protime"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Barbara Guarischi",
+   "equipe": "Team SD Worx-Protime"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Julia Kopecky",
+   "equipe": "Team SD Worx-Protime"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Femke Markus",
+   "equipe": "Team SD Worx-Protime"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lisa van Belle",
+   "equipe": "Team SD Worx-Protime"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Elisa Balsamo",
+   "equipe": "Lidl-Trek"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lucinda Brand",
+   "equipe": "Lidl-Trek"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Clara Copponi",
+   "equipe": "Lidl-Trek"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lauretta Hanson",
+   "equipe": "Lidl-Trek"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Anna Henderson",
+   "equipe": "Lidl-Trek"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Felicity Wilson-Haffenden",
+   "equipe": "Lidl-Trek"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Chiara Consonni",
+   "equipe": "Canyon//SRAM"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Zoe Bäckstedt",
+   "equipe": "Canyon//SRAM"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Tiffany Cromwell",
+   "equipe": "Canyon//SRAM"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Agnieszka Skalniak",
+   "equipe": "Canyon//SRAM"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Maike van der Duin",
+   "equipe": "Canyon//SRAM"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Solbjørk Minke Anderson",
+   "equipe": "EF Education-Oatly"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Auke De Buysser",
+   "equipe": "EF Education-Oatly"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mirre Knaven",
+   "equipe": "EF Education-Oatly"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Caoimhe O'Brien",
+   "equipe": "EF Education-Oatly"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Babette van der Wolf",
+   "equipe": "EF Education-Oatly"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alexandra Volstad",
+   "equipe": "EF Education-Oatly"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Charlotte Kool",
+   "equipe": "Fenix-Premier Tech"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Millie Couzens",
+   "equipe": "Fenix-Premier Tech"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mylène de Zoete",
+   "equipe": "Fenix-Premier Tech"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Christina Schweinberger",
+   "equipe": "Fenix-Premier Tech"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Marthe Truyen",
+   "equipe": "Fenix-Premier Tech"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Fien Van Eynde",
+   "equipe": "Fenix-Premier Tech"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Yurani Blanco Calbet",
+   "equipe": "Human Powered Health"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Maggie Coles-Lyster",
+   "equipe": "Human Powered Health"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jente Koops",
+   "equipe": "Human Powered Health"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Katia Ragusa",
+   "equipe": "Human Powered Health"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Kathrin Schweinberger",
+   "equipe": "Human Powered Health"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Silvia Zanardi",
+   "equipe": "Human Powered Health"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Caroline Andersson",
+   "equipe": "Liv AlUla Jayco"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Georgia Baker",
+   "equipe": "Liv AlUla Jayco"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Noa Jansen",
+   "equipe": "Liv AlUla Jayco"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jeanne Korevaar",
+   "equipe": "Liv AlUla Jayco"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Quinty Ton",
+   "equipe": "Liv AlUla Jayco"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Matilde Vitillo",
+   "equipe": "Liv AlUla Jayco"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Rachele Barbieri",
+   "equipe": "Team Picnic PostNL"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Robyn Clay",
+   "equipe": "Team Picnic PostNL"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lucie Fityus",
+   "equipe": "Team Picnic PostNL"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mia Griffin",
+   "equipe": "Team Picnic PostNL"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Daniela Hezinová",
+   "equipe": "Team Picnic PostNL"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Nienke Veenhoven",
+   "equipe": "Team Visma | Lease a Bike"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Martina Fidanza",
+   "equipe": "Team Visma | Lease a Bike"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Daniek Hengeveld",
+   "equipe": "Team Visma | Lease a Bike"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lieke Nooijen",
+   "equipe": "Team Visma | Lease a Bike"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Katharina Sadnik",
+   "equipe": "Team Visma | Lease a Bike"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Margaux Vigié",
+   "equipe": "Team Visma | Lease a Bike"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Susanne Andersen",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Teuntje Beekhuis",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alberte Greve (ruta)",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Francesca Pellegrini",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Laura Tomasi",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Linda Zanetti",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Amalie Dideriksen",
+   "equipe": "Dinamarca"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Silje Weitze Antvorskov",
+   "equipe": "Dinamarca"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Laura Auerbach-Lind",
+   "equipe": "Dinamarca"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ellen Hjøllund Klinge",
+   "equipe": "Dinamarca"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Christina Bragh Lorenzen",
+   "equipe": "Dinamarca"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Olympia Bianca Norrid-Mortensen",
+   "equipe": "Dinamarca"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Senne Knaven",
+   "equipe": "Citymesh-Customm Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Julie Stockman",
+   "equipe": "Citymesh-Customm Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Yonna Van Dam",
+   "equipe": "Citymesh-Customm Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jony van den Eijnden",
+   "equipe": "Citymesh-Customm Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Femke van Goethem",
+   "equipe": "Citymesh-Customm Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Eline Van Rooijen",
+   "equipe": "Citymesh-Customm Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mieke Docx",
+   "equipe": "DAS-Hutchinson"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Tiffany Keep",
+   "equipe": "DAS-Hutchinson"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ellie Parry",
+   "equipe": "DAS-Hutchinson"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Julia Van Bokhoven",
+   "equipe": "DAS-Hutchinson"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Kamma Bergholt",
+   "equipe": "Hitec Products-Fluid Control"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Julia Borgström",
+   "equipe": "Hitec Products-Fluid Control"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alma Walther Møller Rasmussen",
+   "equipe": "Hitec Products-Fluid Control"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Kaja Rysz",
+   "equipe": "Hitec Products-Fluid Control"
+  },
+  {
+   "pcs_id": "",
+   "nom": "April Tacey",
+   "equipe": "Hitec Products-Fluid Control"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Nora Tveit",
+   "equipe": "Hitec Products-Fluid Control"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mathilde Cramer",
+   "equipe": "O'Shea Red Chilli Bikes"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Connie Hayes",
+   "equipe": "O'Shea Red Chilli Bikes"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ida Krickau Ketelsen",
+   "equipe": "O'Shea Red Chilli Bikes"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Karlijn Koops",
+   "equipe": "O'Shea Red Chilli Bikes"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Kaia Schmid",
+   "equipe": "O'Shea Red Chilli Bikes"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Maurène Trégouët",
+   "equipe": "O'Shea Red Chilli Bikes"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Misia Belotti",
+   "equipe": "Vini Fantini-BePink"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Andrea Casagranda",
+   "equipe": "Vini Fantini-BePink"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Marina Garau Roca",
+   "equipe": "Vini Fantini-BePink"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Vittoria Grassi",
+   "equipe": "Vini Fantini-BePink"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Nora Jenčušová",
+   "equipe": "Vini Fantini-BePink"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sonia Rossetti",
+   "equipe": "Vini Fantini-BePink"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Maira Susann Jasch",
+   "equipe": "REMBE® rad-net women"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Miriam Gerwig",
+   "equipe": "REMBE® rad-net women"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Hannah Kunz",
+   "equipe": "REMBE® rad-net women"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Selma Lantzsch",
+   "equipe": "REMBE® rad-net women"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Laura Süßemilch",
+   "equipe": "REMBE® rad-net women"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Clasificación",
+   "equipe": "REMBE® rad-net women"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Referencias",
+   "equipe": "REMBE® rad-net women"
+  }
+ ]
+}

@@ -1,0 +1,885 @@
+{
+ "id": "2026-grand-prix-de-larciano",
+ "nom": "Grand Prix de Larciano 2026",
+ "stages": {},
+ "finals": {},
+ "result": [
+  {
+   "rank": 1,
+   "pcs_id": "Tom_Pidcock",
+   "nom": "Tom Pidcock",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+  },
+  {
+   "rank": 2,
+   "pcs_id": "Christian_Scaroni",
+   "nom": "Christian Scaroni",
+   "equipe": "XDS Astana Team"
+  },
+  {
+   "rank": 3,
+   "pcs_id": "Anthon_Charmig",
+   "nom": "Anthon Charmig",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "rank": 4,
+   "pcs_id": "Roger_Adrià",
+   "nom": "Roger Adrià",
+   "equipe": "Movistar Team"
+  },
+  {
+   "rank": 5,
+   "pcs_id": "Alessandro_Fancellu",
+   "nom": "Alessandro Fancellu",
+   "equipe": "MBH Bank CSB Telecom Fort"
+  },
+  {
+   "rank": 6,
+   "pcs_id": "Antonio_Tiberi",
+   "nom": "Antonio Tiberi",
+   "equipe": "Team Bahrain Victorious"
+  },
+  {
+   "rank": 7,
+   "pcs_id": "Thomas_Gachignard",
+   "nom": "Thomas Gachignard",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "rank": 8,
+   "pcs_id": "Mathys_Rondel",
+   "nom": "Mathys Rondel",
+   "equipe": "Tudor Pro Cycling Team"
+  },
+  {
+   "rank": 9,
+   "pcs_id": "Ben_O'Connor_(cyclist)",
+   "nom": "Ben O'Connor",
+   "equipe": "Team Jayco–AlUla"
+  },
+  {
+   "rank": 10,
+   "pcs_id": "Romain_Grégoire",
+   "nom": "Romain Grégoire",
+   "equipe": "Groupama–FDJ United"
+  }
+ ],
+ "startlist": [
+  {
+   "pcs_id": "Jan_Christen",
+   "nom": "Jan Christen",
+   "equipe": "UAE Team Emirates XRG"
+  },
+  {
+   "pcs_id": "Filippo_Baroncini",
+   "nom": "Filippo Baroncini",
+   "equipe": "UAE Team Emirates XRG"
+  },
+  {
+   "pcs_id": "Igor_Arrieta",
+   "nom": "Igor Arrieta",
+   "equipe": "UAE Team Emirates XRG"
+  },
+  {
+   "pcs_id": "Vegard_Stake_Laengen",
+   "nom": "Vegard Stake Laengen",
+   "equipe": "UAE Team Emirates XRG"
+  },
+  {
+   "pcs_id": "Adrià_Pericas",
+   "nom": "Adrià Pericas",
+   "equipe": "UAE Team Emirates XRG"
+  },
+  {
+   "pcs_id": "António_Morgado",
+   "nom": "António Morgado",
+   "equipe": "UAE Team Emirates XRG"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jaime Torres",
+   "equipe": "UAE Team Emirates XRG"
+  },
+  {
+   "pcs_id": "Antonio_Tiberi",
+   "nom": "Antonio Tiberi",
+   "equipe": "Team Bahrain Victorious"
+  },
+  {
+   "pcs_id": "Kamil_Gradek",
+   "nom": "Kamil Gradek",
+   "equipe": "Team Bahrain Victorious"
+  },
+  {
+   "pcs_id": "Rainer_Kepplinger",
+   "nom": "Rainer Kepplinger",
+   "equipe": "Team Bahrain Victorious"
+  },
+  {
+   "pcs_id": "Lenny_Martinez_(cyclist)",
+   "nom": "Lenny Martinez",
+   "equipe": "Team Bahrain Victorious"
+  },
+  {
+   "pcs_id": "Fran_Miholjević",
+   "nom": "Fran Miholjević",
+   "equipe": "Team Bahrain Victorious"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Bálint Feldhoffer",
+   "equipe": "Team Bahrain Victorious"
+  },
+  {
+   "pcs_id": "Max_van_der_Meulen",
+   "nom": "Max van der Meulen",
+   "equipe": "Team Bahrain Victorious"
+  },
+  {
+   "pcs_id": "Samuele_Battistella",
+   "nom": "Samuele Battistella",
+   "equipe": "EF Education–EasyPost"
+  },
+  {
+   "pcs_id": "Jefferson_Alexander_Cepeda",
+   "nom": "Jefferson Alexander Cepeda",
+   "equipe": "EF Education–EasyPost"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Joshua Golliker",
+   "equipe": "EF Education–EasyPost"
+  },
+  {
+   "pcs_id": "Mikkel_Frølich_Honoré",
+   "nom": "Mikkel Frølich Honoré",
+   "equipe": "EF Education–EasyPost"
+  },
+  {
+   "pcs_id": "Lukas_Nerurkar",
+   "nom": "Lukas Nerurkar",
+   "equipe": "EF Education–EasyPost"
+  },
+  {
+   "pcs_id": "Neilson_Powless",
+   "nom": "Neilson Powless",
+   "equipe": "EF Education–EasyPost"
+  },
+  {
+   "pcs_id": "Jardi_Christiaan_van_der_Lee",
+   "nom": "Jardi Christiaan van der Lee",
+   "equipe": "EF Education–EasyPost"
+  },
+  {
+   "pcs_id": "Romain_Grégoire",
+   "nom": "Romain Grégoire",
+   "equipe": "Groupama–FDJ United"
+  },
+  {
+   "pcs_id": "Kevin_Geniets",
+   "nom": "Kevin Geniets",
+   "equipe": "Groupama–FDJ United"
+  },
+  {
+   "pcs_id": "Lorenzo_Germani",
+   "nom": "Lorenzo Germani",
+   "equipe": "Groupama–FDJ United"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Baptiste Grégoire",
+   "equipe": "Groupama–FDJ United"
+  },
+  {
+   "pcs_id": "Maxime_Decomble",
+   "nom": "Maxime Decomble",
+   "equipe": "Groupama–FDJ United"
+  },
+  {
+   "pcs_id": "Josh_Kench",
+   "nom": "Josh Kench",
+   "equipe": "Groupama–FDJ United"
+  },
+  {
+   "pcs_id": "Brieuc_Rolland",
+   "nom": "Brieuc Rolland",
+   "equipe": "Groupama–FDJ United"
+  },
+  {
+   "pcs_id": "Natnael_Tesfatsion",
+   "nom": "Natnael Tesfatsion",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jefferson Cepeda",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "Juan_Pedro_López",
+   "nom": "Juan Pedro López",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "Lorenzo_Milesi",
+   "nom": "Lorenzo Milesi",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mattia Proietti Gagliardoni",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "Einer_Rubio",
+   "nom": "Einer Rubio",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "Roger_Adrià",
+   "nom": "Roger Adrià",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "Oliver_Bleddyn",
+   "nom": "Oliver Bleddyn",
+   "equipe": "Team Jayco–AlUla"
+  },
+  {
+   "pcs_id": "Filippo_Conca",
+   "nom": "Filippo Conca",
+   "equipe": "Team Jayco–AlUla"
+  },
+  {
+   "pcs_id": "Felix_Engelhardt",
+   "nom": "Felix Engelhardt",
+   "equipe": "Team Jayco–AlUla"
+  },
+  {
+   "pcs_id": "",
+   "nom": "David Gaffney",
+   "equipe": "Team Jayco–AlUla"
+  },
+  {
+   "pcs_id": "Ben_O'Connor_(cyclist)",
+   "nom": "Ben O'Connor",
+   "equipe": "Team Jayco–AlUla"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Giacomo Serangeli",
+   "equipe": "Team Jayco–AlUla"
+  },
+  {
+   "pcs_id": "Andrea_Vendrame",
+   "nom": "Andrea Vendrame",
+   "equipe": "Team Jayco–AlUla"
+  },
+  {
+   "pcs_id": "Anders_Halland_Johannessen",
+   "nom": "Anders Halland Johannessen",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "pcs_id": "Anthon_Charmig",
+   "nom": "Anthon Charmig",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "pcs_id": "Markus_Hoelgaard",
+   "nom": "Markus Hoelgaard",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "pcs_id": "Martin_Urianstad",
+   "nom": "Martin Urianstad",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "pcs_id": "Johannes_Kulset",
+   "nom": "Johannes Kulset",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "pcs_id": "Sakarias_Koller_Løland",
+   "nom": "Sakarias Koller Løland",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Toralf Rydningen Martinsen",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "pcs_id": "Christian_Scaroni",
+   "nom": "Christian Scaroni",
+   "equipe": "XDS Astana Team"
+  },
+  {
+   "pcs_id": "Alberto_Bettiol",
+   "nom": "Alberto Bettiol",
+   "equipe": "XDS Astana Team"
+  },
+  {
+   "pcs_id": "Sergio_Higuita",
+   "nom": "Sergio Higuita",
+   "equipe": "XDS Astana Team"
+  },
+  {
+   "pcs_id": "Davide_Ballerini",
+   "nom": "Davide Ballerini",
+   "equipe": "XDS Astana Team"
+  },
+  {
+   "pcs_id": "Diego_Ulissi",
+   "nom": "Diego Ulissi",
+   "equipe": "XDS Astana Team"
+  },
+  {
+   "pcs_id": "Clément_Champoussin",
+   "nom": "Clément Champoussin",
+   "equipe": "XDS Astana Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Nicolas Vinokourov",
+   "equipe": "XDS Astana Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Luca Covili",
+   "equipe": "Bardiani CSF 7 Saber"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Edward Cruz",
+   "equipe": "Bardiani CSF 7 Saber"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Martín Herreño",
+   "equipe": "Bardiani CSF 7 Saber"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Luca Paletti",
+   "equipe": "Bardiani CSF 7 Saber"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Vicente Rojas",
+   "equipe": "Bardiani CSF 7 Saber"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alex Tolio",
+   "equipe": "Bardiani CSF 7 Saber"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Filippo Turconi",
+   "equipe": "Bardiani CSF 7 Saber"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Daniel Cavia",
+   "equipe": "Burgos-Burpellet-BH"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Hugo de la Calle",
+   "equipe": "Burgos-Burpellet-BH"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Eric Fagúndez",
+   "equipe": "Burgos-Burpellet-BH"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Carlos García Pierna",
+   "equipe": "Burgos-Burpellet-BH"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Merhawi Kudus",
+   "equipe": "Burgos-Burpellet-BH"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lorenzo Quartucci",
+   "equipe": "Burgos-Burpellet-BH"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jambaljamts Sainbayar",
+   "equipe": "Burgos-Burpellet-BH"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Julen Arriola-Bengoa",
+   "equipe": "Caja Rural–Seguros RGA"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sebastian Berwick",
+   "equipe": "Caja Rural–Seguros RGA"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Joan Bou",
+   "equipe": "Caja Rural–Seguros RGA"
+  },
+  {
+   "pcs_id": "Jan_Castellon",
+   "nom": "Jan Castellon",
+   "equipe": "Caja Rural–Seguros RGA"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alex Molenaar",
+   "equipe": "Caja Rural–Seguros RGA"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Stefano Oldani",
+   "equipe": "Caja Rural–Seguros RGA"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Gorka Sorarrain",
+   "equipe": "Caja Rural–Seguros RGA"
+  },
+  {
+   "pcs_id": "Alex_Aranburu",
+   "nom": "Alex Aranburu",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Simon Carr",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "Ion_Izagirre",
+   "nom": "Ion Izagirre",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sam Maisonobe",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jamie Meehan",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Dylan Teuns",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "Benjamin_Thomas_(cyclist)",
+   "nom": "Benjamin Thomas",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Xabier Berasategi",
+   "equipe": "Groupama–FDJ United"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jon Agirre",
+   "equipe": "Groupama–FDJ United"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jonathan Lastra",
+   "equipe": "Groupama–FDJ United"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Iker Mintegi",
+   "equipe": "Groupama–FDJ United"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jokin Murguialday",
+   "equipe": "Groupama–FDJ United"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mikel Bizkarra",
+   "equipe": "Groupama–FDJ United"
+  },
+  {
+   "pcs_id": "Guillaume_Martin",
+   "nom": "Guillaume Martin",
+   "equipe": "Groupama–FDJ United"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alessandro Fancellu",
+   "equipe": "XDS Astana Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Luca Cretti",
+   "equipe": "XDS Astana Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Diego Bracalente",
+   "equipe": "XDS Astana Team"
+  },
+  {
+   "pcs_id": "Florian_Samuel_Kajamini",
+   "nom": "Florian Samuel Kajamini",
+   "equipe": "XDS Astana Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lorenzo Masciarelli",
+   "equipe": "XDS Astana Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alessandro Verre",
+   "equipe": "XDS Astana Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Samuele Zoccarato",
+   "equipe": "XDS Astana Team"
+  },
+  {
+   "pcs_id": "Thomas_Pidcock",
+   "nom": "Thomas Pidcock",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+  },
+  {
+   "pcs_id": "Sjoerd_Bax",
+   "nom": "Sjoerd Bax",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Oliver Sims",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+  },
+  {
+   "pcs_id": "Quinten_Hermans",
+   "nom": "Quinten Hermans",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+  },
+  {
+   "pcs_id": "Nicolò_Parisini",
+   "nom": "Nicolò Parisini",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Joseph Pidcock",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Matteo Badilatti",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Domenico Pozzovivo",
+   "equipe": "Solution Tech NIPPO Rali"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Matteo Fabbro",
+   "equipe": "Solution Tech NIPPO Rali"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Roberto Carlos González",
+   "equipe": "Solution Tech NIPPO Rali"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ben Granger",
+   "equipe": "Solution Tech NIPPO Rali"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Samuel Bertolli",
+   "equipe": "Solution Tech NIPPO Rali"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Kyrylo Tsarenko",
+   "equipe": "Solution Tech NIPPO Rali"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Santiago Umba",
+   "equipe": "Solution Tech NIPPO Rali"
+  },
+  {
+   "pcs_id": "Ludovico_Crescioli",
+   "nom": "Ludovico Crescioli",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "Mattia_Bais",
+   "nom": "Mattia Bais",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Fabrizio Crozzolo",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Andrea Mifsud",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Francisco Muñoz",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Thomas Pesenti",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Fernando Tercero",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "Nicolas_Breuillard",
+   "nom": "Nicolas Breuillard",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mathieu Burgaudeau",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Joris Delbove",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "pcs_id": "Alexandre_Delettre",
+   "nom": "Alexandre Delettre",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Thomas Gachignard",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "pcs_id": "Jordan_Jegat",
+   "nom": "Jordan Jegat",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "pcs_id": "Mattéo_Vercher",
+   "nom": "Mattéo Vercher",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "pcs_id": "Michael_Storer",
+   "nom": "Michael Storer",
+   "equipe": "Tudor Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jan Huber",
+   "equipe": "Tudor Pro Cycling Team"
+  },
+  {
+   "pcs_id": "Lennart_Jasch",
+   "nom": "Lennart Jasch",
+   "equipe": "Tudor Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Aivaras Mikutis",
+   "equipe": "Tudor Pro Cycling Team"
+  },
+  {
+   "pcs_id": "Mathys_Rondel",
+   "nom": "Mathys Rondel",
+   "equipe": "Tudor Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Diego Casagrande",
+   "equipe": "Tudor Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Luc Wirtgen",
+   "equipe": "Tudor Pro Cycling Team"
+  },
+  {
+   "pcs_id": "Wout_Poels",
+   "nom": "Wout Poels",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Hartthijs de Vries",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jelle Johannink",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sergio Meris",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jannis Peter",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Cedrik Bakke Christophersen",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Abram Stockman",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Diego Nembrini",
+   "equipe": "General Store-Essegibi-F.lli Curia"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Andrea Cobalchini",
+   "equipe": "General Store-Essegibi-F.lli Curia"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Giacomo Dentelli",
+   "equipe": "General Store-Essegibi-F.lli Curia"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Thomas Gamba",
+   "equipe": "General Store-Essegibi-F.lli Curia"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Andrii Ponomar",
+   "equipe": "General Store-Essegibi-F.lli Curia"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Cristian Remelli",
+   "equipe": "General Store-Essegibi-F.lli Curia"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Thomas Rossetti",
+   "equipe": "General Store-Essegibi-F.lli Curia"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Riccardo Biondani",
+   "equipe": "Gragnano Sporting Club"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Carlo Cortesi",
+   "equipe": "Gragnano Sporting Club"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Piergiorgio Cozzani",
+   "equipe": "Gragnano Sporting Club"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Simone Lucca",
+   "equipe": "Gragnano Sporting Club"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Soh Narumi",
+   "equipe": "Gragnano Sporting Club"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Francesco Tessari",
+   "equipe": "Gragnano Sporting Club"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ivan Troia",
+   "equipe": "Gragnano Sporting Club"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Andrea Cantoni",
+   "equipe": "MG.K Vis Costruzioni e Ambiente"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Tommaso Alunni",
+   "equipe": "MG.K Vis Costruzioni e Ambiente"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Matthew Kingston",
+   "equipe": "MG.K Vis Costruzioni e Ambiente"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Maksim Mishankov",
+   "equipe": "MG.K Vis Costruzioni e Ambiente"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Francesco Parravano",
+   "equipe": "MG.K Vis Costruzioni e Ambiente"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Matteo Spreafico",
+   "equipe": "MG.K Vis Costruzioni e Ambiente"
+  },
+  {
+   "pcs_id": "",
+   "nom": "George Wood",
+   "equipe": "MG.K Vis Costruzioni e Ambiente"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Clasificación",
+   "equipe": "MG.K Vis Costruzioni e Ambiente"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Referencias",
+   "equipe": "MG.K Vis Costruzioni e Ambiente"
+  }
+ ]
+}

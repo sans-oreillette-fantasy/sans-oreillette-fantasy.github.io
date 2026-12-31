@@ -1,0 +1,687 @@
+{
+ "id": "2026-itzulia-women",
+ "nom": "Itzulia Women 2026",
+ "stages": {
+  "1": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Mischa_Bredewold",
+     "nom": "Mischa Bredewold",
+     "equipe": "Team SD Worx–Protime"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Yara_Kastelijn",
+     "nom": "Yara Kastelijn",
+     "equipe": "Fenix–Premier Tech"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Riejanne_Markus",
+     "nom": "Riejanne Markus",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Lauren_Dickson",
+     "nom": "Lauren Dickson",
+     "equipe": "FDJ United–Suez"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Antonia_Niedermaier",
+     "nom": "Antonia Niedermaier",
+     "equipe": "Canyon//SRAM Zondacrypto"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Liane_Lippert",
+     "nom": "Liane Lippert",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Usoa_Ostolaza",
+     "nom": "Usoa Ostolaza",
+     "equipe": "Laboral Kutxa–Fundación Euskadi"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Dominika_Włodarczyk",
+     "nom": "Dominika Włodarczyk",
+     "equipe": "UAE Team ADQ"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Ricarda_Bauernfeind",
+     "nom": "Ricarda Bauernfeind",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Letizia_Borghesi",
+     "nom": "Letizia Borghesi",
+     "equipe": "AG Insurance–Soudal"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Mischa_Bredewold",
+     "nom": "Mischa Bredewold",
+     "equipe": "Team SD Worx–Protime"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Yara_Kastelijn",
+     "nom": "Yara Kastelijn",
+     "equipe": "Fenix–Premier Tech"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Riejanne_Markus",
+     "nom": "Riejanne Markus",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Lauren_Dickson",
+     "nom": "Lauren Dickson",
+     "equipe": "FDJ United–Suez"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Antonia_Niedermaier",
+     "nom": "Antonia Niedermaier",
+     "equipe": "Canyon//SRAM Zondacrypto"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Évita_Muzic",
+     "nom": "Évita Muzic",
+     "equipe": "FDJ United–Suez"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Juliette_Berthet",
+     "nom": "Juliette Berthet",
+     "equipe": "FDJ United–Suez"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Liane_Lippert",
+     "nom": "Liane Lippert",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Usoa_Ostolaza",
+     "nom": "Usoa Ostolaza",
+     "equipe": "Laboral Kutxa–Fundación Euskadi"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Dominika_Włodarczyk",
+     "nom": "Dominika Włodarczyk",
+     "equipe": "UAE Team ADQ"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Mischa_Bredewold",
+     "nom": "Mischa Bredewold"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Yara_Kastelijn",
+     "nom": "Yara Kastelijn"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Ema Comte"
+    }
+   }
+  },
+  "2": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Dominika_Włodarczyk",
+     "nom": "Dominika Włodarczyk",
+     "equipe": "UAE Team ADQ"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Mischa_Bredewold",
+     "nom": "Mischa Bredewold",
+     "equipe": "Team SD Worx–Protime"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Shirin_van_Anrooij",
+     "nom": "Shirin van Anrooij",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Liane_Lippert",
+     "nom": "Liane Lippert",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Letizia_Borghesi",
+     "nom": "Letizia Borghesi",
+     "equipe": "AG Insurance–Soudal"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Usoa_Ostolaza",
+     "nom": "Usoa Ostolaza",
+     "equipe": "Laboral Kutxa–Fundación Euskadi"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Caroline_Andersson",
+     "nom": "Caroline Andersson",
+     "equipe": "Liv AlUla Jayco"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Yara_Kastelijn",
+     "nom": "Yara Kastelijn",
+     "equipe": "Fenix–Premier Tech"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "",
+     "nom": "Émilie Morier",
+     "equipe": "St. Michel–Preference Home–Auber93"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Riejanne_Markus",
+     "nom": "Riejanne Markus",
+     "equipe": "Lidl–Trek"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Mischa_Bredewold",
+     "nom": "Mischa Bredewold",
+     "equipe": "Team SD Worx–Protime"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Yara_Kastelijn",
+     "nom": "Yara Kastelijn",
+     "equipe": "Fenix–Premier Tech"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Riejanne_Markus",
+     "nom": "Riejanne Markus",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Lauren_Dickson",
+     "nom": "Lauren Dickson",
+     "equipe": "FDJ United–Suez"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Antonia_Niedermaier",
+     "nom": "Antonia Niedermaier",
+     "equipe": "Canyon//SRAM Zondacrypto"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Dominika_Włodarczyk",
+     "nom": "Dominika Włodarczyk",
+     "equipe": "UAE Team ADQ"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Liane_Lippert",
+     "nom": "Liane Lippert",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Évita_Muzic",
+     "nom": "Évita Muzic",
+     "equipe": "FDJ United–Suez"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Juliette_Berthet",
+     "nom": "Juliette Berthet",
+     "equipe": "FDJ United–Suez"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Usoa_Ostolaza",
+     "nom": "Usoa Ostolaza",
+     "equipe": "Laboral Kutxa–Fundación Euskadi"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Mischa_Bredewold",
+     "nom": "Mischa Bredewold"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Yara_Kastelijn",
+     "nom": "Yara Kastelijn"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Ema Comte"
+    }
+   }
+  },
+  "3": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Dominika_Włodarczyk",
+     "nom": "Dominika Włodarczyk",
+     "equipe": "UAE Team ADQ"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Évita_Muzic",
+     "nom": "Évita Muzic",
+     "equipe": "FDJ United–Suez"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Lauren_Dickson",
+     "nom": "Lauren Dickson",
+     "equipe": "FDJ United–Suez"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Usoa_Ostolaza",
+     "nom": "Usoa Ostolaza",
+     "equipe": "Laboral Kutxa–Fundación Euskadi"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Yara_Kastelijn",
+     "nom": "Yara Kastelijn",
+     "equipe": "Fenix–Premier Tech"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Mischa_Bredewold",
+     "nom": "Mischa Bredewold",
+     "equipe": "Team SD Worx–Protime"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Juliette_Berthet",
+     "nom": "Juliette Berthet",
+     "equipe": "FDJ United–Suez"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Antonia_Niedermaier",
+     "nom": "Antonia Niedermaier",
+     "equipe": "Canyon//SRAM Zondacrypto"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Riejanne_Markus",
+     "nom": "Riejanne Markus",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Ricarda_Bauernfeind",
+     "nom": "Ricarda Bauernfeind",
+     "equipe": "Lidl–Trek"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Mischa_Bredewold",
+     "nom": "Mischa Bredewold",
+     "equipe": "Team SD Worx–Protime"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Yara_Kastelijn",
+     "nom": "Yara Kastelijn",
+     "equipe": "Fenix–Premier Tech"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Lauren_Dickson",
+     "nom": "Lauren Dickson",
+     "equipe": "FDJ United–Suez"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Riejanne_Markus",
+     "nom": "Riejanne Markus",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Antonia_Niedermaier",
+     "nom": "Antonia Niedermaier",
+     "equipe": "Canyon//SRAM Zondacrypto"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Évita_Muzic",
+     "nom": "Évita Muzic",
+     "equipe": "FDJ United–Suez"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Usoa_Ostolaza",
+     "nom": "Usoa Ostolaza",
+     "equipe": "Laboral Kutxa–Fundación Euskadi"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Juliette_Berthet",
+     "nom": "Juliette Berthet",
+     "equipe": "FDJ United–Suez"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Dominika_Włodarczyk",
+     "nom": "Dominika Włodarczyk",
+     "equipe": "UAE Team ADQ"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Ricarda_Bauernfeind",
+     "nom": "Ricarda Bauernfeind",
+     "equipe": "Lidl–Trek"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Mischa_Bredewold",
+     "nom": "Mischa Bredewold"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Yara_Kastelijn",
+     "nom": "Yara Kastelijn"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Ema Comte"
+    }
+   }
+  }
+ },
+ "finals": {
+  "cg": [
+   {
+    "rank": 1,
+    "pcs_id": "Mischa_Bredewold",
+    "nom": "Mischa Bredewold",
+    "equipe": "Team SD Worx–Protime"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Yara_Kastelijn",
+    "nom": "Yara Kastelijn",
+    "equipe": "Fenix–Premier Tech"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Lauren_Dickson",
+    "nom": "Lauren Dickson",
+    "equipe": "FDJ United–Suez"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Riejanne_Markus",
+    "nom": "Riejanne Markus",
+    "equipe": "Lidl–Trek"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Antonia_Niedermaier",
+    "nom": "Antonia Niedermaier",
+    "equipe": "Canyon//SRAM Zondacrypto"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Évita_Muzic",
+    "nom": "Évita Muzic",
+    "equipe": "FDJ United–Suez"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Usoa_Ostolaza",
+    "nom": "Usoa Ostolaza",
+    "equipe": "Laboral Kutxa–Fundación Euskadi"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Juliette_Berthet",
+    "nom": "Juliette Berthet",
+    "equipe": "FDJ United–Suez"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Dominika_Włodarczyk",
+    "nom": "Dominika Włodarczyk",
+    "equipe": "UAE Team ADQ"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Ricarda_Bauernfeind",
+    "nom": "Ricarda Bauernfeind",
+    "equipe": "Lidl–Trek"
+   }
+  ],
+  "pts": [
+   {
+    "rank": 1,
+    "pcs_id": "Mischa_Bredewold",
+    "nom": "Mischa Bredewold",
+    "equipe": "Team SD Worx–Protime"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Dominika_Włodarczyk",
+    "nom": "Dominika Włodarczyk",
+    "equipe": "UAE Team ADQ"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Liane_Lippert",
+    "nom": "Liane Lippert",
+    "equipe": "Movistar Team"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Usoa_Ostolaza",
+    "nom": "Usoa Ostolaza",
+    "equipe": "Laboral Kutxa–Fundación Euskadi"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Yara_Kastelijn",
+    "nom": "Yara Kastelijn",
+    "equipe": "Fenix–Premier Tech"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Évita_Muzic",
+    "nom": "Évita Muzic",
+    "equipe": "FDJ United–Suez"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Lauren_Dickson",
+    "nom": "Lauren Dickson",
+    "equipe": "FDJ United–Suez"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Riejanne_Markus",
+    "nom": "Riejanne Markus",
+    "equipe": "Lidl–Trek"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Letizia_Borghesi",
+    "nom": "Letizia Borghesi",
+    "equipe": "AG Insurance–Soudal"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Antonia_Niedermaier",
+    "nom": "Antonia Niedermaier",
+    "equipe": "Canyon//SRAM Zondacrypto"
+   }
+  ],
+  "mont": [
+   {
+    "rank": 1,
+    "pcs_id": "Yara_Kastelijn",
+    "nom": "Yara Kastelijn",
+    "equipe": "Fenix–Premier Tech"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Antonia_Niedermaier",
+    "nom": "Antonia Niedermaier",
+    "equipe": "Canyon//SRAM Zondacrypto"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Lauren_Dickson",
+    "nom": "Lauren Dickson",
+    "equipe": "FDJ United–Suez"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Steffi_Häberlin",
+    "nom": "Steffi Häberlin",
+    "equipe": "Team SD Worx–Protime"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Nikola_Nosková",
+    "nom": "Nikola Nosková",
+    "equipe": "Cofidis"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Soraya_Paladin",
+    "nom": "Soraya Paladin",
+    "equipe": "Canyon//SRAM Zondacrypto"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Nina_Berton",
+    "nom": "Nina Berton",
+    "equipe": "EF Education–Oatly"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Léa_Curinier",
+    "nom": "Léa Curinier",
+    "equipe": "FDJ United–Suez"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Megan_Arens",
+    "nom": "Megan Arens",
+    "equipe": "Team Picnic–PostNL"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Loes_Adegeest",
+    "nom": "Loes Adegeest",
+    "equipe": "Lidl–Trek"
+   }
+  ],
+  "jeunes": [
+   {
+    "rank": 1,
+    "pcs_id": "",
+    "nom": "Ema Comte",
+    "equipe": "Cofidis"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Talia_Appleton",
+    "nom": "Talia Appleton",
+    "equipe": "Liv AlUla Jayco"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Megan_Arens",
+    "nom": "Megan Arens",
+    "equipe": "Team Picnic–PostNL"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Paula_Ostiz",
+    "nom": "Paula Ostiz",
+    "equipe": "Movistar Team"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Justyna_Czapla",
+    "nom": "Justyna Czapla",
+    "equipe": "Canyon//SRAM Zondacrypto"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Mirre_Knaven",
+    "nom": "Mirre Knaven",
+    "equipe": "EF Education–Oatly"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Stina_Kagevi",
+    "nom": "Stina Kagevi",
+    "equipe": "EF Education–Oatly"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Wilma_Aintila",
+    "nom": "Wilma Aintila",
+    "equipe": "Canyon//SRAM Zondacrypto"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Eglantine_Rayer",
+    "nom": "Eglantine Rayer",
+    "equipe": "FDJ United–Suez"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Mara_Roldan",
+    "nom": "Mara Roldan",
+    "equipe": "Team Picnic–PostNL"
+   }
+  ]
+ },
+ "result": [],
+ "startlist": []
+}

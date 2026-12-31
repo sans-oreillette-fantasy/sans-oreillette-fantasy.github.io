@@ -1,0 +1,1581 @@
+{
+ "id": "2026-tour-d-allemagne",
+ "nom": "Tour d'Allemagne 2026",
+ "stages": {
+  "0": {
+   "res": [
+    {
+     "rank": 1,
+     "nom": "1",
+     "equipe": "UAE Team Emirates XRG",
+     "pcs_id": ""
+    },
+    {
+     "rank": 2,
+     "nom": "2",
+     "equipe": "Soudal Quick-Step",
+     "pcs_id": ""
+    },
+    {
+     "rank": 3,
+     "nom": "3",
+     "equipe": "Soudal Quick-Step",
+     "pcs_id": ""
+    },
+    {
+     "rank": 4,
+     "nom": "4",
+     "equipe": "Tudor Pro Cycling Team",
+     "pcs_id": ""
+    },
+    {
+     "rank": 5,
+     "nom": "5",
+     "equipe": "Soudal Quick-Step",
+     "pcs_id": ""
+    },
+    {
+     "rank": 6,
+     "nom": "6",
+     "equipe": "Cofidis",
+     "pcs_id": ""
+    },
+    {
+     "rank": 7,
+     "nom": "7",
+     "equipe": "UAE Team Emirates XRG",
+     "pcs_id": ""
+    },
+    {
+     "rank": 8,
+     "nom": "8",
+     "equipe": "Lidl-Trek",
+     "pcs_id": ""
+    },
+    {
+     "rank": 9,
+     "nom": "9",
+     "equipe": "Alpecin-Premier Tech",
+     "pcs_id": ""
+    },
+    {
+     "rank": 10,
+     "nom": "10",
+     "equipe": "Unibet Rose Rockets",
+     "pcs_id": ""
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "nom": "1",
+     "equipe": "UAE Team Emirates XRG",
+     "pcs_id": ""
+    },
+    {
+     "rank": 2,
+     "nom": "2",
+     "equipe": "Soudal Quick-Step",
+     "pcs_id": ""
+    },
+    {
+     "rank": 3,
+     "nom": "3",
+     "equipe": "Soudal Quick-Step",
+     "pcs_id": ""
+    },
+    {
+     "rank": 4,
+     "nom": "4",
+     "equipe": "Tudor Pro Cycling Team",
+     "pcs_id": ""
+    },
+    {
+     "rank": 5,
+     "nom": "5",
+     "equipe": "Soudal Quick-Step",
+     "pcs_id": ""
+    },
+    {
+     "rank": 6,
+     "nom": "6",
+     "equipe": "Cofidis",
+     "pcs_id": ""
+    },
+    {
+     "rank": 7,
+     "nom": "7",
+     "equipe": "UAE Team Emirates XRG",
+     "pcs_id": ""
+    },
+    {
+     "rank": 8,
+     "nom": "8",
+     "equipe": "Lidl-Trek",
+     "pcs_id": ""
+    },
+    {
+     "rank": 9,
+     "nom": "9",
+     "equipe": "Alpecin-Premier Tech",
+     "pcs_id": ""
+    },
+    {
+     "rank": 10,
+     "nom": "10",
+     "equipe": "Unibet Rose Rockets",
+     "pcs_id": ""
+    }
+   ]
+  },
+  "1": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Louis_Barré",
+     "nom": "Louis Barré",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Isaac_del_Toro",
+     "nom": "Isaac del Toro",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Giulio_Ciccone",
+     "nom": "Giulio Ciccone",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Natnael_Tesfatsion",
+     "nom": "Natnael Tesfatsion",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Edoardo_Zambanini",
+     "nom": "Edoardo Zambanini",
+     "equipe": "Team Bahrain Victorious"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Bart_Lemmen",
+     "nom": "Bart Lemmen",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Marc_Hirschi",
+     "nom": "Marc Hirschi",
+     "equipe": "Tudor Pro Cycling Team"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Tijmen_Graat",
+     "nom": "Tijmen Graat",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Mathieu_Burgaudeau",
+     "nom": "Mathieu Burgaudeau",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Max_Schachmann",
+     "nom": "Max Schachmann",
+     "equipe": "Soudal–Quick-Step"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Louis_Barré",
+     "nom": "Louis Barré",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Isaac_del_Toro",
+     "nom": "Isaac del Toro",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Giulio_Ciccone",
+     "nom": "Giulio Ciccone",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Edoardo_Zambanini",
+     "nom": "Edoardo Zambanini",
+     "equipe": "Team Bahrain Victorious"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Andrea_Raccagni",
+     "nom": "Andrea Raccagni",
+     "equipe": "Soudal–Quick-Step"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Natnael_Tesfatsion",
+     "nom": "Natnael Tesfatsion",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Benjamin_Thomas_(cyclist)",
+     "nom": "Benjamin Thomas",
+     "equipe": "Cofidis"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Bart_Lemmen",
+     "nom": "Bart Lemmen",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Tibor_Del_Grosso",
+     "nom": "Tibor Del Grosso",
+     "equipe": "Alpecin–Premier Tech"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Gorka_Sorarrain",
+     "nom": "Gorka Sorarrain",
+     "equipe": "Caja Rural–Seguros RGA"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Isaac_del_Toro",
+     "nom": "Isaac del Toro"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Miguel_Heidemann",
+     "nom": "Miguel Heidemann"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Isaac_del_Toro",
+     "nom": "Isaac del Toro"
+    }
+   }
+  },
+  "2": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Alessio_Magagnotti",
+     "nom": "Alessio Magagnotti",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Paul_Magnier",
+     "nom": "Paul Magnier",
+     "equipe": "Soudal–Quick-Step"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Iúri_Leitão",
+     "nom": "Iúri Leitão",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Max_Walscheid",
+     "nom": "Max Walscheid",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Phil_Bauhaus",
+     "nom": "Phil Bauhaus",
+     "equipe": "Team Bahrain Victorious"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Tobias_Müller_(cyclist)",
+     "nom": "Tobias Müller",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "John_Degenkolb",
+     "nom": "John Degenkolb",
+     "equipe": "Team Picnic–PostNL"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Jenthe_Biermans",
+     "nom": "Jenthe Biermans",
+     "equipe": "Cofidis"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Henri_Uhlig",
+     "nom": "Henri Uhlig",
+     "equipe": "Alpecin–Premier Tech"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Marco_Haller_(cyclist)",
+     "nom": "Marco Haller",
+     "equipe": "Tudor Pro Cycling Team"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Louis_Barré",
+     "nom": "Louis Barré",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Isaac_del_Toro",
+     "nom": "Isaac del Toro",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Giulio_Ciccone",
+     "nom": "Giulio Ciccone",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Edoardo_Zambanini",
+     "nom": "Edoardo Zambanini",
+     "equipe": "Team Bahrain Victorious"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Andrea_Raccagni",
+     "nom": "Andrea Raccagni",
+     "equipe": "Soudal–Quick-Step"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Natnael_Tesfatsion",
+     "nom": "Natnael Tesfatsion",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Benjamin_Thomas_(cyclist)",
+     "nom": "Benjamin Thomas",
+     "equipe": "Cofidis"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Bart_Lemmen",
+     "nom": "Bart Lemmen",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Tibor_Del_Grosso",
+     "nom": "Tibor Del Grosso",
+     "equipe": "Alpecin–Premier Tech"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Mathias_Vacek",
+     "nom": "Mathias Vacek",
+     "equipe": "Lidl–Trek"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Isaac_del_Toro",
+     "nom": "Isaac del Toro"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Ole Theiler"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Isaac_del_Toro",
+     "nom": "Isaac del Toro"
+    }
+   }
+  },
+  "3": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Giulio_Pellizzari",
+     "nom": "Giulio Pellizzari",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Isaac_del_Toro",
+     "nom": "Isaac del Toro",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Marc_Hirschi",
+     "nom": "Marc Hirschi",
+     "equipe": "Tudor Pro Cycling Team"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Senna_Remijn",
+     "nom": "Senna Remijn",
+     "equipe": "Alpecin–Premier Tech"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Andrea_Raccagni",
+     "nom": "Andrea Raccagni",
+     "equipe": "Soudal–Quick-Step"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Natnael_Tesfatsion",
+     "nom": "Natnael Tesfatsion",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Stefano_Oldani",
+     "nom": "Stefano Oldani",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "António_Morgado",
+     "nom": "António Morgado",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Mathieu_Burgaudeau",
+     "nom": "Mathieu Burgaudeau",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Florian_Stork",
+     "nom": "Florian Stork",
+     "equipe": "Tudor Pro Cycling Team"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Isaac_del_Toro",
+     "nom": "Isaac del Toro",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Louis_Barré",
+     "nom": "Louis Barré",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Marc_Hirschi",
+     "nom": "Marc Hirschi",
+     "equipe": "Tudor Pro Cycling Team"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Andrea_Raccagni",
+     "nom": "Andrea Raccagni",
+     "equipe": "Soudal–Quick-Step"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Natnael_Tesfatsion",
+     "nom": "Natnael Tesfatsion",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Mathias_Vacek",
+     "nom": "Mathias Vacek",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Gorka_Sorarrain",
+     "nom": "Gorka Sorarrain",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Max_Schachmann",
+     "nom": "Max Schachmann",
+     "equipe": "Soudal–Quick-Step"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Stefano_Oldani",
+     "nom": "Stefano Oldani",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Giulio_Pellizzari",
+     "nom": "Giulio Pellizzari",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Isaac_del_Toro",
+     "nom": "Isaac del Toro"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Miguel_Heidemann",
+     "nom": "Miguel Heidemann"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Isaac_del_Toro",
+     "nom": "Isaac del Toro"
+    }
+   }
+  },
+  "4": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Paul_Magnier",
+     "nom": "Paul Magnier",
+     "equipe": "Soudal–Quick-Step"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Danny_van_Poppel",
+     "nom": "Danny van Poppel",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Tim_Torn_Teutenberg",
+     "nom": "Tim Torn Teutenberg",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Tibor_Del_Grosso",
+     "nom": "Tibor Del Grosso",
+     "equipe": "Alpecin–Premier Tech"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Edoardo_Zambanini",
+     "nom": "Edoardo Zambanini",
+     "equipe": "Team Bahrain Victorious"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Natnael_Tesfatsion",
+     "nom": "Natnael Tesfatsion",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Clément_Venturini",
+     "nom": "Clément Venturini",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Benjamin_Thomas_(cyclist)",
+     "nom": "Benjamin Thomas",
+     "equipe": "Cofidis"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Alan_Jousseaume",
+     "nom": "Alan Jousseaume",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Tijmen_Graat",
+     "nom": "Tijmen Graat",
+     "equipe": "Visma–Lease a Bike"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Isaac_del_Toro",
+     "nom": "Isaac del Toro",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Louis_Barré",
+     "nom": "Louis Barré",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Marc_Hirschi",
+     "nom": "Marc Hirschi",
+     "equipe": "Tudor Pro Cycling Team"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Andrea_Raccagni",
+     "nom": "Andrea Raccagni",
+     "equipe": "Soudal–Quick-Step"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Mathias_Vacek",
+     "nom": "Mathias Vacek",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Natnael_Tesfatsion",
+     "nom": "Natnael Tesfatsion",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Gorka_Sorarrain",
+     "nom": "Gorka Sorarrain",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Stefano_Oldani",
+     "nom": "Stefano Oldani",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Max_Schachmann",
+     "nom": "Max Schachmann",
+     "equipe": "Soudal–Quick-Step"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Edgar_Cadena",
+     "nom": "Edgar Cadena",
+     "equipe": "Team Storck–MRW BAU"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Isaac_del_Toro",
+     "nom": "Isaac del Toro"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Miguel_Heidemann",
+     "nom": "Miguel Heidemann"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Isaac_del_Toro",
+     "nom": "Isaac del Toro"
+    }
+   }
+  }
+ },
+ "finals": {
+  "cg": [
+   {
+    "rank": 1,
+    "pcs_id": "Isaac_del_Toro",
+    "nom": "Isaac del Toro",
+    "equipe": "UAE Team Emirates XRG"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Paul_Magnier",
+    "nom": "Paul Magnier",
+    "equipe": "Soudal–Quick-Step"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Laurenz_Rex",
+    "nom": "Laurenz Rex",
+    "equipe": "Soudal–Quick-Step"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Marco_Haller_(cyclist)",
+    "nom": "Marco Haller",
+    "equipe": "Tudor Pro Cycling Team"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Andrea_Raccagni",
+    "nom": "Andrea Raccagni",
+    "equipe": "Soudal–Quick-Step"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Benjamin_Thomas_(cyclist)",
+    "nom": "Benjamin Thomas",
+    "equipe": "Cofidis"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "António_Morgado",
+    "nom": "António Morgado",
+    "equipe": "UAE Team Emirates XRG"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Giulio_Ciccone",
+    "nom": "Giulio Ciccone",
+    "equipe": "Lidl–Trek"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Tibor_Del_Grosso",
+    "nom": "Tibor Del Grosso",
+    "equipe": "Alpecin–Premier Tech"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Tobias_Müller_(cyclist)",
+    "nom": "Tobias Müller",
+    "equipe": "Unibet Rose Rockets"
+   }
+  ],
+  "pts": [
+   {
+    "rank": 1,
+    "pcs_id": "Isaac_del_Toro",
+    "nom": "Isaac del Toro",
+    "equipe": "UAE Team Emirates XRG"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Paul_Magnier",
+    "nom": "Paul Magnier",
+    "equipe": "Soudal–Quick-Step"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Giulio_Pellizzari",
+    "nom": "Giulio Pellizzari",
+    "equipe": "Red Bull–Bora–Hansgrohe"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Natnael_Tesfatsion",
+    "nom": "Natnael Tesfatsion",
+    "equipe": "Movistar Team"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Louis_Barré",
+    "nom": "Louis Barré",
+    "equipe": "Visma–Lease a Bike"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Alessio_Magagnotti",
+    "nom": "Alessio Magagnotti",
+    "equipe": "Red Bull–Bora–Hansgrohe"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "",
+    "nom": "Théo Hébert",
+    "equipe": "Team TotalEnergies"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Ben_Jochum",
+    "nom": "Ben Jochum",
+    "equipe": "Team Lotto–Kern Haus Outlet Montabaur"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Marc_Hirschi",
+    "nom": "Marc Hirschi",
+    "equipe": "Tudor Pro Cycling Team"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Edoardo_Zambanini",
+    "nom": "Edoardo Zambanini",
+    "equipe": "Team Bahrain Victorious"
+   }
+  ],
+  "mont": [
+   {
+    "rank": 1,
+    "pcs_id": "Miguel_Heidemann",
+    "nom": "Miguel Heidemann",
+    "equipe": "Rembe / Rad-Net"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Ben_Jochum",
+    "nom": "Ben Jochum",
+    "equipe": "Team Lotto–Kern Haus Outlet Montabaur"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Isaac_del_Toro",
+    "nom": "Isaac del Toro",
+    "equipe": "UAE Team Emirates XRG"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "",
+    "nom": "Ole Theiler",
+    "equipe": "Rembe / Rad-Net"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Nelson_Oliveira_(cyclist)",
+    "nom": "Nelson Oliveira",
+    "equipe": "Movistar Team"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "",
+    "nom": "Théo Hébert",
+    "equipe": "Team TotalEnergies"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "",
+    "nom": "Álvaro Sagrado",
+    "equipe": "Team Storck–MRW BAU"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "",
+    "nom": "Dominik Röber",
+    "equipe": "Germany"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Giulio_Pellizzari",
+    "nom": "Giulio Pellizzari",
+    "equipe": "Red Bull–Bora–Hansgrohe"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "",
+    "nom": "Ellande Larronde",
+    "equipe": "Caja Rural–Seguros RGA"
+   }
+  ],
+  "jeunes": [
+   {
+    "rank": 1,
+    "pcs_id": "Isaac_del_Toro",
+    "nom": "Isaac del Toro",
+    "equipe": "UAE Team Emirates XRG"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Andrea_Raccagni",
+    "nom": "Andrea Raccagni",
+    "equipe": "Soudal–Quick-Step"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Mathias_Vacek",
+    "nom": "Mathias Vacek",
+    "equipe": "Lidl–Trek"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Giulio_Pellizzari",
+    "nom": "Giulio Pellizzari",
+    "equipe": "Red Bull–Bora–Hansgrohe"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Senna_Remijn",
+    "nom": "Senna Remijn",
+    "equipe": "Alpecin–Premier Tech"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "António_Morgado",
+    "nom": "António Morgado",
+    "equipe": "UAE Team Emirates XRG"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Tijmen_Graat",
+    "nom": "Tijmen Graat",
+    "equipe": "Visma–Lease a Bike"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "",
+    "nom": "Arno Wallenborn",
+    "equipe": "Team Lotto–Kern Haus Outlet Montabaur"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Edoardo_Zambanini",
+    "nom": "Edoardo Zambanini",
+    "equipe": "Team Bahrain Victorious"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Henri_Uhlig",
+    "nom": "Henri Uhlig",
+    "equipe": "Alpecin–Premier Tech"
+   }
+  ]
+ },
+ "result": [],
+ "startlist": [
+  {
+   "pcs_id": "Georg_Zimmermann",
+   "nom": "Georg Zimmermann",
+   "equipe": "Lotto–Intermarché"
+  },
+  {
+   "pcs_id": "Felix_Großschartner",
+   "nom": "Felix Großschartner",
+   "equipe": "Lotto–Intermarché"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Patrick Reißig",
+   "equipe": "Lotto–Intermarché"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Dominik Röber",
+   "equipe": "Lotto–Intermarché"
+  },
+  {
+   "pcs_id": "Jonas_Rutsch",
+   "nom": "Jonas Rutsch",
+   "equipe": "Lotto–Intermarché"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Paul Voss",
+   "equipe": "Lotto–Intermarché"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Johannes Fröhlinger, Alexander Theis",
+   "equipe": "Lotto–Intermarché"
+  },
+  {
+   "pcs_id": "Isaac_del_Toro",
+   "nom": "Isaac del Toro",
+   "equipe": "UAE Team Emirates XRG"
+  },
+  {
+   "pcs_id": "Vegard_Stake_Laengen",
+   "nom": "Vegard Stake Laengen",
+   "equipe": "UAE Team Emirates XRG"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Moritz Mauss",
+   "equipe": "UAE Team Emirates XRG"
+  },
+  {
+   "pcs_id": "Nils_Politt",
+   "nom": "Nils Politt",
+   "equipe": "UAE Team Emirates XRG"
+  },
+  {
+   "pcs_id": "António_Morgado",
+   "nom": "António Morgado",
+   "equipe": "UAE Team Emirates XRG"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Matteo Vanden Wijngaert",
+   "equipe": "UAE Team Emirates XRG",
+   "out": 4
+  },
+  {
+   "pcs_id": "Giulio_Ciccone",
+   "nom": "Giulio Ciccone",
+   "equipe": "Lidl–Trek",
+   "out": 4
+  },
+  {
+   "pcs_id": "Matteo_Sobrero",
+   "nom": "Matteo Sobrero",
+   "equipe": "Lidl–Trek"
+  },
+  {
+   "pcs_id": "Tim_Torn_Teutenberg",
+   "nom": "Tim Torn Teutenberg",
+   "equipe": "Lidl–Trek"
+  },
+  {
+   "pcs_id": "Mathias_Vacek",
+   "nom": "Mathias Vacek",
+   "equipe": "Lidl–Trek"
+  },
+  {
+   "pcs_id": "Carlos_Verona",
+   "nom": "Carlos Verona",
+   "equipe": "Lidl–Trek"
+  },
+  {
+   "pcs_id": "Max_Walscheid",
+   "nom": "Max Walscheid",
+   "equipe": "Lidl–Trek"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Grégory Rast, Bernhard Eisel",
+   "equipe": "Lidl–Trek"
+  },
+  {
+   "pcs_id": "Paul_Magnier",
+   "nom": "Paul Magnier",
+   "equipe": "Soudal–Quick-Step"
+  },
+  {
+   "pcs_id": "Pascal_Eenkhoorn",
+   "nom": "Pascal Eenkhoorn",
+   "equipe": "Soudal–Quick-Step"
+  },
+  {
+   "pcs_id": "Andrea_Raccagni_Noviero",
+   "nom": "Andrea Raccagni Noviero",
+   "equipe": "Soudal–Quick-Step"
+  },
+  {
+   "pcs_id": "Laurenz_Rex",
+   "nom": "Laurenz Rex",
+   "equipe": "Soudal–Quick-Step"
+  },
+  {
+   "pcs_id": "Maximilian_Schachmann",
+   "nom": "Maximilian Schachmann",
+   "equipe": "Soudal–Quick-Step"
+  },
+  {
+   "pcs_id": "Dries_Van_Gestel",
+   "nom": "Dries Van Gestel",
+   "equipe": "Soudal–Quick-Step"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Davide Bramati, Geert Van Bondt",
+   "equipe": "Soudal–Quick-Step"
+  },
+  {
+   "pcs_id": "Danny_van_Poppel",
+   "nom": "Danny van Poppel",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "pcs_id": "Giovanni_Aleotti",
+   "nom": "Giovanni Aleotti",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "pcs_id": "Jarrad_Drizners",
+   "nom": "Jarrad Drizners",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "pcs_id": "Alexander_Hajek",
+   "nom": "Alexander Hajek",
+   "equipe": "Red Bull–Bora–Hansgrohe",
+   "out": 4
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alessio Magagnotti",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "pcs_id": "Giulio_Pellizzari",
+   "nom": "Giulio Pellizzari",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Cesare Benedetti",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "pcs_id": "Louis_Barré",
+   "nom": "Louis Barré",
+   "equipe": "Visma–Lease a Bike"
+  },
+  {
+   "pcs_id": "Tijmen_Graat",
+   "nom": "Tijmen Graat",
+   "equipe": "Visma–Lease a Bike"
+  },
+  {
+   "pcs_id": "Wilco_Kelderman",
+   "nom": "Wilco Kelderman",
+   "equipe": "Visma–Lease a Bike"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ian Kings",
+   "equipe": "Visma–Lease a Bike"
+  },
+  {
+   "pcs_id": "Bart_Lemmen",
+   "nom": "Bart Lemmen",
+   "equipe": "Visma–Lease a Bike"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Will Smith",
+   "equipe": "Visma–Lease a Bike"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Gaëtan Pons",
+   "equipe": "Visma–Lease a Bike"
+  },
+  {
+   "pcs_id": "Michel_Hessmann",
+   "nom": "Michel Hessmann",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "Juan_Pedro_López",
+   "nom": "Juan Pedro López",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "Pavel_Novák",
+   "nom": "Pavel Novák",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "Nelson_Oliveira_(cyclist)",
+   "nom": "Nelson Oliveira",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "Pelayo_Sánchez",
+   "nom": "Pelayo Sánchez",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "Natnael_Tesfatsion",
+   "nom": "Natnael Tesfatsion",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Maximilian Sciandri, Pablo Lastras",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "Tibor_Del_Grosso",
+   "nom": "Tibor Del Grosso",
+   "equipe": "Alpecin–Premier Tech"
+  },
+  {
+   "pcs_id": "Senna_Remijn",
+   "nom": "Senna Remijn",
+   "equipe": "Alpecin–Premier Tech"
+  },
+  {
+   "pcs_id": "Henri_Uhlig",
+   "nom": "Henri Uhlig",
+   "equipe": "Alpecin–Premier Tech"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Guus van den Eijnden",
+   "equipe": "Alpecin–Premier Tech"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Niels Vandeputte",
+   "equipe": "Alpecin–Premier Tech"
+  },
+  {
+   "pcs_id": "Luca_Vergallito",
+   "nom": "Luca Vergallito",
+   "equipe": "Alpecin–Premier Tech"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Gianni Meersman",
+   "equipe": "Alpecin–Premier Tech"
+  },
+  {
+   "pcs_id": "Edoardo_Zambanini",
+   "nom": "Edoardo Zambanini",
+   "equipe": "Team Bahrain Victorious"
+  },
+  {
+   "pcs_id": "Nikias_Arndt",
+   "nom": "Nikias Arndt",
+   "equipe": "Team Bahrain Victorious"
+  },
+  {
+   "pcs_id": "Phil_Bauhaus",
+   "nom": "Phil Bauhaus",
+   "equipe": "Team Bahrain Victorious"
+  },
+  {
+   "pcs_id": "Alberto_Bruttomesso",
+   "nom": "Alberto Bruttomesso",
+   "equipe": "Team Bahrain Victorious"
+  },
+  {
+   "pcs_id": "Rainer_Kepplinger",
+   "nom": "Rainer Kepplinger",
+   "equipe": "Team Bahrain Victorious"
+  },
+  {
+   "pcs_id": "Fran_Miholjević",
+   "nom": "Fran Miholjević",
+   "equipe": "Team Bahrain Victorious"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Gorazd Štangelj, Roman Kreuziger",
+   "equipe": "Team Bahrain Victorious"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jenthe Biermans",
+   "equipe": "Cofidis",
+   "out": 5
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lorenzo De Longhi",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Yaël Joalland",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jan Maas",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Dylan Teuns",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "Benjamin_Thomas_(cyclist)",
+   "nom": "Benjamin Thomas",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Sébastien Hinault, Roberto Damiani",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "Marc_Hirschi",
+   "nom": "Marc Hirschi",
+   "equipe": "Tudor Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Robin Donzé",
+   "equipe": "Tudor Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Marco Haller",
+   "equipe": "Tudor Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jesper Stiansen",
+   "equipe": "Tudor Pro Cycling Team"
+  },
+  {
+   "pcs_id": "Florian_Stork",
+   "nom": "Florian Stork",
+   "equipe": "Tudor Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Luc Wirtgen",
+   "equipe": "Tudor Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Marcel Sieberg, Sebastian Deckert",
+   "equipe": "Tudor Pro Cycling Team"
+  },
+  {
+   "pcs_id": "John_Degenkolb",
+   "nom": "John Degenkolb",
+   "equipe": "Team Picnic–PostNL"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Roy Hoogendoorn",
+   "equipe": "Team Picnic–PostNL"
+  },
+  {
+   "pcs_id": "Niklas_Märkl",
+   "nom": "Niklas Märkl",
+   "equipe": "Team Picnic–PostNL"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ko Molenaar",
+   "equipe": "Team Picnic–PostNL"
+  },
+  {
+   "pcs_id": "Frank_van_den_Broek",
+   "nom": "Frank van den Broek",
+   "equipe": "Team Picnic–PostNL"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mees Vlot",
+   "equipe": "Team Picnic–PostNL"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Melvin Rullière",
+   "equipe": "Team Picnic–PostNL"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mathieu Burgaudeau",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alexys Brunel",
+   "equipe": "Team TotalEnergies",
+   "out": 3
+  },
+  {
+   "pcs_id": "",
+   "nom": "Fabien Doubey",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Théo Hébert",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alan Jousseaume",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Dominique Arnould, Thibaut Macé",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Clément Venturini",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Joren Bloem",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lander Loockx",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Tobias Müller",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Martijn Rasenberg",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Rory Townsend",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Martijn Budding, Jon Mould",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Iúri Leitão",
+   "equipe": "Caja Rural-Seguros",
+   "out": 3
+  },
+  {
+   "pcs_id": "",
+   "nom": "Joan Bou",
+   "equipe": "Caja Rural-Seguros",
+   "out": 3
+  },
+  {
+   "pcs_id": "",
+   "nom": "Gorka Corres",
+   "equipe": "Caja Rural-Seguros"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ellande Larronde",
+   "equipe": "Caja Rural-Seguros"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Stefano Oldani",
+   "equipe": "Caja Rural-Seguros"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Gorka Sorarrain",
+   "equipe": "Caja Rural-Seguros"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Rubén Martínez",
+   "equipe": "Caja Rural-Seguros"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Johannes Adamietz",
+   "equipe": "REMBE | rad-net"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Leon Arenz",
+   "equipe": "REMBE | rad-net"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Benjamin Boos",
+   "equipe": "REMBE | rad-net",
+   "out": 3
+  },
+  {
+   "pcs_id": "",
+   "nom": "Julian Borresch",
+   "equipe": "REMBE | rad-net"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Miguel Heidemann",
+   "equipe": "REMBE | rad-net"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ole Theiler",
+   "equipe": "REMBE | rad-net"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Jörg Scherf",
+   "equipe": "REMBE | rad-net"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Joshua Huppertz",
+   "equipe": "Lotto Kern-Haus Outlet Montabaur"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ben Felix Jochum",
+   "equipe": "Lotto Kern-Haus Outlet Montabaur"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alexandre Kess",
+   "equipe": "Lotto Kern-Haus Outlet Montabaur"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mil Morang",
+   "equipe": "Lotto Kern-Haus Outlet Montabaur"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jonathan Rottmann",
+   "equipe": "Lotto Kern-Haus Outlet Montabaur"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Arno Wallenborn",
+   "equipe": "Lotto Kern-Haus Outlet Montabaur"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Torsten Schmidt, Marcel Meisen",
+   "equipe": "Lotto Kern-Haus Outlet Montabaur"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Edgar Cadena",
+   "equipe": "Team Storck-Metropol Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jakob Neumann",
+   "equipe": "Team Storck-Metropol Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Álvaro Sagrado",
+   "equipe": "Team Storck-Metropol Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Noé Ury",
+   "equipe": "Team Storck-Metropol Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lennart Voege",
+   "equipe": "Team Storck-Metropol Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Matthew Walls",
+   "equipe": "Team Storck-Metropol Cycling",
+   "out": 4
+  }
+ ]
+}

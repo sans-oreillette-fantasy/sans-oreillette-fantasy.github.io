@@ -1,0 +1,69 @@
+{
+ "id": "2026-cadel-evans-great-ocean-road-race-women-s-race",
+ "nom": "Cadel Evans Great Ocean Road Race 2026 (femmes)",
+ "stages": {},
+ "finals": {},
+ "result": [
+  {
+   "rank": 1,
+   "pcs_id": "Ally_Wollaston",
+   "nom": "Ally Wollaston",
+   "equipe": "FDJ United–Suez"
+  },
+  {
+   "rank": 2,
+   "pcs_id": "Josie_Nelson",
+   "nom": "Josie Nelson",
+   "equipe": "Team Picnic–PostNL"
+  },
+  {
+   "rank": 3,
+   "pcs_id": "Mireia_Benito",
+   "nom": "Mireia Benito",
+   "equipe": "AG Insurance–Soudal"
+  },
+  {
+   "rank": 4,
+   "pcs_id": "Mackenzie_Coupland",
+   "nom": "Mackenzie Coupland",
+   "equipe": "Liv AlUla Jayco"
+  },
+  {
+   "rank": 5,
+   "pcs_id": "Dominika_Włodarczyk",
+   "nom": "Dominika Włodarczyk",
+   "equipe": "UAE Team ADQ"
+  },
+  {
+   "rank": 6,
+   "pcs_id": "Sarah_Van_Dam",
+   "nom": "Sarah Van Dam",
+   "equipe": "Visma–Lease a Bike"
+  },
+  {
+   "rank": 7,
+   "pcs_id": "Noemi_Rüegg",
+   "nom": "Noemi Rüegg",
+   "equipe": "EF Education–Oatly"
+  },
+  {
+   "rank": 8,
+   "pcs_id": "Ella_Wyllie",
+   "nom": "Ella Wyllie",
+   "equipe": "Liv AlUla Jayco"
+  },
+  {
+   "rank": 9,
+   "pcs_id": "Rosita_Reijnhout",
+   "nom": "Rosita Reijnhout",
+   "equipe": "Visma–Lease a Bike"
+  },
+  {
+   "rank": 10,
+   "pcs_id": "Amber_Kraak",
+   "nom": "Amber Kraak",
+   "equipe": "FDJ United–Suez"
+  }
+ ],
+ "startlist": []
+}

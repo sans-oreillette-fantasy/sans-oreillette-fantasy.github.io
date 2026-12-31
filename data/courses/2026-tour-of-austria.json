@@ -1,0 +1,724 @@
+{
+ "id": "2026-tour-of-austria",
+ "nom": "Tour of Austria 2026",
+ "stages": {
+  "1": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Gregor_Mühlberger",
+     "nom": "Gregor Mühlberger",
+     "equipe": "National Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Kevin_Vermaerke",
+     "nom": "Kevin Vermaerke",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Héctor_Álvarez_(cyclist)",
+     "nom": "Héctor Álvarez",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Bauke_Mollema",
+     "nom": "Bauke Mollema",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Andrea_Bagioli",
+     "nom": "Andrea Bagioli",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Michael_Gogl",
+     "nom": "Michael Gogl",
+     "equipe": "Alpecin–Premier Tech"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Finlay_Pickering",
+     "nom": "Finlay Pickering",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Paul_Double",
+     "nom": "Paul Double",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Carlos_Rodríguez_(cyclist)",
+     "nom": "Carlos Rodríguez",
+     "equipe": "Netcompany INEOS"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "AJ_August",
+     "nom": "Andrew August",
+     "equipe": "Netcompany INEOS"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Gregor_Mühlberger",
+     "nom": "Gregor Mühlberger",
+     "equipe": "National Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Kevin_Vermaerke",
+     "nom": "Kevin Vermaerke",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Héctor_Álvarez_(cyclist)",
+     "nom": "Héctor Álvarez",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Bauke_Mollema",
+     "nom": "Bauke Mollema",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Andrea_Bagioli",
+     "nom": "Andrea Bagioli",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Michael_Gogl",
+     "nom": "Michael Gogl",
+     "equipe": "Alpecin–Premier Tech"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Finlay_Pickering",
+     "nom": "Finlay Pickering",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Paul_Double",
+     "nom": "Paul Double",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Carlos_Rodríguez_(cyclist)",
+     "nom": "Carlos Rodríguez",
+     "equipe": "Netcompany INEOS"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "AJ_August",
+     "nom": "Andrew August",
+     "equipe": "Netcompany INEOS"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Gregor_Mühlberger",
+     "nom": "Gregor Mühlberger"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Tobias Nolde"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Héctor_Álvarez_(cyclist)",
+     "nom": "Héctor Álvarez"
+    }
+   }
+  },
+  "2": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Gregor_Mühlberger",
+     "nom": "Gregor Mühlberger",
+     "equipe": "National Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "James_Shaw_(cyclist)",
+     "nom": "James Shaw",
+     "equipe": "EF Education–EasyPost"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Kevin_Vermaerke",
+     "nom": "Kevin Vermaerke",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Bauke_Mollema",
+     "nom": "Bauke Mollema",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Carlos_Rodríguez_(cyclist)",
+     "nom": "Carlos Rodríguez",
+     "equipe": "Netcompany INEOS"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Paul_Double",
+     "nom": "Paul Double",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "AJ_August",
+     "nom": "Andrew August",
+     "equipe": "Netcompany INEOS"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Toralf Rydningen Martinsen",
+     "equipe": "Team Drali–Repsol"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Finlay_Pickering",
+     "nom": "Finlay Pickering",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Peter_Øxenberg",
+     "nom": "Peter Øxenberg",
+     "equipe": "Netcompany INEOS"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Gregor_Mühlberger",
+     "nom": "Gregor Mühlberger",
+     "equipe": "National Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Kevin_Vermaerke",
+     "nom": "Kevin Vermaerke",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Bauke_Mollema",
+     "nom": "Bauke Mollema",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Carlos_Rodríguez_(cyclist)",
+     "nom": "Carlos Rodríguez",
+     "equipe": "Netcompany INEOS"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Paul_Double",
+     "nom": "Paul Double",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "AJ_August",
+     "nom": "Andrew August",
+     "equipe": "Netcompany INEOS"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "James_Shaw_(cyclist)",
+     "nom": "James Shaw",
+     "equipe": "EF Education–EasyPost"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Toralf Rydningen Martinsen",
+     "equipe": "Team Drali–Repsol"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Finlay_Pickering",
+     "nom": "Finlay Pickering",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Peter_Øxenberg",
+     "nom": "Peter Øxenberg",
+     "equipe": "Netcompany INEOS"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Gregor_Mühlberger",
+     "nom": "Gregor Mühlberger"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Gregor_Mühlberger",
+     "nom": "Gregor Mühlberger"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "AJ_August",
+     "nom": "Andrew August"
+    }
+   }
+  },
+  "3": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Neilson_Powless",
+     "nom": "Neilson Powless",
+     "equipe": "EF Education–EasyPost"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Igor_Arrieta",
+     "nom": "Igor Arrieta",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Jan_Christen",
+     "nom": "Jan Christen",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Vincenzo_Albanese",
+     "nom": "Vincenzo Albanese",
+     "equipe": "EF Education–EasyPost"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "António_Morgado",
+     "nom": "António Morgado",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Samuel_Watson_(cyclist)",
+     "nom": "Samuel Watson",
+     "equipe": "Netcompany INEOS"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Michael_Gogl",
+     "nom": "Michael Gogl",
+     "equipe": "Alpecin–Premier Tech"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Asbjørn_Hellemose",
+     "nom": "Asbjørn Hellemose",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Héctor_Álvarez_(cyclist)",
+     "nom": "Héctor Álvarez",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Piotr_Pękala",
+     "nom": "Piotr Pękala",
+     "equipe": "ATT Investments"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Gregor_Mühlberger",
+     "nom": "Gregor Mühlberger",
+     "equipe": "National Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Kevin_Vermaerke",
+     "nom": "Kevin Vermaerke",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Bauke_Mollema",
+     "nom": "Bauke Mollema",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Carlos_Rodríguez_(cyclist)",
+     "nom": "Carlos Rodríguez",
+     "equipe": "Netcompany INEOS"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Paul_Double",
+     "nom": "Paul Double",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "AJ_August",
+     "nom": "Andrew August",
+     "equipe": "Netcompany INEOS"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "James_Shaw_(cyclist)",
+     "nom": "James Shaw",
+     "equipe": "EF Education–EasyPost"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Toralf Rydningen Martinsen",
+     "equipe": "Team Drali–Repsol"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Finlay_Pickering",
+     "nom": "Finlay Pickering",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Igor_Arrieta",
+     "nom": "Igor Arrieta",
+     "equipe": "UAE Team Emirates XRG"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Gregor_Mühlberger",
+     "nom": "Gregor Mühlberger"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Gregor_Mühlberger",
+     "nom": "Gregor Mühlberger"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "AJ_August",
+     "nom": "Andrew August"
+    }
+   }
+  },
+  "4": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Andrea_Bagioli",
+     "nom": "Andrea Bagioli",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Kevin_Vermaerke",
+     "nom": "Kevin Vermaerke",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "AJ_August",
+     "nom": "Andrew August",
+     "equipe": "Netcompany INEOS"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "James_Shaw_(cyclist)",
+     "nom": "James Shaw",
+     "equipe": "EF Education–EasyPost"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "",
+     "nom": "Jermaine Zemke",
+     "equipe": "Rembe / Rad-Net"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Bauke_Mollema",
+     "nom": "Bauke Mollema",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Paul_Double",
+     "nom": "Paul Double",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Carlos_Rodríguez_(cyclist)",
+     "nom": "Carlos Rodríguez",
+     "equipe": "Netcompany INEOS"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Héctor_Álvarez_(cyclist)",
+     "nom": "Héctor Álvarez",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Finlay_Pickering",
+     "nom": "Finlay Pickering",
+     "equipe": "Team Jayco–AlUla"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Gregor_Mühlberger",
+     "nom": "Gregor Mühlberger",
+     "equipe": "National Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Kevin_Vermaerke",
+     "nom": "Kevin Vermaerke",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Bauke_Mollema",
+     "nom": "Bauke Mollema",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Carlos_Rodríguez_(cyclist)",
+     "nom": "Carlos Rodríguez",
+     "equipe": "Netcompany INEOS"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Paul_Double",
+     "nom": "Paul Double",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "AJ_August",
+     "nom": "Andrew August",
+     "equipe": "Netcompany INEOS"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "James_Shaw_(cyclist)",
+     "nom": "James Shaw",
+     "equipe": "EF Education–EasyPost"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Toralf Rydningen Martinsen",
+     "equipe": "Team Drali–Repsol"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Finlay_Pickering",
+     "nom": "Finlay Pickering",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Asbjørn_Hellemose",
+     "nom": "Asbjørn Hellemose",
+     "equipe": "Team Jayco–AlUla"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Kevin_Vermaerke",
+     "nom": "Kevin Vermaerke"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Piotr_Pękala",
+     "nom": "Piotr Pękala"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "AJ_August",
+     "nom": "Andrew August"
+    }
+   }
+  },
+  "5": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Samuel_Watson_(cyclist)",
+     "nom": "Samuel Watson",
+     "equipe": "Netcompany INEOS"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Vincenzo_Albanese",
+     "nom": "Vincenzo Albanese",
+     "equipe": "EF Education–EasyPost"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Patrick_Konrad",
+     "nom": "Patrick Konrad",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Héctor_Álvarez_(cyclist)",
+     "nom": "Héctor Álvarez",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Hamish_McKenzie_(cyclist)",
+     "nom": "Hamish McKenzie",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Andrea_Bagioli",
+     "nom": "Andrea Bagioli",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Tibor_Del_Grosso",
+     "nom": "Tibor Del Grosso",
+     "equipe": "Alpecin–Premier Tech"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Fabian Steininger",
+     "equipe": "Schwingshandl Intralogistics"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "António_Morgado",
+     "nom": "António Morgado",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "",
+     "nom": "Jermaine Zemke",
+     "equipe": "Rembe / Rad-Net"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Gregor_Mühlberger",
+     "nom": "Gregor Mühlberger",
+     "equipe": "National Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Kevin_Vermaerke",
+     "nom": "Kevin Vermaerke",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Bauke_Mollema",
+     "nom": "Bauke Mollema",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Carlos_Rodríguez_(cyclist)",
+     "nom": "Carlos Rodríguez",
+     "equipe": "Netcompany INEOS"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Paul_Double",
+     "nom": "Paul Double",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "AJ_August",
+     "nom": "Andrew August",
+     "equipe": "Netcompany INEOS"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "James_Shaw_(cyclist)",
+     "nom": "James Shaw",
+     "equipe": "EF Education–EasyPost"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Toralf Rydningen Martinsen",
+     "equipe": "Team Drali–Repsol"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Finlay_Pickering",
+     "nom": "Finlay Pickering",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Asbjørn_Hellemose",
+     "nom": "Asbjørn Hellemose",
+     "equipe": "Team Jayco–AlUla"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Kevin_Vermaerke",
+     "nom": "Kevin Vermaerke"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Piotr_Pękala",
+     "nom": "Piotr Pękala"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "AJ_August",
+     "nom": "Andrew August"
+    }
+   }
+  }
+ },
+ "finals": {},
+ "result": [],
+ "startlist": []
+}

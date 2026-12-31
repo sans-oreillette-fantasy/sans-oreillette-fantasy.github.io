@@ -1,0 +1,69 @@
+{
+ "id": "2026-grand-prix-de-fourmies",
+ "nom": "Grand Prix de Fourmies 2026",
+ "stages": {},
+ "finals": {},
+ "result": [
+  {
+   "rank": 1,
+   "pcs_id": "Arvid_de_Kleijn",
+   "nom": "Arvid de Kleijn",
+   "equipe": "Tudor Pro Cycling Team"
+  },
+  {
+   "rank": 2,
+   "pcs_id": "Tobias_Müller_(cyclist)",
+   "nom": "Tobias Müller",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "rank": 3,
+   "pcs_id": "Ethan_Vernon",
+   "nom": "Ethan Vernon",
+   "equipe": "NSN Cycling Team"
+  },
+  {
+   "rank": 4,
+   "pcs_id": "Pavel_Bittner",
+   "nom": "Pavel Bittner",
+   "equipe": "Team Picnic–PostNL"
+  },
+  {
+   "rank": 5,
+   "pcs_id": "Matteo_Moschetti",
+   "nom": "Matteo Moschetti",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+  },
+  {
+   "rank": 6,
+   "pcs_id": "Giovanni_Lonardi",
+   "nom": "Giovanni Lonardi",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "rank": 7,
+   "pcs_id": "",
+   "nom": "Alexander Konijn",
+   "equipe": "Nice Métropole Côte d'Azur"
+  },
+  {
+   "rank": 8,
+   "pcs_id": "Gerben_Thijssen",
+   "nom": "Gerben Thijssen",
+   "equipe": "Alpecin–Premier Tech"
+  },
+  {
+   "rank": 9,
+   "pcs_id": "Robbe_Ghys",
+   "nom": "Robbe Ghys",
+   "equipe": "Decathlon CMA CGM"
+  },
+  {
+   "rank": 10,
+   "pcs_id": "Tim_Marsman",
+   "nom": "Tim Marsman",
+   "equipe": "Alpecin–Premier Tech"
+  }
+ ],
+ "startlist": []
+}

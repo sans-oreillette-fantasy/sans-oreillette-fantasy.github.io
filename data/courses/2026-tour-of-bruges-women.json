@@ -1,0 +1,69 @@
+{
+ "id": "2026-tour-of-bruges-women",
+ "nom": "Tour of Bruges Women 2026",
+ "stages": {},
+ "finals": {},
+ "result": [
+  {
+   "rank": 1,
+   "pcs_id": "Carys_Lloyd",
+   "nom": "Carys Lloyd",
+   "equipe": "Movistar Team"
+  },
+  {
+   "rank": 2,
+   "pcs_id": "Elisa_Balsamo_(cyclist)",
+   "nom": "Elisa Balsamo",
+   "equipe": "Lidl–Trek"
+  },
+  {
+   "rank": 3,
+   "pcs_id": "Nienke_Veenhoven",
+   "nom": "Nienke Veenhoven",
+   "equipe": "Visma–Lease a Bike"
+  },
+  {
+   "rank": 4,
+   "pcs_id": "Chiara_Consonni",
+   "nom": "Chiara Consonni",
+   "equipe": "Canyon//SRAM Zondacrypto"
+  },
+  {
+   "rank": 5,
+   "pcs_id": "Shari_Bossuyt",
+   "nom": "Shari Bossuyt",
+   "equipe": "AG Insurance–Soudal"
+  },
+  {
+   "rank": 6,
+   "pcs_id": "Lara_Gillespie",
+   "nom": "Lara Gillespie",
+   "equipe": "UAE Team ADQ"
+  },
+  {
+   "rank": 7,
+   "pcs_id": "Katrijn_De_Clercq",
+   "nom": "Katrijn De Clercq",
+   "equipe": "Lotto–Intermarché Ladies"
+  },
+  {
+   "rank": 8,
+   "pcs_id": "Marjolein_van_'t_Geloof",
+   "nom": "Marjolein van 't Geloof",
+   "equipe": "Laboral Kutxa–Fundación Euskadi"
+  },
+  {
+   "rank": 9,
+   "pcs_id": "Lorena_Wiebes",
+   "nom": "Lorena Wiebes",
+   "equipe": "Team SD Worx–Protime"
+  },
+  {
+   "rank": 10,
+   "pcs_id": "Alexandra_Volstad",
+   "nom": "Alexandra Volstad",
+   "equipe": "EF Education–Oatly"
+  }
+ ],
+ "startlist": []
+}

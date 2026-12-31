@@ -1,0 +1,521 @@
+{
+ "id": "2026-tour-of-chongming-island",
+ "nom": "Tour of Chongming Island 2026",
+ "stages": {
+  "1": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Lorena_Wiebes",
+     "nom": "Lorena Wiebes",
+     "equipe": "Team SD Worx–Protime"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Clara_Copponi",
+     "nom": "Clara Copponi",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Lara_Gillespie",
+     "nom": "Lara Gillespie",
+     "equipe": "UAE Team L'Imad"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Maggie_Coles-Lyster",
+     "nom": "Maggie Coles-Lyster",
+     "equipe": "Human Powered Health"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "",
+     "nom": "Wen Yuandan",
+     "equipe": "XDS China Women Team"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "",
+     "nom": "Noä Jansen",
+     "equipe": "Liv AlUla Jayco"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Lisa_van_Belle",
+     "nom": "Lisa van Belle",
+     "equipe": "Team SD Worx–Protime"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Vendula Strakata",
+     "equipe": "Dukla Women Cycling"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Petra_Sevcikova",
+     "nom": "Petra Sevcikova",
+     "equipe": "Dukla Women Cycling"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Kathrin_Schweinberger",
+     "nom": "Kathrin Schweinberger",
+     "equipe": "Human Powered Health"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Lorena_Wiebes",
+     "nom": "Lorena Wiebes",
+     "equipe": "Team SD Worx–Protime"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Clara_Copponi",
+     "nom": "Clara Copponi",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Lara_Gillespie",
+     "nom": "Lara Gillespie",
+     "equipe": "UAE Team L'Imad"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Jarmila_Machacova",
+     "nom": "Jarmila Machacova",
+     "equipe": "Dukla Women Cycling"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Henrietta_Colborne",
+     "nom": "Henrietta Colborne",
+     "equipe": "XDS China Women Team"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Kathrin_Schweinberger",
+     "nom": "Kathrin Schweinberger",
+     "equipe": "Human Powered Health"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "",
+     "nom": "Zhan Chunrui",
+     "equipe": "Bodywrap LTwoo Cycling Team"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Maggie_Coles-Lyster",
+     "nom": "Maggie Coles-Lyster",
+     "equipe": "Human Powered Health"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "",
+     "nom": "Wen Yuandan",
+     "equipe": "XDS China Women Team"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "",
+     "nom": "Noä Jansen",
+     "equipe": "Liv AlUla Jayco"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Lorena_Wiebes",
+     "nom": "Lorena Wiebes"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Lisa_van_Belle",
+     "nom": "Lisa van Belle"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Zhan Chunrui"
+    }
+   }
+  },
+  "2": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Lorena_Wiebes",
+     "nom": "Lorena Wiebes",
+     "equipe": "Team SD Worx–Protime"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Lara_Gillespie",
+     "nom": "Lara Gillespie",
+     "equipe": "UAE Team L'Imad"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Maggie_Coles-Lyster",
+     "nom": "Maggie Coles-Lyster",
+     "equipe": "Human Powered Health"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Clara_Copponi",
+     "nom": "Clara Copponi",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Petra_Sevcikova",
+     "nom": "Petra Sevcikova",
+     "equipe": "Dukla Women Cycling"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Quinty_Ton",
+     "nom": "Quinty Ton",
+     "equipe": "Liv AlUla Jayco"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "",
+     "nom": "Noä Jansen",
+     "equipe": "Liv AlUla Jayco"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Kathrin_Schweinberger",
+     "nom": "Kathrin Schweinberger",
+     "equipe": "Human Powered Health"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "",
+     "nom": "Vendula Strakata",
+     "equipe": "Dukla Women Cycling"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "",
+     "nom": "Barbora Němcová",
+     "equipe": "Dukla Women Cycling"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Lorena_Wiebes",
+     "nom": "Lorena Wiebes",
+     "equipe": "Team SD Worx–Protime"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Lara_Gillespie",
+     "nom": "Lara Gillespie",
+     "equipe": "UAE Team L'Imad"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Clara_Copponi",
+     "nom": "Clara Copponi",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Maggie_Coles-Lyster",
+     "nom": "Maggie Coles-Lyster",
+     "equipe": "Human Powered Health"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Kathrin_Schweinberger",
+     "nom": "Kathrin Schweinberger",
+     "equipe": "Human Powered Health"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Jarmila_Machacova",
+     "nom": "Jarmila Machacova",
+     "equipe": "Dukla Women Cycling"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Henrietta_Colborne",
+     "nom": "Henrietta Colborne",
+     "equipe": "XDS China Women Team"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Zhan Chunrui",
+     "equipe": "Bodywrap LTwoo Cycling Team"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "",
+     "nom": "Noä Jansen",
+     "equipe": "Liv AlUla Jayco"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Petra_Sevcikova",
+     "nom": "Petra Sevcikova",
+     "equipe": "Dukla Women Cycling"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Lorena_Wiebes",
+     "nom": "Lorena Wiebes"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Lisa_van_Belle",
+     "nom": "Lisa van Belle"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Zhan Chunrui"
+    }
+   }
+  },
+  "3": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Lorena_Wiebes",
+     "nom": "Lorena Wiebes",
+     "equipe": "Team SD Worx–Protime"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Lara_Gillespie",
+     "nom": "Lara Gillespie",
+     "equipe": "UAE Team L'Imad"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Tang_Xin_(cyclist)",
+     "nom": "Tang Xin",
+     "equipe": "China"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Kathrin_Schweinberger",
+     "nom": "Kathrin Schweinberger",
+     "equipe": "Human Powered Health"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "",
+     "nom": "Barbora Němcová",
+     "equipe": "Dukla Women Cycling"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "",
+     "nom": "Zeng Luyao",
+     "equipe": "XDS China Women Team"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Clara_Copponi",
+     "nom": "Clara Copponi",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Petra_Sevcikova",
+     "nom": "Petra Sevcikova",
+     "equipe": "Dukla Women Cycling"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Silvia_Zanardi",
+     "nom": "Silvia Zanardi",
+     "equipe": "Human Powered Health"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Maggie_Coles-Lyster",
+     "nom": "Maggie Coles-Lyster",
+     "equipe": "Human Powered Health"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Lorena_Wiebes",
+     "nom": "Lorena Wiebes"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Lorena_Wiebes",
+     "nom": "Lorena Wiebes"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Zhou Menghan"
+    }
+   }
+  }
+ },
+ "finals": {
+  "cg": [
+   {
+    "rank": 1,
+    "pcs_id": "Lorena_Wiebes",
+    "nom": "Lorena Wiebes",
+    "equipe": "Team SD Worx–Protime"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Lara_Gillespie",
+    "nom": "Lara Gillespie",
+    "equipe": "UAE Team L'Imad"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Clara_Copponi",
+    "nom": "Clara Copponi",
+    "equipe": "Lidl–Trek"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Kathrin_Schweinberger",
+    "nom": "Kathrin Schweinberger",
+    "equipe": "Human Powered Health"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Maggie_Coles-Lyster",
+    "nom": "Maggie Coles-Lyster",
+    "equipe": "Human Powered Health"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Tang_Xin_(cyclist)",
+    "nom": "Tang Xin",
+    "equipe": "China"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Margot_Vanpachtenbeke",
+    "nom": "Margot Vanpachtenbeke",
+    "equipe": "Lidl–Trek"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Jarmila_Machacova",
+    "nom": "Jarmila Machacova",
+    "equipe": "Dukla Women Cycling"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Henrietta_Colborne",
+    "nom": "Henrietta Colborne",
+    "equipe": "XDS China Women Team"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Josie_Talbot",
+    "nom": "Josie Talbot",
+    "equipe": "Liv AlUla Jayco"
+   }
+  ],
+  "mont": [
+   {
+    "rank": 1,
+    "pcs_id": "Lorena_Wiebes",
+    "nom": "Lorena Wiebes",
+    "equipe": "Team SD Worx–Protime"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Lisa_van_Belle",
+    "nom": "Lisa van Belle",
+    "equipe": "Team SD Worx–Protime"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Sofie_van_Rooijen",
+    "nom": "Sofie van Rooijen",
+    "equipe": "UAE Team L'Imad"
+   }
+  ],
+  "jeunes": [
+   {
+    "rank": 1,
+    "pcs_id": "",
+    "nom": "Zhou Menghan",
+    "equipe": "Bodywrap LTwoo Cycling Team"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "",
+    "nom": "Zhan Chunrui",
+    "equipe": "Bodywrap LTwoo Cycling Team"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "",
+    "nom": "Vendula Strakata",
+    "equipe": "Dukla Women Cycling"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "",
+    "nom": "Barbora Němcová",
+    "equipe": "Dukla Women Cycling"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Lisa_van_Belle",
+    "nom": "Lisa van Belle",
+    "equipe": "Team SD Worx–Protime"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Samira_Ismailova",
+    "nom": "Samira Ismailova",
+    "equipe": "7 Saber Uzbekistan Cycling Team"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "",
+    "nom": "Lucia Brillante Romeo",
+    "equipe": "Aromitalia Vaiano"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "",
+    "nom": "Eleonora La Bella",
+    "equipe": "Aromitalia Vaiano"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "",
+    "nom": "Liu Lingxiao",
+    "equipe": "China Liv Pro Cycling"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "",
+    "nom": "Dong Haixin",
+    "equipe": "XDS China Women Team"
+   }
+  ]
+ },
+ "result": [],
+ "startlist": []
+}

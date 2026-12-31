@@ -1,0 +1,1687 @@
+{
+ "id": "2026-tour-de-la-communaute-valencienne",
+ "nom": "Tour de la Communauté valencienne 2026",
+ "stages": {
+  "1": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Biniam_Girmay",
+     "nom": "Biniam Girmay",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Arne_Marit",
+     "nom": "Arne Marit",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Giovanni_Lonardi",
+     "nom": "Giovanni Lonardi",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Carl-Frederik_Bévort",
+     "nom": "Carl-Frederik Bévort",
+     "equipe": "Uno-X Mobility"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Aleksandr_Vlasov_(cyclist)",
+     "nom": "Aleksandr Vlasov",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Alberto_Bruttomesso",
+     "nom": "Alberto Bruttomesso",
+     "equipe": "Team Bahrain Victorious"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "",
+     "nom": "Tommaso Nencini",
+     "equipe": "Solution Tech NIPPO Rali"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Mikel Retegi",
+     "equipe": "Equipo Kern Pharma"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Dries_Van_Gestel",
+     "nom": "Dries Van Gestel",
+     "equipe": "Soudal–Quick-Step"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Clément_Alleno",
+     "nom": "Clément Alleno",
+     "equipe": "Burgos Burpellet BH"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Biniam_Girmay",
+     "nom": "Biniam Girmay",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Arne_Marit",
+     "nom": "Arne Marit",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Giovanni_Lonardi",
+     "nom": "Giovanni Lonardi",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Mats_Wenzel",
+     "nom": "Mats Wenzel",
+     "equipe": "Equipo Kern Pharma"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Diego_Pablo_Sevilla",
+     "nom": "Diego Pablo Sevilla",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Danny_van_der_Tuuk",
+     "nom": "Danny van der Tuuk",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Remco_Evenepoel",
+     "nom": "Remco Evenepoel",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Carl-Frederik_Bévort",
+     "nom": "Carl-Frederik Bévort",
+     "equipe": "Uno-X Mobility"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Aleksandr_Vlasov_(cyclist)",
+     "nom": "Aleksandr Vlasov",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Alberto_Bruttomesso",
+     "nom": "Alberto Bruttomesso",
+     "equipe": "Team Bahrain Victorious"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Biniam_Girmay",
+     "nom": "Biniam Girmay"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Danny_van_der_Tuuk",
+     "nom": "Danny van der Tuuk"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Mats_Wenzel",
+     "nom": "Mats Wenzel"
+    }
+   }
+  },
+  "2": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Remco_Evenepoel",
+     "nom": "Remco Evenepoel",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Aleksandr_Vlasov_(cyclist)",
+     "nom": "Aleksandr Vlasov",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Mathias_Vacek",
+     "nom": "Mathias Vacek",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Ben_Turner_(cyclist)",
+     "nom": "Ben Turner",
+     "equipe": "INEOS Grenadiers"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Florian_Vermeersch",
+     "nom": "Florian Vermeersch",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Magnus_Sheffield",
+     "nom": "Magnus Sheffield",
+     "equipe": "INEOS Grenadiers"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Brandon_McNulty",
+     "nom": "Brandon McNulty",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Felix_Großschartner",
+     "nom": "Felix Großschartner",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Mathias_Norsgaard",
+     "nom": "Mathias Norsgaard",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Iván_Romeo",
+     "nom": "Iván Romeo",
+     "equipe": "Movistar Team"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Biniam_Girmay",
+     "nom": "Biniam Girmay",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Arne_Marit",
+     "nom": "Arne Marit",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Giovanni_Lonardi",
+     "nom": "Giovanni Lonardi",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Mats_Wenzel",
+     "nom": "Mats Wenzel",
+     "equipe": "Equipo Kern Pharma"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Diego_Pablo_Sevilla",
+     "nom": "Diego Pablo Sevilla",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Danny_van_der_Tuuk",
+     "nom": "Danny van der Tuuk",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Remco_Evenepoel",
+     "nom": "Remco Evenepoel",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Carl-Frederik_Bévort",
+     "nom": "Carl-Frederik Bévort",
+     "equipe": "Uno-X Mobility"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Aleksandr_Vlasov_(cyclist)",
+     "nom": "Aleksandr Vlasov",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Alberto_Bruttomesso",
+     "nom": "Alberto Bruttomesso",
+     "equipe": "Team Bahrain Victorious"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Biniam_Girmay",
+     "nom": "Biniam Girmay"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Danny_van_der_Tuuk",
+     "nom": "Danny van der Tuuk"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Mats_Wenzel",
+     "nom": "Mats Wenzel"
+    }
+   }
+  },
+  "3": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "AJ_August",
+     "nom": "Andrew August",
+     "equipe": "INEOS Grenadiers"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Ådne_Holter",
+     "nom": "Ådne Holter",
+     "equipe": "Uno-X Mobility"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Florian_Vermeersch",
+     "nom": "Florian Vermeersch",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Jonathan_Vervenne",
+     "nom": "Jonathan Vervenne",
+     "equipe": "Soudal–Quick-Step"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Biniam_Girmay",
+     "nom": "Biniam Girmay",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Ben_Turner_(cyclist)",
+     "nom": "Ben Turner",
+     "equipe": "INEOS Grenadiers"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Magnus_Cort",
+     "nom": "Magnus Cort",
+     "equipe": "Uno-X Mobility"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Mathias_Vacek",
+     "nom": "Mathias Vacek",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Mirco_Maestri",
+     "nom": "Mirco Maestri",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Aleksandr_Vlasov_(cyclist)",
+     "nom": "Aleksandr Vlasov",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Biniam_Girmay",
+     "nom": "Biniam Girmay",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Ådne_Holter",
+     "nom": "Ådne Holter",
+     "equipe": "Uno-X Mobility"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Florian_Vermeersch",
+     "nom": "Florian Vermeersch",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Mats_Wenzel",
+     "nom": "Mats Wenzel",
+     "equipe": "Equipo Kern Pharma"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Mattia_Bais",
+     "nom": "Mattia Bais",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Remco_Evenepoel",
+     "nom": "Remco Evenepoel",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Aleksandr_Vlasov_(cyclist)",
+     "nom": "Aleksandr Vlasov",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Ben_Turner_(cyclist)",
+     "nom": "Ben Turner",
+     "equipe": "INEOS Grenadiers"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Mathias_Vacek",
+     "nom": "Mathias Vacek",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "",
+     "nom": "Mikel Retegi",
+     "equipe": "Equipo Kern Pharma"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Biniam_Girmay",
+     "nom": "Biniam Girmay"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Danny_van_der_Tuuk",
+     "nom": "Danny van der Tuuk"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Mats_Wenzel",
+     "nom": "Mats Wenzel"
+    }
+   }
+  },
+  "4": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Remco_Evenepoel",
+     "nom": "Remco Evenepoel",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "João_Almeida_(cyclist)",
+     "nom": "João Almeida",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Giulio_Pellizzari",
+     "nom": "Giulio Pellizzari",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Antonio_Tiberi",
+     "nom": "Antonio Tiberi",
+     "equipe": "Team Bahrain Victorious"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Brandon_McNulty",
+     "nom": "Brandon McNulty",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Magnus_Sheffield",
+     "nom": "Magnus Sheffield",
+     "equipe": "INEOS Grenadiers"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Aleksandr_Vlasov_(cyclist)",
+     "nom": "Aleksandr Vlasov",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Ben_Turner_(cyclist)",
+     "nom": "Ben Turner",
+     "equipe": "INEOS Grenadiers"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Riley_Sheehan",
+     "nom": "Riley Sheehan",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Viktor_Soenens",
+     "nom": "Viktor Soenens",
+     "equipe": "Soudal–Quick-Step"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Remco_Evenepoel",
+     "nom": "Remco Evenepoel",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "João_Almeida_(cyclist)",
+     "nom": "João Almeida",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Giulio_Pellizzari",
+     "nom": "Giulio Pellizzari",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Antonio_Tiberi",
+     "nom": "Antonio Tiberi",
+     "equipe": "Team Bahrain Victorious"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Brandon_McNulty",
+     "nom": "Brandon McNulty",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Magnus_Sheffield",
+     "nom": "Magnus Sheffield",
+     "equipe": "INEOS Grenadiers"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Aleksandr_Vlasov_(cyclist)",
+     "nom": "Aleksandr Vlasov",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Ben_Turner_(cyclist)",
+     "nom": "Ben Turner",
+     "equipe": "INEOS Grenadiers"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Riley_Sheehan",
+     "nom": "Riley Sheehan",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Viktor_Soenens",
+     "nom": "Viktor Soenens",
+     "equipe": "Soudal–Quick-Step"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Biniam_Girmay",
+     "nom": "Biniam Girmay"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Danny_van_der_Tuuk",
+     "nom": "Danny van der Tuuk"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Giulio_Pellizzari",
+     "nom": "Giulio Pellizzari"
+    }
+   }
+  },
+  "5": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Raúl_García_Pierna",
+     "nom": "Raúl García Pierna",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Emil_Herzog",
+     "nom": "Emil Herzog",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Jasper_Schoofs",
+     "nom": "Jasper Schoofs",
+     "equipe": "Soudal–Quick-Step"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Adrià_Pericas",
+     "nom": "Adrià Pericas",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Sven_Erik_Bystrøm",
+     "nom": "Sven Erik Bystrøm",
+     "equipe": "Uno-X Mobility"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Diego_Uriarte",
+     "nom": "Diego Uriarte",
+     "equipe": "Equipo Kern Pharma"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Ben_Turner_(cyclist)",
+     "nom": "Ben Turner",
+     "equipe": "INEOS Grenadiers"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Dries_Van_Gestel",
+     "nom": "Dries Van Gestel",
+     "equipe": "Soudal–Quick-Step"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Mathias_Vacek",
+     "nom": "Mathias Vacek",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Aleksandr_Vlasov_(cyclist)",
+     "nom": "Aleksandr Vlasov",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Remco_Evenepoel",
+     "nom": "Remco Evenepoel",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "João_Almeida_(cyclist)",
+     "nom": "João Almeida",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Giulio_Pellizzari",
+     "nom": "Giulio Pellizzari",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Antonio_Tiberi",
+     "nom": "Antonio Tiberi",
+     "equipe": "Team Bahrain Victorious"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Brandon_McNulty",
+     "nom": "Brandon McNulty",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Magnus_Sheffield",
+     "nom": "Magnus Sheffield",
+     "equipe": "INEOS Grenadiers"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Aleksandr_Vlasov_(cyclist)",
+     "nom": "Aleksandr Vlasov",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Ben_Turner_(cyclist)",
+     "nom": "Ben Turner",
+     "equipe": "INEOS Grenadiers"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Riley_Sheehan",
+     "nom": "Riley Sheehan",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Viktor_Soenens",
+     "nom": "Viktor Soenens",
+     "equipe": "Soudal–Quick-Step"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Biniam_Girmay",
+     "nom": "Biniam Girmay"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Danny_van_der_Tuuk",
+     "nom": "Danny van der Tuuk"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Giulio_Pellizzari",
+     "nom": "Giulio Pellizzari"
+    }
+   }
+  }
+ },
+ "finals": {
+  "cg": [
+   {
+    "rank": 1,
+    "pcs_id": "Remco_Evenepoel",
+    "nom": "Remco Evenepoel",
+    "equipe": "Red Bull–Bora–Hansgrohe"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "João_Almeida_(cyclist)",
+    "nom": "João Almeida",
+    "equipe": "UAE Team Emirates XRG"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Giulio_Pellizzari",
+    "nom": "Giulio Pellizzari",
+    "equipe": "Red Bull–Bora–Hansgrohe"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Antonio_Tiberi",
+    "nom": "Antonio Tiberi",
+    "equipe": "Team Bahrain Victorious"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Brandon_McNulty",
+    "nom": "Brandon McNulty",
+    "equipe": "UAE Team Emirates XRG"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Magnus_Sheffield",
+    "nom": "Magnus Sheffield",
+    "equipe": "INEOS Grenadiers"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Aleksandr_Vlasov_(cyclist)",
+    "nom": "Aleksandr Vlasov",
+    "equipe": "Red Bull–Bora–Hansgrohe"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Ben_Turner_(cyclist)",
+    "nom": "Ben Turner",
+    "equipe": "INEOS Grenadiers"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Riley_Sheehan",
+    "nom": "Riley Sheehan",
+    "equipe": "NSN Cycling Team"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Viktor_Soenens",
+    "nom": "Viktor Soenens",
+    "equipe": "Soudal–Quick-Step"
+   }
+  ],
+  "pts": [
+   {
+    "rank": 1,
+    "pcs_id": "Biniam_Girmay",
+    "nom": "Biniam Girmay",
+    "equipe": "NSN Cycling Team"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Aleksandr_Vlasov_(cyclist)",
+    "nom": "Aleksandr Vlasov",
+    "equipe": "Red Bull–Bora–Hansgrohe"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Ben_Turner_(cyclist)",
+    "nom": "Ben Turner",
+    "equipe": "INEOS Grenadiers"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Raúl_García_Pierna",
+    "nom": "Raúl García Pierna",
+    "equipe": "Movistar Team"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Remco_Evenepoel",
+    "nom": "Remco Evenepoel",
+    "equipe": "Red Bull–Bora–Hansgrohe"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "AJ_August",
+    "nom": "Andrew August",
+    "equipe": "INEOS Grenadiers"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Ådne_Holter",
+    "nom": "Ådne Holter",
+    "equipe": "Uno-X Mobility"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "João_Almeida_(cyclist)",
+    "nom": "João Almeida",
+    "equipe": "UAE Team Emirates XRG"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Emil_Herzog",
+    "nom": "Emil Herzog",
+    "equipe": "Red Bull–Bora–Hansgrohe"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Arne_Marit",
+    "nom": "Arne Marit",
+    "equipe": "Red Bull–Bora–Hansgrohe"
+   }
+  ],
+  "mont": [
+   {
+    "rank": 1,
+    "pcs_id": "Danny_van_der_Tuuk",
+    "nom": "Danny van der Tuuk",
+    "equipe": "Euskaltel–Euskadi"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Julien_Bernard",
+    "nom": "Julien Bernard",
+    "equipe": "Lidl–Trek"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Raúl_García_Pierna",
+    "nom": "Raúl García Pierna",
+    "equipe": "Movistar Team"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Carlos_García_Pierna",
+    "nom": "Carlos García Pierna",
+    "equipe": "Burgos Burpellet BH"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Remco_Evenepoel",
+    "nom": "Remco Evenepoel",
+    "equipe": "Red Bull–Bora–Hansgrohe"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Antonio_Tiberi",
+    "nom": "Antonio Tiberi",
+    "equipe": "Team Bahrain Victorious"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Steff_Cras",
+    "nom": "Steff Cras",
+    "equipe": "Soudal–Quick-Step"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Adrià_Pericas",
+    "nom": "Adrià Pericas",
+    "equipe": "UAE Team Emirates XRG"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "João_Almeida_(cyclist)",
+    "nom": "João Almeida",
+    "equipe": "UAE Team Emirates XRG"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Magnus_Sheffield",
+    "nom": "Magnus Sheffield",
+    "equipe": "INEOS Grenadiers"
+   }
+  ],
+  "jeunes": [
+   {
+    "rank": 1,
+    "pcs_id": "Giulio_Pellizzari",
+    "nom": "Giulio Pellizzari",
+    "equipe": "Red Bull–Bora–Hansgrohe"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Antonio_Tiberi",
+    "nom": "Antonio Tiberi",
+    "equipe": "Team Bahrain Victorious"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Magnus_Sheffield",
+    "nom": "Magnus Sheffield",
+    "equipe": "INEOS Grenadiers"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Viktor_Soenens",
+    "nom": "Viktor Soenens",
+    "equipe": "Soudal–Quick-Step"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Iván_Romeo",
+    "nom": "Iván Romeo",
+    "equipe": "Movistar Team"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Raúl_García_Pierna",
+    "nom": "Raúl García Pierna",
+    "equipe": "Movistar Team"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Pablo_Castrillo",
+    "nom": "Pablo Castrillo",
+    "equipe": "Movistar Team"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Johannes_Kulset",
+    "nom": "Johannes Kulset",
+    "equipe": "Uno-X Mobility"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Pau_Martí_(cyclist)",
+    "nom": "Pau Martí",
+    "equipe": "NSN Cycling Team"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Andrii_Ponomar",
+    "nom": "Andrii Ponomar",
+    "equipe": "Petrolike"
+   }
+  ]
+ },
+ "result": [],
+ "startlist": [
+  {
+   "pcs_id": "Antonio_Tiberi",
+   "nom": "Antonio Tiberi",
+   "equipe": "Team Bahrain Victorious"
+  },
+  {
+   "pcs_id": "Nikias_Arndt",
+   "nom": "Nikias Arndt",
+   "equipe": "Team Bahrain Victorious"
+  },
+  {
+   "pcs_id": "Alberto_Bruttomesso",
+   "nom": "Alberto Bruttomesso",
+   "equipe": "Team Bahrain Victorious"
+  },
+  {
+   "pcs_id": "Damiano_Caruso",
+   "nom": "Damiano Caruso",
+   "equipe": "Team Bahrain Victorious"
+  },
+  {
+   "pcs_id": "Matevž_Govekar",
+   "nom": "Matevž Govekar",
+   "equipe": "Team Bahrain Victorious"
+  },
+  {
+   "pcs_id": "Mathijs_Paasschens",
+   "nom": "Mathijs Paasschens",
+   "equipe": "Team Bahrain Victorious"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Bálint Feldhoffer",
+   "equipe": "Team Bahrain Victorious",
+   "out": 4
+  },
+  {
+   "pcs_id": "João_Almeida_(cyclist)",
+   "nom": "João Almeida",
+   "equipe": "UAE Team Emirates XRG"
+  },
+  {
+   "pcs_id": "Felix_Großschartner",
+   "nom": "Felix Großschartner",
+   "equipe": "UAE Team Emirates XRG"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Moritz Mauss",
+   "equipe": "UAE Team Emirates XRG",
+   "out": 5
+  },
+  {
+   "pcs_id": "Brandon_McNulty",
+   "nom": "Brandon McNulty",
+   "equipe": "UAE Team Emirates XRG"
+  },
+  {
+   "pcs_id": "Adrià_Pericas",
+   "nom": "Adrià Pericas",
+   "equipe": "UAE Team Emirates XRG"
+  },
+  {
+   "pcs_id": "Marc_Soler",
+   "nom": "Marc Soler",
+   "equipe": "UAE Team Emirates XRG"
+  },
+  {
+   "pcs_id": "Florian_Vermeersch",
+   "nom": "Florian Vermeersch",
+   "equipe": "UAE Team Emirates XRG"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Fabio Baldato",
+   "equipe": "UAE Team Emirates XRG"
+  },
+  {
+   "pcs_id": "Julien_Bernard",
+   "nom": "Julien Bernard",
+   "equipe": "Lidl–Trek"
+  },
+  {
+   "pcs_id": "Tao_Geoghegan_Hart",
+   "nom": "Tao Geoghegan Hart",
+   "equipe": "Lidl–Trek"
+  },
+  {
+   "pcs_id": "Mads_Pedersen_(cyclist)",
+   "nom": "Mads Pedersen",
+   "equipe": "Lidl–Trek",
+   "out": 2
+  },
+  {
+   "pcs_id": "Bauke_Mollema",
+   "nom": "Bauke Mollema",
+   "equipe": "Lidl–Trek"
+  },
+  {
+   "pcs_id": "Mathias_Norsgaard",
+   "nom": "Mathias Norsgaard",
+   "equipe": "Lidl–Trek"
+  },
+  {
+   "pcs_id": "Mads_Pedersen_(cyclist)",
+   "nom": "Mads Pedersen",
+   "equipe": "Lidl–Trek",
+   "out": 2
+  },
+  {
+   "pcs_id": "Mathias_Vacek",
+   "nom": "Mathias Vacek",
+   "equipe": "Lidl–Trek"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Michael Schär",
+   "equipe": "Lidl–Trek"
+  },
+  {
+   "pcs_id": "AJ_August",
+   "nom": "Andrew August",
+   "equipe": "Netcompany INEOS"
+  },
+  {
+   "pcs_id": "Tobias_Foss",
+   "nom": "Tobias Foss",
+   "equipe": "Netcompany INEOS",
+   "out": 2
+  },
+  {
+   "pcs_id": "Kim_Heiduk",
+   "nom": "Kim Heiduk",
+   "equipe": "Netcompany INEOS"
+  },
+  {
+   "pcs_id": "Victor_Langellotti",
+   "nom": "Victor Langellotti",
+   "equipe": "Netcompany INEOS",
+   "out": 5
+  },
+  {
+   "pcs_id": "Magnus_Sheffield",
+   "nom": "Magnus Sheffield",
+   "equipe": "Netcompany INEOS"
+  },
+  {
+   "pcs_id": "Artem_Shmidt",
+   "nom": "Artem Shmidt",
+   "equipe": "Netcompany INEOS"
+  },
+  {
+   "pcs_id": "Ben_Turner_(cyclist)",
+   "nom": "Ben Turner",
+   "equipe": "Netcompany INEOS"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Imanol Erviti",
+   "equipe": "Netcompany INEOS"
+  },
+  {
+   "pcs_id": "Giovanni_Aleotti",
+   "nom": "Giovanni Aleotti",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "pcs_id": "Remco_Evenepoel",
+   "nom": "Remco Evenepoel",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "pcs_id": "Emil_Herzog",
+   "nom": "Emil Herzog",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "pcs_id": "Arne_Marit",
+   "nom": "Arne Marit",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "pcs_id": "Giulio_Pellizzari",
+   "nom": "Giulio Pellizzari",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "pcs_id": "Aleksandr_Vlasov_(cyclist)",
+   "nom": "Aleksandr Vlasov",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "pcs_id": "Ben_Zwiehoff",
+   "nom": "Ben Zwiehoff",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Klaas Lodewyck",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "pcs_id": "Ayco_Bastiaens",
+   "nom": "Ayco Bastiaens",
+   "equipe": "Soudal–Quick-Step"
+  },
+  {
+   "pcs_id": "Steff_Cras",
+   "nom": "Steff Cras",
+   "equipe": "Soudal–Quick-Step"
+  },
+  {
+   "pcs_id": "Yves_Lampaert",
+   "nom": "Yves Lampaert",
+   "equipe": "Soudal–Quick-Step"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Viktor Soenens",
+   "equipe": "Soudal–Quick-Step"
+  },
+  {
+   "pcs_id": "Dries_Van_Gestel",
+   "nom": "Dries Van Gestel",
+   "equipe": "Soudal–Quick-Step"
+  },
+  {
+   "pcs_id": "Jonathan_Vervenne",
+   "nom": "Jonathan Vervenne",
+   "equipe": "Soudal–Quick-Step"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jasper Schoofs",
+   "equipe": "Soudal–Quick-Step"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Iljo Keisse",
+   "equipe": "Soudal–Quick-Step"
+  },
+  {
+   "pcs_id": "Pablo_Castrillo",
+   "nom": "Pablo Castrillo",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "Raúl_García_Pierna",
+   "nom": "Raúl García Pierna",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "Michel_Hessmann",
+   "nom": "Michel Hessmann",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "Nelson_Oliveira_(cyclist)",
+   "nom": "Nelson Oliveira",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "Iván_Romeo",
+   "nom": "Iván Romeo",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "Cian_Uijtdebroeks",
+   "nom": "Cian Uijtdebroeks",
+   "equipe": "Movistar Team",
+   "out": 4
+  },
+  {
+   "pcs_id": "",
+   "nom": "Daniele Forlin",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : José Joaquín Rojas",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "Sven_Erik_Bystrøm",
+   "nom": "Sven Erik Bystrøm",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "pcs_id": "Johannes_Kulset",
+   "nom": "Johannes Kulset",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "pcs_id": "Ådne_Holter",
+   "nom": "Ådne Holter",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "pcs_id": "William_Blume_Levy",
+   "nom": "William Blume Levy",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "pcs_id": "Sakarias_Koller_Løland",
+   "nom": "Sakarias Koller Løland",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "pcs_id": "Magnus_Cort",
+   "nom": "Magnus Cort",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "pcs_id": "Carl-Frederik_Bévort",
+   "nom": "Carl-Frederik Bévort",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Leonard Snoeks",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "pcs_id": "Lewis_Askey",
+   "nom": "Lewis Askey",
+   "equipe": "NSN Cycling Team"
+  },
+  {
+   "pcs_id": "Guillaume_Boivin",
+   "nom": "Guillaume Boivin",
+   "equipe": "NSN Cycling Team",
+   "out": 2
+  },
+  {
+   "pcs_id": "Biniam_Girmay",
+   "nom": "Biniam Girmay",
+   "equipe": "NSN Cycling Team"
+  },
+  {
+   "pcs_id": "Matis_Louvel",
+   "nom": "Matis Louvel",
+   "equipe": "NSN Cycling Team"
+  },
+  {
+   "pcs_id": "Pau_Martí_(cyclist)",
+   "nom": "Pau Martí",
+   "equipe": "NSN Cycling Team"
+  },
+  {
+   "pcs_id": "Riley_Sheehan",
+   "nom": "Riley Sheehan",
+   "equipe": "NSN Cycling Team"
+  },
+  {
+   "pcs_id": "Tom_Van_Asbroeck",
+   "nom": "Tom Van Asbroeck",
+   "equipe": "NSN Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Dimitri Claeys",
+   "equipe": "NSN Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Axel van der Tuuk",
+   "equipe": "Euskaltel-Euskadi"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jon Agirre",
+   "equipe": "Euskaltel-Euskadi"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mikel Bizkarra",
+   "equipe": "Euskaltel-Euskadi"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jonathan Lastra",
+   "equipe": "Euskaltel-Euskadi"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Xabier Isasa",
+   "equipe": "Euskaltel-Euskadi"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Txomin Juaristi",
+   "equipe": "Euskaltel-Euskadi",
+   "out": 2
+  },
+  {
+   "pcs_id": "",
+   "nom": "Danny van der Tuuk",
+   "equipe": "Euskaltel-Euskadi"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Rubén Pérez",
+   "equipe": "Euskaltel-Euskadi"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Abel Balderstone",
+   "equipe": "Caja Rural-Seguros"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Joan Bou",
+   "equipe": "Caja Rural-Seguros"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Joel Nicolau",
+   "equipe": "Caja Rural-Seguros"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Joseba López",
+   "equipe": "Caja Rural-Seguros"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Francisco Peñuela",
+   "equipe": "Caja Rural-Seguros"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jakub Otruba",
+   "equipe": "Caja Rural-Seguros"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Iker Villar",
+   "equipe": "Caja Rural-Seguros"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : José Miguel Fernández Reviejo",
+   "equipe": "Caja Rural-Seguros"
+  },
+  {
+   "pcs_id": "Mattia_Bais",
+   "nom": "Mattia Bais",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Fernando Tercero",
+   "equipe": "Team Polti VisitMalta",
+   "out": 5
+  },
+  {
+   "pcs_id": "Diego_Pablo_Sevilla",
+   "nom": "Diego Pablo Sevilla",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alessandro Tonelli",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "Giovanni_Lonardi",
+   "nom": "Giovanni Lonardi",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "Mirco_Maestri",
+   "nom": "Mirco Maestri",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Pablo García Francés",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Stefano Zanatta",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Hamish Armitt",
+   "equipe": "Team Novo Nordisk"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Hamish Beadle",
+   "equipe": "Team Novo Nordisk"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sam Brand",
+   "equipe": "Team Novo Nordisk"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lucas Dauge",
+   "equipe": "Team Novo Nordisk"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Juan Jose Lopez",
+   "equipe": "Team Novo Nordisk"
+  },
+  {
+   "pcs_id": "",
+   "nom": "David Lozano",
+   "equipe": "Team Novo Nordisk"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Antonio Polga",
+   "equipe": "Team Novo Nordisk",
+   "out": 4
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ibai Azanza",
+   "equipe": "Equipo Kern Pharma",
+   "out": 3
+  },
+  {
+   "pcs_id": "",
+   "nom": "Hugo Aznar",
+   "equipe": "Equipo Kern Pharma"
+  },
+  {
+   "pcs_id": "Urko_Berrade",
+   "nom": "Urko Berrade",
+   "equipe": "Equipo Kern Pharma"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Iñigo Elosegui",
+   "equipe": "Equipo Kern Pharma"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mikel Retegi",
+   "equipe": "Equipo Kern Pharma"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Diego Uriarte",
+   "equipe": "Equipo Kern Pharma"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mats Wenzel",
+   "equipe": "Equipo Kern Pharma",
+   "out": 5
+  },
+  {
+   "pcs_id": "",
+   "nom": "Clément Alleno",
+   "equipe": "Burgos Burpellet BH"
+  },
+  {
+   "pcs_id": "César_Macías",
+   "nom": "César Macías",
+   "equipe": "Burgos Burpellet BH"
+  },
+  {
+   "pcs_id": "",
+   "nom": "José Manuel Díaz",
+   "equipe": "Burgos Burpellet BH"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sinuhé Fernández",
+   "equipe": "Burgos Burpellet BH"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alexandre Mayer",
+   "equipe": "Burgos Burpellet BH"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Vojtěch Kmínek",
+   "equipe": "Burgos Burpellet BH"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Carlos García Pierna",
+   "equipe": "Burgos Burpellet BH"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Jetse Bol",
+   "equipe": "Burgos Burpellet BH"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Kamiel Bonneu",
+   "equipe": "Solution Tech NIPPO Rali"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Tommaso Nencini",
+   "equipe": "Solution Tech NIPPO Rali"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Matteo Fabbro",
+   "equipe": "Solution Tech NIPPO Rali"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alessandro Iacchi",
+   "equipe": "Solution Tech NIPPO Rali"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Michele Gazzoli",
+   "equipe": "Solution Tech NIPPO Rali",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Roberto González",
+   "equipe": "Solution Tech NIPPO Rali"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Matteo Regnanti",
+   "equipe": "Solution Tech NIPPO Rali",
+   "out": 2
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jonathan Caicedo",
+   "equipe": "Petrolike"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alejandro Callejas",
+   "equipe": "Petrolike",
+   "out": 4
+  },
+  {
+   "pcs_id": "",
+   "nom": "Andrii Ponomar",
+   "equipe": "Petrolike"
+  },
+  {
+   "pcs_id": "",
+   "nom": "José Juan Prieto",
+   "equipe": "Petrolike",
+   "out": 2
+  },
+  {
+   "pcs_id": "",
+   "nom": "José Antonio Prieto",
+   "equipe": "Petrolike"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Giosuè Epis",
+   "equipe": "Petrolike"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Giacomo Villa",
+   "equipe": "Petrolike",
+   "out": 2
+  },
+  {
+   "pcs_id": "",
+   "nom": "Conn McDunphy",
+   "equipe": "___"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Adam Lewis",
+   "equipe": "___"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Liam Flanagan",
+   "equipe": "___"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Cian Keogh",
+   "equipe": "___"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ethan Dunham",
+   "equipe": "___"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Patrick Welch",
+   "equipe": "___"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Eddy Huntsman",
+   "equipe": "___"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Notes et références",
+   "equipe": "___"
+  }
+ ]
+}

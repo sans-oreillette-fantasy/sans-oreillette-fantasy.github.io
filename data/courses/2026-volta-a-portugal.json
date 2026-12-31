@@ -1,0 +1,1856 @@
+{
+ "id": "2026-volta-a-portugal",
+ "nom": "Volta a Portugal 2026",
+ "stages": {
+  "0": {
+   "res": [
+    {
+     "rank": 1,
+     "nom": "Julius Johansen",
+     "equipe": "UAE Emirates XRG",
+     "pcs_id": "Julius_Johansen"
+    },
+    {
+     "rank": 2,
+     "nom": "Rui Oliveira",
+     "equipe": "UAE Emirates XRG",
+     "pcs_id": "Rui_Oliveira"
+    },
+    {
+     "rank": 3,
+     "nom": "Rafael Reis",
+     "equipe": "Anicolor/Campicarn",
+     "pcs_id": ""
+    },
+    {
+     "rank": 4,
+     "nom": "Luca Giaimi",
+     "equipe": "UAE Emirates XRG",
+     "pcs_id": "Luca_Giaimi"
+    },
+    {
+     "rank": 5,
+     "nom": "Artem Nytch",
+     "equipe": "Anicolor/Campicarn",
+     "pcs_id": ""
+    },
+    {
+     "rank": 6,
+     "nom": "Axel van der Tuuk",
+     "equipe": "Euskaltel-Euskadi",
+     "pcs_id": ""
+    },
+    {
+     "rank": 7,
+     "nom": "Txomin Juaristi",
+     "equipe": "Euskaltel-Euskadi",
+     "pcs_id": ""
+    },
+    {
+     "rank": 8,
+     "nom": "Carlos Salgueiro",
+     "equipe": "Team Tavira-Crédito Agrícola",
+     "pcs_id": ""
+    },
+    {
+     "rank": 9,
+     "nom": "Tiago Antunes",
+     "equipe": "Efapel Cycling",
+     "pcs_id": ""
+    },
+    {
+     "rank": 10,
+     "nom": "Filipe Francisco",
+     "equipe": "Aviludo-Louletano-Loulé",
+     "pcs_id": ""
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "nom": "Julius Johansen",
+     "equipe": "UAE Emirates XRG",
+     "pcs_id": "Julius_Johansen"
+    },
+    {
+     "rank": 2,
+     "nom": "Rui Oliveira",
+     "equipe": "UAE Emirates XRG",
+     "pcs_id": "Rui_Oliveira"
+    },
+    {
+     "rank": 3,
+     "nom": "Rafael Reis",
+     "equipe": "Anicolor/Campicarn",
+     "pcs_id": ""
+    },
+    {
+     "rank": 4,
+     "nom": "Luca Giaimi",
+     "equipe": "UAE Emirates XRG",
+     "pcs_id": "Luca_Giaimi"
+    },
+    {
+     "rank": 5,
+     "nom": "Artem Nytch",
+     "equipe": "Anicolor/Campicarn",
+     "pcs_id": ""
+    },
+    {
+     "rank": 6,
+     "nom": "Axel van der Tuuk",
+     "equipe": "Euskaltel-Euskadi",
+     "pcs_id": ""
+    },
+    {
+     "rank": 7,
+     "nom": "Txomin Juaristi",
+     "equipe": "Euskaltel-Euskadi",
+     "pcs_id": ""
+    },
+    {
+     "rank": 8,
+     "nom": "Carlos Salgueiro",
+     "equipe": "Team Tavira-Crédito Agrícola",
+     "pcs_id": ""
+    },
+    {
+     "rank": 9,
+     "nom": "Tiago Antunes",
+     "equipe": "Efapel Cycling",
+     "pcs_id": ""
+    },
+    {
+     "rank": 10,
+     "nom": "Filipe Francisco",
+     "equipe": "Aviludo-Louletano-Loulé",
+     "pcs_id": ""
+    }
+   ]
+  },
+  "1": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Francisco_Campos_(cyclist)",
+     "nom": "Francisco Campos",
+     "equipe": "Team Tavira / Crédito Agrícola"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Daniel_Cavia",
+     "nom": "Daniel Cavia",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Carlos_Salgueiro",
+     "nom": "Carlos Salgueiro",
+     "equipe": "Team Tavira / Crédito Agrícola"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Rui_Oliveira",
+     "nom": "Rui Oliveira",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Axel_van_der_Tuuk",
+     "nom": "Axel van der Tuuk",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Tomas_Contte",
+     "nom": "Tomas Contte",
+     "equipe": "Aviludo–Louletano–Loulé"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "",
+     "nom": "Fábio Costa",
+     "equipe": "Feira dos Sofás–Boavista"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Pedro Silva",
+     "equipe": "Feira dos Sofás–Boavista"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Henrique_Avancini",
+     "nom": "Henrique Avancini",
+     "equipe": "Localiza Meoo / Swift Pro Cycling"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "",
+     "nom": "João Medeiros",
+     "equipe": "Credibom / LA Alumínios / Marcos Car"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Rui_Oliveira",
+     "nom": "Rui Oliveira",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Rafael_Reis",
+     "nom": "Rafael Reis",
+     "equipe": "Anicolor / Campicarn"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Carlos_Salgueiro",
+     "nom": "Carlos Salgueiro",
+     "equipe": "Team Tavira / Crédito Agrícola"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Artem_Nych",
+     "nom": "Artem Nych",
+     "equipe": "Anicolor / Campicarn"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Axel_van_der_Tuuk",
+     "nom": "Axel van der Tuuk",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Txomin_Juaristi",
+     "nom": "Txomin Juaristi",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Tiago_Antunes",
+     "nom": "Tiago Antunes",
+     "equipe": "Efapel Cycling"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Emanuel Duarte",
+     "equipe": "Credibom / LA Alumínios / Marcos Car"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Adrià_Pericas",
+     "nom": "Adrià Pericas",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "",
+     "nom": "Fábio Costa",
+     "equipe": "Feira dos Sofás–Boavista"
+    }
+   ],
+   "annexes": {
+    "pts": [
+     {
+      "rank": 1,
+      "nom": "Francisco Campos",
+      "equipe": "Team Tavira-Crédito Agrícola",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "Daniel Cavia",
+      "equipe": "Burgos Burpellet BH",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "Carlos Salgueiro",
+      "equipe": "Team Tavira-Crédito Agrícola",
+      "pcs_id": ""
+     }
+    ],
+    "mont": [
+     {
+      "rank": 1,
+      "nom": "Óscar Rota",
+      "equipe": "Feira dos Sofás-Boavista",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "Iker Bonillo",
+      "equipe": "Feira dos Sofás-Boavista",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "Pedro Silva",
+      "equipe": "Feira dos Sofás-Boavista",
+      "pcs_id": ""
+     }
+    ]
+   }
+  },
+  "2": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Santiago Mesa",
+     "equipe": "Anicolor / Campicarn"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Daniel_Cavia",
+     "nom": "Daniel Cavia",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Tomas_Contte",
+     "nom": "Tomas Contte",
+     "equipe": "Aviludo–Louletano–Loulé"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Xabier_Isasa",
+     "nom": "Xabier Isasa",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Francisco_Campos_(cyclist)",
+     "nom": "Francisco Campos",
+     "equipe": "Team Tavira / Crédito Agrícola"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Rui_Oliveira",
+     "nom": "Rui Oliveira",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "",
+     "nom": "Jordi Lopez",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Carlos_Salgueiro",
+     "nom": "Carlos Salgueiro",
+     "equipe": "Team Tavira / Crédito Agrícola"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "",
+     "nom": "Pedro Silva",
+     "equipe": "Feira dos Sofás–Boavista"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "",
+     "nom": "João Martins",
+     "equipe": "Credibom / LA Alumínios / Marcos Car"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Rui_Oliveira",
+     "nom": "Rui Oliveira",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Rafael_Reis",
+     "nom": "Rafael Reis",
+     "equipe": "Anicolor / Campicarn"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Carlos_Salgueiro",
+     "nom": "Carlos Salgueiro",
+     "equipe": "Team Tavira / Crédito Agrícola"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Artem_Nych",
+     "nom": "Artem Nych",
+     "equipe": "Anicolor / Campicarn"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Axel_van_der_Tuuk",
+     "nom": "Axel van der Tuuk",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Txomin_Juaristi",
+     "nom": "Txomin Juaristi",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Tiago_Antunes",
+     "nom": "Tiago Antunes",
+     "equipe": "Efapel Cycling"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Emanuel Duarte",
+     "equipe": "Credibom / LA Alumínios / Marcos Car"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Adrià_Pericas",
+     "nom": "Adrià Pericas",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "",
+     "nom": "Fábio Costa",
+     "equipe": "Feira dos Sofás–Boavista"
+    }
+   ],
+   "annexes": {
+    "pts": [
+     {
+      "rank": 1,
+      "nom": "Daniel Cavia",
+      "equipe": "Burgos Burpellet BH",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "Francisco Campos",
+      "equipe": "Team Tavira-Crédito Agrícola",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "Santiago Mesa",
+      "equipe": "Anicolor/Campicarn",
+      "pcs_id": ""
+     }
+    ],
+    "mont": [
+     {
+      "rank": 1,
+      "nom": "Óscar Rota",
+      "equipe": "Feira dos Sofás-Boavista",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "Iker Bonillo",
+      "equipe": "Feira dos Sofás-Boavista",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "Pedro Silva",
+      "equipe": "Feira dos Sofás-Boavista",
+      "pcs_id": ""
+     }
+    ]
+   }
+  },
+  "3": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Leangel_Linarez",
+     "nom": "Leangel Linarez",
+     "equipe": "Tavfer–Ovos Matinados–Mortágua"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "João_Matias",
+     "nom": "João Matias",
+     "equipe": "Tavfer–Ovos Matinados–Mortágua"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Tomas_Contte",
+     "nom": "Tomas Contte",
+     "equipe": "Aviludo–Louletano–Loulé"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "",
+     "nom": "Iker Bonillo",
+     "equipe": "Feira dos Sofás–Boavista"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Rui_Oliveira",
+     "nom": "Rui Oliveira",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Daniel_Cavia",
+     "nom": "Daniel Cavia",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "",
+     "nom": "Santiago Mesa",
+     "equipe": "Anicolor / Campicarn"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Itamar_Einhorn",
+     "nom": "Itamar Einhorn",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "",
+     "nom": "Alvaro Navas",
+     "equipe": "Óbidos Cycling Team"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Francisco_Campos_(cyclist)",
+     "nom": "Francisco Campos",
+     "equipe": "Team Tavira / Crédito Agrícola"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Rui_Oliveira",
+     "nom": "Rui Oliveira",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Rafael_Reis",
+     "nom": "Rafael Reis",
+     "equipe": "Anicolor / Campicarn"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Carlos_Salgueiro",
+     "nom": "Carlos Salgueiro",
+     "equipe": "Team Tavira / Crédito Agrícola"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Artem_Nych",
+     "nom": "Artem Nych",
+     "equipe": "Anicolor / Campicarn"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Axel_van_der_Tuuk",
+     "nom": "Axel van der Tuuk",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Txomin_Juaristi",
+     "nom": "Txomin Juaristi",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Tiago_Antunes",
+     "nom": "Tiago Antunes",
+     "equipe": "Efapel Cycling"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Emanuel Duarte",
+     "equipe": "Credibom / LA Alumínios / Marcos Car"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Adrià_Pericas",
+     "nom": "Adrià Pericas",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "",
+     "nom": "Fábio Costa",
+     "equipe": "Feira dos Sofás–Boavista"
+    }
+   ],
+   "annexes": {
+    "pts": [
+     {
+      "rank": 1,
+      "nom": "Daniel Cavia",
+      "equipe": "Burgos Burpellet BH",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "Tomás Contte",
+      "equipe": "Aviludo-Louletano-Loulé",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "Francisco Campos",
+      "equipe": "Team Tavira-Crédito Agrícola",
+      "pcs_id": ""
+     }
+    ],
+    "mont": [
+     {
+      "rank": 1,
+      "nom": "Óscar Rota",
+      "equipe": "Feira dos Sofás-Boavista",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "Iker Bonillo",
+      "equipe": "Feira dos Sofás-Boavista",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "Joshua Lebo",
+      "equipe": "Meridian Racing",
+      "pcs_id": ""
+     }
+    ]
+   }
+  },
+  "4": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Alexis_Guérin_(cyclist)",
+     "nom": "Alexis Guérin",
+     "equipe": "Anicolor / Campicarn"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Artem_Nych",
+     "nom": "Artem Nych",
+     "equipe": "Anicolor / Campicarn"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "",
+     "nom": "Pedro Silva",
+     "equipe": "Feira dos Sofás–Boavista"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Jokin_Murguialday",
+     "nom": "Jokin Murguialday",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "José_Fernandes_(cyclist)",
+     "nom": "José Fernandes",
+     "equipe": "GI Group Holding–Simoldes–UDO"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Abner_González",
+     "nom": "Abner González",
+     "equipe": "Feirense–Beeceler"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "",
+     "nom": "Rafael Barbas",
+     "equipe": "Tavfer–Ovos Matinados–Mortágua"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Louis Ferreira",
+     "equipe": "Anicolor / Campicarn"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "",
+     "nom": "Emanuel Duarte",
+     "equipe": "Credibom / LA Alumínios / Marcos Car"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Jesús_David_Peña",
+     "nom": "Jesús David Peña",
+     "equipe": "Efapel Cycling"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Alexis_Guérin_(cyclist)",
+     "nom": "Alexis Guérin",
+     "equipe": "Anicolor / Campicarn"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Artem_Nych",
+     "nom": "Artem Nych",
+     "equipe": "Anicolor / Campicarn"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "José_Fernandes_(cyclist)",
+     "nom": "José Fernandes",
+     "equipe": "GI Group Holding–Simoldes–UDO"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "",
+     "nom": "Pedro Silva",
+     "equipe": "Feira dos Sofás–Boavista"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Txomin_Juaristi",
+     "nom": "Txomin Juaristi",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Jokin_Murguialday",
+     "nom": "Jokin Murguialday",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "",
+     "nom": "Emanuel Duarte",
+     "equipe": "Credibom / LA Alumínios / Marcos Car"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Tiago_Antunes",
+     "nom": "Tiago Antunes",
+     "equipe": "Efapel Cycling"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Adrià_Pericas",
+     "nom": "Adrià Pericas",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "",
+     "nom": "Fábio Costa",
+     "equipe": "Feira dos Sofás–Boavista"
+    }
+   ],
+   "annexes": {
+    "pts": [
+     {
+      "rank": 1,
+      "nom": "Daniel Cavia",
+      "equipe": "Burgos Burpellet BH",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "Tomás Contte",
+      "equipe": "Aviludo-Louletano-Loulé",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "Rui Oliveira",
+      "equipe": "UAE Emirates XRG",
+      "pcs_id": "Rui_Oliveira"
+     }
+    ],
+    "mont": [
+     {
+      "rank": 1,
+      "nom": "Óscar Rota",
+      "equipe": "Feira dos Sofás-Boavista",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "Alexis Guérin",
+      "equipe": "Anicolor/Campicarn",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "Artem Nytch",
+      "equipe": "Anicolor/Campicarn",
+      "pcs_id": ""
+     }
+    ]
+   }
+  },
+  "5": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Julius_Johansen",
+     "nom": "Julius Johansen",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Tiago_Antunes",
+     "nom": "Tiago Antunes",
+     "equipe": "Efapel Cycling"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Axel_van_der_Tuuk",
+     "nom": "Axel van der Tuuk",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Artem_Nych",
+     "nom": "Artem Nych",
+     "equipe": "Anicolor / Campicarn"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Luca_Giaimi",
+     "nom": "Luca Giaimi",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Enzo_Leijnse",
+     "nom": "Enzo Leijnse",
+     "equipe": "Anicolor / Campicarn"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Rafael_Reis",
+     "nom": "Rafael Reis",
+     "equipe": "Anicolor / Campicarn"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Alexis_Guérin_(cyclist)",
+     "nom": "Alexis Guérin",
+     "equipe": "Anicolor / Campicarn"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "José_Fernandes_(cyclist)",
+     "nom": "José Fernandes",
+     "equipe": "GI Group Holding–Simoldes–UDO"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Adrià_Pericas",
+     "nom": "Adrià Pericas",
+     "equipe": "UAE Team Emirates XRG"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Alexis_Guérin_(cyclist)",
+     "nom": "Alexis Guérin",
+     "equipe": "Anicolor / Campicarn"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Artem_Nych",
+     "nom": "Artem Nych",
+     "equipe": "Anicolor / Campicarn"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Tiago_Antunes",
+     "nom": "Tiago Antunes",
+     "equipe": "Efapel Cycling"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "José_Fernandes_(cyclist)",
+     "nom": "José Fernandes",
+     "equipe": "GI Group Holding–Simoldes–UDO"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Adrià_Pericas",
+     "nom": "Adrià Pericas",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "",
+     "nom": "Emanuel Duarte",
+     "equipe": "Credibom / LA Alumínios / Marcos Car"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "",
+     "nom": "Pedro Silva",
+     "equipe": "Feira dos Sofás–Boavista"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Jokin_Murguialday",
+     "nom": "Jokin Murguialday",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "",
+     "nom": "Fábio Costa",
+     "equipe": "Feira dos Sofás–Boavista"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Txomin_Juaristi",
+     "nom": "Txomin Juaristi",
+     "equipe": "Euskaltel–Euskadi"
+    }
+   ],
+   "annexes": {
+    "pts": [
+     {
+      "rank": 1,
+      "nom": "Daniel Cavia",
+      "equipe": "Burgos Burpellet BH",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "Tomás Contte",
+      "equipe": "Aviludo-Louletano-Loulé",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "Rui Oliveira",
+      "equipe": "UAE Emirates XRG",
+      "pcs_id": "Rui_Oliveira"
+     }
+    ],
+    "mont": [
+     {
+      "rank": 1,
+      "nom": "Óscar Rota",
+      "equipe": "Feira dos Sofás-Boavista",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "Alexis Guérin",
+      "equipe": "Anicolor/Campicarn",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "Artem Nytch",
+      "equipe": "Anicolor/Campicarn",
+      "pcs_id": ""
+     }
+    ]
+   }
+  },
+  "6": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Xabier_Isasa",
+     "nom": "Xabier Isasa",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Rui_Oliveira",
+     "nom": "Rui Oliveira",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Francisco_Campos_(cyclist)",
+     "nom": "Francisco Campos",
+     "equipe": "Team Tavira / Crédito Agrícola"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Tiago_Antunes",
+     "nom": "Tiago Antunes",
+     "equipe": "Efapel Cycling"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Artem_Nych",
+     "nom": "Artem Nych",
+     "equipe": "Anicolor / Campicarn"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Jesus_del_Pino",
+     "nom": "Jesus del Pino",
+     "equipe": "Aviludo–Louletano–Loulé"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "",
+     "nom": "Adrián Bustamante",
+     "equipe": "GI Group Holding–Simoldes–UDO"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Adrià_Pericas",
+     "nom": "Adrià Pericas",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Txomin_Juaristi",
+     "nom": "Txomin Juaristi",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Diogo_Barbosa",
+     "nom": "Diogo Barbosa",
+     "equipe": "Team Tavira / Crédito Agrícola"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Alexis_Guérin_(cyclist)",
+     "nom": "Alexis Guérin",
+     "equipe": "Anicolor / Campicarn"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Artem_Nych",
+     "nom": "Artem Nych",
+     "equipe": "Anicolor / Campicarn"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Tiago_Antunes",
+     "nom": "Tiago Antunes",
+     "equipe": "Efapel Cycling"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Adrià_Pericas",
+     "nom": "Adrià Pericas",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "José_Fernandes_(cyclist)",
+     "nom": "José Fernandes",
+     "equipe": "GI Group Holding–Simoldes–UDO"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "",
+     "nom": "Emanuel Duarte",
+     "equipe": "Credibom / LA Alumínios / Marcos Car"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Txomin_Juaristi",
+     "nom": "Txomin Juaristi",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Pedro Silva",
+     "equipe": "Feira dos Sofás–Boavista"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Jokin_Murguialday",
+     "nom": "Jokin Murguialday",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "",
+     "nom": "Fábio Costa",
+     "equipe": "Feira dos Sofás–Boavista"
+    }
+   ],
+   "annexes": {
+    "pts": [
+     {
+      "rank": 1,
+      "nom": "Rui Oliveira",
+      "equipe": "UAE Emirates XRG",
+      "pcs_id": "Rui_Oliveira"
+     },
+     {
+      "rank": 2,
+      "nom": "Daniel Cavia",
+      "equipe": "Burgos Burpellet BH",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "Francisco Campos",
+      "equipe": "Team Tavira-Crédito Agrícola",
+      "pcs_id": ""
+     }
+    ],
+    "mont": [
+     {
+      "rank": 1,
+      "nom": "Óscar Rota",
+      "equipe": "Feira dos Sofás-Boavista",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "Alexis Guérin",
+      "equipe": "Anicolor/Campicarn",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "Artem Nytch",
+      "equipe": "Anicolor/Campicarn",
+      "pcs_id": ""
+     }
+    ]
+   }
+  },
+  "7": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Adrià_Pericas",
+     "nom": "Adrià Pericas",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Artem_Nych",
+     "nom": "Artem Nych",
+     "equipe": "Anicolor / Campicarn"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Alexis_Guérin_(cyclist)",
+     "nom": "Alexis Guérin",
+     "equipe": "Anicolor / Campicarn"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "",
+     "nom": "Pedro Silva",
+     "equipe": "Feira dos Sofás–Boavista"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "José_Fernandes_(cyclist)",
+     "nom": "José Fernandes",
+     "equipe": "GI Group Holding–Simoldes–UDO"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Jokin_Murguialday",
+     "nom": "Jokin Murguialday",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "",
+     "nom": "David Domínguez",
+     "equipe": "Feira dos Sofás–Boavista"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Rafael Barbas",
+     "equipe": "Tavfer–Ovos Matinados–Mortágua"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "",
+     "nom": "Louis Ferreira",
+     "equipe": "Anicolor / Campicarn"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Diogo_Barbosa",
+     "nom": "Diogo Barbosa",
+     "equipe": "Team Tavira / Crédito Agrícola"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Alexis_Guérin_(cyclist)",
+     "nom": "Alexis Guérin",
+     "equipe": "Anicolor / Campicarn"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Artem_Nych",
+     "nom": "Artem Nych",
+     "equipe": "Anicolor / Campicarn"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Adrià_Pericas",
+     "nom": "Adrià Pericas",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "",
+     "nom": "Pedro Silva",
+     "equipe": "Feira dos Sofás–Boavista"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "José_Fernandes_(cyclist)",
+     "nom": "José Fernandes",
+     "equipe": "GI Group Holding–Simoldes–UDO"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Tiago_Antunes",
+     "nom": "Tiago Antunes",
+     "equipe": "Efapel Cycling"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Jokin_Murguialday",
+     "nom": "Jokin Murguialday",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Emanuel Duarte",
+     "equipe": "Credibom / LA Alumínios / Marcos Car"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "",
+     "nom": "Rui Carvalho",
+     "equipe": "GI Group Holding–Simoldes–UDO"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "",
+     "nom": "Louis Ferreira",
+     "equipe": "Anicolor / Campicarn"
+    }
+   ],
+   "annexes": {
+    "pts": [
+     {
+      "rank": 1,
+      "nom": "Rui Oliveira",
+      "equipe": "UAE Emirates XRG",
+      "pcs_id": "Rui_Oliveira"
+     },
+     {
+      "rank": 2,
+      "nom": "Daniel Cavia",
+      "equipe": "Burgos Burpellet BH",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "Francisco Campos",
+      "equipe": "Team Tavira-Crédito Agrícola",
+      "pcs_id": ""
+     }
+    ],
+    "mont": [
+     {
+      "rank": 1,
+      "nom": "Alexis Guérin",
+      "equipe": "Anicolor/Campicarn",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "Artem Nytch",
+      "equipe": "Anicolor/Campicarn",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "Pedro Silva",
+      "equipe": "Feira dos Sofás-Boavista",
+      "pcs_id": ""
+     }
+    ]
+   }
+  },
+  "8": {
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Alexis_Guérin_(cyclist)",
+     "nom": "Alexis Guérin",
+     "equipe": "Anicolor / Campicarn"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Artem_Nych",
+     "nom": "Artem Nych",
+     "equipe": "Anicolor / Campicarn"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Adrià_Pericas",
+     "nom": "Adrià Pericas",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "",
+     "nom": "Pedro Silva",
+     "equipe": "Feira dos Sofás–Boavista"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "José_Fernandes_(cyclist)",
+     "nom": "José Fernandes",
+     "equipe": "GI Group Holding–Simoldes–UDO"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Tiago_Antunes",
+     "nom": "Tiago Antunes",
+     "equipe": "Efapel Cycling"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Jokin_Murguialday",
+     "nom": "Jokin Murguialday",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Emanuel Duarte",
+     "equipe": "Credibom / LA Alumínios / Marcos Car"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "",
+     "nom": "Rui Carvalho",
+     "equipe": "GI Group Holding–Simoldes–UDO"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "",
+     "nom": "Louis Ferreira",
+     "equipe": "Anicolor / Campicarn"
+    }
+   ]
+  },
+  "9": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Alexis_Guérin_(cyclist)",
+     "nom": "Alexis Guérin",
+     "equipe": "Anicolor / Campicarn"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "José_Fernandes_(cyclist)",
+     "nom": "José Fernandes",
+     "equipe": "GI Group Holding–Simoldes–UDO"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Artem_Nych",
+     "nom": "Artem Nych",
+     "equipe": "Anicolor / Campicarn"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Tiago_Antunes",
+     "nom": "Tiago Antunes",
+     "equipe": "Efapel Cycling"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "",
+     "nom": "Emanuel Duarte",
+     "equipe": "Credibom / LA Alumínios / Marcos Car"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "",
+     "nom": "Pedro Silva",
+     "equipe": "Feira dos Sofás–Boavista"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Jokin_Murguialday",
+     "nom": "Jokin Murguialday",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Jesus_del_Pino",
+     "nom": "Jesus del Pino",
+     "equipe": "Aviludo–Louletano–Loulé"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Keegan_Swirbul",
+     "nom": "Keegan Swirbul",
+     "equipe": "Efapel Cycling"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "",
+     "nom": "Rui Carvalho",
+     "equipe": "GI Group Holding–Simoldes–UDO"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Alexis_Guérin_(cyclist)",
+     "nom": "Alexis Guérin",
+     "equipe": "Anicolor / Campicarn"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Artem_Nych",
+     "nom": "Artem Nych",
+     "equipe": "Anicolor / Campicarn"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "",
+     "nom": "Pedro Silva",
+     "equipe": "Feira dos Sofás–Boavista"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "José_Fernandes_(cyclist)",
+     "nom": "José Fernandes",
+     "equipe": "GI Group Holding–Simoldes–UDO"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Adrià_Pericas",
+     "nom": "Adrià Pericas",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Tiago_Antunes",
+     "nom": "Tiago Antunes",
+     "equipe": "Efapel Cycling"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Jokin_Murguialday",
+     "nom": "Jokin Murguialday",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Emanuel Duarte",
+     "equipe": "Credibom / LA Alumínios / Marcos Car"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "",
+     "nom": "Rui Carvalho",
+     "equipe": "GI Group Holding–Simoldes–UDO"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Diogo_Barbosa",
+     "nom": "Diogo Barbosa",
+     "equipe": "Team Tavira / Crédito Agrícola"
+    }
+   ],
+   "annexes": {
+    "pts": [
+     {
+      "rank": 1,
+      "nom": "Rui Oliveira",
+      "equipe": "UAE Emirates XRG",
+      "pcs_id": "Rui_Oliveira"
+     },
+     {
+      "rank": 2,
+      "nom": "Alexis Guérin",
+      "equipe": "Anicolor/Campicarn",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "Artem Nytch",
+      "equipe": "Anicolor/Campicarn",
+      "pcs_id": ""
+     }
+    ],
+    "mont": [
+     {
+      "rank": 1,
+      "nom": "Alexis Guérin",
+      "equipe": "Anicolor/Campicarn",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "Pedro Silva",
+      "equipe": "Feira dos Sofás-Boavista",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "Artem Nytch",
+      "equipe": "Anicolor/Campicarn",
+      "pcs_id": ""
+     }
+    ]
+   }
+  },
+  "10": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Rui_Oliveira",
+     "nom": "Rui Oliveira",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Daniel_Cavia",
+     "nom": "Daniel Cavia",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Francisco_Campos_(cyclist)",
+     "nom": "Francisco Campos",
+     "equipe": "Team Tavira / Crédito Agrícola"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Axel_van_der_Tuuk",
+     "nom": "Axel van der Tuuk",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Jordi_López",
+     "nom": "Jordi López",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Artem_Nych",
+     "nom": "Artem Nych",
+     "equipe": "Anicolor / Campicarn"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Tiago_Antunes",
+     "nom": "Tiago Antunes",
+     "equipe": "Efapel Cycling"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Alexis_Guérin_(cyclist)",
+     "nom": "Alexis Guérin",
+     "equipe": "Anicolor / Campicarn"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "",
+     "nom": "David Domínguez",
+     "equipe": "Feira dos Sofás–Boavista"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Tomas_Contte",
+     "nom": "Tomas Contte",
+     "equipe": "Aviludo–Louletano–Loulé"
+    }
+   ]
+  }
+ },
+ "finals": {
+  "cg": [
+   {
+    "rank": 1,
+    "pcs_id": "Julius_Johansen",
+    "nom": "Julius Johansen",
+    "equipe": "UAE Team Emirates XRG"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Rui_Oliveira",
+    "nom": "Rui Oliveira",
+    "equipe": "UAE Team Emirates XRG"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Rafael_Reis",
+    "nom": "Rafael Reis",
+    "equipe": "Anicolor / Campicarn"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Luca_Giaimi",
+    "nom": "Luca Giaimi",
+    "equipe": "UAE Team Emirates XRG"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Artem_Nych",
+    "nom": "Artem Nych",
+    "equipe": "Anicolor / Campicarn"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Axel_van_der_Tuuk",
+    "nom": "Axel van der Tuuk",
+    "equipe": "Euskaltel–Euskadi"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Txomin_Juaristi",
+    "nom": "Txomin Juaristi",
+    "equipe": "Euskaltel–Euskadi"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Carlos_Salgueiro",
+    "nom": "Carlos Salgueiro",
+    "equipe": "Team Tavira / Crédito Agrícola"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Tiago_Antunes",
+    "nom": "Tiago Antunes",
+    "equipe": "Efapel Cycling"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "",
+    "nom": "Filipe Francisco",
+    "equipe": "Aviludo–Louletano–Loulé"
+   }
+  ],
+  "pts": [
+   {
+    "rank": 1,
+    "pcs_id": "Rui_Oliveira",
+    "nom": "Rui Oliveira",
+    "equipe": "UAE Team Emirates XRG"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Daniel_Cavia",
+    "nom": "Daniel Cavia",
+    "equipe": "Burgos Burpellet BH"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Artem_Nych",
+    "nom": "Artem Nych",
+    "equipe": "Anicolor / Campicarn"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Francisco_Campos_(cyclist)",
+    "nom": "Francisco Campos",
+    "equipe": "Team Tavira / Crédito Agrícola"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Alexis_Guérin_(cyclist)",
+    "nom": "Alexis Guérin",
+    "equipe": "Anicolor / Campicarn"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "",
+    "nom": "Pedro Silva",
+    "equipe": "Feira dos Sofás–Boavista"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Tomas_Contte",
+    "nom": "Tomas Contte",
+    "equipe": "Aviludo–Louletano–Loulé"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Xabier_Isasa",
+    "nom": "Xabier Isasa",
+    "equipe": "Euskaltel–Euskadi"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "José_Fernandes_(cyclist)",
+    "nom": "José Fernandes",
+    "equipe": "GI Group Holding–Simoldes–UDO"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Tiago_Antunes",
+    "nom": "Tiago Antunes",
+    "equipe": "Efapel Cycling"
+   }
+  ],
+  "mont": [
+   {
+    "rank": 1,
+    "pcs_id": "Alexis_Guérin_(cyclist)",
+    "nom": "Alexis Guérin",
+    "equipe": "Anicolor / Campicarn"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "",
+    "nom": "Pedro Silva",
+    "equipe": "Feira dos Sofás–Boavista"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Artem_Nych",
+    "nom": "Artem Nych",
+    "equipe": "Anicolor / Campicarn"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "",
+    "nom": "Oscar Rota",
+    "equipe": "Feira dos Sofás–Boavista"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "José_Fernandes_(cyclist)",
+    "nom": "José Fernandes",
+    "equipe": "GI Group Holding–Simoldes–UDO"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Adrià_Pericas",
+    "nom": "Adrià Pericas",
+    "equipe": "UAE Team Emirates XRG"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Jokin_Murguialday",
+    "nom": "Jokin Murguialday",
+    "equipe": "Euskaltel–Euskadi"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Tiago_Antunes",
+    "nom": "Tiago Antunes",
+    "equipe": "Efapel Cycling"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "",
+    "nom": "Fábio Costa",
+    "equipe": "Feira dos Sofás–Boavista"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "",
+    "nom": "Rúben Rodrigues",
+    "equipe": "Feira dos Sofás–Boavista"
+   }
+  ],
+  "jeunes": [
+   {
+    "rank": 1,
+    "pcs_id": "Adrià_Pericas",
+    "nom": "Adrià Pericas",
+    "equipe": "UAE Team Emirates XRG"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "",
+    "nom": "Rafael Barbas",
+    "equipe": "Tavfer–Ovos Matinados–Mortágua"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "",
+    "nom": "André Ribeiro",
+    "equipe": "GI Group Holding–Simoldes–UDO"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "",
+    "nom": "Jeremy Smith",
+    "equipe": "Óbidos Cycling Team"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "",
+    "nom": "Guilherme Mestre",
+    "equipe": "Team Tavira / Crédito Agrícola"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "",
+    "nom": "Cláudio Leal",
+    "equipe": "Aviludo–Louletano–Loulé"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "",
+    "nom": "João Martins",
+    "equipe": "Credibom / LA Alumínios / Marcos Car"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "",
+    "nom": "Rúben Rodrigues",
+    "equipe": "Feira dos Sofás–Boavista"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "",
+    "nom": "Jaime Torres",
+    "equipe": "UAE Team Emirates XRG"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "",
+    "nom": "Alvaro Navas",
+    "equipe": "Óbidos Cycling Team"
+   }
+  ]
+ },
+ "result": [],
+ "startlist": []
+}

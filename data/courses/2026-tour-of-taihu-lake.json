@@ -1,0 +1,886 @@
+{
+ "id": "2026-tour-of-taihu-lake",
+ "nom": "Tour of Taihu Lake 2026",
+ "stages": {
+  "1": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Joshua_Giddings_(cyclist)",
+     "nom": "Joshua Giddings",
+     "equipe": "Lotto–Intermarché"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Matteo_Malucelli_(cyclist)",
+     "nom": "Matteo Malucelli",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Cameron_Scott_(cyclist)",
+     "nom": "Cameron Scott",
+     "equipe": "Li-Ning Star"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Dušan_Rajović",
+     "nom": "Dušan Rajović",
+     "equipe": "Solution Tech NIPPO Rali"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Gleb_Syritsa",
+     "nom": "Gleb Syritsa",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "",
+     "nom": "Hodei Muñoz",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Luke_Mudgway",
+     "nom": "Luke Mudgway",
+     "equipe": "Li-Ning Star"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Paul_Hennequin",
+     "nom": "Paul Hennequin",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Alexander_Konychev",
+     "nom": "Alexander Konychev",
+     "equipe": "China Anta–Mentech Cycling Team"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "",
+     "nom": "Luke Verburg",
+     "equipe": "Azerion / Villa Valkenburg"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Joshua_Giddings_(cyclist)",
+     "nom": "Joshua Giddings",
+     "equipe": "Lotto–Intermarché"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Matteo_Malucelli_(cyclist)",
+     "nom": "Matteo Malucelli",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Cameron_Scott_(cyclist)",
+     "nom": "Cameron Scott",
+     "equipe": "Li-Ning Star"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Su_Haoyu",
+     "nom": "Su Haoyu",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Luke_Mudgway",
+     "nom": "Luke Mudgway",
+     "equipe": "Li-Ning Star"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Lucas_De_Rossi",
+     "nom": "Lucas De Rossi",
+     "equipe": "China Anta–Mentech Cycling Team"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Alexander_Konychev",
+     "nom": "Alexander Konychev",
+     "equipe": "China Anta–Mentech Cycling Team"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Matthew_Fox_(cyclist)",
+     "nom": "Matthew Fox",
+     "equipe": "Lotto–Intermarché"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Dušan_Rajović",
+     "nom": "Dušan Rajović",
+     "equipe": "Solution Tech NIPPO Rali"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Gleb_Syritsa",
+     "nom": "Gleb Syritsa",
+     "equipe": "XDS Astana Team"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Joshua_Giddings_(cyclist)",
+     "nom": "Joshua Giddings"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Joshua_Giddings_(cyclist)",
+     "nom": "Joshua Giddings"
+    }
+   }
+  },
+  "2": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Matteo_Malucelli_(cyclist)",
+     "nom": "Matteo Malucelli",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Alexander_Salby",
+     "nom": "Alexander Salby",
+     "equipe": "Li-Ning Star"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Gleb_Syritsa",
+     "nom": "Gleb Syritsa",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Dušan_Rajović",
+     "nom": "Dušan Rajović",
+     "equipe": "Solution Tech NIPPO Rali"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Joshua_Giddings_(cyclist)",
+     "nom": "Joshua Giddings",
+     "equipe": "Lotto–Intermarché"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Joes_Oosterlinck",
+     "nom": "Joes Oosterlinck",
+     "equipe": "Van Rysel–Roubaix"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Paul_Hennequin",
+     "nom": "Paul Hennequin",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Jesper_Rasch",
+     "nom": "Jesper Rasch",
+     "equipe": "China Anta–Mentech Cycling Team"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Pierre_Barbier",
+     "nom": "Pierre Barbier",
+     "equipe": "Terengganu Cycling Team"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "",
+     "nom": "Adam Bradáč",
+     "equipe": "Factor Racing"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Matteo_Malucelli_(cyclist)",
+     "nom": "Matteo Malucelli",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Joshua_Giddings_(cyclist)",
+     "nom": "Joshua Giddings",
+     "equipe": "Lotto–Intermarché"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Gleb_Syritsa",
+     "nom": "Gleb Syritsa",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Cameron_Scott_(cyclist)",
+     "nom": "Cameron Scott",
+     "equipe": "Li-Ning Star"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Su_Haoyu",
+     "nom": "Su Haoyu",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Luke_Mudgway",
+     "nom": "Luke Mudgway",
+     "equipe": "Li-Ning Star"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Markus_Pajur",
+     "nom": "Markus Pajur",
+     "equipe": "FNIX–SCOM–Hengxiang Cycling Team"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Lucas_De_Rossi",
+     "nom": "Lucas De Rossi",
+     "equipe": "China Anta–Mentech Cycling Team"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Dušan_Rajović",
+     "nom": "Dušan Rajović",
+     "equipe": "Solution Tech NIPPO Rali"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Matthew_Fox_(cyclist)",
+     "nom": "Matthew Fox",
+     "equipe": "Lotto–Intermarché"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Matteo_Malucelli_(cyclist)",
+     "nom": "Matteo Malucelli"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Joshua_Giddings_(cyclist)",
+     "nom": "Joshua Giddings"
+    }
+   }
+  },
+  "3": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Matteo_Malucelli_(cyclist)",
+     "nom": "Matteo Malucelli",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Gleb_Syritsa",
+     "nom": "Gleb Syritsa",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Wang_Ruidong",
+     "nom": "Wang Ruidong",
+     "equipe": "Li-Ning Star"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Joshua_Giddings_(cyclist)",
+     "nom": "Joshua Giddings",
+     "equipe": "Lotto–Intermarché"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Jesper_Rasch",
+     "nom": "Jesper Rasch",
+     "equipe": "China Anta–Mentech Cycling Team"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Cameron_Scott_(cyclist)",
+     "nom": "Cameron Scott",
+     "equipe": "Li-Ning Star"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "",
+     "nom": "Hodei Muñoz",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Joes_Oosterlinck",
+     "nom": "Joes Oosterlinck",
+     "equipe": "Van Rysel–Roubaix"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Dušan_Rajović",
+     "nom": "Dušan Rajović",
+     "equipe": "Solution Tech NIPPO Rali"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Alexander_Salby",
+     "nom": "Alexander Salby",
+     "equipe": "Li-Ning Star"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Matteo_Malucelli_(cyclist)",
+     "nom": "Matteo Malucelli",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Joshua_Giddings_(cyclist)",
+     "nom": "Joshua Giddings",
+     "equipe": "Lotto–Intermarché"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Gleb_Syritsa",
+     "nom": "Gleb Syritsa",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Lucas_De_Rossi",
+     "nom": "Lucas De Rossi",
+     "equipe": "China Anta–Mentech Cycling Team"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Cameron_Scott_(cyclist)",
+     "nom": "Cameron Scott",
+     "equipe": "Li-Ning Star"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Alexander_Konychev",
+     "nom": "Alexander Konychev",
+     "equipe": "China Anta–Mentech Cycling Team"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Su_Haoyu",
+     "nom": "Su Haoyu",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Luke_Mudgway",
+     "nom": "Luke Mudgway",
+     "equipe": "Li-Ning Star"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Markus_Pajur",
+     "nom": "Markus Pajur",
+     "equipe": "FNIX–SCOM–Hengxiang Cycling Team"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Dušan_Rajović",
+     "nom": "Dušan Rajović",
+     "equipe": "Solution Tech NIPPO Rali"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Matteo_Malucelli_(cyclist)",
+     "nom": "Matteo Malucelli"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Joshua_Giddings_(cyclist)",
+     "nom": "Joshua Giddings"
+    }
+   }
+  },
+  "4": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Matteo_Malucelli_(cyclist)",
+     "nom": "Matteo Malucelli",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Joshua_Giddings_(cyclist)",
+     "nom": "Joshua Giddings",
+     "equipe": "Lotto–Intermarché"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Dušan_Rajović",
+     "nom": "Dušan Rajović",
+     "equipe": "Solution Tech NIPPO Rali"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Alexander_Salby",
+     "nom": "Alexander Salby",
+     "equipe": "Li-Ning Star"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Gleb_Syritsa",
+     "nom": "Gleb Syritsa",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Cameron_Scott_(cyclist)",
+     "nom": "Cameron Scott",
+     "equipe": "Li-Ning Star"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "",
+     "nom": "Adam Bradáč",
+     "equipe": "Factor Racing"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Cristian_Pita",
+     "nom": "Cristian Pita",
+     "equipe": "Roojai Insurance Winspace"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Jesper_Rasch",
+     "nom": "Jesper Rasch",
+     "equipe": "China Anta–Mentech Cycling Team"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "",
+     "nom": "Kurt Eather",
+     "equipe": "CCACHE x BODYWRAP"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Matteo_Malucelli_(cyclist)",
+     "nom": "Matteo Malucelli",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Joshua_Giddings_(cyclist)",
+     "nom": "Joshua Giddings",
+     "equipe": "Lotto–Intermarché"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Gleb_Syritsa",
+     "nom": "Gleb Syritsa",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Markus_Pajur",
+     "nom": "Markus Pajur",
+     "equipe": "FNIX–SCOM–Hengxiang Cycling Team"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Dušan_Rajović",
+     "nom": "Dušan Rajović",
+     "equipe": "Solution Tech NIPPO Rali"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Lucas_De_Rossi",
+     "nom": "Lucas De Rossi",
+     "equipe": "China Anta–Mentech Cycling Team"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Cameron_Scott_(cyclist)",
+     "nom": "Cameron Scott",
+     "equipe": "Li-Ning Star"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Gari Ugarte",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Alexander_Konychev",
+     "nom": "Alexander Konychev",
+     "equipe": "China Anta–Mentech Cycling Team"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Su_Haoyu",
+     "nom": "Su Haoyu",
+     "equipe": "XDS Astana Team"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Matteo_Malucelli_(cyclist)",
+     "nom": "Matteo Malucelli"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Joshua_Giddings_(cyclist)",
+     "nom": "Joshua Giddings"
+    }
+   }
+  },
+  "5": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Joes_Oosterlinck",
+     "nom": "Joes Oosterlinck",
+     "equipe": "Van Rysel–Roubaix"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Paul_Hennequin",
+     "nom": "Paul Hennequin",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "",
+     "nom": "Célestin Wattelle",
+     "equipe": "Team Novo Nordisk"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Jesper_Rasch",
+     "nom": "Jesper Rasch",
+     "equipe": "China Anta–Mentech Cycling Team"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "",
+     "nom": "Rens Grömmel",
+     "equipe": "Azerion / Villa Valkenburg"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "",
+     "nom": "Gari Ugarte",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Đorđe_Đurić_(cyclist)",
+     "nom": "Đorđe Đurić",
+     "equipe": "Solution Tech NIPPO Rali"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Hodei Muñoz",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "",
+     "nom": "Sebastián Alexander Pita",
+     "equipe": "Shenzhen Kung Cycling Team"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "",
+     "nom": "Tommaso Nencini",
+     "equipe": "Solution Tech NIPPO Rali"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Matteo_Malucelli_(cyclist)",
+     "nom": "Matteo Malucelli",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Joshua_Giddings_(cyclist)",
+     "nom": "Joshua Giddings",
+     "equipe": "Lotto–Intermarché"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Gleb_Syritsa",
+     "nom": "Gleb Syritsa",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Cameron_Scott_(cyclist)",
+     "nom": "Cameron Scott",
+     "equipe": "Li-Ning Star"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Markus_Pajur",
+     "nom": "Markus Pajur",
+     "equipe": "FNIX–SCOM–Hengxiang Cycling Team"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Paul_Hennequin",
+     "nom": "Paul Hennequin",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Dušan_Rajović",
+     "nom": "Dušan Rajović",
+     "equipe": "Solution Tech NIPPO Rali"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Lucas_De_Rossi",
+     "nom": "Lucas De Rossi",
+     "equipe": "China Anta–Mentech Cycling Team"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "",
+     "nom": "Gari Ugarte",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Luke_Mudgway",
+     "nom": "Luke Mudgway",
+     "equipe": "Li-Ning Star"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Matteo_Malucelli_(cyclist)",
+     "nom": "Matteo Malucelli"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Joshua_Giddings_(cyclist)",
+     "nom": "Joshua Giddings"
+    }
+   }
+  }
+ },
+ "finals": {
+  "cg": [
+   {
+    "rank": 1,
+    "pcs_id": "Matteo_Malucelli_(cyclist)",
+    "nom": "Matteo Malucelli",
+    "equipe": "XDS Astana Team"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Joshua_Giddings_(cyclist)",
+    "nom": "Joshua Giddings",
+    "equipe": "Lotto–Intermarché"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Gleb_Syritsa",
+    "nom": "Gleb Syritsa",
+    "equipe": "XDS Astana Team"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Cameron_Scott_(cyclist)",
+    "nom": "Cameron Scott",
+    "equipe": "Li-Ning Star"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Markus_Pajur",
+    "nom": "Markus Pajur",
+    "equipe": "FNIX–SCOM–Hengxiang Cycling Team"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Paul_Hennequin",
+    "nom": "Paul Hennequin",
+    "equipe": "Euskaltel–Euskadi"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Dušan_Rajović",
+    "nom": "Dušan Rajović",
+    "equipe": "Solution Tech NIPPO Rali"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Lucas_De_Rossi",
+    "nom": "Lucas De Rossi",
+    "equipe": "China Anta–Mentech Cycling Team"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "",
+    "nom": "Gari Ugarte",
+    "equipe": "Euskaltel–Euskadi"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Luke_Mudgway",
+    "nom": "Luke Mudgway",
+    "equipe": "Li-Ning Star"
+   }
+  ],
+  "pts": [
+   {
+    "rank": 1,
+    "pcs_id": "Matteo_Malucelli_(cyclist)",
+    "nom": "Matteo Malucelli",
+    "equipe": "XDS Astana Team"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Joshua_Giddings_(cyclist)",
+    "nom": "Joshua Giddings",
+    "equipe": "Lotto–Intermarché"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Gleb_Syritsa",
+    "nom": "Gleb Syritsa",
+    "equipe": "XDS Astana Team"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Dušan_Rajović",
+    "nom": "Dušan Rajović",
+    "equipe": "Solution Tech NIPPO Rali"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Cameron_Scott_(cyclist)",
+    "nom": "Cameron Scott",
+    "equipe": "Li-Ning Star"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Joes_Oosterlinck",
+    "nom": "Joes Oosterlinck",
+    "equipe": "Van Rysel–Roubaix"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Alexander_Salby",
+    "nom": "Alexander Salby",
+    "equipe": "Li-Ning Star"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Paul_Hennequin",
+    "nom": "Paul Hennequin",
+    "equipe": "Euskaltel–Euskadi"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Jesper_Rasch",
+    "nom": "Jesper Rasch",
+    "equipe": "China Anta–Mentech Cycling Team"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Markus_Pajur",
+    "nom": "Markus Pajur",
+    "equipe": "FNIX–SCOM–Hengxiang Cycling Team"
+   }
+  ],
+  "jeunes": [
+   {
+    "rank": 1,
+    "pcs_id": "Joshua_Giddings_(cyclist)",
+    "nom": "Joshua Giddings",
+    "equipe": "Lotto–Intermarché"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "",
+    "nom": "Gari Ugarte",
+    "equipe": "Euskaltel–Euskadi"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "",
+    "nom": "Hodei Muñoz",
+    "equipe": "Euskaltel–Euskadi"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "",
+    "nom": "Adam Bradáč",
+    "equipe": "Factor Racing"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "",
+    "nom": "Alin Toader",
+    "equipe": "FNIX–SCOM–Hengxiang Cycling Team"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "",
+    "nom": "Edward Pawson",
+    "equipe": "Roojai Insurance Winspace"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "",
+    "nom": "Thibaut Bernard",
+    "equipe": "Lotto–Intermarché"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "",
+    "nom": "Noah Blannin",
+    "equipe": "CCACHE x BODYWRAP"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "",
+    "nom": "Oskar Küüt",
+    "equipe": "Quick Pro Team"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "",
+    "nom": "Luca Verrando",
+    "equipe": "Solution Tech NIPPO Rali"
+   }
+  ]
+ },
+ "result": [],
+ "startlist": []
+}

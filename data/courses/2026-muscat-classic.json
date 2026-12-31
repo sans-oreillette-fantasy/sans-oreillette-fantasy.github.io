@@ -1,0 +1,69 @@
+{
+ "id": "2026-muscat-classic",
+ "nom": "Muscat Classic 2026",
+ "stages": {},
+ "finals": {},
+ "result": [
+  {
+   "rank": 1,
+   "pcs_id": "Mauro_Schmid",
+   "nom": "Mauro Schmid",
+   "equipe": "Team Jayco–AlUla"
+  },
+  {
+   "rank": 2,
+   "pcs_id": "Adam_Yates",
+   "nom": "Adam Yates",
+   "equipe": "UAE Team Emirates XRG"
+  },
+  {
+   "rank": 3,
+   "pcs_id": "Luke_Plapp",
+   "nom": "Luke Plapp",
+   "equipe": "Team Jayco–AlUla"
+  },
+  {
+   "rank": 4,
+   "pcs_id": "Christian_Scaroni",
+   "nom": "Christian Scaroni",
+   "equipe": "XDS Astana Team"
+  },
+  {
+   "rank": 5,
+   "pcs_id": "Bart_Lemmen",
+   "nom": "Bart Lemmen",
+   "equipe": "Visma–Lease a Bike"
+  },
+  {
+   "rank": 6,
+   "pcs_id": "Rasmus_Tiller",
+   "nom": "Rasmus Tiller",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "rank": 7,
+   "pcs_id": "Rui_Oliveira",
+   "nom": "Rui Oliveira",
+   "equipe": "UAE Team Emirates XRG"
+  },
+  {
+   "rank": 8,
+   "pcs_id": "Henok_Mulubrhan",
+   "nom": "Henok Mulubrhan",
+   "equipe": "XDS Astana Team"
+  },
+  {
+   "rank": 9,
+   "pcs_id": "Mauri_Vansevenant",
+   "nom": "Mauri Vansevenant",
+   "equipe": "Soudal–Quick-Step"
+  },
+  {
+   "rank": 10,
+   "pcs_id": "Natnael_Tesfatsion",
+   "nom": "Natnael Tesfatsion",
+   "equipe": "Movistar Team"
+  }
+ ],
+ "startlist": []
+}

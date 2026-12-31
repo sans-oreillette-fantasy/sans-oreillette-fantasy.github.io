@@ -1,0 +1,1181 @@
+{
+ "id": "2026-tour-de-bretagne-femmes",
+ "nom": "Tour de Bretagne 2026 (femmes)",
+ "stages": {
+  "1": {
+   "res": [
+    {
+     "rank": 1,
+     "nom": "1",
+     "equipe": "Lotto-Intermarché Ladies",
+     "pcs_id": ""
+    },
+    {
+     "rank": 2,
+     "nom": "2",
+     "equipe": "Cofidis",
+     "pcs_id": ""
+    },
+    {
+     "rank": 3,
+     "nom": "3",
+     "equipe": "Liv-AlUla-Jayco Women's Continental Team",
+     "pcs_id": ""
+    },
+    {
+     "rank": 4,
+     "nom": "4",
+     "equipe": "Nexetis",
+     "pcs_id": ""
+    },
+    {
+     "rank": 5,
+     "nom": "5",
+     "equipe": "Handsling Alba Development Road Team",
+     "pcs_id": ""
+    },
+    {
+     "rank": 6,
+     "nom": "6",
+     "equipe": "AG Insurance-Soudal Team",
+     "pcs_id": ""
+    },
+    {
+     "rank": 7,
+     "nom": "7",
+     "equipe": "Ma Petite Entreprise",
+     "pcs_id": ""
+    },
+    {
+     "rank": 8,
+     "nom": "8",
+     "equipe": "Mayenne Monbana My Pie",
+     "pcs_id": ""
+    },
+    {
+     "rank": 9,
+     "nom": "9",
+     "equipe": "Lotto-Intermarché Ladies",
+     "pcs_id": ""
+    },
+    {
+     "rank": 10,
+     "nom": "10",
+     "equipe": "Lotto-Intermarché Ladies",
+     "pcs_id": ""
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "nom": "1",
+     "equipe": "Lotto-Intermarché Ladies",
+     "pcs_id": ""
+    },
+    {
+     "rank": 2,
+     "nom": "2",
+     "equipe": "Cofidis",
+     "pcs_id": ""
+    },
+    {
+     "rank": 3,
+     "nom": "3",
+     "equipe": "Liv-AlUla-Jayco Women's Continental Team",
+     "pcs_id": ""
+    },
+    {
+     "rank": 4,
+     "nom": "4",
+     "equipe": "AG Insurance-Soudal Team",
+     "pcs_id": ""
+    },
+    {
+     "rank": 5,
+     "nom": "5",
+     "equipe": "VolkerWessels Cycling Team",
+     "pcs_id": ""
+    },
+    {
+     "rank": 6,
+     "nom": "6",
+     "equipe": "Lotto-Intermarché Ladies",
+     "pcs_id": ""
+    },
+    {
+     "rank": 7,
+     "nom": "7",
+     "equipe": "Liv-AlUla-Jayco Women's Continental Team",
+     "pcs_id": ""
+    },
+    {
+     "rank": 8,
+     "nom": "8",
+     "equipe": "Mayenne Monbana My Pie",
+     "pcs_id": ""
+    },
+    {
+     "rank": 9,
+     "nom": "9",
+     "equipe": "Nexetis",
+     "pcs_id": ""
+    },
+    {
+     "rank": 10,
+     "nom": "10",
+     "equipe": "Handsling Alba Development Road Team",
+     "pcs_id": ""
+    }
+   ]
+  },
+  "2": {
+   "res": [
+    {
+     "rank": 1,
+     "nom": "1",
+     "equipe": "Nexetis",
+     "pcs_id": ""
+    },
+    {
+     "rank": 2,
+     "nom": "2",
+     "equipe": "AG Insurance Soudal Devo Team",
+     "pcs_id": ""
+    },
+    {
+     "rank": 3,
+     "nom": "3",
+     "equipe": "Cofidis",
+     "pcs_id": ""
+    },
+    {
+     "rank": 4,
+     "nom": "4",
+     "equipe": "Cofidis",
+     "pcs_id": ""
+    },
+    {
+     "rank": 5,
+     "nom": "5",
+     "equipe": "AG Insurance-Soudal Team",
+     "pcs_id": ""
+    },
+    {
+     "rank": 6,
+     "nom": "6",
+     "equipe": "Lotto-Intermarché Ladies",
+     "pcs_id": ""
+    },
+    {
+     "rank": 7,
+     "nom": "7",
+     "equipe": "AG Insurance Soudal Devo Team",
+     "pcs_id": ""
+    },
+    {
+     "rank": 8,
+     "nom": "8",
+     "equipe": "VolkerWessels Cycling Team",
+     "pcs_id": ""
+    },
+    {
+     "rank": 9,
+     "nom": "9",
+     "equipe": "Liv-AlUla-Jayco Women's Continental Team",
+     "pcs_id": ""
+    },
+    {
+     "rank": 10,
+     "nom": "10",
+     "equipe": "VolkerWessels Cycling Team",
+     "pcs_id": ""
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "nom": "1",
+     "equipe": "Nexetis",
+     "pcs_id": ""
+    },
+    {
+     "rank": 2,
+     "nom": "2",
+     "equipe": "Lotto-Intermarché Ladies",
+     "pcs_id": ""
+    },
+    {
+     "rank": 3,
+     "nom": "3",
+     "equipe": "Cofidis",
+     "pcs_id": ""
+    },
+    {
+     "rank": 4,
+     "nom": "4",
+     "equipe": "AG Insurance-Soudal Team",
+     "pcs_id": ""
+    },
+    {
+     "rank": 5,
+     "nom": "5",
+     "equipe": "Cofidis",
+     "pcs_id": ""
+    },
+    {
+     "rank": 6,
+     "nom": "6",
+     "equipe": "AG Insurance Soudal Devo Team",
+     "pcs_id": ""
+    },
+    {
+     "rank": 7,
+     "nom": "7",
+     "equipe": "VolkerWessels Cycling Team",
+     "pcs_id": ""
+    },
+    {
+     "rank": 8,
+     "nom": "8",
+     "equipe": "Liv-AlUla-Jayco Women's Continental Team",
+     "pcs_id": ""
+    },
+    {
+     "rank": 9,
+     "nom": "9",
+     "equipe": "VolkerWessels Cycling Team",
+     "pcs_id": ""
+    },
+    {
+     "rank": 10,
+     "nom": "10",
+     "equipe": "Cofidis",
+     "pcs_id": ""
+    }
+   ]
+  },
+  "3": {
+   "res": [
+    {
+     "rank": 1,
+     "nom": "1",
+     "equipe": "Lotto-Intermarché Ladies",
+     "pcs_id": ""
+    },
+    {
+     "rank": 2,
+     "nom": "2",
+     "equipe": "Cofidis",
+     "pcs_id": ""
+    },
+    {
+     "rank": 3,
+     "nom": "3",
+     "equipe": "Mayenne Monbana My Pie",
+     "pcs_id": ""
+    },
+    {
+     "rank": 4,
+     "nom": "4",
+     "equipe": "Liv-AlUla-Jayco Women's Continental Team",
+     "pcs_id": ""
+    },
+    {
+     "rank": 5,
+     "nom": "5",
+     "equipe": "AG Insurance-Soudal Team",
+     "pcs_id": ""
+    },
+    {
+     "rank": 6,
+     "nom": "6",
+     "equipe": "Fenix-Premier Tech Development Team",
+     "pcs_id": ""
+    },
+    {
+     "rank": 7,
+     "nom": "7",
+     "equipe": "VolkerWessels Cycling Team",
+     "pcs_id": ""
+    },
+    {
+     "rank": 8,
+     "nom": "8",
+     "equipe": "Meridian Bikebug",
+     "pcs_id": ""
+    },
+    {
+     "rank": 9,
+     "nom": "9",
+     "equipe": "Fenix-Premier Tech Development Team",
+     "pcs_id": ""
+    },
+    {
+     "rank": 10,
+     "nom": "10",
+     "equipe": "Handsling Alba Development Road Team",
+     "pcs_id": ""
+    }
+   ]
+  }
+ },
+ "finals": {
+  "cg": [
+   {
+    "rank": 1,
+    "nom": "1",
+    "equipe": "Nexetis",
+    "pcs_id": ""
+   },
+   {
+    "rank": 2,
+    "nom": "2",
+    "equipe": "Lotto-Intermarché Ladies",
+    "pcs_id": ""
+   },
+   {
+    "rank": 3,
+    "nom": "3",
+    "equipe": "AG Insurance-Soudal Team",
+    "pcs_id": ""
+   },
+   {
+    "rank": 4,
+    "nom": "4",
+    "equipe": "Cofidis",
+    "pcs_id": ""
+   },
+   {
+    "rank": 5,
+    "nom": "5",
+    "equipe": "Cofidis",
+    "pcs_id": ""
+   },
+   {
+    "rank": 6,
+    "nom": "6",
+    "equipe": "AG Insurance Soudal Devo Team",
+    "pcs_id": ""
+   },
+   {
+    "rank": 7,
+    "nom": "7",
+    "equipe": "VolkerWessels Cycling Team",
+    "pcs_id": ""
+   },
+   {
+    "rank": 8,
+    "nom": "8",
+    "equipe": "Liv-AlUla-Jayco Women's Continental Team",
+    "pcs_id": ""
+   },
+   {
+    "rank": 9,
+    "nom": "9",
+    "equipe": "VolkerWessels Cycling Team",
+    "pcs_id": ""
+   },
+   {
+    "rank": 10,
+    "nom": "10",
+    "equipe": "Cofidis",
+    "pcs_id": ""
+   }
+  ],
+  "pts": [
+   {
+    "rank": 1,
+    "nom": "1",
+    "equipe": "Lotto-Intermarché Ladies",
+    "pcs_id": ""
+   },
+   {
+    "rank": 2,
+    "nom": "2",
+    "equipe": "AG Insurance-Soudal Team",
+    "pcs_id": ""
+   },
+   {
+    "rank": 3,
+    "nom": "3",
+    "equipe": "Liv-AlUla-Jayco Women's Continental Team",
+    "pcs_id": ""
+   },
+   {
+    "rank": 4,
+    "nom": "4",
+    "equipe": "Cofidis",
+    "pcs_id": ""
+   },
+   {
+    "rank": 5,
+    "nom": "5",
+    "equipe": "Cofidis",
+    "pcs_id": ""
+   },
+   {
+    "rank": 6,
+    "nom": "6",
+    "equipe": "Handsling Alba Development Road Team",
+    "pcs_id": ""
+   },
+   {
+    "rank": 7,
+    "nom": "7",
+    "equipe": "Mayenne Monbana My Pie",
+    "pcs_id": ""
+   },
+   {
+    "rank": 8,
+    "nom": "8",
+    "equipe": "Nexetis",
+    "pcs_id": ""
+   },
+   {
+    "rank": 9,
+    "nom": "9",
+    "equipe": "Nexetis",
+    "pcs_id": ""
+   },
+   {
+    "rank": 10,
+    "nom": "10",
+    "equipe": "Cofidis",
+    "pcs_id": ""
+   }
+  ],
+  "mont": [
+   {
+    "rank": 1,
+    "nom": "1",
+    "equipe": "Lotto-Intermarché Ladies",
+    "pcs_id": ""
+   },
+   {
+    "rank": 2,
+    "nom": "2",
+    "equipe": "Fenix-Premier Tech Development Team",
+    "pcs_id": ""
+   },
+   {
+    "rank": 3,
+    "nom": "3",
+    "equipe": "Breizh Ladies",
+    "pcs_id": ""
+   },
+   {
+    "rank": 4,
+    "nom": "4",
+    "equipe": "Handsling Alba Development Road Team",
+    "pcs_id": ""
+   },
+   {
+    "rank": 5,
+    "nom": "5",
+    "equipe": "VolkerWessels Cycling Team",
+    "pcs_id": ""
+   },
+   {
+    "rank": 6,
+    "nom": "6",
+    "equipe": "VolkerWessels Cycling Team",
+    "pcs_id": ""
+   },
+   {
+    "rank": 7,
+    "nom": "7",
+    "equipe": "Meridian Bikebug",
+    "pcs_id": ""
+   },
+   {
+    "rank": 8,
+    "nom": "8",
+    "equipe": "AG Insurance-Soudal Team",
+    "pcs_id": ""
+   },
+   {
+    "rank": 9,
+    "nom": "9",
+    "equipe": "Centre mondial du cyclisme",
+    "pcs_id": ""
+   },
+   {
+    "rank": 10,
+    "nom": "10",
+    "equipe": "Ma Petite Entreprise",
+    "pcs_id": ""
+   }
+  ],
+  "jeunes": [
+   {
+    "rank": 1,
+    "nom": "1",
+    "equipe": "Cofidis",
+    "pcs_id": ""
+   },
+   {
+    "rank": 2,
+    "nom": "2",
+    "equipe": "AG Insurance Soudal Devo Team",
+    "pcs_id": ""
+   },
+   {
+    "rank": 3,
+    "nom": "3",
+    "equipe": "Liv-AlUla-Jayco Women's Continental Team",
+    "pcs_id": ""
+   },
+   {
+    "rank": 4,
+    "nom": "4",
+    "equipe": "Liv-AlUla-Jayco Women's Continental Team",
+    "pcs_id": ""
+   },
+   {
+    "rank": 5,
+    "nom": "5",
+    "equipe": "AG Insurance Soudal Devo Team",
+    "pcs_id": ""
+   },
+   {
+    "rank": 6,
+    "nom": "6",
+    "equipe": "Centre mondial du cyclisme",
+    "pcs_id": ""
+   },
+   {
+    "rank": 7,
+    "nom": "7",
+    "equipe": "Centre mondial du cyclisme",
+    "pcs_id": ""
+   },
+   {
+    "rank": 8,
+    "nom": "8",
+    "equipe": "Nexetis",
+    "pcs_id": ""
+   },
+   {
+    "rank": 9,
+    "nom": "9",
+    "equipe": "Ma Petite Entreprise",
+    "pcs_id": ""
+   },
+   {
+    "rank": 10,
+    "nom": "10",
+    "equipe": "Liv-AlUla-Jayco Women's Continental Team",
+    "pcs_id": ""
+   }
+  ]
+ },
+ "result": [],
+ "startlist": [
+  {
+   "pcs_id": "",
+   "nom": "Letizia Borghesi",
+   "equipe": "AG Insurance-Soudal Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Nina Lavenu",
+   "equipe": "AG Insurance-Soudal Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Luca Vierstraete",
+   "equipe": "AG Insurance-Soudal Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Amandine Muller",
+   "equipe": "AG Insurance-Soudal Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Anya Louw",
+   "equipe": "AG Insurance-Soudal Team",
+   "out": 4
+  },
+  {
+   "pcs_id": "",
+   "nom": "Amandine Fouquenet",
+   "equipe": "AG Insurance-Soudal Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Cofidis",
+   "equipe": "AG Insurance-Soudal Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Amalie Dideriksen",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Valentine Fortin",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Hannah Ludwig",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Nikola Nosková",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ema Comte",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Marion Borras",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lotto-Intermarché Ladies",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Linda Riedmann",
+   "equipe": "Lotto-Intermarché Ladies"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Elisabeth Ebras",
+   "equipe": "Lotto-Intermarché Ladies"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Marieke Meert",
+   "equipe": "Lotto-Intermarché Ladies"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Romina Hinojosa",
+   "equipe": "Lotto-Intermarché Ladies"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sandrine Tas",
+   "equipe": "Lotto-Intermarché Ladies"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Annelies Nijssen",
+   "equipe": "Lotto-Intermarché Ladies"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ma Petite Entreprise",
+   "equipe": "Lotto-Intermarché Ladies"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Océane Mahé",
+   "equipe": "Ma Petite Entreprise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Célia Le Mouël",
+   "equipe": "Ma Petite Entreprise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Noémie Abgrall",
+   "equipe": "Ma Petite Entreprise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ilona Rouat",
+   "equipe": "Ma Petite Entreprise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Léa Stern",
+   "equipe": "Ma Petite Entreprise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alison Avoine",
+   "equipe": "Ma Petite Entreprise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mayenne Monbana My Pie",
+   "equipe": "Ma Petite Entreprise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Fiona Mangan",
+   "equipe": "Mayenne Monbana My Pie"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Marine Allione",
+   "equipe": "Mayenne Monbana My Pie"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Justine Gegu",
+   "equipe": "Mayenne Monbana My Pie"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Constance Valentin",
+   "equipe": "Mayenne Monbana My Pie"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Léa Rondel",
+   "equipe": "Mayenne Monbana My Pie"
+  },
+  {
+   "pcs_id": "",
+   "nom": "VolkerWessels Cycling Team",
+   "equipe": "Mayenne Monbana My Pie"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Anne Knijnenburg",
+   "equipe": "VolkerWessels Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Anneke Dijkstra",
+   "equipe": "VolkerWessels Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Quinty Schoens",
+   "equipe": "VolkerWessels Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Laura Molenaar",
+   "equipe": "VolkerWessels Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Maud Rijnbeek",
+   "equipe": "VolkerWessels Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sophie von Berswordt",
+   "equipe": "VolkerWessels Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Fenix-Premier Tech Development Team",
+   "equipe": "VolkerWessels Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Fien Van Eynde",
+   "equipe": "Fenix-Premier Tech Development Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Puck Langenbarg",
+   "equipe": "Fenix-Premier Tech Development Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Roos Müller",
+   "equipe": "Fenix-Premier Tech Development Team",
+   "out": 4
+  },
+  {
+   "pcs_id": "",
+   "nom": "Anna Vanderaerden",
+   "equipe": "Fenix-Premier Tech Development Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Hélène Clauzel",
+   "equipe": "Fenix-Premier Tech Development Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Marion Norbert-Riberolle",
+   "equipe": "Fenix-Premier Tech Development Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Handsling Alba Development Road Team",
+   "equipe": "Fenix-Premier Tech Development Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Madeline Cooper",
+   "equipe": "Handsling Alba Development Road Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Kate Richardson",
+   "equipe": "Handsling Alba Development Road Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Isabel Sharp",
+   "equipe": "Handsling Alba Development Road Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Beth Morrow",
+   "equipe": "Handsling Alba Development Road Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mari Porton",
+   "equipe": "Handsling Alba Development Road Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Liv-AlUla-Jayco Women's Continental Team",
+   "equipe": "Handsling Alba Development Road Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Erin Boothman",
+   "equipe": "Liv-AlUla-Jayco Women's Continental Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Hélène Hesters",
+   "equipe": "Liv-AlUla-Jayco Women's Continental Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sophie Marr",
+   "equipe": "Liv-AlUla-Jayco Women's Continental Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alli Anderson",
+   "equipe": "Liv-AlUla-Jayco Women's Continental Team",
+   "out": 1
+  },
+  {
+   "pcs_id": "",
+   "nom": "Anabelle Thomas",
+   "equipe": "Liv-AlUla-Jayco Women's Continental Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Meridian Bikebug",
+   "equipe": "Liv-AlUla-Jayco Women's Continental Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Amelie Sanders",
+   "equipe": "Meridian Bikebug"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Kirsty Watts",
+   "equipe": "Meridian Bikebug",
+   "out": 2
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ava Maddison",
+   "equipe": "Meridian Bikebug"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Inez Cashman",
+   "equipe": "Meridian Bikebug"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mia Williams",
+   "equipe": "Meridian Bikebug"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Hannah Gianatti",
+   "equipe": "Meridian Bikebug"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Nexetis",
+   "equipe": "Meridian Bikebug"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jasmin Liechti",
+   "equipe": "Nexetis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ginia-Lara Caluori",
+   "equipe": "Nexetis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Nika Bobnar",
+   "equipe": "Nexetis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Nina Kessler",
+   "equipe": "Nexetis",
+   "out": 2
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lea Huber",
+   "equipe": "Nexetis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Annika Liehner",
+   "equipe": "Nexetis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "O'Shea Red Chilli Bikes",
+   "equipe": "Nexetis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Maurène Trégouët",
+   "equipe": "O'Shea Red Chilli Bikes"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Cindy Pomares",
+   "equipe": "O'Shea Red Chilli Bikes"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Grace Ward",
+   "equipe": "O'Shea Red Chilli Bikes",
+   "out": 2
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ella Wahlström",
+   "equipe": "O'Shea Red Chilli Bikes"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Yilla Threels",
+   "equipe": "O'Shea Red Chilli Bikes"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Maaike Brandwagt",
+   "equipe": "O'Shea Red Chilli Bikes"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Team Amani",
+   "equipe": "O'Shea Red Chilli Bikes"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Xaverine Nirere",
+   "equipe": "Team Amani",
+   "out": 2
+  },
+  {
+   "pcs_id": "",
+   "nom": "Eyeru Haftu",
+   "equipe": "Team Amani"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Fkadu Brhan Abrha",
+   "equipe": "Team Amani",
+   "out": 2
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mary Aleper",
+   "equipe": "Team Amani"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Hadush Merhawit Asgodom",
+   "equipe": "Team Amani",
+   "out": 4
+  },
+  {
+   "pcs_id": "",
+   "nom": "Meresiet Ashebir Gebrehiwet",
+   "equipe": "Team Amani",
+   "out": 3
+  },
+  {
+   "pcs_id": "",
+   "nom": "Océane Goergen",
+   "equipe": "Vendée Féminine"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Léa Brette",
+   "equipe": "Vendée Féminine"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Noémie Garnier",
+   "equipe": "Vendée Féminine",
+   "out": 1
+  },
+  {
+   "pcs_id": "",
+   "nom": "Léa Pitard",
+   "equipe": "Vendée Féminine"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Loane Menager",
+   "equipe": "Vendée Féminine"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Floraine Bernard",
+   "equipe": "Vendée Féminine"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Centre mondial du cyclisme",
+   "equipe": "Vendée Féminine"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lucie de Marigny-Lagesse",
+   "equipe": "Centre mondial du cyclisme"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Florencia Monsalvez",
+   "equipe": "Centre mondial du cyclisme"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jazilla Mwamikazi",
+   "equipe": "Centre mondial du cyclisme"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Natalie Revelo",
+   "equipe": "Centre mondial du cyclisme"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lanester Women Morbihan",
+   "equipe": "Centre mondial du cyclisme"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Aurélie De Guerdavid",
+   "equipe": "___",
+   "out": 4
+  },
+  {
+   "pcs_id": "",
+   "nom": "Léonie Mahieu",
+   "equipe": "___"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Noemie Daumas",
+   "equipe": "___"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Anaïs Morichon",
+   "equipe": "___"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Suzanne Malaquin",
+   "equipe": "___"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Glwadys Moal",
+   "equipe": "___"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Team Avesnois",
+   "equipe": "___"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Marie-Morgane Le Deunff",
+   "equipe": "___"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Noémie Bucamp",
+   "equipe": "___"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Yléa Vernezoul",
+   "equipe": "___",
+   "out": 2
+  },
+  {
+   "pcs_id": "",
+   "nom": "Maylia Masset",
+   "equipe": "___"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Leeloo Saugrain",
+   "equipe": "___",
+   "out": 4
+  },
+  {
+   "pcs_id": "",
+   "nom": "Clémentine Tessier",
+   "equipe": "___",
+   "out": 4
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alice Brédard",
+   "equipe": "___"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ambre Jouault",
+   "equipe": "___"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sylvia Le Gleut",
+   "equipe": "___",
+   "out": 4
+  },
+  {
+   "pcs_id": "",
+   "nom": "Heïdi Gaugain",
+   "equipe": "___"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alizée Rigaux",
+   "equipe": "___"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Notes et références",
+   "equipe": "___"
+  }
+ ]
+}

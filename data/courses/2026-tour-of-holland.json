@@ -1,0 +1,787 @@
+{
+ "id": "2026-tour-of-holland",
+ "nom": "Tour of Holland 2026",
+ "stages": {
+  "1": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Tim_Merlier",
+     "nom": "Tim Merlier",
+     "equipe": "Soudal–Quick-Step"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Dylan_Groenewegen",
+     "nom": "Dylan Groenewegen",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Gerben_Thijssen",
+     "nom": "Gerben Thijssen",
+     "equipe": "Alpecin–Premier Tech"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Christophe_Laporte",
+     "nom": "Christophe Laporte",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "David_Dekker",
+     "nom": "David Dekker",
+     "equipe": "BEAT CC p/b Saxo"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Pavel_Bittner",
+     "nom": "Pavel Bittner",
+     "equipe": "Team Picnic–PostNL"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Nils_Eekhoff",
+     "nom": "Nils Eekhoff",
+     "equipe": "Team Picnic–PostNL"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Steffen_De_Schuyteneer",
+     "nom": "Steffen De Schuyteneer",
+     "equipe": "Lotto–Intermarché"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Florian_Dauphin",
+     "nom": "Florian Dauphin",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Jakob_Söderqvist",
+     "nom": "Jakob Söderqvist",
+     "equipe": "Lidl–Trek"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Jakob_Söderqvist",
+     "nom": "Jakob Söderqvist",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Wessel_Mouris",
+     "nom": "Wessel Mouris",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Christophe_Laporte",
+     "nom": "Christophe Laporte",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Ethan_Hayter",
+     "nom": "Ethan Hayter",
+     "equipe": "Soudal–Quick-Step"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Tim_Merlier",
+     "nom": "Tim Merlier",
+     "equipe": "Soudal–Quick-Step"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Michiel_Mouris",
+     "nom": "Michiel Mouris",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Finn_Fisher-Black",
+     "nom": "Finn Fisher-Black",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Tomáš_Kopecký_(cyclist)",
+     "nom": "Tomáš Kopecký",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Pepijn_Reinderink",
+     "nom": "Pepijn Reinderink",
+     "equipe": "Soudal–Quick-Step"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Edoardo_Affini",
+     "nom": "Edoardo Affini",
+     "equipe": "Visma–Lease a Bike"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Jakob_Söderqvist",
+     "nom": "Jakob Söderqvist"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Michiel_Mouris",
+     "nom": "Michiel Mouris"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "Rick_Ottema",
+     "nom": "Rick Ottema"
+    }
+   }
+  },
+  "2": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Jakob_Söderqvist",
+     "nom": "Jakob Söderqvist",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Finn_Fisher-Black",
+     "nom": "Finn Fisher-Black",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Ethan_Hayter",
+     "nom": "Ethan Hayter",
+     "equipe": "Soudal–Quick-Step"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Pepijn_Reinderink",
+     "nom": "Pepijn Reinderink",
+     "equipe": "Soudal–Quick-Step"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Tomáš_Kopecký_(cyclist)",
+     "nom": "Tomáš Kopecký",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Wessel_Mouris",
+     "nom": "Wessel Mouris",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Victor_Campenaerts",
+     "nom": "Victor Campenaerts",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Michiel_Mouris",
+     "nom": "Michiel Mouris",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Christophe_Laporte",
+     "nom": "Christophe Laporte",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Kristian_Egholm",
+     "nom": "Kristian Egholm",
+     "equipe": "Lidl–Trek"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Jakob_Söderqvist",
+     "nom": "Jakob Söderqvist",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Ethan_Hayter",
+     "nom": "Ethan Hayter",
+     "equipe": "Soudal–Quick-Step"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Finn_Fisher-Black",
+     "nom": "Finn Fisher-Black",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Wessel_Mouris",
+     "nom": "Wessel Mouris",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Pepijn_Reinderink",
+     "nom": "Pepijn Reinderink",
+     "equipe": "Soudal–Quick-Step"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Tomáš_Kopecký_(cyclist)",
+     "nom": "Tomáš Kopecký",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Victor_Campenaerts",
+     "nom": "Victor Campenaerts",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Christophe_Laporte",
+     "nom": "Christophe Laporte",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Michiel_Mouris",
+     "nom": "Michiel Mouris",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Kristian_Egholm",
+     "nom": "Kristian Egholm",
+     "equipe": "Lidl–Trek"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Jakob_Söderqvist",
+     "nom": "Jakob Söderqvist"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Michiel_Mouris",
+     "nom": "Michiel Mouris"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "Jakob_Söderqvist",
+     "nom": "Jakob Söderqvist"
+    }
+   }
+  },
+  "3": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Mick_van_Dijke",
+     "nom": "Mick van Dijke",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Victor_Campenaerts",
+     "nom": "Victor Campenaerts",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Jonas_Rutsch",
+     "nom": "Jonas Rutsch",
+     "equipe": "Lotto–Intermarché"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Pierre_Thierry_(cyclist)",
+     "nom": "Pierre Thierry",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Wessel_Mouris",
+     "nom": "Wessel Mouris",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "",
+     "nom": "Jochem Kerckhaert",
+     "equipe": "BEAT CC p/b Saxo"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "",
+     "nom": "Milan Lanhove",
+     "equipe": "Team Flanders–Baloise"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Tomáš_Kopecký_(cyclist)",
+     "nom": "Tomáš Kopecký",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Finn_Fisher-Black",
+     "nom": "Finn Fisher-Black",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Steffen_De_Schuyteneer",
+     "nom": "Steffen De Schuyteneer",
+     "equipe": "Lotto–Intermarché"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Victor_Campenaerts",
+     "nom": "Victor Campenaerts",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Wessel_Mouris",
+     "nom": "Wessel Mouris",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Finn_Fisher-Black",
+     "nom": "Finn Fisher-Black",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Tomáš_Kopecký_(cyclist)",
+     "nom": "Tomáš Kopecký",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Pierre_Thierry_(cyclist)",
+     "nom": "Pierre Thierry",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "",
+     "nom": "Milan Lanhove",
+     "equipe": "Team Flanders–Baloise"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Mick_van_Dijke",
+     "nom": "Mick van Dijke",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Pepijn_Reinderink",
+     "nom": "Pepijn Reinderink",
+     "equipe": "Soudal–Quick-Step"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Christophe_Laporte",
+     "nom": "Christophe Laporte",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Steffen_De_Schuyteneer",
+     "nom": "Steffen De Schuyteneer",
+     "equipe": "Lotto–Intermarché"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Jakob_Söderqvist",
+     "nom": "Jakob Söderqvist"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Steffen_De_Schuyteneer",
+     "nom": "Steffen De Schuyteneer"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "Victor_Campenaerts",
+     "nom": "Victor Campenaerts"
+    }
+   }
+  },
+  "4": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Victor_Vercouillie",
+     "nom": "Victor Vercouillie",
+     "equipe": "Team Flanders–Baloise"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Ceriel_Desal",
+     "nom": "Ceriel Desal",
+     "equipe": "Soudal–Quick-Step"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "",
+     "nom": "Tars Poelvoorde",
+     "equipe": "Lotto–Intermarché"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Rick_Ottema",
+     "nom": "Rick Ottema",
+     "equipe": "EEW–VDK Cyclingteam"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "",
+     "nom": "Julian Vergouw",
+     "equipe": "Metec–Solarwatt p/b Mantel"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Christophe_Laporte",
+     "nom": "Christophe Laporte",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "",
+     "nom": "Joeri Schaper",
+     "equipe": "Soudal–Quick-Step"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Pepijn_Reinderink",
+     "nom": "Pepijn Reinderink",
+     "equipe": "Soudal–Quick-Step"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Victor_Campenaerts",
+     "nom": "Victor Campenaerts",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Finn_Fisher-Black",
+     "nom": "Finn Fisher-Black",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Victor_Campenaerts",
+     "nom": "Victor Campenaerts",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Wessel_Mouris",
+     "nom": "Wessel Mouris",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Finn_Fisher-Black",
+     "nom": "Finn Fisher-Black",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Tomáš_Kopecký_(cyclist)",
+     "nom": "Tomáš Kopecký",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Pepijn_Reinderink",
+     "nom": "Pepijn Reinderink",
+     "equipe": "Soudal–Quick-Step"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "",
+     "nom": "Milan Lanhove",
+     "equipe": "Team Flanders–Baloise"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Christophe_Laporte",
+     "nom": "Christophe Laporte",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Jakob_Söderqvist",
+     "nom": "Jakob Söderqvist",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Pierre_Thierry_(cyclist)",
+     "nom": "Pierre Thierry",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Steffen_De_Schuyteneer",
+     "nom": "Steffen De Schuyteneer",
+     "equipe": "Lotto–Intermarché"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Jakob_Söderqvist",
+     "nom": "Jakob Söderqvist"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Steffen_De_Schuyteneer",
+     "nom": "Steffen De Schuyteneer"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "Rick_Ottema",
+     "nom": "Rick Ottema"
+    }
+   }
+  },
+  "5": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Tim_Merlier",
+     "nom": "Tim Merlier",
+     "equipe": "Soudal–Quick-Step"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Dylan_Groenewegen",
+     "nom": "Dylan Groenewegen",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Davide_Donati_(cyclist)",
+     "nom": "Davide Donati",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Jakob_Söderqvist",
+     "nom": "Jakob Söderqvist",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Elmar_Reinders",
+     "nom": "Elmar Reinders",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Lukáš_Kubiš",
+     "nom": "Lukáš Kubiš",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Gerben_Thijssen",
+     "nom": "Gerben Thijssen",
+     "equipe": "Alpecin–Premier Tech"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Florian_Dauphin",
+     "nom": "Florian Dauphin",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Steffen_De_Schuyteneer",
+     "nom": "Steffen De Schuyteneer",
+     "equipe": "Lotto–Intermarché"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Victor_Campenaerts",
+     "nom": "Victor Campenaerts",
+     "equipe": "Visma–Lease a Bike"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Jakob_Söderqvist",
+     "nom": "Jakob Söderqvist"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Steffen_De_Schuyteneer",
+     "nom": "Steffen De Schuyteneer"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "Rick_Ottema",
+     "nom": "Rick Ottema"
+    }
+   }
+  }
+ },
+ "finals": {
+  "cg": [
+   {
+    "rank": 1,
+    "pcs_id": "Jakob_Söderqvist",
+    "nom": "Jakob Söderqvist",
+    "equipe": "Lidl–Trek"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Wessel_Mouris",
+    "nom": "Wessel Mouris",
+    "equipe": "Unibet Rose Rockets"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Christophe_Laporte",
+    "nom": "Christophe Laporte",
+    "equipe": "Visma–Lease a Bike"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Ethan_Hayter",
+    "nom": "Ethan Hayter",
+    "equipe": "Soudal–Quick-Step"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Michiel_Mouris",
+    "nom": "Michiel Mouris",
+    "equipe": "Red Bull–Bora–Hansgrohe"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Finn_Fisher-Black",
+    "nom": "Finn Fisher-Black",
+    "equipe": "Red Bull–Bora–Hansgrohe"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Tomáš_Kopecký_(cyclist)",
+    "nom": "Tomáš Kopecký",
+    "equipe": "Unibet Rose Rockets"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Pepijn_Reinderink",
+    "nom": "Pepijn Reinderink",
+    "equipe": "Soudal–Quick-Step"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Edoardo_Affini",
+    "nom": "Edoardo Affini",
+    "equipe": "Visma–Lease a Bike"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Hartthijs_de_Vries",
+    "nom": "Hartthijs de Vries",
+    "equipe": "Unibet Rose Rockets"
+   }
+  ],
+  "pts": [
+   {
+    "rank": 1,
+    "pcs_id": "Jakob_Söderqvist",
+    "nom": "Jakob Söderqvist",
+    "equipe": "Lidl–Trek"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Tim_Merlier",
+    "nom": "Tim Merlier",
+    "equipe": "Soudal–Quick-Step"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Wessel_Mouris",
+    "nom": "Wessel Mouris",
+    "equipe": "Unibet Rose Rockets"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Christophe_Laporte",
+    "nom": "Christophe Laporte",
+    "equipe": "Visma–Lease a Bike"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Victor_Campenaerts",
+    "nom": "Victor Campenaerts",
+    "equipe": "Visma–Lease a Bike"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Finn_Fisher-Black",
+    "nom": "Finn Fisher-Black",
+    "equipe": "Red Bull–Bora–Hansgrohe"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Dylan_Groenewegen",
+    "nom": "Dylan Groenewegen",
+    "equipe": "Unibet Rose Rockets"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Tomáš_Kopecký_(cyclist)",
+    "nom": "Tomáš Kopecký",
+    "equipe": "Unibet Rose Rockets"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Pepijn_Reinderink",
+    "nom": "Pepijn Reinderink",
+    "equipe": "Soudal–Quick-Step"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Ethan_Hayter",
+    "nom": "Ethan Hayter",
+    "equipe": "Soudal–Quick-Step"
+   }
+  ]
+ },
+ "result": [],
+ "startlist": []
+}

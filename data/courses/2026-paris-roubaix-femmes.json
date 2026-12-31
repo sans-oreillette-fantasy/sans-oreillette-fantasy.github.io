@@ -1,0 +1,69 @@
+{
+ "id": "2026-paris-roubaix-femmes",
+ "nom": "Paris-Roubaix Femmes 2026",
+ "stages": {},
+ "finals": {},
+ "result": [
+  {
+   "rank": 1,
+   "pcs_id": "Franziska_Koch_(cyclist)",
+   "nom": "Franziska Koch",
+   "equipe": "FDJ United–Suez"
+  },
+  {
+   "rank": 2,
+   "pcs_id": "Marianne_Vos",
+   "nom": "Marianne Vos",
+   "equipe": "Visma–Lease a Bike"
+  },
+  {
+   "rank": 3,
+   "pcs_id": "Pauline_Ferrand-Prévot",
+   "nom": "Pauline Ferrand-Prévot",
+   "equipe": "Visma–Lease a Bike"
+  },
+  {
+   "rank": 4,
+   "pcs_id": "Lotte_Kopecky",
+   "nom": "Lotte Kopecky",
+   "equipe": "Team SD Worx–Protime"
+  },
+  {
+   "rank": 5,
+   "pcs_id": "Megan_Jastrab",
+   "nom": "Megan Jastrab",
+   "equipe": "UAE Team ADQ"
+  },
+  {
+   "rank": 6,
+   "pcs_id": "Lorena_Wiebes",
+   "nom": "Lorena Wiebes",
+   "equipe": "Team SD Worx–Protime"
+  },
+  {
+   "rank": 7,
+   "pcs_id": "Charlotte_Kool",
+   "nom": "Charlotte Kool",
+   "equipe": "Fenix–Premier Tech"
+  },
+  {
+   "rank": 8,
+   "pcs_id": "Lara_Gillespie",
+   "nom": "Lara Gillespie",
+   "equipe": "UAE Team ADQ"
+  },
+  {
+   "rank": 9,
+   "pcs_id": "Arlenis_Sierra",
+   "nom": "Arlenis Sierra",
+   "equipe": "Movistar Team"
+  },
+  {
+   "rank": 10,
+   "pcs_id": "Lucinda_Brand",
+   "nom": "Lucinda Brand",
+   "equipe": "Lidl–Trek"
+  }
+ ],
+ "startlist": []
+}

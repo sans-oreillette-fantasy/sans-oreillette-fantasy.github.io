@@ -1,0 +1,830 @@
+{
+ "id": "2026-giro-d-abruzzo",
+ "nom": "Giro d'Abruzzo 2026",
+ "stages": {
+  "1": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Alessandro_Fancellu",
+     "nom": "Alessandro Fancellu",
+     "equipe": "MBH Bank CSB Telecom Fort"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Mathys_Rondel",
+     "nom": "Mathys Rondel",
+     "equipe": "Tudor Pro Cycling Team"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Diego_Ulissi",
+     "nom": "Diego Ulissi",
+     "equipe": "XDS Astana Development Team"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Kévin_Vauquelin",
+     "nom": "Kévin Vauquelin",
+     "equipe": "Netcompany INEOS"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Nicolò_Garibbo",
+     "nom": "Nicolò Garibbo",
+     "equipe": "Team UKYO"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Ludovico_Crescioli",
+     "nom": "Ludovico Crescioli",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Nicola_Conci",
+     "nom": "Nicola Conci",
+     "equipe": "XDS Astana Development Team"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Domenico_Pozzovivo",
+     "nom": "Domenico Pozzovivo",
+     "equipe": "Solution Tech NIPPO Rali"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Cedrik_Bakke_Christophersen",
+     "nom": "Cedrik Bakke Christophersen",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Matteo_Fabbro",
+     "nom": "Matteo Fabbro",
+     "equipe": "Solution Tech NIPPO Rali"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Alessandro_Fancellu",
+     "nom": "Alessandro Fancellu",
+     "equipe": "MBH Bank CSB Telecom Fort"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Mathys_Rondel",
+     "nom": "Mathys Rondel",
+     "equipe": "Tudor Pro Cycling Team"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Diego_Ulissi",
+     "nom": "Diego Ulissi",
+     "equipe": "XDS Astana Development Team"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Kévin_Vauquelin",
+     "nom": "Kévin Vauquelin",
+     "equipe": "Netcompany INEOS"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Nicolò_Garibbo",
+     "nom": "Nicolò Garibbo",
+     "equipe": "Team UKYO"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Ludovico_Crescioli",
+     "nom": "Ludovico Crescioli",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Nicola_Conci",
+     "nom": "Nicola Conci",
+     "equipe": "XDS Astana Development Team"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Domenico_Pozzovivo",
+     "nom": "Domenico Pozzovivo",
+     "equipe": "Solution Tech NIPPO Rali"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Cedrik_Bakke_Christophersen",
+     "nom": "Cedrik Bakke Christophersen",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Matteo_Fabbro",
+     "nom": "Matteo Fabbro",
+     "equipe": "Solution Tech NIPPO Rali"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Alessandro_Fancellu",
+     "nom": "Alessandro Fancellu"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Filippo_D'Aiuto",
+     "nom": "Filippo D'Aiuto"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Mathys_Rondel",
+     "nom": "Mathys Rondel"
+    }
+   }
+  },
+  "2": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Lennart_Jasch",
+     "nom": "Lennart Jasch",
+     "equipe": "Tudor Pro Cycling Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Dorian_Godon",
+     "nom": "Dorian Godon",
+     "equipe": "Netcompany INEOS"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Matteo_Scalco",
+     "nom": "Matteo Scalco",
+     "equipe": "XDS Astana Development Team"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Tommaso_Dati",
+     "nom": "Tommaso Dati",
+     "equipe": "Team UKYO"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Nicolò_Garibbo",
+     "nom": "Nicolò Garibbo",
+     "equipe": "Team UKYO"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Ludovico_Crescioli",
+     "nom": "Ludovico Crescioli",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "",
+     "nom": "Riccardo Lorello",
+     "equipe": "S.C. Padovani Polo Cherry Bank"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Giacomo Ballabio",
+     "equipe": "Team Vorarlberg"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "",
+     "nom": "Riccardo Barbuto",
+     "equipe": "Team Technipes #inEmiliaRomagna Caffè Borbone"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "",
+     "nom": "Xabier Berastegi",
+     "equipe": "Euskaltel–Euskadi"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Alessandro_Fancellu",
+     "nom": "Alessandro Fancellu",
+     "equipe": "MBH Bank CSB Telecom Fort"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Lennart_Jasch",
+     "nom": "Lennart Jasch",
+     "equipe": "Tudor Pro Cycling Team"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Mathys_Rondel",
+     "nom": "Mathys Rondel",
+     "equipe": "Tudor Pro Cycling Team"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Diego_Ulissi",
+     "nom": "Diego Ulissi",
+     "equipe": "XDS Astana Development Team"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Nicolò_Garibbo",
+     "nom": "Nicolò Garibbo",
+     "equipe": "Team UKYO"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Ludovico_Crescioli",
+     "nom": "Ludovico Crescioli",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Kévin_Vauquelin",
+     "nom": "Kévin Vauquelin",
+     "equipe": "Netcompany INEOS"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Nicola_Conci",
+     "nom": "Nicola Conci",
+     "equipe": "XDS Astana Development Team"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Dorian_Godon",
+     "nom": "Dorian Godon",
+     "equipe": "Netcompany INEOS"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Domenico_Pozzovivo",
+     "nom": "Domenico Pozzovivo",
+     "equipe": "Solution Tech NIPPO Rali"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Alessandro_Fancellu",
+     "nom": "Alessandro Fancellu"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Emanuele Ansaloni"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Mathys_Rondel",
+     "nom": "Mathys Rondel"
+    }
+   }
+  },
+  "3": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Filippo_D'Aiuto",
+     "nom": "Filippo D'Aiuto",
+     "equipe": "General Store–Essegibi–Fratelli Curia"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Dorian_Godon",
+     "nom": "Dorian Godon",
+     "equipe": "Netcompany INEOS"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Tommaso_Dati",
+     "nom": "Tommaso Dati",
+     "equipe": "Team UKYO"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Luca_Colnaghi",
+     "nom": "Luca Colnaghi",
+     "equipe": "Bardiani–CSF 7 Saber"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "",
+     "nom": "Riccardo Lorello",
+     "equipe": "S.C. Padovani Polo Cherry Bank"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "",
+     "nom": "Tommaso Bessega",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "",
+     "nom": "Andrea D'Amato",
+     "equipe": "Team UKYO"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Ludovico_Crescioli",
+     "nom": "Ludovico Crescioli",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Alessandro_Fancellu",
+     "nom": "Alessandro Fancellu",
+     "equipe": "MBH Bank CSB Telecom Fort"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Kévin_Vauquelin",
+     "nom": "Kévin Vauquelin",
+     "equipe": "Netcompany INEOS"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Alessandro_Fancellu",
+     "nom": "Alessandro Fancellu",
+     "equipe": "MBH Bank CSB Telecom Fort"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Lennart_Jasch",
+     "nom": "Lennart Jasch",
+     "equipe": "Tudor Pro Cycling Team"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Mathys_Rondel",
+     "nom": "Mathys Rondel",
+     "equipe": "Tudor Pro Cycling Team"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Dorian_Godon",
+     "nom": "Dorian Godon",
+     "equipe": "Netcompany INEOS"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Ludovico_Crescioli",
+     "nom": "Ludovico Crescioli",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Kévin_Vauquelin",
+     "nom": "Kévin Vauquelin",
+     "equipe": "Netcompany INEOS"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Diego_Ulissi",
+     "nom": "Diego Ulissi",
+     "equipe": "XDS Astana Development Team"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Nicolò_Garibbo",
+     "nom": "Nicolò Garibbo",
+     "equipe": "Team UKYO"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Nicola_Conci",
+     "nom": "Nicola Conci",
+     "equipe": "XDS Astana Development Team"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Domenico_Pozzovivo",
+     "nom": "Domenico Pozzovivo",
+     "equipe": "Solution Tech NIPPO Rali"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Dorian_Godon",
+     "nom": "Dorian Godon"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Emanuele Ansaloni"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Mathys_Rondel",
+     "nom": "Mathys Rondel"
+    }
+   }
+  },
+  "4": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Kévin_Vauquelin",
+     "nom": "Kévin Vauquelin",
+     "equipe": "Netcompany INEOS"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Mathys_Rondel",
+     "nom": "Mathys Rondel",
+     "equipe": "Tudor Pro Cycling Team"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Nicola_Conci",
+     "nom": "Nicola Conci",
+     "equipe": "XDS Astana Development Team"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Dorian_Godon",
+     "nom": "Dorian Godon",
+     "equipe": "Netcompany INEOS"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Diego_Ulissi",
+     "nom": "Diego Ulissi",
+     "equipe": "XDS Astana Development Team"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Ludovico_Crescioli",
+     "nom": "Ludovico Crescioli",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Nicolò_Garibbo",
+     "nom": "Nicolò Garibbo",
+     "equipe": "Team UKYO"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Filippo_Turconi",
+     "nom": "Filippo Turconi",
+     "equipe": "Bardiani–CSF 7 Saber"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "",
+     "nom": "Giacomo Ballabio",
+     "equipe": "Team Vorarlberg"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Lennart_Jasch",
+     "nom": "Lennart Jasch",
+     "equipe": "Tudor Pro Cycling Team"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Kévin_Vauquelin",
+     "nom": "Kévin Vauquelin",
+     "equipe": "Netcompany INEOS"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Mathys_Rondel",
+     "nom": "Mathys Rondel",
+     "equipe": "Tudor Pro Cycling Team"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Alessandro_Fancellu",
+     "nom": "Alessandro Fancellu",
+     "equipe": "MBH Bank CSB Telecom Fort"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Nicola_Conci",
+     "nom": "Nicola Conci",
+     "equipe": "XDS Astana Development Team"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Lennart_Jasch",
+     "nom": "Lennart Jasch",
+     "equipe": "Tudor Pro Cycling Team"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Dorian_Godon",
+     "nom": "Dorian Godon",
+     "equipe": "Netcompany INEOS"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Ludovico_Crescioli",
+     "nom": "Ludovico Crescioli",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Diego_Ulissi",
+     "nom": "Diego Ulissi",
+     "equipe": "XDS Astana Development Team"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Nicolò_Garibbo",
+     "nom": "Nicolò Garibbo",
+     "equipe": "Team UKYO"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Domenico_Pozzovivo",
+     "nom": "Domenico Pozzovivo",
+     "equipe": "Solution Tech NIPPO Rali"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Dorian_Godon",
+     "nom": "Dorian Godon"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Emanuele Ansaloni"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Kévin_Vauquelin",
+     "nom": "Kévin Vauquelin"
+    }
+   }
+  }
+ },
+ "finals": {
+  "cg": [
+   {
+    "rank": 1,
+    "pcs_id": "Kévin_Vauquelin",
+    "nom": "Kévin Vauquelin",
+    "equipe": "Netcompany INEOS"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Mathys_Rondel",
+    "nom": "Mathys Rondel",
+    "equipe": "Tudor Pro Cycling Team"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Alessandro_Fancellu",
+    "nom": "Alessandro Fancellu",
+    "equipe": "MBH Bank CSB Telecom Fort"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Nicola_Conci",
+    "nom": "Nicola Conci",
+    "equipe": "XDS Astana Development Team"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Lennart_Jasch",
+    "nom": "Lennart Jasch",
+    "equipe": "Tudor Pro Cycling Team"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Dorian_Godon",
+    "nom": "Dorian Godon",
+    "equipe": "Netcompany INEOS"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Ludovico_Crescioli",
+    "nom": "Ludovico Crescioli",
+    "equipe": "Team Polti VisitMalta"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Diego_Ulissi",
+    "nom": "Diego Ulissi",
+    "equipe": "XDS Astana Development Team"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Nicolò_Garibbo",
+    "nom": "Nicolò Garibbo",
+    "equipe": "Team UKYO"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Domenico_Pozzovivo",
+    "nom": "Domenico Pozzovivo",
+    "equipe": "Solution Tech NIPPO Rali"
+   }
+  ],
+  "pts": [
+   {
+    "rank": 1,
+    "pcs_id": "Dorian_Godon",
+    "nom": "Dorian Godon",
+    "equipe": "Netcompany INEOS"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Kévin_Vauquelin",
+    "nom": "Kévin Vauquelin",
+    "equipe": "Netcompany INEOS"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Mathys_Rondel",
+    "nom": "Mathys Rondel",
+    "equipe": "Tudor Pro Cycling Team"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Ludovico_Crescioli",
+    "nom": "Ludovico Crescioli",
+    "equipe": "Team Polti VisitMalta"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Nicolò_Garibbo",
+    "nom": "Nicolò Garibbo",
+    "equipe": "Team UKYO"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Filippo_D'Aiuto",
+    "nom": "Filippo D'Aiuto",
+    "equipe": "General Store–Essegibi–Fratelli Curia"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Tommaso_Dati",
+    "nom": "Tommaso Dati",
+    "equipe": "Team UKYO"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Alessandro_Fancellu",
+    "nom": "Alessandro Fancellu",
+    "equipe": "MBH Bank CSB Telecom Fort"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Diego_Ulissi",
+    "nom": "Diego Ulissi",
+    "equipe": "XDS Astana Development Team"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Lennart_Jasch",
+    "nom": "Lennart Jasch",
+    "equipe": "Tudor Pro Cycling Team"
+   }
+  ],
+  "mont": [
+   {
+    "rank": 1,
+    "pcs_id": "",
+    "nom": "Emanuele Ansaloni",
+    "equipe": "Team Technipes #inEmiliaRomagna Caffè Borbone"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Filippo_D'Aiuto",
+    "nom": "Filippo D'Aiuto",
+    "equipe": "General Store–Essegibi–Fratelli Curia"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Kévin_Vauquelin",
+    "nom": "Kévin Vauquelin",
+    "equipe": "Netcompany INEOS"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Mathys_Rondel",
+    "nom": "Mathys Rondel",
+    "equipe": "Tudor Pro Cycling Team"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "",
+    "nom": "Adrián Benito",
+    "equipe": "Team Polti VisitMalta"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Nicola_Conci",
+    "nom": "Nicola Conci",
+    "equipe": "XDS Astana Development Team"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Txomin_Juaristi",
+    "nom": "Txomin Juaristi",
+    "equipe": "Euskaltel–Euskadi"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "",
+    "nom": "Álvaro García",
+    "equipe": "NSN Development Team"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "",
+    "nom": "Manuel Oioli",
+    "equipe": "Swatt Club"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Matteo_Scalco",
+    "nom": "Matteo Scalco",
+    "equipe": "XDS Astana Development Team"
+   }
+  ],
+  "jeunes": [
+   {
+    "rank": 1,
+    "pcs_id": "Kévin_Vauquelin",
+    "nom": "Kévin Vauquelin",
+    "equipe": "Netcompany INEOS"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Mathys_Rondel",
+    "nom": "Mathys Rondel",
+    "equipe": "Tudor Pro Cycling Team"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Ludovico_Crescioli",
+    "nom": "Ludovico Crescioli",
+    "equipe": "Team Polti VisitMalta"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Cedrik_Bakke_Christophersen",
+    "nom": "Cedrik Bakke Christophersen",
+    "equipe": "Unibet Rose Rockets"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Matteo_Scalco",
+    "nom": "Matteo Scalco",
+    "equipe": "XDS Astana Development Team"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Filippo_Turconi",
+    "nom": "Filippo Turconi",
+    "equipe": "Bardiani–CSF 7 Saber"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Jan_Castellon",
+    "nom": "Jan Castellon",
+    "equipe": "Caja Rural–Seguros RGA"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Davide_De_Cassan",
+    "nom": "Davide De Cassan",
+    "equipe": "General Store–Essegibi–Fratelli Curia"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Tomos_Pattinson",
+    "nom": "Tomos Pattinson",
+    "equipe": "EF Education–Aevolo"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "",
+    "nom": "Samuel Bertolli",
+    "equipe": "Solution Tech NIPPO Rali"
+   }
+  ]
+ },
+ "result": [],
+ "startlist": []
+}

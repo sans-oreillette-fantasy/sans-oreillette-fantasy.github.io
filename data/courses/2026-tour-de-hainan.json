@@ -1,0 +1,1672 @@
+{
+ "id": "2026-tour-de-hainan",
+ "nom": "Tour de Hainan 2026",
+ "stages": {
+  "1": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Dušan_Rajović",
+     "nom": "Dušan Rajović",
+     "equipe": "Solution Tech NIPPO Rali"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Matteo_Malucelli_(cyclist)",
+     "nom": "Matteo Malucelli",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Daniel_Cavia",
+     "nom": "Daniel Cavia",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Steffen_De_Schuyteneer",
+     "nom": "Steffen De Schuyteneer",
+     "equipe": "Lotto–Intermarché"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "",
+     "nom": "Javier Serrano",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Xabier_Berasategi",
+     "nom": "Xabier Berasategi",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Enrico_Zanoncello",
+     "nom": "Enrico Zanoncello",
+     "equipe": "Bardiani–CSF 7 Saber"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Iúri_Leitão",
+     "nom": "Iúri Leitão",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Tilen_Finkšt",
+     "nom": "Tilen Finkšt",
+     "equipe": "Solution Tech NIPPO Rali"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Paul_Hennequin",
+     "nom": "Paul Hennequin",
+     "equipe": "Euskaltel–Euskadi"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Dušan_Rajović",
+     "nom": "Dušan Rajović",
+     "equipe": "Solution Tech NIPPO Rali"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Matteo_Malucelli_(cyclist)",
+     "nom": "Matteo Malucelli",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Lorenzo_Quartucci",
+     "nom": "Lorenzo Quartucci",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Igor_Chzhan",
+     "nom": "Igor Chzhan",
+     "equipe": "Quick Pro Team"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Daniel_Cavia",
+     "nom": "Daniel Cavia",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Cyrus_Monk",
+     "nom": "Cyrus Monk",
+     "equipe": "FNIX–SCOM–Hengxiang Cycling Team"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Steffen_De_Schuyteneer",
+     "nom": "Steffen De Schuyteneer",
+     "equipe": "Lotto–Intermarché"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Javier Serrano",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Xabier_Berasategi",
+     "nom": "Xabier Berasategi",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Enrico_Zanoncello",
+     "nom": "Enrico Zanoncello",
+     "equipe": "Bardiani–CSF 7 Saber"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Dušan_Rajović",
+     "nom": "Dušan Rajović"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Igor_Chzhan",
+     "nom": "Igor Chzhan"
+    }
+   }
+  },
+  "2": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Guillermo_Thomas_Silva",
+     "nom": "Guillermo Thomas Silva",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Xabier_Berasategi",
+     "nom": "Xabier Berasategi",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Thomas_Pesenti",
+     "nom": "Thomas Pesenti",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Diego_Pablo_Sevilla",
+     "nom": "Diego Pablo Sevilla",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Baptiste_Veistroffer",
+     "nom": "Baptiste Veistroffer",
+     "equipe": "Lotto–Intermarché"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Lorenzo_Quartucci",
+     "nom": "Lorenzo Quartucci",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Alessio_Martinelli",
+     "nom": "Alessio Martinelli",
+     "equipe": "Bardiani–CSF 7 Saber"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Alessandro_Fancellu",
+     "nom": "Alessandro Fancellu",
+     "equipe": "MBH Bank CSB Telecom Fort"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Filippo_Turconi",
+     "nom": "Filippo Turconi",
+     "equipe": "Bardiani–CSF 7 Saber"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "",
+     "nom": "David Delgado",
+     "equipe": "Quick Pro Team"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Guillermo_Thomas_Silva",
+     "nom": "Guillermo Thomas Silva",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Xabier_Berasategi",
+     "nom": "Xabier Berasategi",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Lorenzo_Quartucci",
+     "nom": "Lorenzo Quartucci",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Thomas_Pesenti",
+     "nom": "Thomas Pesenti",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Diego_Pablo_Sevilla",
+     "nom": "Diego Pablo Sevilla",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Clément_Alleno",
+     "nom": "Clément Alleno",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Gotzon_Martín",
+     "nom": "Gotzon Martín",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Francisco_Muñoz_(cyclist)",
+     "nom": "Francisco Muñoz",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "",
+     "nom": "Fabrizio Crozzolo",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Filippo_Turconi",
+     "nom": "Filippo Turconi",
+     "equipe": "Bardiani–CSF 7 Saber"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Xabier_Berasategi",
+     "nom": "Xabier Berasategi"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Igor_Chzhan",
+     "nom": "Igor Chzhan"
+    }
+   }
+  },
+  "3": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Andreas_Miltiadis",
+     "nom": "Andreas Miltiadis",
+     "equipe": "Quick Pro Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Daniel_Cavia",
+     "nom": "Daniel Cavia",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Xabier_Berasategi",
+     "nom": "Xabier Berasategi",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Alexander_Konychev",
+     "nom": "Alexander Konychev",
+     "equipe": "China Anta–Mentech Cycling Team"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Petr_Rikunov",
+     "nom": "Petr Rikunov",
+     "equipe": "Wheeltop Rotor Chengdu Team"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Baptiste_Veistroffer",
+     "nom": "Baptiste Veistroffer",
+     "equipe": "Lotto–Intermarché"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Thomas_Pesenti",
+     "nom": "Thomas Pesenti",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Santiago_Umba",
+     "nom": "Santiago Umba",
+     "equipe": "Solution Tech NIPPO Rali"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "",
+     "nom": "Sergi Darder",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Nicolas_Vinokurov",
+     "nom": "Nicolas Vinokurov",
+     "equipe": "XDS Astana Team"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Xabier_Berasategi",
+     "nom": "Xabier Berasategi",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Guillermo_Thomas_Silva",
+     "nom": "Guillermo Thomas Silva",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Lorenzo_Quartucci",
+     "nom": "Lorenzo Quartucci",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Thomas_Pesenti",
+     "nom": "Thomas Pesenti",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Baptiste_Veistroffer",
+     "nom": "Baptiste Veistroffer",
+     "equipe": "Lotto–Intermarché"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Mathias_Bregnhøj",
+     "nom": "Mathias Bregnhøj",
+     "equipe": "Terengganu Cycling Team"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Nicolas_Vinokurov",
+     "nom": "Nicolas Vinokurov",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Diego_Pablo_Sevilla",
+     "nom": "Diego Pablo Sevilla",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Filippo_Turconi",
+     "nom": "Filippo Turconi",
+     "equipe": "Bardiani–CSF 7 Saber"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Gotzon_Martín",
+     "nom": "Gotzon Martín",
+     "equipe": "Euskaltel–Euskadi"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Xabier_Berasategi",
+     "nom": "Xabier Berasategi"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Igor_Chzhan",
+     "nom": "Igor Chzhan"
+    }
+   }
+  },
+  "4": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Guillermo_Thomas_Silva",
+     "nom": "Guillermo Thomas Silva",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Thomas_Pesenti",
+     "nom": "Thomas Pesenti",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Alessandro_Fancellu",
+     "nom": "Alessandro Fancellu",
+     "equipe": "MBH Bank CSB Telecom Fort"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Nicolas_Vinokurov",
+     "nom": "Nicolas Vinokurov",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Lorenzo_Quartucci",
+     "nom": "Lorenzo Quartucci",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Xabier_Berasategi",
+     "nom": "Xabier Berasategi",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Matteo_Fabbro",
+     "nom": "Matteo Fabbro",
+     "equipe": "Solution Tech NIPPO Rali"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Clément_Alleno",
+     "nom": "Clément Alleno",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "",
+     "nom": "Fabrizio Crozzolo",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Mathias_Bregnhøj",
+     "nom": "Mathias Bregnhøj",
+     "equipe": "Terengganu Cycling Team"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Guillermo_Thomas_Silva",
+     "nom": "Guillermo Thomas Silva",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Xabier_Berasategi",
+     "nom": "Xabier Berasategi",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Thomas_Pesenti",
+     "nom": "Thomas Pesenti",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Lorenzo_Quartucci",
+     "nom": "Lorenzo Quartucci",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Alessandro_Fancellu",
+     "nom": "Alessandro Fancellu",
+     "equipe": "MBH Bank CSB Telecom Fort"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Nicolas_Vinokurov",
+     "nom": "Nicolas Vinokurov",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Clément_Alleno",
+     "nom": "Clément Alleno",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Fabrizio Crozzolo",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Matteo_Fabbro",
+     "nom": "Matteo Fabbro",
+     "equipe": "Solution Tech NIPPO Rali"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Mathias_Bregnhøj",
+     "nom": "Mathias Bregnhøj",
+     "equipe": "Terengganu Cycling Team"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Xabier_Berasategi",
+     "nom": "Xabier Berasategi"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Igor_Chzhan",
+     "nom": "Igor Chzhan"
+    }
+   }
+  },
+  "5": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Alexander_Salby",
+     "nom": "Alexander Salby",
+     "equipe": "Li-Ning Star"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Dušan_Rajović",
+     "nom": "Dušan Rajović",
+     "equipe": "Solution Tech NIPPO Rali"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Norman_Vahtra",
+     "nom": "Norman Vahtra",
+     "equipe": "China Anta–Mentech Cycling Team"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Lionel_Taminiaux",
+     "nom": "Lionel Taminiaux",
+     "equipe": "Lotto–Intermarché"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Iúri_Leitão",
+     "nom": "Iúri Leitão",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Enrico_Zanoncello",
+     "nom": "Enrico Zanoncello",
+     "equipe": "Bardiani–CSF 7 Saber"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Matteo_Malucelli_(cyclist)",
+     "nom": "Matteo Malucelli",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Luca_Colnaghi",
+     "nom": "Luca Colnaghi",
+     "equipe": "Bardiani–CSF 7 Saber"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "",
+     "nom": "Oscar Gallagher",
+     "equipe": "CCACHE x BODYWRAP"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Steffen_De_Schuyteneer",
+     "nom": "Steffen De Schuyteneer",
+     "equipe": "Lotto–Intermarché"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Guillermo_Thomas_Silva",
+     "nom": "Guillermo Thomas Silva",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Xabier_Berasategi",
+     "nom": "Xabier Berasategi",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Thomas_Pesenti",
+     "nom": "Thomas Pesenti",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Lorenzo_Quartucci",
+     "nom": "Lorenzo Quartucci",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Alessandro_Fancellu",
+     "nom": "Alessandro Fancellu",
+     "equipe": "MBH Bank CSB Telecom Fort"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Nicolas_Vinokurov",
+     "nom": "Nicolas Vinokurov",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Clément_Alleno",
+     "nom": "Clément Alleno",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Fabrizio Crozzolo",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Matteo_Fabbro",
+     "nom": "Matteo Fabbro",
+     "equipe": "Solution Tech NIPPO Rali"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Mathias_Bregnhøj",
+     "nom": "Mathias Bregnhøj",
+     "equipe": "Terengganu Cycling Team"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Xabier_Berasategi",
+     "nom": "Xabier Berasategi"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Igor_Chzhan",
+     "nom": "Igor Chzhan"
+    }
+   }
+  }
+ },
+ "finals": {
+  "cg": [
+   {
+    "rank": 1,
+    "pcs_id": "Guillermo_Thomas_Silva",
+    "nom": "Guillermo Thomas Silva",
+    "equipe": "XDS Astana Team"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Xabier_Berasategi",
+    "nom": "Xabier Berasategi",
+    "equipe": "Euskaltel–Euskadi"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Thomas_Pesenti",
+    "nom": "Thomas Pesenti",
+    "equipe": "Team Polti VisitMalta"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Lorenzo_Quartucci",
+    "nom": "Lorenzo Quartucci",
+    "equipe": "Burgos Burpellet BH"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Alessandro_Fancellu",
+    "nom": "Alessandro Fancellu",
+    "equipe": "MBH Bank CSB Telecom Fort"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Nicolas_Vinokurov",
+    "nom": "Nicolas Vinokurov",
+    "equipe": "XDS Astana Team"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Clément_Alleno",
+    "nom": "Clément Alleno",
+    "equipe": "Burgos Burpellet BH"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "",
+    "nom": "Fabrizio Crozzolo",
+    "equipe": "Team Polti VisitMalta"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Matteo_Fabbro",
+    "nom": "Matteo Fabbro",
+    "equipe": "Solution Tech NIPPO Rali"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Mathias_Bregnhøj",
+    "nom": "Mathias Bregnhøj",
+    "equipe": "Terengganu Cycling Team"
+   }
+  ],
+  "pts": [
+   {
+    "rank": 1,
+    "pcs_id": "Xabier_Berasategi",
+    "nom": "Xabier Berasategi",
+    "equipe": "Euskaltel–Euskadi"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Thomas_Pesenti",
+    "nom": "Thomas Pesenti",
+    "equipe": "Team Polti VisitMalta"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Guillermo_Thomas_Silva",
+    "nom": "Guillermo Thomas Silva",
+    "equipe": "XDS Astana Team"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Daniel_Cavia",
+    "nom": "Daniel Cavia",
+    "equipe": "Burgos Burpellet BH"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Dušan_Rajović",
+    "nom": "Dušan Rajović",
+    "equipe": "Solution Tech NIPPO Rali"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Baptiste_Veistroffer",
+    "nom": "Baptiste Veistroffer",
+    "equipe": "Lotto–Intermarché"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Lorenzo_Quartucci",
+    "nom": "Lorenzo Quartucci",
+    "equipe": "Burgos Burpellet BH"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Matteo_Malucelli_(cyclist)",
+    "nom": "Matteo Malucelli",
+    "equipe": "XDS Astana Team"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Andreas_Miltiadis",
+    "nom": "Andreas Miltiadis",
+    "equipe": "Quick Pro Team"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Nicolas_Vinokurov",
+    "nom": "Nicolas Vinokurov",
+    "equipe": "XDS Astana Team"
+   }
+  ],
+  "mont": [
+   {
+    "rank": 1,
+    "pcs_id": "Igor_Chzhan",
+    "nom": "Igor Chzhan",
+    "equipe": "Quick Pro Team"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Baptiste_Veistroffer",
+    "nom": "Baptiste Veistroffer",
+    "equipe": "Lotto–Intermarché"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Guillermo_Thomas_Silva",
+    "nom": "Guillermo Thomas Silva",
+    "equipe": "Burgos Burpellet BH"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "",
+    "nom": "Gao Yongbing",
+    "equipe": "FNIX–SCOM–Hengxiang Cycling Team"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Fausto_Masnada",
+    "nom": "Fausto Masnada",
+    "equipe": "MBH Bank CSB Telecom Fort"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Alessandro_Fancellu",
+    "nom": "Alessandro Fancellu",
+    "equipe": "MBH Bank CSB Telecom Fort"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Gotzon_Martín",
+    "nom": "Gotzon Martín",
+    "equipe": "Euskaltel–Euskadi"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Nils_Sinschek",
+    "nom": "Nils Sinschek",
+    "equipe": "Li-Ning Star"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "",
+    "nom": "Kane Richards",
+    "equipe": "Roojai Insurance Winspace"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Thomas_Pesenti",
+    "nom": "Thomas Pesenti",
+    "equipe": "Team Polti VisitMalta"
+   }
+  ]
+ },
+ "result": [],
+ "startlist": [
+  {
+   "pcs_id": "Steffen_De_Schuyteneer",
+   "nom": "Steffen De Schuyteneer",
+   "equipe": "Lotto–Intermarché"
+  },
+  {
+   "pcs_id": "Lionel_Taminiaux",
+   "nom": "Lionel Taminiaux",
+   "equipe": "Lotto–Intermarché"
+  },
+  {
+   "pcs_id": "Roel_van_Sintmaartensdijk",
+   "nom": "Roel van Sintmaartensdijk",
+   "equipe": "Lotto–Intermarché"
+  },
+  {
+   "pcs_id": "Baptiste_Veistroffer",
+   "nom": "Baptiste Veistroffer",
+   "equipe": "Lotto–Intermarché"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Thibaut Bernard",
+   "equipe": "Lotto–Intermarché"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Shunsuke Imamura",
+   "equipe": "Lotto–Intermarché"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Wesley Van Speybroeck",
+   "equipe": "Lotto–Intermarché"
+  },
+  {
+   "pcs_id": "Lev_Gonov",
+   "nom": "Lev Gonov",
+   "equipe": "XDS Astana Team"
+  },
+  {
+   "pcs_id": "Matteo_Malucelli_(cyclist)",
+   "nom": "Matteo Malucelli",
+   "equipe": "XDS Astana Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Matteo Scalco",
+   "equipe": "XDS Astana Team"
+  },
+  {
+   "pcs_id": "Guillermo_Thomas_Silva",
+   "nom": "Guillermo Thomas Silva",
+   "equipe": "XDS Astana Team"
+  },
+  {
+   "pcs_id": "Su_Haoyu",
+   "nom": "Su Haoyu",
+   "equipe": "XDS Astana Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Nicolas Vinokourov",
+   "equipe": "XDS Astana Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Gustav Wang",
+   "equipe": "XDS Astana Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Alexandr Shushemoin",
+   "equipe": "XDS Astana Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Luca Colnaghi",
+   "equipe": "Bardiani–CSF 7 Saber"
+  },
+  {
+   "pcs_id": "Filippo_Magli",
+   "nom": "Filippo Magli",
+   "equipe": "Bardiani–CSF 7 Saber"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alessio Martinelli",
+   "equipe": "Bardiani–CSF 7 Saber"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Andrea Montagner",
+   "equipe": "Bardiani–CSF 7 Saber"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Manuele Tarozzi",
+   "equipe": "Bardiani–CSF 7 Saber"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Filippo Turconi",
+   "equipe": "Bardiani–CSF 7 Saber"
+  },
+  {
+   "pcs_id": "Enrico_Zanoncello",
+   "nom": "Enrico Zanoncello",
+   "equipe": "Bardiani–CSF 7 Saber"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Mirko Rossato",
+   "equipe": "Bardiani–CSF 7 Saber"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Clément Alleno",
+   "equipe": "Burgos-Burpellet-BH"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Daniel Cavia",
+   "equipe": "Burgos-Burpellet-BH"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Merhawi Kudus",
+   "equipe": "Burgos-Burpellet-BH"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lorenzo Quartucci",
+   "equipe": "Burgos-Burpellet-BH"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jambaljamts Sainbayar",
+   "equipe": "Burgos-Burpellet-BH"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Rodrigo Álvarez",
+   "equipe": "Burgos-Burpellet-BH"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Josh Burnett",
+   "equipe": "Burgos-Burpellet-BH"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Jetse Bol",
+   "equipe": "Burgos-Burpellet-BH"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Julen Arriolabengoa",
+   "equipe": "Caja Rural–Seguros RGA"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sebastian Berwick",
+   "equipe": "Caja Rural–Seguros RGA"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Iúri Leitão",
+   "equipe": "Caja Rural–Seguros RGA"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sergi Darder",
+   "equipe": "Caja Rural–Seguros RGA"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Javier Ibáñez",
+   "equipe": "Caja Rural–Seguros RGA"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ellande Larronde",
+   "equipe": "Caja Rural–Seguros RGA"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Francisco Peñuela",
+   "equipe": "Caja Rural–Seguros RGA"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Euskaltel-Euskadi",
+   "equipe": "Caja Rural–Seguros RGA"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Xabier Berasategi",
+   "equipe": "Groupama–FDJ United"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Paul Hennequin",
+   "equipe": "Groupama–FDJ United",
+   "out": 3
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jokin Murguialday",
+   "equipe": "Groupama–FDJ United"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Axel van der Tuuk",
+   "equipe": "Groupama–FDJ United"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jordi López",
+   "equipe": "Groupama–FDJ United",
+   "out": 4
+  },
+  {
+   "pcs_id": "",
+   "nom": "Yago Aguirre",
+   "equipe": "Groupama–FDJ United"
+  },
+  {
+   "pcs_id": "Guillaume_Martin",
+   "nom": "Guillaume Martin",
+   "equipe": "Groupama–FDJ United"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Rubén Pérez",
+   "equipe": "Groupama–FDJ United"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Christian Bagatin",
+   "equipe": "MBH Bank CSB Telecom Fort"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Matteo Ambrosini",
+   "equipe": "MBH Bank CSB Telecom Fort"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Marcin Budziński",
+   "equipe": "MBH Bank CSB Telecom Fort"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Nicolò Buratti",
+   "equipe": "MBH Bank CSB Telecom Fort",
+   "out": 2
+  },
+  {
+   "pcs_id": "",
+   "nom": "Fausto Masnada",
+   "equipe": "MBH Bank CSB Telecom Fort"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alessandro Fancellu",
+   "equipe": "MBH Bank CSB Telecom Fort"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Samuele Zoccarato",
+   "equipe": "MBH Bank CSB Telecom Fort"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Marco Zamparella",
+   "equipe": "MBH Bank CSB Telecom Fort"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Dušan Rajović",
+   "equipe": "Solution Tech NIPPO Rali"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alessandro Iacchi",
+   "equipe": "Solution Tech NIPPO Rali"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Matteo Fabbro",
+   "equipe": "Solution Tech NIPPO Rali"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Yukiya Arashiro",
+   "equipe": "Solution Tech NIPPO Rali"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Koki Kamada",
+   "equipe": "Solution Tech NIPPO Rali",
+   "out": 2
+  },
+  {
+   "pcs_id": "",
+   "nom": "Santiago Umba",
+   "equipe": "Solution Tech NIPPO Rali"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Tilen Finkšt",
+   "equipe": "Solution Tech NIPPO Rali"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Takehiro Mizutani",
+   "equipe": "Solution Tech NIPPO Rali"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lucas Terrier",
+   "equipe": "Team Novo Nordisk"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Quinten De Graeve",
+   "equipe": "Team Novo Nordisk"
+  },
+  {
+   "pcs_id": "",
+   "nom": "David Lozano",
+   "equipe": "Team Novo Nordisk"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lucas Dauge",
+   "equipe": "Team Novo Nordisk"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Bailey McDonald",
+   "equipe": "Team Novo Nordisk"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Célestin Wattelle",
+   "equipe": "Team Novo Nordisk",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Tommaso Bessega",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Fabrizio Crozzolo",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Francisco Muñoz Llana",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Thomas Pesenti",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Javier Serrano",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "Diego_Pablo_Sevilla",
+   "nom": "Diego Pablo Sevilla",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Stefano Zanatta",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Matthew Greenwood",
+   "equipe": "CCACHE x BODYWRAP"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Kurt Eather",
+   "equipe": "CCACHE x BODYWRAP",
+   "out": 4
+  },
+  {
+   "pcs_id": "",
+   "nom": "William Heffernan",
+   "equipe": "CCACHE x BODYWRAP"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alexander Correll",
+   "equipe": "CCACHE x BODYWRAP"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alastair Christie-Johnston",
+   "equipe": "CCACHE x BODYWRAP"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Finn Walsh",
+   "equipe": "CCACHE x BODYWRAP"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Oscar Gallagher",
+   "equipe": "CCACHE x BODYWRAP"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Thomas Bolton",
+   "equipe": "CCACHE x BODYWRAP"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mihkel Räim",
+   "equipe": "Quick Pro Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Andréas Miltiádis",
+   "equipe": "Quick Pro Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Riccardo Lucca",
+   "equipe": "Quick Pro Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Igor Chzhan",
+   "equipe": "Quick Pro Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "David Delgado Higueruelo",
+   "equipe": "Quick Pro Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Oskar Küüt",
+   "equipe": "Quick Pro Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Martti Lenzius",
+   "equipe": "Quick Pro Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Martin Laas",
+   "equipe": "Quick Pro Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Athit Poulard",
+   "equipe": "Roojai Insurance",
+   "out": 3
+  },
+  {
+   "pcs_id": "",
+   "nom": "Tegshbayar Batsaikhan",
+   "equipe": "Roojai Insurance"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Vincent Lau Wan-yau",
+   "equipe": "Roojai Insurance",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Cristian Pita",
+   "equipe": "Roojai Insurance",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Dylan Hopkins",
+   "equipe": "Roojai Insurance"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Carter Bettles",
+   "equipe": "Roojai Insurance"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Kane Richards",
+   "equipe": "Roojai Insurance"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Peter Pouly",
+   "equipe": "Roojai Insurance"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Zeb Kyffin",
+   "equipe": "Terengganu Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mathias Bregnhøj",
+   "equipe": "Terengganu Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Fergus Browning",
+   "equipe": "Terengganu Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Vadim Pronskiy",
+   "equipe": "Terengganu Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Kee Zhe Yie",
+   "equipe": "Terengganu Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Aiman Rosli",
+   "equipe": "Terengganu Cycling Team",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Adne van Engelen",
+   "equipe": "Terengganu Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Bodywrap LTwoo Cycling Team",
+   "equipe": "Terengganu Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Li Boan",
+   "equipe": "Bodywrap LTwoo Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Wang Kuicheng",
+   "equipe": "Bodywrap LTwoo Cycling Team",
+   "out": 3
+  },
+  {
+   "pcs_id": "",
+   "nom": "Fàn Yihua",
+   "equipe": "Bodywrap LTwoo Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Niu Gaoshang",
+   "equipe": "Bodywrap LTwoo Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Fu Zhèngháo",
+   "equipe": "Bodywrap LTwoo Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Liu Mingzhe",
+   "equipe": "Bodywrap LTwoo Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lü Zeyao",
+   "equipe": "Bodywrap LTwoo Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Xu Yulong",
+   "equipe": "Bodywrap LTwoo Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ma Binyan",
+   "equipe": "China Anta-Mentech Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lyu Xianjing",
+   "equipe": "China Anta-Mentech Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Norman Vahtra",
+   "equipe": "China Anta-Mentech Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alexander Konychev",
+   "equipe": "China Anta-Mentech Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lucas De Rossi",
+   "equipe": "China Anta-Mentech Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jesper Rasch",
+   "equipe": "China Anta-Mentech Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Oskar Nisu",
+   "equipe": "China Anta-Mentech Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Daniil Fominykh",
+   "equipe": "China Anta-Mentech Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Petr Rikunov",
+   "equipe": "Wheeltop Rotor Chengdu Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Timofei Ivanov",
+   "equipe": "Wheeltop Rotor Chengdu Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ethan Batt",
+   "equipe": "Wheeltop Rotor Chengdu Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Shao Junqi",
+   "equipe": "Wheeltop Rotor Chengdu Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Andrei Stepanov",
+   "equipe": "Wheeltop Rotor Chengdu Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Karl Patrick Lauk",
+   "equipe": "Wheeltop Rotor Chengdu Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Aleksandr Bereznyak",
+   "equipe": "Wheeltop Rotor Chengdu Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Fnix-SCOM-Hengxiang Cycling Team",
+   "equipe": "Wheeltop Rotor Chengdu Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Gao Yongbing",
+   "equipe": "Fnix-SCOM-Hengxiang Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Blake Quick",
+   "equipe": "Fnix-SCOM-Hengxiang Cycling Team",
+   "out": 2
+  },
+  {
+   "pcs_id": "",
+   "nom": "Benjamin Dyball",
+   "equipe": "Fnix-SCOM-Hengxiang Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jonas Rapp",
+   "equipe": "Fnix-SCOM-Hengxiang Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Eduard-Michael Grosu",
+   "equipe": "Fnix-SCOM-Hengxiang Cycling Team",
+   "out": 3
+  },
+  {
+   "pcs_id": "",
+   "nom": "Cyrus Monk",
+   "equipe": "Fnix-SCOM-Hengxiang Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Māris Bogdanovičs",
+   "equipe": "Fnix-SCOM-Hengxiang Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Li Fuyu",
+   "equipe": "Fnix-SCOM-Hengxiang Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Cristian Raileanu",
+   "equipe": "Li Ning Star"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Wang Ruidong",
+   "equipe": "Li Ning Star"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Nils Sinschek",
+   "equipe": "Li Ning Star"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alexander Salby",
+   "equipe": "Li Ning Star"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Cameron Scott",
+   "equipe": "Li Ning Star"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Luke Mudgway",
+   "equipe": "Li Ning Star"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Eduardo Sepúlveda",
+   "equipe": "Li Ning Star"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Zhe Sun",
+   "equipe": "Li Ning Star"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Callum Ormiston",
+   "equipe": "The Joyrun & Hurricane Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Tiano Da Silva",
+   "equipe": "The Joyrun & Hurricane Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Aurélien de Comarmond",
+   "equipe": "The Joyrun & Hurricane Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Liming You",
+   "equipe": "The Joyrun & Hurricane Cycling Team",
+   "out": 1
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lin Chuanyang",
+   "equipe": "The Joyrun & Hurricane Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Warren Moolman",
+   "equipe": "The Joyrun & Hurricane Cycling Team",
+   "out": 4
+  }
+ ]
+}

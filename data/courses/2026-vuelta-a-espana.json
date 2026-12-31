@@ -126,7 +126,130 @@
      "nom": "Arthur Kluckers",
      "equipe": "Tudor Pro Cycling Team"
     }
-   ]
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Tadej_Pogačar",
+     "nom": "Tadej Pogačar"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Callum_Thornley",
+     "nom": "Callum Thornley"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Joshua_Tarling",
+     "nom": "Joshua Tarling"
+    }
+   },
+   "annexes": {
+    "pts": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ],
+    "jeunes": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ]
+   }
   },
   "2": {
    "res": [
@@ -252,7 +375,157 @@
      "nom": "Jordan Labrosse",
      "equipe": "Decathlon CMA CGM"
     }
-   ]
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Tadej_Pogačar",
+     "nom": "Tadej Pogačar"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Koen_Bouwman",
+     "nom": "Koen Bouwman"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Matthew_Brennan_(cyclist)",
+     "nom": "Matthew Brennan"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "Ethan_Hayter",
+     "nom": "Ethan Hayter"
+    }
+   },
+   "annexes": {
+    "pts": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ],
+    "mont": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     }
+    ],
+    "jeunes": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ]
+   }
   },
   "3": {
    "cg": [
@@ -316,7 +589,24 @@
      "nom": "Jordan Labrosse",
      "equipe": "Decathlon CMA CGM"
     }
-   ]
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Tadej_Pogačar",
+     "nom": "Tadej Pogačar"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Koen_Bouwman",
+     "nom": "Koen Bouwman"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Matthew_Brennan_(cyclist)",
+     "nom": "Matthew Brennan"
+    }
+   }
   },
   "4": {
    "res": [
@@ -442,7 +732,187 @@
      "nom": "Jay Vine",
      "equipe": "UAE Team Emirates XRG"
     }
-   ]
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Tadej_Pogačar",
+     "nom": "Tadej Pogačar"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Tadej_Pogačar",
+     "nom": "Tadej Pogačar"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Oscar_Onley",
+     "nom": "Oscar Onley"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "Tadej_Pogačar",
+     "nom": "Tadej Pogačar"
+    }
+   },
+   "annexes": {
+    "pts": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ],
+    "mont": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ],
+    "jeunes": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ]
+   }
   },
   "5": {
    "res": [
@@ -568,7 +1038,187 @@
      "nom": "Jay Vine",
      "equipe": "UAE Team Emirates XRG"
     }
-   ]
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Tadej_Pogačar",
+     "nom": "Tadej Pogačar"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Tadej_Pogačar",
+     "nom": "Tadej Pogačar"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Oscar_Onley",
+     "nom": "Oscar Onley"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "Ethan_Hayter",
+     "nom": "Ethan Hayter"
+    }
+   },
+   "annexes": {
+    "pts": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ],
+    "mont": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ],
+    "jeunes": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ]
+   }
   },
   "6": {
    "res": [
@@ -694,7 +1344,187 @@
      "nom": "Harold Tejada",
      "equipe": "XDS Astana Team"
     }
-   ]
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Tadej_Pogačar",
+     "nom": "Tadej Pogačar"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Tadej_Pogačar",
+     "nom": "Tadej Pogačar"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Oscar_Onley",
+     "nom": "Oscar Onley"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "Tadej_Pogačar",
+     "nom": "Tadej Pogačar"
+    }
+   },
+   "annexes": {
+    "pts": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ],
+    "mont": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ],
+    "jeunes": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ]
+   }
   },
   "7": {
    "res": [
@@ -820,7 +1650,187 @@
      "nom": "Gregor Mühlberger",
      "equipe": "Decathlon CMA CGM"
     }
-   ]
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Wout_van_Aert",
+     "nom": "Wout van Aert"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Tadej_Pogačar",
+     "nom": "Tadej Pogačar"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Oscar_Onley",
+     "nom": "Oscar Onley"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "Wout_van_Aert",
+     "nom": "Wout van Aert"
+    }
+   },
+   "annexes": {
+    "pts": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ],
+    "mont": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ],
+    "jeunes": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ]
+   }
   },
   "8": {
    "res": [
@@ -946,7 +1956,187 @@
      "nom": "Jakob Omrzel",
      "equipe": "Team Bahrain Victorious"
     }
-   ]
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Wout_van_Aert",
+     "nom": "Wout van Aert"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Andreas_Leknessund",
+     "nom": "Andreas Leknessund"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Oscar_Onley",
+     "nom": "Oscar Onley"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "Sinuhé_Fernández",
+     "nom": "Sinuhé Fernández"
+    }
+   },
+   "annexes": {
+    "pts": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ],
+    "mont": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ],
+    "jeunes": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ]
+   }
   },
   "9": {
    "res": [
@@ -1072,7 +2262,187 @@
      "nom": "Jakob Omrzel",
      "equipe": "Team Bahrain Victorious"
     }
-   ]
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Wout_van_Aert",
+     "nom": "Wout van Aert"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Santiago_Buitrago",
+     "nom": "Santiago Buitrago"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Oscar_Onley",
+     "nom": "Oscar Onley"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "Pavel_Sivakov",
+     "nom": "Pavel Sivakov"
+    }
+   },
+   "annexes": {
+    "pts": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ],
+    "mont": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ],
+    "jeunes": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ]
+   }
   },
   "10": {
    "res": [
@@ -1198,7 +2568,187 @@
      "nom": "Jakob Omrzel",
      "equipe": "Team Bahrain Victorious"
     }
-   ]
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Wout_van_Aert",
+     "nom": "Wout van Aert"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Santiago_Buitrago",
+     "nom": "Santiago Buitrago"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Oscar_Onley",
+     "nom": "Oscar Onley"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "Michael_Gogl",
+     "nom": "Michael Gogl"
+    }
+   },
+   "annexes": {
+    "pts": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ],
+    "mont": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ],
+    "jeunes": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ]
+   }
   },
   "11": {
    "res": [
@@ -1324,7 +2874,187 @@
      "nom": "Jakob Omrzel",
      "equipe": "Team Bahrain Victorious"
     }
-   ]
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Wout_van_Aert",
+     "nom": "Wout van Aert"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Santiago_Buitrago",
+     "nom": "Santiago Buitrago"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Oscar_Onley",
+     "nom": "Oscar Onley"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "Ethan_Hayter",
+     "nom": "Ethan Hayter"
+    }
+   },
+   "annexes": {
+    "pts": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ],
+    "mont": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ],
+    "jeunes": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ]
+   }
   },
   "12": {
    "res": [
@@ -1450,7 +3180,187 @@
      "nom": "Harold Tejada",
      "equipe": "XDS Astana Team"
     }
-   ]
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Wout_van_Aert",
+     "nom": "Wout van Aert"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Santiago_Buitrago",
+     "nom": "Santiago Buitrago"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Oscar_Onley",
+     "nom": "Oscar Onley"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "Wout_van_Aert",
+     "nom": "Wout van Aert"
+    }
+   },
+   "annexes": {
+    "pts": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ],
+    "mont": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ],
+    "jeunes": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ]
+   }
   },
   "13": {
    "res": [
@@ -1576,7 +3486,187 @@
      "nom": "Clément Berthet",
      "equipe": "Groupama–FDJ United"
     }
-   ]
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Wout_van_Aert",
+     "nom": "Wout van Aert"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Santiago_Buitrago",
+     "nom": "Santiago Buitrago"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Oscar_Onley",
+     "nom": "Oscar Onley"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "Andreas_Kron",
+     "nom": "Andreas Kron"
+    }
+   },
+   "annexes": {
+    "pts": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ],
+    "mont": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ],
+    "jeunes": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ]
+   }
   },
   "14": {
    "res": [
@@ -1702,7 +3792,187 @@
      "nom": "Sepp Kuss",
      "equipe": "Visma–Lease a Bike"
     }
-   ]
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Wout_van_Aert",
+     "nom": "Wout van Aert"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Santiago_Buitrago",
+     "nom": "Santiago Buitrago"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Oscar_Onley",
+     "nom": "Oscar Onley"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "Kevin_Vermaerke",
+     "nom": "Kevin Vermaerke"
+    }
+   },
+   "annexes": {
+    "pts": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ],
+    "mont": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ],
+    "jeunes": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ]
+   }
   },
   "15": {
    "res": [
@@ -1828,7 +4098,187 @@
      "nom": "Sepp Kuss",
      "equipe": "Visma–Lease a Bike"
     }
-   ]
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Wout_van_Aert",
+     "nom": "Wout van Aert"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Santiago_Buitrago",
+     "nom": "Santiago Buitrago"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Oscar_Onley",
+     "nom": "Oscar Onley"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "Andreas_Leknessund",
+     "nom": "Andreas Leknessund"
+    }
+   },
+   "annexes": {
+    "pts": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ],
+    "mont": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ],
+    "jeunes": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ]
+   }
   },
   "16": {
    "res": [
@@ -1954,7 +4404,187 @@
      "nom": "Sepp Kuss",
      "equipe": "Visma–Lease a Bike"
     }
-   ]
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Wout_van_Aert",
+     "nom": "Wout van Aert"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Santiago_Buitrago",
+     "nom": "Santiago Buitrago"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Oscar_Onley",
+     "nom": "Oscar Onley"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "Kevin_Vermaerke",
+     "nom": "Kevin Vermaerke"
+    }
+   },
+   "annexes": {
+    "pts": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ],
+    "mont": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ],
+    "jeunes": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ]
+   }
   },
   "17": {
    "res": [
@@ -2080,7 +4710,187 @@
      "nom": "Sepp Kuss",
      "equipe": "Visma–Lease a Bike"
     }
-   ]
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Wout_van_Aert",
+     "nom": "Wout van Aert"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Santiago_Buitrago",
+     "nom": "Santiago Buitrago"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Oscar_Onley",
+     "nom": "Oscar Onley"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "Enzo_Paleni",
+     "nom": "Enzo Paleni"
+    }
+   },
+   "annexes": {
+    "pts": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ],
+    "mont": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ],
+    "jeunes": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ]
+   }
   },
   "18": {
    "res": [
@@ -2206,7 +5016,182 @@
      "nom": "Harold Tejada",
      "equipe": "XDS Astana Team"
     }
-   ]
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Wout_van_Aert",
+     "nom": "Wout van Aert"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Santiago_Buitrago",
+     "nom": "Santiago Buitrago"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Oscar_Onley",
+     "nom": "Oscar Onley"
+    }
+   },
+   "annexes": {
+    "pts": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ],
+    "mont": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ],
+    "jeunes": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ]
+   }
   },
   "19": {
    "res": [
@@ -2332,7 +5317,187 @@
      "nom": "Harold Tejada",
      "equipe": "XDS Astana Team"
     }
-   ]
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Wout_van_Aert",
+     "nom": "Wout van Aert"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Santiago_Buitrago",
+     "nom": "Santiago Buitrago"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Oscar_Onley",
+     "nom": "Oscar Onley"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "Eddie_Dunbar",
+     "nom": "Eddie Dunbar"
+    }
+   },
+   "annexes": {
+    "pts": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ],
+    "mont": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ],
+    "jeunes": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ]
+   }
   },
   "20": {
    "res": [
@@ -2458,7 +5623,187 @@
      "nom": "Harold Tejada",
      "equipe": "XDS Astana Team"
     }
-   ]
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Wout_van_Aert",
+     "nom": "Wout van Aert"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Santiago_Buitrago",
+     "nom": "Santiago Buitrago"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Oscar_Onley",
+     "nom": "Oscar Onley"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "Tobias_Halland_Johannessen",
+     "nom": "Tobias Halland Johannessen"
+    }
+   },
+   "annexes": {
+    "pts": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ],
+    "mont": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ],
+    "jeunes": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ]
+   }
   },
   "21": {
    "res": [
@@ -2584,7 +5929,182 @@
      "nom": "Harold Tejada",
      "equipe": "XDS Astana Team"
     }
-   ]
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Wout_van_Aert",
+     "nom": "Wout van Aert"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Santiago_Buitrago",
+     "nom": "Santiago Buitrago"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Oscar_Onley",
+     "nom": "Oscar Onley"
+    }
+   },
+   "annexes": {
+    "pts": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ],
+    "mont": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ],
+    "jeunes": [
+     {
+      "rank": 1,
+      "nom": "1",
+      "pcs_id": ""
+     },
+     {
+      "rank": 2,
+      "nom": "2",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "3",
+      "pcs_id": ""
+     },
+     {
+      "rank": 4,
+      "nom": "4",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "5",
+      "pcs_id": ""
+     },
+     {
+      "rank": 6,
+      "nom": "6",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "7",
+      "pcs_id": ""
+     },
+     {
+      "rank": 8,
+      "nom": "8",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "9",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "10",
+      "pcs_id": ""
+     }
+    ]
+   }
   }
  },
  "finals": {
@@ -2835,6 +6355,13 @@
     "nom": "Valentin Paret-Peintre",
     "equipe": "Soudal–Quick-Step"
    }
+  ],
+  "super": [
+   {
+    "rank": 1,
+    "pcs_id": "Wout_van_Aert",
+    "nom": "Wout van Aert"
+   }
   ]
  },
  "result": [],
@@ -2882,7 +6409,8 @@
   {
    "pcs_id": "Tadej_Pogačar",
    "nom": "Tadej Pogačar",
-   "equipe": "UAE Team Emirates XRG"
+   "equipe": "UAE Team Emirates XRG",
+   "out": 9
   },
   {
    "pcs_id": "João_Almeida_(cyclist)",
@@ -2902,12 +6430,14 @@
   {
    "pcs_id": "Pavel_Sivakov",
    "nom": "Pavel Sivakov",
-   "equipe": "UAE Team Emirates XRG"
+   "equipe": "UAE Team Emirates XRG",
+   "out": 14
   },
   {
    "pcs_id": "Pablo_Torres_(cyclist,_born_2005)",
    "nom": "Pablo Torres",
-   "equipe": "UAE Team Emirates XRG"
+   "equipe": "UAE Team Emirates XRG",
+   "out": 10
   },
   {
    "pcs_id": "Kevin_Vermaerke",
@@ -2917,7 +6447,8 @@
   {
    "pcs_id": "Jay_Vine",
    "nom": "Jay Vine",
-   "equipe": "UAE Team Emirates XRG"
+   "equipe": "UAE Team Emirates XRG",
+   "out": 13
   },
   {
    "pcs_id": "Enric_Mas",
@@ -2957,7 +6488,8 @@
   {
    "pcs_id": "Cian_Uijtdebroeks",
    "nom": "Cian Uijtdebroeks",
-   "equipe": "Movistar Team"
+   "equipe": "Movistar Team",
+   "out": 5
   },
   {
    "pcs_id": "Wout_van_Aert",
@@ -2987,7 +6519,8 @@
   {
    "pcs_id": "Christophe_Laporte",
    "nom": "Christophe Laporte",
-   "equipe": "Visma–Lease a Bike"
+   "equipe": "Visma–Lease a Bike",
+   "out": 15
   },
   {
    "pcs_id": "Jørgen_Nordhagen",
@@ -2997,7 +6530,8 @@
   {
    "pcs_id": "Ben_Tulett",
    "nom": "Ben Tulett",
-   "equipe": "Visma–Lease a Bike"
+   "equipe": "Visma–Lease a Bike",
+   "out": 12
   },
   {
    "pcs_id": "Felix_Gall",
@@ -3022,17 +6556,20 @@
   {
    "pcs_id": "Jordan_Labrosse",
    "nom": "Jordan Labrosse",
-   "equipe": "Decathlon CMA CGM"
+   "equipe": "Decathlon CMA CGM",
+   "out": 15
   },
   {
    "pcs_id": "Gregor_Mühlberger",
    "nom": "Gregor Mühlberger",
-   "equipe": "Decathlon CMA CGM"
+   "equipe": "Decathlon CMA CGM",
+   "out": 14
   },
   {
    "pcs_id": "Matthew_Riccitello",
    "nom": "Matthew Riccitello",
-   "equipe": "Decathlon CMA CGM"
+   "equipe": "Decathlon CMA CGM",
+   "out": 21
   },
   {
    "pcs_id": "Callum_Scotson",
@@ -3062,7 +6599,8 @@
   {
    "pcs_id": "Eddie_Dunbar",
    "nom": "Eddie Dunbar",
-   "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team",
+   "out": 21
   },
   {
    "pcs_id": "Thomas_Gloag",
@@ -3072,7 +6610,8 @@
   {
    "pcs_id": "David_González_(cyclist)",
    "nom": "David González",
-   "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team",
+   "out": 12
   },
   {
    "pcs_id": "Milan_Vader",
@@ -3112,12 +6651,14 @@
   {
    "pcs_id": "Joshua_Tarling",
    "nom": "Joshua Tarling",
-   "equipe": "Netcompany INEOS"
+   "equipe": "Netcompany INEOS",
+   "out": 7
   },
   {
    "pcs_id": "Ben_Turner_(cyclist)",
    "nom": "Ben Turner",
-   "equipe": "Netcompany INEOS"
+   "equipe": "Netcompany INEOS",
+   "out": 11
   },
   {
    "pcs_id": "Pello_Bilbao",
@@ -3197,7 +6738,8 @@
   {
    "pcs_id": "Mads_Pedersen",
    "nom": "Mads Pedersen",
-   "equipe": "Lidl–Trek"
+   "equipe": "Lidl–Trek",
+   "out": 11
   },
   {
    "pcs_id": "Clément_Berthet",
@@ -3242,17 +6784,20 @@
   {
    "pcs_id": "Kaden_Groves",
    "nom": "Kaden Groves",
-   "equipe": "Alpecin–Premier Tech"
+   "equipe": "Alpecin–Premier Tech",
+   "out": 10
   },
   {
    "pcs_id": "Francesco_Busatto",
    "nom": "Francesco Busatto",
-   "equipe": "Alpecin–Premier Tech"
+   "equipe": "Alpecin–Premier Tech",
+   "out": 14
   },
   {
    "pcs_id": "Lindsay_De_Vylder",
    "nom": "Lindsay De Vylder",
-   "equipe": "Alpecin–Premier Tech"
+   "equipe": "Alpecin–Premier Tech",
+   "out": 12
   },
   {
    "pcs_id": "Ramses_Debruyne",
@@ -3272,22 +6817,26 @@
   {
    "pcs_id": "Hugo_Houle",
    "nom": "Hugo Houle",
-   "equipe": "Alpecin–Premier Tech"
+   "equipe": "Alpecin–Premier Tech",
+   "out": 15
   },
   {
    "pcs_id": "Sente_Sentjens",
    "nom": "Sente Sentjens",
-   "equipe": "Alpecin–Premier Tech"
+   "equipe": "Alpecin–Premier Tech",
+   "out": 14
   },
   {
    "pcs_id": "Alexey_Lutsenko",
    "nom": "Alexey Lutsenko",
-   "equipe": "NSN Cycling Team"
+   "equipe": "NSN Cycling Team",
+   "out": 13
   },
   {
    "pcs_id": "George_Bennett_(cyclist)",
    "nom": "George Bennett",
-   "equipe": "NSN Cycling Team"
+   "equipe": "NSN Cycling Team",
+   "out": 10
   },
   {
    "pcs_id": "Jan_Hirt",
@@ -3302,7 +6851,8 @@
   {
    "pcs_id": "Moritz_Kretschy",
    "nom": "Moritz Kretschy",
-   "equipe": "NSN Cycling Team"
+   "equipe": "NSN Cycling Team",
+   "out": 14
   },
   {
    "pcs_id": "Pau_Martí_(cyclist)",
@@ -3317,7 +6867,8 @@
   {
    "pcs_id": "Floris_Van_Tricht",
    "nom": "Floris Van Tricht",
-   "equipe": "NSN Cycling Team"
+   "equipe": "NSN Cycling Team",
+   "out": 9
   },
   {
    "pcs_id": "Mikel_Landa",
@@ -3412,7 +6963,8 @@
   {
    "pcs_id": "Alex_Kirsch",
    "nom": "Alex Kirsch",
-   "equipe": "Cofidis"
+   "equipe": "Cofidis",
+   "out": 4
   },
   {
    "pcs_id": "Sylvain_Moniquet",
@@ -3427,7 +6979,8 @@
   {
    "pcs_id": "Alexis_Renard",
    "nom": "Alexis Renard",
-   "equipe": "Cofidis"
+   "equipe": "Cofidis",
+   "out": 18
   },
   {
    "pcs_id": "Louis_Rouland",
@@ -3452,7 +7005,8 @@
   {
    "pcs_id": "Paul_Double",
    "nom": "Paul Double",
-   "equipe": "Team Jayco–AlUla"
+   "equipe": "Team Jayco–AlUla",
+   "out": 20
   },
   {
    "pcs_id": "Asbjørn_Hellemose",
@@ -3462,7 +7016,8 @@
   {
    "pcs_id": "Hamish_McKenzie_(cyclist)",
    "nom": "Hamish McKenzie",
-   "equipe": "Team Jayco–AlUla"
+   "equipe": "Team Jayco–AlUla",
+   "out": 13
   },
   {
    "pcs_id": "Finlay_Pickering",
@@ -3492,7 +7047,8 @@
   {
    "pcs_id": "Markel_Beloki",
    "nom": "Markel Beloki",
-   "equipe": "EF Education–EasyPost"
+   "equipe": "EF Education–EasyPost",
+   "out": 7
   },
   {
    "pcs_id": "Alastair_MacKellar",
@@ -3532,12 +7088,14 @@
   {
    "pcs_id": "Arthur_Kluckers",
    "nom": "Arthur Kluckers",
-   "equipe": "Tudor Pro Cycling Team"
+   "equipe": "Tudor Pro Cycling Team",
+   "out": 13
   },
   {
    "pcs_id": "Stefan_Küng",
    "nom": "Stefan Küng",
-   "equipe": "Tudor Pro Cycling Team"
+   "equipe": "Tudor Pro Cycling Team",
+   "out": 19
   },
   {
    "pcs_id": "Roland_Thalmann",
@@ -3567,7 +7125,8 @@
   {
    "pcs_id": "Yevgeniy_Fedorov",
    "nom": "Yevgeniy Fedorov",
-   "equipe": "XDS Astana Team"
+   "equipe": "XDS Astana Team",
+   "out": 19
   },
   {
    "pcs_id": "Lorenzo_Fortunato",
@@ -3577,7 +7136,8 @@
   {
    "pcs_id": "Victor_Langellotti",
    "nom": "Victor Langellotti",
-   "equipe": "XDS Astana Team"
+   "equipe": "XDS Astana Team",
+   "out": 10
   },
   {
    "pcs_id": "Henok_Mulubrhan",
@@ -3617,7 +7177,8 @@
   {
    "pcs_id": "Sergio_Chumil",
    "nom": "Sergio Chumil",
-   "equipe": "Burgos Burpellet BH"
+   "equipe": "Burgos Burpellet BH",
+   "out": 3
   },
   {
    "pcs_id": "José_Manuel_Díaz_(cyclist)",
@@ -3672,17 +7233,20 @@
   {
    "pcs_id": "Luca_Van_Boven",
    "nom": "Luca Van Boven",
-   "equipe": "Lotto–Intermarché"
+   "equipe": "Lotto–Intermarché",
+   "out": 8
   },
   {
    "pcs_id": "Roel_van_Sintmaartensdijk",
    "nom": "Roel van Sintmaartensdijk",
-   "equipe": "Lotto–Intermarché"
+   "equipe": "Lotto–Intermarché",
+   "out": 6
   },
   {
    "pcs_id": "Chris_Hamilton_(cyclist)",
    "nom": "Chris Hamilton",
-   "equipe": "Team Picnic–PostNL"
+   "equipe": "Team Picnic–PostNL",
+   "out": 21
   },
   {
    "pcs_id": "Timo_de_Jong",
@@ -3692,7 +7256,8 @@
   {
    "pcs_id": "Mattia_Gaffuri",
    "nom": "Mattia Gaffuri",
-   "equipe": "Team Picnic–PostNL"
+   "equipe": "Team Picnic–PostNL",
+   "out": 9
   },
   {
    "pcs_id": "Gijs_Leemreize",
@@ -3707,17 +7272,20 @@
   {
    "pcs_id": "Oliver_Peace",
    "nom": "Oliver Peace",
-   "equipe": "Team Picnic–PostNL"
+   "equipe": "Team Picnic–PostNL",
+   "out": 15
   },
   {
    "pcs_id": "Henri-François_Renard-Haquin",
    "nom": "Henri-François Renard-Haquin",
-   "equipe": "Team Picnic–PostNL"
+   "equipe": "Team Picnic–PostNL",
+   "out": 10
   },
   {
    "pcs_id": "Timo_Roosen",
    "nom": "Timo Roosen",
-   "equipe": "Team Picnic–PostNL"
+   "equipe": "Team Picnic–PostNL",
+   "out": 17
   },
   {
    "pcs_id": "Urko_Berrade",
@@ -3752,7 +7320,8 @@
   {
    "pcs_id": "Diego_Uriarte",
    "nom": "Diego Uriarte",
-   "equipe": "Equipo Kern Pharma"
+   "equipe": "Equipo Kern Pharma",
+   "out": 9
   },
   {
    "pcs_id": "Mats_Wenzel",

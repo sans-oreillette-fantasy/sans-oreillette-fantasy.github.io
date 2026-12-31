@@ -1,0 +1,1706 @@
+{
+ "id": "2026-tour-du-danemark",
+ "nom": "Tour du Danemark 2026",
+ "stages": {
+  "1": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Wout_van_Aert",
+     "nom": "Wout van Aert",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Lukáš_Kubiš",
+     "nom": "Lukáš Kubiš",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Henrik_Pedersen_(cyclist)",
+     "nom": "Henrik Pedersen",
+     "equipe": "Uno-X Mobility"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Tim_Torn_Teutenberg",
+     "nom": "Tim Torn Teutenberg",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Pier-André_Côté",
+     "nom": "Pier-André Côté",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Christophe_Laporte",
+     "nom": "Christophe Laporte",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Tomáš_Kopecký_(cyclist)",
+     "nom": "Tomáš Kopecký",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Søren_Kragh_Andersen",
+     "nom": "Søren Kragh Andersen",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Jensen_Plowright",
+     "nom": "Jensen Plowright",
+     "equipe": "Alpecin–Premier Tech"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Anders_Foldager",
+     "nom": "Anders Foldager",
+     "equipe": "Denmark"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Wout_van_Aert",
+     "nom": "Wout van Aert",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Lukáš_Kubiš",
+     "nom": "Lukáš Kubiš",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Henrik_Pedersen_(cyclist)",
+     "nom": "Henrik Pedersen",
+     "equipe": "Uno-X Mobility"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Tim_Torn_Teutenberg",
+     "nom": "Tim Torn Teutenberg",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Pier-André_Côté",
+     "nom": "Pier-André Côté",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Christophe_Laporte",
+     "nom": "Christophe Laporte",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Tomáš_Kopecký_(cyclist)",
+     "nom": "Tomáš Kopecký",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Søren_Kragh_Andersen",
+     "nom": "Søren Kragh Andersen",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Matias_Malmberg",
+     "nom": "Matias Malmberg",
+     "equipe": "Swatt Club"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Jensen_Plowright",
+     "nom": "Jensen Plowright",
+     "equipe": "Alpecin–Premier Tech"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Wout_van_Aert",
+     "nom": "Wout van Aert"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Sebastian Nielsen"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Henrik_Pedersen_(cyclist)",
+     "nom": "Henrik Pedersen"
+    }
+   }
+  },
+  "2": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Wout_van_Aert",
+     "nom": "Wout van Aert",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Jensen_Plowright",
+     "nom": "Jensen Plowright",
+     "equipe": "Alpecin–Premier Tech"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Toon_Aerts",
+     "nom": "Toon Aerts",
+     "equipe": "Lotto–Intermarché"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Giovanni_Lonardi",
+     "nom": "Giovanni Lonardi",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Carl-Frederik_Bévort",
+     "nom": "Carl-Frederik Bévort",
+     "equipe": "Uno-X Mobility"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Max_Walscheid",
+     "nom": "Max Walscheid",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Enrico_Zanoncello",
+     "nom": "Enrico Zanoncello",
+     "equipe": "Bardiani–CSF 7 Saber"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Ben_Oliver_(cyclist)",
+     "nom": "Ben Oliver",
+     "equipe": "Modern Adventure Pro Cycling"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Matys_Grisel",
+     "nom": "Matys Grisel",
+     "equipe": "Lotto–Intermarché"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Lukáš_Kubiš",
+     "nom": "Lukáš Kubiš",
+     "equipe": "Unibet Rose Rockets"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Wout_van_Aert",
+     "nom": "Wout van Aert",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Lukáš_Kubiš",
+     "nom": "Lukáš Kubiš",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Henrik_Pedersen_(cyclist)",
+     "nom": "Henrik Pedersen",
+     "equipe": "Uno-X Mobility"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Pier-André_Côté",
+     "nom": "Pier-André Côté",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Tim_Torn_Teutenberg",
+     "nom": "Tim Torn Teutenberg",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Tomáš_Kopecký_(cyclist)",
+     "nom": "Tomáš Kopecký",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Christophe_Laporte",
+     "nom": "Christophe Laporte",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Søren_Kragh_Andersen",
+     "nom": "Søren Kragh Andersen",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Gustav_Wang",
+     "nom": "Gustav Wang",
+     "equipe": "Denmark"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Jensen_Plowright",
+     "nom": "Jensen Plowright",
+     "equipe": "Alpecin–Premier Tech"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Wout_van_Aert",
+     "nom": "Wout van Aert"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Sebastian Nielsen"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Henrik_Pedersen_(cyclist)",
+     "nom": "Henrik Pedersen"
+    }
+   }
+  },
+  "3": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Wout_van_Aert",
+     "nom": "Wout van Aert",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Lukáš_Kubiš",
+     "nom": "Lukáš Kubiš",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Christophe_Laporte",
+     "nom": "Christophe Laporte",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Henrik_Pedersen_(cyclist)",
+     "nom": "Henrik Pedersen",
+     "equipe": "Uno-X Mobility"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Søren_Kragh_Andersen",
+     "nom": "Søren Kragh Andersen",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Francisco_Muñoz_(cyclist)",
+     "nom": "Francisco Muñoz",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Pier-André_Côté",
+     "nom": "Pier-André Côté",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Tomáš_Kopecký_(cyclist)",
+     "nom": "Tomáš Kopecký",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Matyáš_Kopecký",
+     "nom": "Matyáš Kopecký",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Alexander_Kamp",
+     "nom": "Alexander Kamp",
+     "equipe": "Uno-X Mobility"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Wout_van_Aert",
+     "nom": "Wout van Aert",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Lukáš_Kubiš",
+     "nom": "Lukáš Kubiš",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Christophe_Laporte",
+     "nom": "Christophe Laporte",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Henrik_Pedersen_(cyclist)",
+     "nom": "Henrik Pedersen",
+     "equipe": "Uno-X Mobility"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Søren_Kragh_Andersen",
+     "nom": "Søren Kragh Andersen",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Pier-André_Côté",
+     "nom": "Pier-André Côté",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Tomáš_Kopecký_(cyclist)",
+     "nom": "Tomáš Kopecký",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Francisco_Muñoz_(cyclist)",
+     "nom": "Francisco Muñoz",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Matyáš_Kopecký",
+     "nom": "Matyáš Kopecký",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Alexander_Kamp",
+     "nom": "Alexander Kamp",
+     "equipe": "Uno-X Mobility"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Wout_van_Aert",
+     "nom": "Wout van Aert"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Aksel Bech Skot-Hansen"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Henrik_Pedersen_(cyclist)",
+     "nom": "Henrik Pedersen"
+    }
+   }
+  },
+  "4": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Storm_Ingebrigtsen",
+     "nom": "Storm Ingebrigtsen",
+     "equipe": "Uno-X Mobility"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "",
+     "nom": "Tommaso Bessega",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "",
+     "nom": "Axel Källberg",
+     "equipe": "Lucky Sport Cycling Team"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Sébastien_Grignard",
+     "nom": "Sébastien Grignard",
+     "equipe": "Lotto–Intermarché"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Christopher_Juul-Jensen",
+     "nom": "Christopher Juul-Jensen",
+     "equipe": "Denmark"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Jensen_Plowright",
+     "nom": "Jensen Plowright",
+     "equipe": "Alpecin–Premier Tech"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Toon_Aerts",
+     "nom": "Toon Aerts",
+     "equipe": "Lotto–Intermarché"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Tim_Torn_Teutenberg",
+     "nom": "Tim Torn Teutenberg",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Christophe_Laporte",
+     "nom": "Christophe Laporte",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Pier-André_Côté",
+     "nom": "Pier-André Côté",
+     "equipe": "NSN Cycling Team"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Wout_van_Aert",
+     "nom": "Wout van Aert",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Lukáš_Kubiš",
+     "nom": "Lukáš Kubiš",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Henrik_Pedersen_(cyclist)",
+     "nom": "Henrik Pedersen",
+     "equipe": "Uno-X Mobility"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Søren_Kragh_Andersen",
+     "nom": "Søren Kragh Andersen",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Pier-André_Côté",
+     "nom": "Pier-André Côté",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Tomáš_Kopecký_(cyclist)",
+     "nom": "Tomáš Kopecký",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Francisco_Muñoz_(cyclist)",
+     "nom": "Francisco Muñoz",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Matyáš_Kopecký",
+     "nom": "Matyáš Kopecký",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Alexander_Kamp",
+     "nom": "Alexander Kamp",
+     "equipe": "Uno-X Mobility"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Wout_van_Aert",
+     "nom": "Wout van Aert"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Aksel Bech Skot-Hansen"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Henrik_Pedersen_(cyclist)",
+     "nom": "Henrik Pedersen"
+    }
+   }
+  },
+  "5": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Rasmus_Søjberg_Pedersen",
+     "nom": "Rasmus Søjberg Pedersen",
+     "equipe": "Denmark"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Max_Walscheid",
+     "nom": "Max Walscheid",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Tom_Crabbe",
+     "nom": "Tom Crabbe",
+     "equipe": "Team Flanders–Baloise"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Giovanni_Lonardi",
+     "nom": "Giovanni Lonardi",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Riley_Sheehan",
+     "nom": "Riley Sheehan",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Jensen_Plowright",
+     "nom": "Jensen Plowright",
+     "equipe": "Alpecin–Premier Tech"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Henrik_Pedersen_(cyclist)",
+     "nom": "Henrik Pedersen",
+     "equipe": "Uno-X Mobility"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Nils_Eekhoff",
+     "nom": "Nils Eekhoff",
+     "equipe": "Team Picnic–PostNL"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "",
+     "nom": "Stian Roselund",
+     "equipe": "Airtox–Carl Ras"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "",
+     "nom": "Boas Lysgaard",
+     "equipe": "BHS–PL Beton Bornholm"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Wout_van_Aert",
+     "nom": "Wout van Aert"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Aksel Bech Skot-Hansen"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Henrik_Pedersen_(cyclist)",
+     "nom": "Henrik Pedersen"
+    }
+   }
+  }
+ },
+ "finals": {
+  "cg": [
+   {
+    "rank": 1,
+    "pcs_id": "Wout_van_Aert",
+    "nom": "Wout van Aert",
+    "equipe": "Visma–Lease a Bike"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Lukáš_Kubiš",
+    "nom": "Lukáš Kubiš",
+    "equipe": "Unibet Rose Rockets"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Henrik_Pedersen_(cyclist)",
+    "nom": "Henrik Pedersen",
+    "equipe": "Uno-X Mobility"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Søren_Kragh_Andersen",
+    "nom": "Søren Kragh Andersen",
+    "equipe": "Lidl–Trek"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Pier-André_Côté",
+    "nom": "Pier-André Côté",
+    "equipe": "NSN Cycling Team"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Tomáš_Kopecký_(cyclist)",
+    "nom": "Tomáš Kopecký",
+    "equipe": "Unibet Rose Rockets"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Francisco_Muñoz_(cyclist)",
+    "nom": "Francisco Muñoz",
+    "equipe": "Team Polti VisitMalta"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Matyáš_Kopecký",
+    "nom": "Matyáš Kopecký",
+    "equipe": "Unibet Rose Rockets"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Alexander_Kamp",
+    "nom": "Alexander Kamp",
+    "equipe": "Uno-X Mobility"
+   }
+  ],
+  "pts": [
+   {
+    "rank": 1,
+    "pcs_id": "Wout_van_Aert",
+    "nom": "Wout van Aert",
+    "equipe": "Visma–Lease a Bike"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Henrik_Pedersen_(cyclist)",
+    "nom": "Henrik Pedersen",
+    "equipe": "Uno-X Mobility"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Jensen_Plowright",
+    "nom": "Jensen Plowright",
+    "equipe": "Alpecin–Premier Tech"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Lukáš_Kubiš",
+    "nom": "Lukáš Kubiš",
+    "equipe": "Unibet Rose Rockets"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Christophe_Laporte",
+    "nom": "Christophe Laporte",
+    "equipe": "Visma–Lease a Bike"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Tim_Torn_Teutenberg",
+    "nom": "Tim Torn Teutenberg",
+    "equipe": "Lidl–Trek"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Max_Walscheid",
+    "nom": "Max Walscheid",
+    "equipe": "Lidl–Trek"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "",
+    "nom": "Giovanni Leonardi",
+    "equipe": "Team Polti VisitMalta"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Pier-André_Côté",
+    "nom": "Pier-André Côté",
+    "equipe": "NSN Cycling Team"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Toon_Aerts",
+    "nom": "Toon Aerts",
+    "equipe": "Lotto–Intermarché"
+   }
+  ],
+  "jeunes": [
+   {
+    "rank": 1,
+    "pcs_id": "Henrik_Pedersen_(cyclist)",
+    "nom": "Henrik Pedersen",
+    "equipe": "Uno-X Mobility"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "",
+    "nom": "Teodor De Luca",
+    "equipe": "Lucky Sport Cycling Team"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Luca_Paletti",
+    "nom": "Luca Paletti",
+    "equipe": "Bardiani–CSF 7 Saber"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "",
+    "nom": "Santiago Ferraro",
+    "equipe": "Bardiani–CSF 7 Saber"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Menno_Huising",
+    "nom": "Menno Huising",
+    "equipe": "Visma–Lease a Bike"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "",
+    "nom": "Dario Belletta",
+    "equipe": "Team Polti VisitMalta"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Matys_Grisel",
+    "nom": "Matys Grisel",
+    "equipe": "Lotto–Intermarché"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Storm_Ingebrigtsen",
+    "nom": "Storm Ingebrigtsen",
+    "equipe": "Uno-X Mobility"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Filippo_Turconi",
+    "nom": "Filippo Turconi",
+    "equipe": "Bardiani–CSF 7 Saber"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Pietro_Mattio",
+    "nom": "Pietro Mattio",
+    "equipe": "Visma–Lease a Bike"
+   }
+  ],
+  "mont": [
+   {
+    "rank": 1,
+    "nom": "1",
+    "equipe": "Team Give Steel",
+    "pcs_id": ""
+   },
+   {
+    "rank": 2,
+    "nom": "2",
+    "equipe": "Team ColoQuick",
+    "pcs_id": ""
+   },
+   {
+    "rank": 3,
+    "nom": "3",
+    "equipe": "Team ColoQuick",
+    "pcs_id": ""
+   },
+   {
+    "rank": 4,
+    "nom": "4",
+    "equipe": "BHS-PL Beton Bornholm",
+    "pcs_id": ""
+   },
+   {
+    "rank": 5,
+    "nom": "5",
+    "equipe": "Swatt Club",
+    "pcs_id": ""
+   }
+  ]
+ },
+ "result": [],
+ "startlist": [
+  {
+   "pcs_id": "Søren_Kragh_Andersen",
+   "nom": "Søren Kragh Andersen",
+   "equipe": "Lidl–Trek"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Kristian Egholm",
+   "equipe": "Lidl–Trek",
+   "out": 2
+  },
+  {
+   "pcs_id": "",
+   "nom": "Patrick Frydkjær",
+   "equipe": "Lidl–Trek"
+  },
+  {
+   "pcs_id": "Mathias_Norsgaard",
+   "nom": "Mathias Norsgaard",
+   "equipe": "Lidl–Trek"
+  },
+  {
+   "pcs_id": "Max_Walscheid",
+   "nom": "Max Walscheid",
+   "equipe": "Lidl–Trek"
+  },
+  {
+   "pcs_id": "Jakob_Söderqvist",
+   "nom": "Jakob Söderqvist",
+   "equipe": "Lidl–Trek"
+  },
+  {
+   "pcs_id": "Tim_Torn_Teutenberg",
+   "nom": "Tim Torn Teutenberg",
+   "equipe": "Lidl–Trek"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Kim Andersen",
+   "equipe": "Lidl–Trek"
+  },
+  {
+   "pcs_id": "Tibor_Del_Grosso",
+   "nom": "Tibor Del Grosso",
+   "equipe": "Alpecin–Premier Tech"
+  },
+  {
+   "pcs_id": "Lindsay_De_Vylder",
+   "nom": "Lindsay De Vylder",
+   "equipe": "Alpecin–Premier Tech"
+  },
+  {
+   "pcs_id": "Jonas_Geens",
+   "nom": "Jonas Geens",
+   "equipe": "Alpecin–Premier Tech"
+  },
+  {
+   "pcs_id": "Jensen_Plowright",
+   "nom": "Jensen Plowright",
+   "equipe": "Alpecin–Premier Tech"
+  },
+  {
+   "pcs_id": "Johan_Price-Pejtersen",
+   "nom": "Johan Price-Pejtersen",
+   "equipe": "Alpecin–Premier Tech"
+  },
+  {
+   "pcs_id": "Henri_Uhlig",
+   "nom": "Henri Uhlig",
+   "equipe": "Alpecin–Premier Tech"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Joran Wyseure",
+   "equipe": "Alpecin–Premier Tech",
+   "out": 2
+  },
+  {
+   "pcs_id": "Toon_Aerts",
+   "nom": "Toon Aerts",
+   "equipe": "Lotto–Intermarché"
+  },
+  {
+   "pcs_id": "Sébastien_Grignard",
+   "nom": "Sébastien Grignard",
+   "equipe": "Lotto–Intermarché"
+  },
+  {
+   "pcs_id": "Matys_Grisel",
+   "nom": "Matys Grisel",
+   "equipe": "Lotto–Intermarché"
+  },
+  {
+   "pcs_id": "Mathieu_Kockelmann",
+   "nom": "Mathieu Kockelmann",
+   "equipe": "Lotto–Intermarché"
+  },
+  {
+   "pcs_id": "Milan_Menten",
+   "nom": "Milan Menten",
+   "equipe": "Lotto–Intermarché"
+  },
+  {
+   "pcs_id": "Felix_Ørn-Kristoff",
+   "nom": "Felix Ørn-Kristoff",
+   "equipe": "Lotto–Intermarché"
+  },
+  {
+   "pcs_id": "Lionel_Taminiaux",
+   "nom": "Lionel Taminiaux",
+   "equipe": "Lotto–Intermarché"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Bart Wellens",
+   "equipe": "Lotto–Intermarché"
+  },
+  {
+   "pcs_id": "Pier-André_Côté",
+   "nom": "Pier-André Côté",
+   "equipe": "NSN Cycling Team"
+  },
+  {
+   "pcs_id": "Nick_Schultz_(cyclist)",
+   "nom": "Nick Schultz",
+   "equipe": "NSN Cycling Team"
+  },
+  {
+   "pcs_id": "Riley_Sheehan",
+   "nom": "Riley Sheehan",
+   "equipe": "NSN Cycling Team"
+  },
+  {
+   "pcs_id": "Dion_Smith",
+   "nom": "Dion Smith",
+   "equipe": "NSN Cycling Team",
+   "out": 4
+  },
+  {
+   "pcs_id": "",
+   "nom": "Kiaan Watts",
+   "equipe": "NSN Cycling Team"
+  },
+  {
+   "pcs_id": "Floris_Van_Tricht",
+   "nom": "Floris Van Tricht",
+   "equipe": "NSN Cycling Team",
+   "out": 2
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jens Verbrugghe",
+   "equipe": "NSN Cycling Team",
+   "out": 2
+  },
+  {
+   "pcs_id": "Dillon_Corkery",
+   "nom": "Dillon Corkery",
+   "equipe": "Team Picnic–PostNL"
+  },
+  {
+   "pcs_id": "Nils_Eekhoff",
+   "nom": "Nils Eekhoff",
+   "equipe": "Team Picnic–PostNL"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Thom van der Werff",
+   "equipe": "Team Picnic–PostNL"
+  },
+  {
+   "pcs_id": "Casper_van_Uden",
+   "nom": "Casper van Uden",
+   "equipe": "Team Picnic–PostNL"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Rick Versloot",
+   "equipe": "Team Picnic–PostNL"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Pim Ligthart",
+   "equipe": "Team Picnic–PostNL"
+  },
+  {
+   "pcs_id": "Wout_van_Aert",
+   "nom": "Wout van Aert",
+   "equipe": "Visma–Lease a Bike"
+  },
+  {
+   "pcs_id": "Niklas_Behrens",
+   "nom": "Niklas Behrens",
+   "equipe": "Visma–Lease a Bike"
+  },
+  {
+   "pcs_id": "Menno_Huising",
+   "nom": "Menno Huising",
+   "equipe": "Visma–Lease a Bike"
+  },
+  {
+   "pcs_id": "Christophe_Laporte",
+   "nom": "Christophe Laporte",
+   "equipe": "Visma–Lease a Bike"
+  },
+  {
+   "pcs_id": "Pietro_Mattio",
+   "nom": "Pietro Mattio",
+   "equipe": "Visma–Lease a Bike"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ashlin Barry",
+   "equipe": "Visma–Lease a Bike"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jonas Høydahl",
+   "equipe": "Visma–Lease a Bike"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Gaëtan Pons",
+   "equipe": "Visma–Lease a Bike"
+  },
+  {
+   "pcs_id": "Carl-Frederik_Bévort",
+   "nom": "Carl-Frederik Bévort",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "pcs_id": "Erlend_Blikra",
+   "nom": "Erlend Blikra",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "pcs_id": "Storm_Ingebrigtsen",
+   "nom": "Storm Ingebrigtsen",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "pcs_id": "Alexander_Kamp",
+   "nom": "Alexander Kamp",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "pcs_id": "William_Blume_Levy",
+   "nom": "William Blume Levy",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "pcs_id": "Henrik_Pedersen_(cyclist)",
+   "nom": "Henrik Pedersen",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "pcs_id": "Rasmus_Tiller",
+   "nom": "Rasmus Tiller",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Emil Vinjebo",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Marco Manenti",
+   "equipe": "Bardiani–CSF 7 Saber",
+   "out": 5
+  },
+  {
+   "pcs_id": "Martin_Marcellusi",
+   "nom": "Martin Marcellusi",
+   "equipe": "Bardiani–CSF 7 Saber"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alessio Martinelli",
+   "equipe": "Bardiani–CSF 7 Saber",
+   "out": 4
+  },
+  {
+   "pcs_id": "",
+   "nom": "Santiago Ferraro",
+   "equipe": "Bardiani–CSF 7 Saber"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Luca Paletti",
+   "equipe": "Bardiani–CSF 7 Saber"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Filippo Turconi",
+   "equipe": "Bardiani–CSF 7 Saber"
+  },
+  {
+   "pcs_id": "Enrico_Zanoncello",
+   "nom": "Enrico Zanoncello",
+   "equipe": "Bardiani–CSF 7 Saber"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Alessandro Donati",
+   "equipe": "Bardiani–CSF 7 Saber"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Christian Bagatin",
+   "equipe": "MBH Bank CSB Telecom Fort"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Marcin Budziński",
+   "equipe": "MBH Bank CSB Telecom Fort"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Luca Cretti",
+   "equipe": "MBH Bank CSB Telecom Fort"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Márton Dina",
+   "equipe": "MBH Bank CSB Telecom Fort",
+   "out": 4
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lorenzo Masciarelli",
+   "equipe": "MBH Bank CSB Telecom Fort"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Márk Valent",
+   "equipe": "MBH Bank CSB Telecom Fort"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Samuele Zoccarato",
+   "equipe": "MBH Bank CSB Telecom Fort"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Davide Martinelli",
+   "equipe": "MBH Bank CSB Telecom Fort"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Robin Carpenter",
+   "equipe": "Modern Adventure Pro Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ezra Caudell",
+   "equipe": "Modern Adventure Pro Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Scott McGill",
+   "equipe": "Modern Adventure Pro Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ben Oliver",
+   "equipe": "Modern Adventure Pro Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Hugo Scala Jr.",
+   "equipe": "Modern Adventure Pro Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Tyler Stites",
+   "equipe": "Modern Adventure Pro Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Paul Wright",
+   "equipe": "Modern Adventure Pro Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Joey Rosskopf",
+   "equipe": "Modern Adventure Pro Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Tom Crabbe",
+   "equipe": "Team Flanders-Baloise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Brem Deman",
+   "equipe": "Team Flanders-Baloise",
+   "out": 5
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ferre Geeraerts",
+   "equipe": "Team Flanders-Baloise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Michiel Lambrecht",
+   "equipe": "Team Flanders-Baloise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Milan Van den Haute",
+   "equipe": "Team Flanders-Baloise",
+   "out": 2
+  },
+  {
+   "pcs_id": "",
+   "nom": "Henri Vandenabeele",
+   "equipe": "Team Flanders-Baloise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Noah Vandenbranden",
+   "equipe": "Team Flanders-Baloise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Hans De Clercq",
+   "equipe": "Team Flanders-Baloise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sam Brand",
+   "equipe": "Team Novo Nordisk"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Declan Irvine",
+   "equipe": "Team Novo Nordisk"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Juan Jose Lopez",
+   "equipe": "Team Novo Nordisk"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Bailey McDonald",
+   "equipe": "Team Novo Nordisk"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Antonio Polga",
+   "equipe": "Team Novo Nordisk"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Umberto Poli",
+   "equipe": "Team Novo Nordisk",
+   "out": 3
+  },
+  {
+   "pcs_id": "",
+   "nom": "Filippo Ridolfo",
+   "equipe": "Team Novo Nordisk"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Guennadi Mikhailov",
+   "equipe": "Team Novo Nordisk"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Dario Belletta",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Tommaso Bessega",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Aidan Buttigieg",
+   "equipe": "Team Polti VisitMalta",
+   "out": 6
+  },
+  {
+   "pcs_id": "Giovanni_Lonardi",
+   "nom": "Giovanni Lonardi",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "Mirco_Maestri",
+   "nom": "Mirco Maestri",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Francisco Muñoz Llana",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Gabriele Raccagni",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Giovanni Ellena",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Matyáš Kopecký",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Tomáš Kopecký",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "pcs_id": "Lukáš_Kubiš",
+   "nom": "Lukáš Kubiš",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "pcs_id": "Niklas_Larsen",
+   "nom": "Niklas Larsen",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Wessel Mouris",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Martijn Rasenberg",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Rory Townsend",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Martijn Budding",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Nikolaj Mengel",
+   "equipe": "Airtox-Carl Ras"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alfred Kongstad",
+   "equipe": "Airtox-Carl Ras"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Pelle Køster",
+   "equipe": "Airtox-Carl Ras"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Thor Vangsø Nielsen",
+   "equipe": "Airtox-Carl Ras",
+   "out": 4
+  },
+  {
+   "pcs_id": "",
+   "nom": "Stian Rosenlund",
+   "equipe": "Airtox-Carl Ras"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sylvester Vittinghus Stokbro",
+   "equipe": "Airtox-Carl Ras"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lucas Toftemark",
+   "equipe": "Airtox-Carl Ras"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Henrik Egholm",
+   "equipe": "Airtox-Carl Ras"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Andreas Brandt Aidel",
+   "equipe": "BHS-PL Beton Bornholm"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Marcus Sander Hansen",
+   "equipe": "BHS-PL Beton Bornholm"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Emil Schandorff Iwersen",
+   "equipe": "BHS-PL Beton Bornholm"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Boas Lysgaard",
+   "equipe": "BHS-PL Beton Bornholm"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ville Merlov",
+   "equipe": "BHS-PL Beton Bornholm"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Asger Røjbek Sørensen",
+   "equipe": "BHS-PL Beton Bornholm"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Daniel Stampe",
+   "equipe": "BHS-PL Beton Bornholm",
+   "out": 2
+  },
+  {
+   "pcs_id": "",
+   "nom": "Teodor de Luca",
+   "equipe": "Lucky Sport Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Axel Källberg",
+   "equipe": "Lucky Sport Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Hjalmar Klyver",
+   "equipe": "Lucky Sport Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Karl Kurits",
+   "equipe": "Lucky Sport Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Joel Mellby",
+   "equipe": "Lucky Sport Cycling Team",
+   "out": 4
+  },
+  {
+   "pcs_id": "",
+   "nom": "Frank Aron Ragilo",
+   "equipe": "Lucky Sport Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Gustav Thompson",
+   "equipe": "Lucky Sport Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Erik Ekman",
+   "equipe": "Lucky Sport Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Kasper Andersen",
+   "equipe": "Swatt Club"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mads Andersen",
+   "equipe": "Swatt Club"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Francesco Carollo",
+   "equipe": "Swatt Club"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Oliver Knudsen",
+   "equipe": "Swatt Club",
+   "out": 2
+  },
+  {
+   "pcs_id": "",
+   "nom": "Matias Malmberg",
+   "equipe": "Swatt Club"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Manuel Oioli",
+   "equipe": "Swatt Club"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Nicolò Pettiti",
+   "equipe": "Swatt Club"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Casper Kaysen",
+   "equipe": "Swatt Club"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Joshua Gudnitz",
+   "equipe": "Team ColoQuick"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Conrad Haugsted",
+   "equipe": "Team ColoQuick",
+   "out": 4
+  },
+  {
+   "pcs_id": "",
+   "nom": "Otto Schultz Jølving",
+   "equipe": "Team ColoQuick",
+   "out": 4
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mads Landbo",
+   "equipe": "Team ColoQuick"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sebastian Nielsen",
+   "equipe": "Team ColoQuick"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Morten Nørtoft",
+   "equipe": "Team ColoQuick",
+   "out": 5
+  },
+  {
+   "pcs_id": "",
+   "nom": "Andreas Stokbro",
+   "equipe": "Team ColoQuick"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Christian Jørgensen",
+   "equipe": "Team ColoQuick"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Simon Bak",
+   "equipe": "Team Give Steel"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lucca Bennetzen",
+   "equipe": "Team Give Steel",
+   "out": 5
+  },
+  {
+   "pcs_id": "",
+   "nom": "Gustav Frederik Dahl",
+   "equipe": "Team Give Steel"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Marius Hobolth",
+   "equipe": "Team Give Steel",
+   "out": 4
+  },
+  {
+   "pcs_id": "",
+   "nom": "Kasper Jul Øhlenschlæger",
+   "equipe": "Team Give Steel"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Aksel Bech Skot-Hansen",
+   "equipe": "Team Give Steel"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Oliver Søndergaard",
+   "equipe": "Team Give Steel"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Povl Søndergaard",
+   "equipe": "Team Give Steel"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Noah Lindholm Møller",
+   "equipe": "Team Jayco–AlUla"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Theodor Clemmensen",
+   "equipe": "Team Jayco–AlUla"
+  },
+  {
+   "pcs_id": "Anders_Foldager",
+   "nom": "Anders Foldager",
+   "equipe": "Team Jayco–AlUla"
+  },
+  {
+   "pcs_id": "Christopher_Juul-Jensen",
+   "nom": "Christopher Juul-Jensen",
+   "equipe": "Team Jayco–AlUla"
+  },
+  {
+   "pcs_id": "Casper_Pedersen",
+   "nom": "Casper Pedersen",
+   "equipe": "Team Jayco–AlUla"
+  },
+  {
+   "pcs_id": "Rasmus_Søjberg_Pedersen",
+   "nom": "Rasmus Søjberg Pedersen",
+   "equipe": "Team Jayco–AlUla"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Gustav Wang",
+   "equipe": "Team Jayco–AlUla"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Michael Mørkøv",
+   "equipe": "Team Jayco–AlUla"
+  }
+ ]
+}

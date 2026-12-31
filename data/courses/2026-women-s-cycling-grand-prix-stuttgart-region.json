@@ -1,0 +1,650 @@
+{
+ "id": "2026-women-s-cycling-grand-prix-stuttgart-region",
+ "nom": "Women's Cycling Grand Prix Stuttgart & Region 2026",
+ "stages": {},
+ "finals": {},
+ "result": [
+  {
+   "rank": 1,
+   "nom": "1",
+   "equipe": "UAE Team L'IMAD",
+   "pcs_id": ""
+  },
+  {
+   "rank": 2,
+   "nom": "2",
+   "equipe": "Lidl-Trek",
+   "pcs_id": ""
+  },
+  {
+   "rank": 3,
+   "nom": "3",
+   "equipe": "Lotto-Intermarché Ladies",
+   "pcs_id": ""
+  },
+  {
+   "rank": 4,
+   "nom": "4",
+   "equipe": "FDJ United-Suez",
+   "pcs_id": ""
+  },
+  {
+   "rank": 5,
+   "nom": "5",
+   "equipe": "UAE Team L'IMAD",
+   "pcs_id": ""
+  },
+  {
+   "rank": 6,
+   "nom": "6",
+   "equipe": "Liv AlUla Jayco",
+   "pcs_id": ""
+  },
+  {
+   "rank": 7,
+   "nom": "7",
+   "equipe": "Canyon//SRAM",
+   "pcs_id": ""
+  },
+  {
+   "rank": 8,
+   "nom": "8",
+   "equipe": "UAE Team L'IMAD",
+   "pcs_id": ""
+  },
+  {
+   "rank": 9,
+   "nom": "9",
+   "equipe": "Fenix-Premier Tech",
+   "pcs_id": ""
+  },
+  {
+   "rank": 10,
+   "nom": "10",
+   "equipe": "Movistar Team",
+   "pcs_id": ""
+  }
+ ],
+ "startlist": [
+  {
+   "pcs_id": "",
+   "nom": "Eleonora Gasparrini",
+   "equipe": "UAE Team L'IMAD"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Karlijn Swinkels",
+   "equipe": "UAE Team L'IMAD"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Dominika Włodarczyk",
+   "equipe": "UAE Team L'IMAD"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alena Amialiusik",
+   "equipe": "UAE Team L'IMAD"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Greta Marturano",
+   "equipe": "UAE Team L'IMAD"
+  },
+  {
+   "pcs_id": "",
+   "nom": "FDJ United-Suez",
+   "equipe": "UAE Team L'IMAD"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Franziska Koch",
+   "equipe": "FDJ United-Suez"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sofia Bertizzolo",
+   "equipe": "FDJ United-Suez"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Vittoria Guazzini",
+   "equipe": "FDJ United-Suez"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Amber Kraak",
+   "equipe": "FDJ United-Suez"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Marie Le Net",
+   "equipe": "FDJ United-Suez"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ally Wollaston",
+   "equipe": "FDJ United-Suez"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lidl-Trek",
+   "equipe": "FDJ United-Suez"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Loes Adegeest",
+   "equipe": "Lidl-Trek"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Elisa Balsamo",
+   "equipe": "Lidl-Trek"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Clara Copponi",
+   "equipe": "Lidl-Trek"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Fleur Moors",
+   "equipe": "Lidl-Trek"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Shirin van Anrooij",
+   "equipe": "Lidl-Trek"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Margot Vanpachtenbeke",
+   "equipe": "Lidl-Trek"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Fenix-Premier Tech Development Team",
+   "equipe": "Lidl-Trek"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Yara Kastelijn",
+   "equipe": "Fenix-Premier Tech Development Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Flora Perkins",
+   "equipe": "Fenix-Premier Tech Development Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Anna Vanderaerden",
+   "equipe": "Fenix-Premier Tech Development Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Olivia Vercruysse",
+   "equipe": "Fenix-Premier Tech Development Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Anastasiya Kolesava",
+   "equipe": "Canyon//SRAM"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Cecilie Uttrup Ludwig",
+   "equipe": "Canyon//SRAM"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Soraya Paladin",
+   "equipe": "Canyon//SRAM"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Chiara Consonni",
+   "equipe": "Canyon//SRAM"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Agnieszka Skalniak-Sójka",
+   "equipe": "Canyon//SRAM"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Justyna Czapla",
+   "equipe": "Canyon//SRAM"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Movistar Team",
+   "equipe": "Canyon//SRAM"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Liane Lippert",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Carys Lloyd",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Floortje Mackaij",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Paula Ostiz",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Laura Ruiz Pérez",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lucía Ruiz Pérez",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Silke Smulders",
+   "equipe": "Liv AlUla Jayco"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jeanne Korevaar",
+   "equipe": "Liv AlUla Jayco"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Monica Trinca Colonel",
+   "equipe": "Liv AlUla Jayco"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Matilde Vitillo",
+   "equipe": "Liv AlUla Jayco"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Caroline Andersson",
+   "equipe": "Liv AlUla Jayco"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Quinty Ton",
+   "equipe": "Liv AlUla Jayco"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lotto-Intermarché Ladies",
+   "equipe": "Liv AlUla Jayco"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Dina Boels",
+   "equipe": "Lotto-Intermarché Ladies"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Elisabeth Ebras",
+   "equipe": "Lotto-Intermarché Ladies"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Annelies Nijssen",
+   "equipe": "Lotto-Intermarché Ladies"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Linda Riedmann",
+   "equipe": "Lotto-Intermarché Ladies"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sandrine Tas",
+   "equipe": "Lotto-Intermarché Ladies"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Marieke Meert",
+   "equipe": "Lotto-Intermarché Ladies"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sophie von Berswordt",
+   "equipe": "VolkerWessels Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Maud Rijnbeek",
+   "equipe": "VolkerWessels Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Anne Knijnenburg",
+   "equipe": "VolkerWessels Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Laura Molenaar",
+   "equipe": "VolkerWessels Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Malou Eisen",
+   "equipe": "VolkerWessels Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Eline Jansen",
+   "equipe": "VolkerWessels Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Nexetis",
+   "equipe": "VolkerWessels Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lea Huber",
+   "equipe": "Nexetis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Anina Hutter",
+   "equipe": "Nexetis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Annika Liehner",
+   "equipe": "Nexetis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Nina Kessler",
+   "equipe": "Nexetis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Nika Bobnar",
+   "equipe": "Nexetis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "VIF Cycling Team",
+   "equipe": "Nexetis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Veronika Jandová",
+   "equipe": "VIF Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Eliška Kvasničková",
+   "equipe": "VIF Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Nina Andacká",
+   "equipe": "VIF Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Karolina Špicarová",
+   "equipe": "VIF Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Eva Drhová",
+   "equipe": "VIF Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Franziska Brauße",
+   "equipe": "REMBE® rad-net women"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Laura Süßemilch",
+   "equipe": "REMBE® rad-net women"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Maira Jasch",
+   "equipe": "REMBE® rad-net women"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Selma Lantzsch",
+   "equipe": "REMBE® rad-net women"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Karoline Goldschmidt",
+   "equipe": "REMBE® rad-net women"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Katharina Fox",
+   "equipe": "REMBE® rad-net women"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Dukla Women Cycling",
+   "equipe": "REMBE® rad-net women"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Barbora Němcová",
+   "equipe": "Dukla Women Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Gabriela Bártová",
+   "equipe": "Dukla Women Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Vendula Strakatá",
+   "equipe": "Dukla Women Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Beáta Hermanová",
+   "equipe": "Dukla Women Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Hanka Viková",
+   "equipe": "Dukla Women Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Stephanie Meder",
+   "equipe": "Wheel Divas Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Gabriela Guerra",
+   "equipe": "Wheel Divas Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jana Meus",
+   "equipe": "Wheel Divas Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Fenja Gerpott",
+   "equipe": "Wheel Divas Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lea Waldhoff",
+   "equipe": "Wheel Divas Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Madeleine Wasserbaech",
+   "equipe": "Wheel Divas Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Camilla Bezzone",
+   "equipe": "Team Mendelspeck E-Work"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Eleonora Deotto",
+   "equipe": "Team Mendelspeck E-Work"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Giulia Giuliani",
+   "equipe": "Team Mendelspeck E-Work"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Nikol Dollaku",
+   "equipe": "Team Mendelspeck E-Work"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Elena Pirrone",
+   "equipe": "Team Mendelspeck E-Work"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Giorgia Serena",
+   "equipe": "Team Mendelspeck E-Work"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Arabella Blackburn",
+   "equipe": "Handsling Alba Development Road Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Maddie Leech",
+   "equipe": "Handsling Alba Development Road Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Holly Ramsey",
+   "equipe": "Handsling Alba Development Road Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Isabel Sharp",
+   "equipe": "Handsling Alba Development Road Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Amelia Tyler",
+   "equipe": "Handsling Alba Development Road Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mari Porton",
+   "equipe": "Handsling Alba Development Road Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Liv Wenzel",
+   "equipe": "Tirol Women Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Amalie Cooper",
+   "equipe": "Tirol Women Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ramona Grießer",
+   "equipe": "Tirol Women Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Linda Sanarini",
+   "equipe": "Tirol Women Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Belinda Holzer",
+   "equipe": "Tirol Women Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "LKT Team",
+   "equipe": "Tirol Women Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jette Simon",
+   "equipe": "LKT Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Leni Bauer",
+   "equipe": "LKT Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jette Jäger",
+   "equipe": "LKT Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Caoilinn Littbarski-Gray",
+   "equipe": "LKT Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Clara Jäger",
+   "equipe": "LKT Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Olivia Schoppe",
+   "equipe": "LKT Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mieke Docx",
+   "equipe": "DAS-Hutchinson"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Morven Yeoman",
+   "equipe": "DAS-Hutchinson"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Meike Uiterwijk Winkel",
+   "equipe": "DAS-Hutchinson"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Katie Scott",
+   "equipe": "DAS-Hutchinson"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Noemie Thomson",
+   "equipe": "DAS-Hutchinson"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Notes et références",
+   "equipe": "DAS-Hutchinson"
+  }
+ ]
+}

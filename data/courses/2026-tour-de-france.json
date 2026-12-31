@@ -106,7 +106,24 @@
      "nom": "Paul Seixas",
      "equipe": "Decathlon CMA CGM"
     }
-   ]
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Egan_Bernal",
+     "nom": "Egan Bernal"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Tadej_Pogačar",
+     "nom": "Tadej Pogačar"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Juan_Ayuso",
+     "nom": "Juan Ayuso"
+    }
+   }
   },
   "2": {
    "res": [
@@ -232,7 +249,130 @@
      "nom": "Tom Pidcock",
      "equipe": "Pinarello–Q36.5 Pro Cycling Team"
     }
-   ]
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Isaac_del_Toro",
+     "nom": "Isaac del Toro"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Alex_Molenaar",
+     "nom": "Alex Molenaar"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Isaac_del_Toro",
+     "nom": "Isaac del Toro"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "Felix_Engelhardt",
+     "nom": "Felix Engelhardt"
+    }
+   },
+   "annexes": {
+    "pts": [
+     {
+      "rank": 1,
+      "nom": "Isaac del Toro",
+      "pcs_id": "Isaac_del_Toro"
+     },
+     {
+      "rank": 2,
+      "nom": "Alex Molenaar",
+      "pcs_id": "Alex_Molenaar"
+     },
+     {
+      "rank": 3,
+      "nom": "Tadej Pogačar",
+      "pcs_id": "Tadej_Pogačar"
+     },
+     {
+      "rank": 4,
+      "nom": "Remco Evenepoel",
+      "pcs_id": "Remco_Evenepoel"
+     },
+     {
+      "rank": 5,
+      "nom": "Felix Engelhardt",
+      "pcs_id": "Felix_Engelhardt"
+     },
+     {
+      "rank": 6,
+      "nom": "Jonas Vingegaard",
+      "pcs_id": "Jonas_Vingegaard"
+     },
+     {
+      "rank": 7,
+      "nom": "Mattias Skjelmose",
+      "pcs_id": "Mattias_Skjelmose"
+     },
+     {
+      "rank": 8,
+      "nom": "Frank van den Broek",
+      "pcs_id": "Frank_van_den_Broek"
+     },
+     {
+      "rank": 9,
+      "nom": "Tobias Johannessen",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "Biniam Girmay",
+      "pcs_id": "Biniam_Girmay"
+     }
+    ],
+    "mont": [
+     {
+      "rank": 1,
+      "nom": "Alex Molenaar",
+      "pcs_id": "Alex_Molenaar"
+     },
+     {
+      "rank": 2,
+      "nom": "Brandon McNulty",
+      "pcs_id": "Brandon_McNulty"
+     },
+     {
+      "rank": 3,
+      "nom": "Felix Engelhardt",
+      "pcs_id": "Felix_Engelhardt"
+     },
+     {
+      "rank": 4,
+      "nom": "Tobias Johannessen",
+      "pcs_id": ""
+     },
+     {
+      "rank": 5,
+      "nom": "Frank van den Broek",
+      "pcs_id": "Frank_van_den_Broek"
+     },
+     {
+      "rank": 6,
+      "nom": "Tadej Pogačar",
+      "pcs_id": "Tadej_Pogačar"
+     },
+     {
+      "rank": 7,
+      "nom": "Richard Carapaz",
+      "pcs_id": "Richard_Carapaz"
+     },
+     {
+      "rank": 8,
+      "nom": "Matteo Jorgenson",
+      "pcs_id": "Matteo_Jorgenson"
+     },
+     {
+      "rank": 9,
+      "nom": "Joshua Tarling",
+      "pcs_id": "Joshua_Tarling"
+     }
+    ]
+   }
   },
   "3": {
    "res": [
@@ -358,7 +498,135 @@
      "nom": "Ilan Van Wilder",
      "equipe": "Soudal–Quick-Step"
     }
-   ]
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Tadej_Pogačar",
+     "nom": "Tadej Pogačar"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Alex_Baudin",
+     "nom": "Alex Baudin"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Isaac_del_Toro",
+     "nom": "Isaac del Toro"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "Alex_Baudin",
+     "nom": "Alex Baudin"
+    }
+   },
+   "annexes": {
+    "pts": [
+     {
+      "rank": 1,
+      "nom": "Tadej Pogačar",
+      "pcs_id": "Tadej_Pogačar"
+     },
+     {
+      "rank": 2,
+      "nom": "Jonas Vingegaard",
+      "pcs_id": "Jonas_Vingegaard"
+     },
+     {
+      "rank": 3,
+      "nom": "Isaac del Toro",
+      "pcs_id": "Isaac_del_Toro"
+     },
+     {
+      "rank": 4,
+      "nom": "Mads Pedersen",
+      "pcs_id": "Mads_Pedersen"
+     },
+     {
+      "rank": 5,
+      "nom": "Remco Evenepoel",
+      "pcs_id": "Remco_Evenepoel"
+     },
+     {
+      "rank": 6,
+      "nom": "Tobias Johannessen",
+      "pcs_id": ""
+     },
+     {
+      "rank": 7,
+      "nom": "Paul Seixas",
+      "pcs_id": "Paul_Seixas"
+     },
+     {
+      "rank": 8,
+      "nom": "Alex Molenaar",
+      "pcs_id": "Alex_Molenaar"
+     },
+     {
+      "rank": 9,
+      "nom": "Richard Carapaz",
+      "pcs_id": "Richard_Carapaz"
+     },
+     {
+      "rank": 10,
+      "nom": "Mattias Skjelmose",
+      "pcs_id": "Mattias_Skjelmose"
+     }
+    ],
+    "mont": [
+     {
+      "rank": 1,
+      "nom": "Alex Baudin",
+      "pcs_id": "Alex_Baudin"
+     },
+     {
+      "rank": 2,
+      "nom": "Nicolas Prodhomme",
+      "pcs_id": "Nicolas_Prodhomme"
+     },
+     {
+      "rank": 3,
+      "nom": "Raúl García Pierna",
+      "pcs_id": "Raúl_García_Pierna"
+     },
+     {
+      "rank": 4,
+      "nom": "Alex Molenaar",
+      "pcs_id": "Alex_Molenaar"
+     },
+     {
+      "rank": 5,
+      "nom": "Brandon McNulty",
+      "pcs_id": "Brandon_McNulty"
+     },
+     {
+      "rank": 6,
+      "nom": "Vlad Van Mechelen",
+      "pcs_id": "Vlad_Van_Mechelen"
+     },
+     {
+      "rank": 7,
+      "nom": "Tadej Pogačar",
+      "pcs_id": "Tadej_Pogačar"
+     },
+     {
+      "rank": 8,
+      "nom": "Felix Engelhardt",
+      "pcs_id": "Felix_Engelhardt"
+     },
+     {
+      "rank": 9,
+      "nom": "Tobias Johannessen",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "Valentin Paret-Peintre",
+      "pcs_id": "Valentin_Paret-Peintre"
+     }
+    ]
+   }
   },
   "4": {
    "res": [
@@ -421,6 +689,36 @@
      "pcs_id": "Mathias_Vacek",
      "nom": "Mathias Vacek",
      "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 11,
+     "nom": "Michael Matthews",
+     "pcs_id": "Michael_Matthews_(cyclist)",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 12,
+     "nom": "Alexandre Delettre",
+     "pcs_id": "Alexandre_Delettre",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 13,
+     "nom": "Vlad Van Mechelen",
+     "pcs_id": "Vlad_Van_Mechelen",
+     "equipe": "Team Bahrain Victorious"
+    },
+    {
+     "rank": 14,
+     "nom": "Jasper Stuyven",
+     "pcs_id": "Jasper_Stuyven",
+     "equipe": "Soudal–Quick-Step"
+    },
+    {
+     "rank": 15,
+     "nom": "Alex Molenaar",
+     "pcs_id": "Alex_Molenaar",
+     "equipe": "Caja Rural–Seguros RGA"
     }
    ],
    "cg": [
@@ -484,7 +782,135 @@
      "nom": "Paul Seixas",
      "equipe": "Decathlon CMA CGM"
     }
-   ]
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Mads_Pedersen",
+     "nom": "Mads Pedersen"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Alex_Baudin",
+     "nom": "Alex Baudin"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Mathias_Vacek",
+     "nom": "Mathias Vacek"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "Pablo_Castrillo",
+     "nom": "Pablo Castrillo"
+    }
+   },
+   "annexes": {
+    "pts": [
+     {
+      "rank": 1,
+      "nom": "Mads Pedersen",
+      "pcs_id": "Mads_Pedersen"
+     },
+     {
+      "rank": 2,
+      "nom": "Tadej Pogačar",
+      "pcs_id": "Tadej_Pogačar"
+     },
+     {
+      "rank": 3,
+      "nom": "Jonas Vingegaard",
+      "pcs_id": "Jonas_Vingegaard"
+     },
+     {
+      "rank": 4,
+      "nom": "Quinn Simmons",
+      "pcs_id": "Quinn_Simmons"
+     },
+     {
+      "rank": 5,
+      "nom": "Isaac del Toro",
+      "pcs_id": "Isaac_del_Toro"
+     },
+     {
+      "rank": 6,
+      "nom": "Biniam Girmay",
+      "pcs_id": "Biniam_Girmay"
+     },
+     {
+      "rank": 7,
+      "nom": "Remco Evenepoel",
+      "pcs_id": "Remco_Evenepoel"
+     },
+     {
+      "rank": 8,
+      "nom": "Tobias Johannessen",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "Jasper Philipsen",
+      "pcs_id": "Jasper_Philipsen"
+     },
+     {
+      "rank": 10,
+      "nom": "Paul Seixas",
+      "pcs_id": "Paul_Seixas"
+     }
+    ],
+    "mont": [
+     {
+      "rank": 1,
+      "nom": "Alex Baudin",
+      "pcs_id": "Alex_Baudin"
+     },
+     {
+      "rank": 2,
+      "nom": "Alex Molenaar",
+      "pcs_id": "Alex_Molenaar"
+     },
+     {
+      "rank": 3,
+      "nom": "Nicolas Prodhomme",
+      "pcs_id": "Nicolas_Prodhomme"
+     },
+     {
+      "rank": 4,
+      "nom": "Raúl García Pierna",
+      "pcs_id": "Raúl_García_Pierna"
+     },
+     {
+      "rank": 5,
+      "nom": "Marco Frigo",
+      "pcs_id": "Marco_Frigo"
+     },
+     {
+      "rank": 6,
+      "nom": "Jan Tratnik",
+      "pcs_id": "Jan_Tratnik"
+     },
+     {
+      "rank": 7,
+      "nom": "Brandon McNulty",
+      "pcs_id": "Brandon_McNulty"
+     },
+     {
+      "rank": 8,
+      "nom": "Vlad Van Mechelen",
+      "pcs_id": "Vlad_Van_Mechelen"
+     },
+     {
+      "rank": 9,
+      "nom": "Tadej Pogačar",
+      "pcs_id": "Tadej_Pogačar"
+     },
+     {
+      "rank": 10,
+      "nom": "Mathias Vacek",
+      "pcs_id": "Mathias_Vacek"
+     }
+    ]
+   }
   },
   "5": {
    "res": [
@@ -547,6 +973,36 @@
      "pcs_id": "Søren_Wærenskjold",
      "nom": "Søren Wærenskjold",
      "equipe": "Uno-X Mobility"
+    },
+    {
+     "rank": 11,
+     "nom": "Jenno Berckmoes",
+     "pcs_id": "Jenno_Berckmoes",
+     "equipe": "Lotto–Intermarché"
+    },
+    {
+     "rank": 12,
+     "nom": "Pascal Ackermann",
+     "pcs_id": "Pascal_Ackermann",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 13,
+     "nom": "Clément Russo",
+     "pcs_id": "Clément_Russo",
+     "equipe": "Groupama–FDJ United"
+    },
+    {
+     "rank": 14,
+     "nom": "Rick Pluimers",
+     "pcs_id": "Rick_Pluimers",
+     "equipe": "Tudor Pro Cycling Team"
+    },
+    {
+     "rank": 15,
+     "nom": "Dorian Godon",
+     "pcs_id": "Dorian_Godon",
+     "equipe": "Netcompany INEOS"
     }
    ],
    "cg": [
@@ -610,7 +1066,135 @@
      "nom": "Paul Seixas",
      "equipe": "Decathlon CMA CGM"
     }
-   ]
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Mads_Pedersen",
+     "nom": "Mads Pedersen"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Alex_Baudin",
+     "nom": "Alex Baudin"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Mathias_Vacek",
+     "nom": "Mathias Vacek"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "Baptiste_Veistroffer",
+     "nom": "Baptiste Veistroffer"
+    }
+   },
+   "annexes": {
+    "pts": [
+     {
+      "rank": 1,
+      "nom": "Mads Pedersen",
+      "pcs_id": "Mads_Pedersen"
+     },
+     {
+      "rank": 2,
+      "nom": "Biniam Girmay",
+      "pcs_id": "Biniam_Girmay"
+     },
+     {
+      "rank": 3,
+      "nom": "Max Kanter",
+      "pcs_id": "Max_Kanter"
+     },
+     {
+      "rank": 4,
+      "nom": "Jasper Philipsen",
+      "pcs_id": "Jasper_Philipsen"
+     },
+     {
+      "rank": 5,
+      "nom": "Olav Kooij",
+      "pcs_id": "Olav_Kooij"
+     },
+     {
+      "rank": 6,
+      "nom": "Tadej Pogačar",
+      "pcs_id": "Tadej_Pogačar"
+     },
+     {
+      "rank": 7,
+      "nom": "Tim Merlier",
+      "pcs_id": "Tim_Merlier"
+     },
+     {
+      "rank": 8,
+      "nom": "Quinn Simmons",
+      "pcs_id": "Quinn_Simmons"
+     },
+     {
+      "rank": 9,
+      "nom": "Jonas Vingegaard",
+      "pcs_id": "Jonas_Vingegaard"
+     },
+     {
+      "rank": 10,
+      "nom": "Isaac del Toro",
+      "pcs_id": "Isaac_del_Toro"
+     }
+    ],
+    "mont": [
+     {
+      "rank": 1,
+      "nom": "Alex Baudin",
+      "pcs_id": "Alex_Baudin"
+     },
+     {
+      "rank": 2,
+      "nom": "Alex Molenaar",
+      "pcs_id": "Alex_Molenaar"
+     },
+     {
+      "rank": 3,
+      "nom": "Nicolas Prodhomme",
+      "pcs_id": "Nicolas_Prodhomme"
+     },
+     {
+      "rank": 4,
+      "nom": "Raúl García Pierna",
+      "pcs_id": "Raúl_García_Pierna"
+     },
+     {
+      "rank": 5,
+      "nom": "Marco Frigo",
+      "pcs_id": "Marco_Frigo"
+     },
+     {
+      "rank": 6,
+      "nom": "Jan Tratnik",
+      "pcs_id": "Jan_Tratnik"
+     },
+     {
+      "rank": 7,
+      "nom": "Brandon McNulty",
+      "pcs_id": "Brandon_McNulty"
+     },
+     {
+      "rank": 8,
+      "nom": "Vlad Van Mechelen",
+      "pcs_id": "Vlad_Van_Mechelen"
+     },
+     {
+      "rank": 9,
+      "nom": "Tadej Pogačar",
+      "pcs_id": "Tadej_Pogačar"
+     },
+     {
+      "rank": 10,
+      "nom": "Mathias Vacek",
+      "pcs_id": "Mathias_Vacek"
+     }
+    ]
+   }
   },
   "6": {
    "res": [
@@ -673,6 +1257,36 @@
      "pcs_id": "Sepp_Kuss",
      "nom": "Sepp Kuss",
      "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 11,
+     "nom": "Egan Bernal",
+     "pcs_id": "Egan_Bernal",
+     "equipe": "Netcompany INEOS"
+    },
+    {
+     "rank": 12,
+     "nom": "Jordan Jegat",
+     "pcs_id": "Jordan_Jegat",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 13,
+     "nom": "Harold Tejada",
+     "pcs_id": "Harold_Tejada",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 14,
+     "nom": "Ilan Van Wilder",
+     "pcs_id": "Ilan_Van_Wilder",
+     "equipe": "Soudal–Quick-Step"
+    },
+    {
+     "rank": 15,
+     "nom": "Tom Pidcock",
+     "pcs_id": "Tom_Pidcock",
+     "equipe": "Pinarello–Q36.5 Pro Cycling Team"
     }
    ],
    "cg": [
@@ -736,7 +1350,135 @@
      "nom": "Mathias Vacek",
      "equipe": "Lidl–Trek"
     }
-   ]
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Mads_Pedersen",
+     "nom": "Mads Pedersen"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Tadej_Pogačar",
+     "nom": "Tadej Pogačar"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Isaac_del_Toro",
+     "nom": "Isaac del Toro"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "Tadej_Pogačar",
+     "nom": "Tadej Pogačar"
+    }
+   },
+   "annexes": {
+    "pts": [
+     {
+      "rank": 1,
+      "nom": "Mads Pedersen",
+      "pcs_id": "Mads_Pedersen"
+     },
+     {
+      "rank": 2,
+      "nom": "Max Kanter",
+      "pcs_id": "Max_Kanter"
+     },
+     {
+      "rank": 3,
+      "nom": "Biniam Girmay",
+      "pcs_id": "Biniam_Girmay"
+     },
+     {
+      "rank": 4,
+      "nom": "Jasper Philipsen",
+      "pcs_id": "Jasper_Philipsen"
+     },
+     {
+      "rank": 5,
+      "nom": "Tadej Pogačar",
+      "pcs_id": "Tadej_Pogačar"
+     },
+     {
+      "rank": 6,
+      "nom": "Olav Kooij",
+      "pcs_id": "Olav_Kooij"
+     },
+     {
+      "rank": 7,
+      "nom": "Jonas Vingegaard",
+      "pcs_id": "Jonas_Vingegaard"
+     },
+     {
+      "rank": 8,
+      "nom": "Tim Merlier",
+      "pcs_id": "Tim_Merlier"
+     },
+     {
+      "rank": 9,
+      "nom": "Isaac del Toro",
+      "pcs_id": "Isaac_del_Toro"
+     },
+     {
+      "rank": 10,
+      "nom": "Quinn Simmons",
+      "pcs_id": "Quinn_Simmons"
+     }
+    ],
+    "mont": [
+     {
+      "rank": 1,
+      "nom": "Tadej Pogačar",
+      "pcs_id": "Tadej_Pogačar"
+     },
+     {
+      "rank": 2,
+      "nom": "Jonas Vingegaard",
+      "pcs_id": "Jonas_Vingegaard"
+     },
+     {
+      "rank": 3,
+      "nom": "Lenny Martinez",
+      "pcs_id": "Lenny_Martinez_(cyclist)"
+     },
+     {
+      "rank": 4,
+      "nom": "Alex Baudin",
+      "pcs_id": "Alex_Baudin"
+     },
+     {
+      "rank": 5,
+      "nom": "Paul Seixas",
+      "pcs_id": "Paul_Seixas"
+     },
+     {
+      "rank": 6,
+      "nom": "Valentin Paret-Peintre",
+      "pcs_id": "Valentin_Paret-Peintre"
+     },
+     {
+      "rank": 7,
+      "nom": "Isaac del Toro",
+      "pcs_id": "Isaac_del_Toro"
+     },
+     {
+      "rank": 8,
+      "nom": "Florian Lipowitz",
+      "pcs_id": "Florian_Lipowitz"
+     },
+     {
+      "rank": 9,
+      "nom": "Nicolas Prodhomme",
+      "pcs_id": "Nicolas_Prodhomme"
+     },
+     {
+      "rank": 10,
+      "nom": "Raúl García Pierna",
+      "pcs_id": "Raúl_García_Pierna"
+     }
+    ]
+   }
   },
   "7": {
    "res": [
@@ -799,6 +1541,36 @@
      "pcs_id": "Tom_Van_Asbroeck",
      "nom": "Tom Van Asbroeck",
      "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 11,
+     "nom": "Pavel Bittner",
+     "pcs_id": "Pavel_Bittner",
+     "equipe": "Team Picnic–PostNL"
+    },
+    {
+     "rank": 12,
+     "nom": "Pascal Ackermann",
+     "pcs_id": "Pascal_Ackermann",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 13,
+     "nom": "Milan Fretin",
+     "pcs_id": "Milan_Fretin",
+     "equipe": "Cofidis"
+    },
+    {
+     "rank": 14,
+     "nom": "Fernando Gaviria",
+     "pcs_id": "Fernando_Gaviria",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 15,
+     "nom": "Anthony Turgis",
+     "pcs_id": "Anthony_Turgis",
+     "equipe": "Team TotalEnergies"
     }
    ],
    "cg": [
@@ -862,7 +1634,135 @@
      "nom": "Mathias Vacek",
      "equipe": "Lidl–Trek"
     }
-   ]
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Mads_Pedersen",
+     "nom": "Mads Pedersen"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Tadej_Pogačar",
+     "nom": "Tadej Pogačar"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Isaac_del_Toro",
+     "nom": "Isaac del Toro"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "Baptiste_Veistroffer",
+     "nom": "Baptiste Veistroffer"
+    }
+   },
+   "annexes": {
+    "pts": [
+     {
+      "rank": 1,
+      "nom": "Mads Pedersen",
+      "pcs_id": "Mads_Pedersen"
+     },
+     {
+      "rank": 2,
+      "nom": "Biniam Girmay",
+      "pcs_id": "Biniam_Girmay"
+     },
+     {
+      "rank": 3,
+      "nom": "Max Kanter",
+      "pcs_id": "Max_Kanter"
+     },
+     {
+      "rank": 4,
+      "nom": "Tim Merlier",
+      "pcs_id": "Tim_Merlier"
+     },
+     {
+      "rank": 5,
+      "nom": "Jasper Philipsen",
+      "pcs_id": "Jasper_Philipsen"
+     },
+     {
+      "rank": 6,
+      "nom": "Tadej Pogačar",
+      "pcs_id": "Tadej_Pogačar"
+     },
+     {
+      "rank": 7,
+      "nom": "Søren Wærenskjold",
+      "pcs_id": "Søren_Wærenskjold"
+     },
+     {
+      "rank": 8,
+      "nom": "Olav Kooij",
+      "pcs_id": "Olav_Kooij"
+     },
+     {
+      "rank": 9,
+      "nom": "Anthony Turgis",
+      "pcs_id": "Anthony_Turgis"
+     },
+     {
+      "rank": 10,
+      "nom": "Jonas Vingegaard",
+      "pcs_id": "Jonas_Vingegaard"
+     }
+    ],
+    "mont": [
+     {
+      "rank": 1,
+      "nom": "Tadej Pogačar",
+      "pcs_id": "Tadej_Pogačar"
+     },
+     {
+      "rank": 2,
+      "nom": "Jonas Vingegaard",
+      "pcs_id": "Jonas_Vingegaard"
+     },
+     {
+      "rank": 3,
+      "nom": "Lenny Martinez",
+      "pcs_id": "Lenny_Martinez_(cyclist)"
+     },
+     {
+      "rank": 4,
+      "nom": "Alex Baudin",
+      "pcs_id": "Alex_Baudin"
+     },
+     {
+      "rank": 5,
+      "nom": "Paul Seixas",
+      "pcs_id": "Paul_Seixas"
+     },
+     {
+      "rank": 6,
+      "nom": "Valentin Paret-Peintre",
+      "pcs_id": "Valentin_Paret-Peintre"
+     },
+     {
+      "rank": 7,
+      "nom": "Isaac del Toro",
+      "pcs_id": "Isaac_del_Toro"
+     },
+     {
+      "rank": 8,
+      "nom": "Florian Lipowitz",
+      "pcs_id": "Florian_Lipowitz"
+     },
+     {
+      "rank": 9,
+      "nom": "Nicolas Prodhomme",
+      "pcs_id": "Nicolas_Prodhomme"
+     },
+     {
+      "rank": 10,
+      "nom": "Raúl García Pierna",
+      "pcs_id": "Raúl_García_Pierna"
+     }
+    ]
+   }
   },
   "8": {
    "res": [
@@ -925,6 +1825,36 @@
      "pcs_id": "Milan_Fretin",
      "nom": "Milan Fretin",
      "equipe": "Cofidis"
+    },
+    {
+     "rank": 11,
+     "nom": "Søren Wærenskjold",
+     "pcs_id": "Søren_Wærenskjold",
+     "equipe": "Uno-X Mobility"
+    },
+    {
+     "rank": 12,
+     "nom": "Mads Pedersen",
+     "pcs_id": "Mads_Pedersen",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 13,
+     "nom": "Fernando Gaviria",
+     "pcs_id": "Fernando_Gaviria",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 14,
+     "nom": "Dorian Godon",
+     "pcs_id": "Dorian_Godon",
+     "equipe": "Netcompany INEOS"
+    },
+    {
+     "rank": 15,
+     "nom": "Anthony Turgis",
+     "pcs_id": "Anthony_Turgis",
+     "equipe": "Team TotalEnergies"
     }
    ],
    "cg": [
@@ -988,7 +1918,135 @@
      "nom": "Mathias Vacek",
      "equipe": "Lidl–Trek"
     }
-   ]
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Mads_Pedersen",
+     "nom": "Mads Pedersen"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Tadej_Pogačar",
+     "nom": "Tadej Pogačar"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Isaac_del_Toro",
+     "nom": "Isaac del Toro"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "Liam_Slock",
+     "nom": "Liam Slock"
+    }
+   },
+   "annexes": {
+    "pts": [
+     {
+      "rank": 1,
+      "nom": "Mads Pedersen",
+      "pcs_id": "Mads_Pedersen"
+     },
+     {
+      "rank": 2,
+      "nom": "Tim Merlier",
+      "pcs_id": "Tim_Merlier"
+     },
+     {
+      "rank": 3,
+      "nom": "Biniam Girmay",
+      "pcs_id": "Biniam_Girmay"
+     },
+     {
+      "rank": 4,
+      "nom": "Jasper Philipsen",
+      "pcs_id": "Jasper_Philipsen"
+     },
+     {
+      "rank": 5,
+      "nom": "Max Kanter",
+      "pcs_id": "Max_Kanter"
+     },
+     {
+      "rank": 6,
+      "nom": "Olav Kooij",
+      "pcs_id": "Olav_Kooij"
+     },
+     {
+      "rank": 7,
+      "nom": "Søren Wærenskjold",
+      "pcs_id": "Søren_Wærenskjold"
+     },
+     {
+      "rank": 8,
+      "nom": "Anthony Turgis",
+      "pcs_id": "Anthony_Turgis"
+     },
+     {
+      "rank": 9,
+      "nom": "Tadej Pogačar",
+      "pcs_id": "Tadej_Pogačar"
+     },
+     {
+      "rank": 10,
+      "nom": "Jonas Vingegaard",
+      "pcs_id": "Jonas_Vingegaard"
+     }
+    ],
+    "mont": [
+     {
+      "rank": 1,
+      "nom": "Tadej Pogačar",
+      "pcs_id": "Tadej_Pogačar"
+     },
+     {
+      "rank": 2,
+      "nom": "Jonas Vingegaard",
+      "pcs_id": "Jonas_Vingegaard"
+     },
+     {
+      "rank": 3,
+      "nom": "Lenny Martinez",
+      "pcs_id": "Lenny_Martinez_(cyclist)"
+     },
+     {
+      "rank": 4,
+      "nom": "Alex Baudin",
+      "pcs_id": "Alex_Baudin"
+     },
+     {
+      "rank": 5,
+      "nom": "Paul Seixas",
+      "pcs_id": "Paul_Seixas"
+     },
+     {
+      "rank": 6,
+      "nom": "Valentin Paret-Peintre",
+      "pcs_id": "Valentin_Paret-Peintre"
+     },
+     {
+      "rank": 7,
+      "nom": "Isaac del Toro",
+      "pcs_id": "Isaac_del_Toro"
+     },
+     {
+      "rank": 8,
+      "nom": "Florian Lipowitz",
+      "pcs_id": "Florian_Lipowitz"
+     },
+     {
+      "rank": 9,
+      "nom": "Nicolas Prodhomme",
+      "pcs_id": "Nicolas_Prodhomme"
+     },
+     {
+      "rank": 10,
+      "nom": "Raúl García Pierna",
+      "pcs_id": "Raúl_García_Pierna"
+     }
+    ]
+   }
   },
   "9": {
    "res": [
@@ -1114,7 +2172,135 @@
      "nom": "Egan Bernal",
      "equipe": "Netcompany INEOS"
     }
-   ]
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Mads_Pedersen",
+     "nom": "Mads Pedersen"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Tadej_Pogačar",
+     "nom": "Tadej Pogačar"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Isaac_del_Toro",
+     "nom": "Isaac del Toro"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "Mathieu_van_der_Poel",
+     "nom": "Mathieu van der Poel"
+    }
+   },
+   "annexes": {
+    "pts": [
+     {
+      "rank": 1,
+      "nom": "Mads Pedersen",
+      "pcs_id": "Mads_Pedersen"
+     },
+     {
+      "rank": 2,
+      "nom": "Biniam Girmay",
+      "pcs_id": "Biniam_Girmay"
+     },
+     {
+      "rank": 3,
+      "nom": "Tim Merlier",
+      "pcs_id": "Tim_Merlier"
+     },
+     {
+      "rank": 4,
+      "nom": "Jasper Philipsen",
+      "pcs_id": "Jasper_Philipsen"
+     },
+     {
+      "rank": 5,
+      "nom": "Max Kanter",
+      "pcs_id": "Max_Kanter"
+     },
+     {
+      "rank": 6,
+      "nom": "Olav Kooij",
+      "pcs_id": "Olav_Kooij"
+     },
+     {
+      "rank": 7,
+      "nom": "Søren Wærenskjold",
+      "pcs_id": "Søren_Wærenskjold"
+     },
+     {
+      "rank": 8,
+      "nom": "Tadej Pogačar",
+      "pcs_id": "Tadej_Pogačar"
+     },
+     {
+      "rank": 9,
+      "nom": "Anthony Turgis",
+      "pcs_id": "Anthony_Turgis"
+     },
+     {
+      "rank": 10,
+      "nom": "Isaac del Toro",
+      "pcs_id": "Isaac_del_Toro"
+     }
+    ],
+    "mont": [
+     {
+      "rank": 1,
+      "nom": "Tadej Pogačar",
+      "pcs_id": "Tadej_Pogačar"
+     },
+     {
+      "rank": 2,
+      "nom": "Jonas Vingegaard",
+      "pcs_id": "Jonas_Vingegaard"
+     },
+     {
+      "rank": 3,
+      "nom": "Lenny Martinez",
+      "pcs_id": "Lenny_Martinez_(cyclist)"
+     },
+     {
+      "rank": 4,
+      "nom": "Alex Baudin",
+      "pcs_id": "Alex_Baudin"
+     },
+     {
+      "rank": 5,
+      "nom": "Valentin Paret-Peintre",
+      "pcs_id": "Valentin_Paret-Peintre"
+     },
+     {
+      "rank": 6,
+      "nom": "Paul Seixas",
+      "pcs_id": "Paul_Seixas"
+     },
+     {
+      "rank": 7,
+      "nom": "Isaac del Toro",
+      "pcs_id": "Isaac_del_Toro"
+     },
+     {
+      "rank": 8,
+      "nom": "Florian Lipowitz",
+      "pcs_id": "Florian_Lipowitz"
+     },
+     {
+      "rank": 9,
+      "nom": "Nicolas Prodhomme",
+      "pcs_id": "Nicolas_Prodhomme"
+     },
+     {
+      "rank": 10,
+      "nom": "Tom Pidcock",
+      "pcs_id": "Tom_Pidcock"
+     }
+    ]
+   }
   },
   "10": {
    "res": [
@@ -1177,6 +2363,36 @@
      "pcs_id": "Lenny_Martinez_(cyclist)",
      "nom": "Lenny Martinez",
      "equipe": "Team Bahrain Victorious"
+    },
+    {
+     "rank": 11,
+     "nom": "Richard Carapaz",
+     "pcs_id": "Richard_Carapaz",
+     "equipe": "EF Education–EasyPost"
+    },
+    {
+     "rank": 12,
+     "nom": "Davide Piganzoli",
+     "pcs_id": "Davide_Piganzoli",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 13,
+     "nom": "Ilan Van Wilder",
+     "pcs_id": "Ilan_Van_Wilder",
+     "equipe": "Soudal–Quick-Step"
+    },
+    {
+     "rank": 14,
+     "nom": "Ramses Debruyne",
+     "pcs_id": "Ramses_Debruyne",
+     "equipe": "Alpecin–Premier Tech"
+    },
+    {
+     "rank": 15,
+     "nom": "Egan Bernal",
+     "pcs_id": "Egan_Bernal",
+     "equipe": "Netcompany INEOS"
     }
    ],
    "cg": [
@@ -1240,7 +2456,135 @@
      "nom": "Tom Pidcock",
      "equipe": "Pinarello–Q36.5 Pro Cycling Team"
     }
-   ]
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Mads_Pedersen",
+     "nom": "Mads Pedersen"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Tadej_Pogačar",
+     "nom": "Tadej Pogačar"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Juan_Ayuso",
+     "nom": "Juan Ayuso"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "Richard_Carapaz",
+     "nom": "Richard Carapaz"
+    }
+   },
+   "annexes": {
+    "pts": [
+     {
+      "rank": 1,
+      "nom": "Mads Pedersen",
+      "pcs_id": "Mads_Pedersen"
+     },
+     {
+      "rank": 2,
+      "nom": "Biniam Girmay",
+      "pcs_id": "Biniam_Girmay"
+     },
+     {
+      "rank": 3,
+      "nom": "Tim Merlier",
+      "pcs_id": "Tim_Merlier"
+     },
+     {
+      "rank": 4,
+      "nom": "Jasper Philipsen",
+      "pcs_id": "Jasper_Philipsen"
+     },
+     {
+      "rank": 5,
+      "nom": "Max Kanter",
+      "pcs_id": "Max_Kanter"
+     },
+     {
+      "rank": 6,
+      "nom": "Olav Kooij",
+      "pcs_id": "Olav_Kooij"
+     },
+     {
+      "rank": 7,
+      "nom": "Tadej Pogačar",
+      "pcs_id": "Tadej_Pogačar"
+     },
+     {
+      "rank": 8,
+      "nom": "Søren Wærenskjold",
+      "pcs_id": "Søren_Wærenskjold"
+     },
+     {
+      "rank": 9,
+      "nom": "Isaac del Toro",
+      "pcs_id": "Isaac_del_Toro"
+     },
+     {
+      "rank": 10,
+      "nom": "Anthony Turgis",
+      "pcs_id": "Anthony_Turgis"
+     }
+    ],
+    "mont": [
+     {
+      "rank": 1,
+      "nom": "Tadej Pogačar",
+      "pcs_id": "Tadej_Pogačar"
+     },
+     {
+      "rank": 2,
+      "nom": "Jonas Vingegaard",
+      "pcs_id": "Jonas_Vingegaard"
+     },
+     {
+      "rank": 3,
+      "nom": "Richard Carapaz",
+      "pcs_id": "Richard_Carapaz"
+     },
+     {
+      "rank": 4,
+      "nom": "Valentin Paret-Peintre",
+      "pcs_id": "Valentin_Paret-Peintre"
+     },
+     {
+      "rank": 5,
+      "nom": "Paul Seixas",
+      "pcs_id": "Paul_Seixas"
+     },
+     {
+      "rank": 6,
+      "nom": "Nicolas Prodhomme",
+      "pcs_id": "Nicolas_Prodhomme"
+     },
+     {
+      "rank": 7,
+      "nom": "Alex Baudin",
+      "pcs_id": "Alex_Baudin"
+     },
+     {
+      "rank": 8,
+      "nom": "Lenny Martinez",
+      "pcs_id": "Lenny_Martinez_(cyclist)"
+     },
+     {
+      "rank": 9,
+      "nom": "Isaac del Toro",
+      "pcs_id": "Isaac_del_Toro"
+     },
+     {
+      "rank": 10,
+      "nom": "Florian Lipowitz",
+      "pcs_id": "Florian_Lipowitz"
+     }
+    ]
+   }
   },
   "11": {
    "res": [
@@ -1303,6 +2647,36 @@
      "pcs_id": "Pascal_Ackermann",
      "nom": "Pascal Ackermann",
      "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 11,
+     "nom": "Mads Pedersen",
+     "pcs_id": "Mads_Pedersen",
+     "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 12,
+     "nom": "Rick Pluimers",
+     "pcs_id": "Rick_Pluimers",
+     "equipe": "Tudor Pro Cycling Team"
+    },
+    {
+     "rank": 13,
+     "nom": "Jenno Berckmoes",
+     "pcs_id": "Jenno_Berckmoes",
+     "equipe": "Lotto–Intermarché"
+    },
+    {
+     "rank": 14,
+     "nom": "Stefano Oldani",
+     "pcs_id": "Stefano_Oldani",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 15,
+     "nom": "Tim Merlier",
+     "pcs_id": "Tim_Merlier",
+     "equipe": "Soudal–Quick-Step"
     }
    ],
    "cg": [
@@ -1366,7 +2740,135 @@
      "nom": "Tom Pidcock",
      "equipe": "Pinarello–Q36.5 Pro Cycling Team"
     }
-   ]
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Mads_Pedersen",
+     "nom": "Mads Pedersen"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Tadej_Pogačar",
+     "nom": "Tadej Pogačar"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Juan_Ayuso",
+     "nom": "Juan Ayuso"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "Anthon_Charmig",
+     "nom": "Anthon Charmig"
+    }
+   },
+   "annexes": {
+    "pts": [
+     {
+      "rank": 1,
+      "nom": "Mads Pedersen",
+      "pcs_id": "Mads_Pedersen"
+     },
+     {
+      "rank": 2,
+      "nom": "Biniam Girmay",
+      "pcs_id": "Biniam_Girmay"
+     },
+     {
+      "rank": 3,
+      "nom": "Jasper Philipsen",
+      "pcs_id": "Jasper_Philipsen"
+     },
+     {
+      "rank": 4,
+      "nom": "Tim Merlier",
+      "pcs_id": "Tim_Merlier"
+     },
+     {
+      "rank": 5,
+      "nom": "Max Kanter",
+      "pcs_id": "Max_Kanter"
+     },
+     {
+      "rank": 6,
+      "nom": "Olav Kooij",
+      "pcs_id": "Olav_Kooij"
+     },
+     {
+      "rank": 7,
+      "nom": "Søren Wærenskjold",
+      "pcs_id": "Søren_Wærenskjold"
+     },
+     {
+      "rank": 8,
+      "nom": "Tadej Pogačar",
+      "pcs_id": "Tadej_Pogačar"
+     },
+     {
+      "rank": 9,
+      "nom": "Anthony Turgis",
+      "pcs_id": "Anthony_Turgis"
+     },
+     {
+      "rank": 10,
+      "nom": "Huub Artz",
+      "pcs_id": "Huub_Artz"
+     }
+    ],
+    "mont": [
+     {
+      "rank": 1,
+      "nom": "Tadej Pogačar",
+      "pcs_id": "Tadej_Pogačar"
+     },
+     {
+      "rank": 2,
+      "nom": "Jonas Vingegaard",
+      "pcs_id": "Jonas_Vingegaard"
+     },
+     {
+      "rank": 3,
+      "nom": "Richard Carapaz",
+      "pcs_id": "Richard_Carapaz"
+     },
+     {
+      "rank": 4,
+      "nom": "Valentin Paret-Peintre",
+      "pcs_id": "Valentin_Paret-Peintre"
+     },
+     {
+      "rank": 5,
+      "nom": "Paul Seixas",
+      "pcs_id": "Paul_Seixas"
+     },
+     {
+      "rank": 6,
+      "nom": "Nicolas Prodhomme",
+      "pcs_id": "Nicolas_Prodhomme"
+     },
+     {
+      "rank": 7,
+      "nom": "Alex Baudin",
+      "pcs_id": "Alex_Baudin"
+     },
+     {
+      "rank": 8,
+      "nom": "Lenny Martinez",
+      "pcs_id": "Lenny_Martinez_(cyclist)"
+     },
+     {
+      "rank": 9,
+      "nom": "Isaac del Toro",
+      "pcs_id": "Isaac_del_Toro"
+     },
+     {
+      "rank": 10,
+      "nom": "Florian Lipowitz",
+      "pcs_id": "Florian_Lipowitz"
+     }
+    ]
+   }
   },
   "12": {
    "res": [
@@ -1429,6 +2931,36 @@
      "pcs_id": "Huub_Artz",
      "nom": "Huub Artz",
      "equipe": "Lotto–Intermarché"
+    },
+    {
+     "rank": 11,
+     "nom": "Rick Pluimers",
+     "pcs_id": "Rick_Pluimers",
+     "equipe": "Tudor Pro Cycling Team"
+    },
+    {
+     "rank": 12,
+     "nom": "Fred Wright",
+     "pcs_id": "Fred_Wright_(cyclist)",
+     "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+    },
+    {
+     "rank": 13,
+     "nom": "Jenthe Biermans",
+     "pcs_id": "Jenthe_Biermans",
+     "equipe": "Cofidis"
+    },
+    {
+     "rank": 14,
+     "nom": "Mathieu van der Poel",
+     "pcs_id": "Mathieu_van_der_Poel",
+     "equipe": "Alpecin–Premier Tech"
+    },
+    {
+     "rank": 15,
+     "nom": "Pascal Ackermann",
+     "pcs_id": "Pascal_Ackermann",
+     "equipe": "Team Jayco–AlUla"
     }
    ],
    "cg": [
@@ -1492,7 +3024,135 @@
      "nom": "Tom Pidcock",
      "equipe": "Pinarello–Q36.5 Pro Cycling Team"
     }
-   ]
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Mads_Pedersen",
+     "nom": "Mads Pedersen"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Tadej_Pogačar",
+     "nom": "Tadej Pogačar"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Juan_Ayuso",
+     "nom": "Juan Ayuso"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "Baptiste_Veistroffer",
+     "nom": "Baptiste Veistroffer"
+    }
+   },
+   "annexes": {
+    "pts": [
+     {
+      "rank": 1,
+      "nom": "Mads Pedersen",
+      "pcs_id": "Mads_Pedersen"
+     },
+     {
+      "rank": 2,
+      "nom": "Biniam Girmay",
+      "pcs_id": "Biniam_Girmay"
+     },
+     {
+      "rank": 3,
+      "nom": "Jasper Philipsen",
+      "pcs_id": "Jasper_Philipsen"
+     },
+     {
+      "rank": 4,
+      "nom": "Tim Merlier",
+      "pcs_id": "Tim_Merlier"
+     },
+     {
+      "rank": 5,
+      "nom": "Max Kanter",
+      "pcs_id": "Max_Kanter"
+     },
+     {
+      "rank": 6,
+      "nom": "Olav Kooij",
+      "pcs_id": "Olav_Kooij"
+     },
+     {
+      "rank": 7,
+      "nom": "Søren Wærenskjold",
+      "pcs_id": "Søren_Wærenskjold"
+     },
+     {
+      "rank": 8,
+      "nom": "Anthony Turgis",
+      "pcs_id": "Anthony_Turgis"
+     },
+     {
+      "rank": 9,
+      "nom": "Milan Fretin",
+      "pcs_id": "Milan_Fretin"
+     },
+     {
+      "rank": 10,
+      "nom": "Tadej Pogačar",
+      "pcs_id": "Tadej_Pogačar"
+     }
+    ],
+    "mont": [
+     {
+      "rank": 1,
+      "nom": "Tadej Pogačar",
+      "pcs_id": "Tadej_Pogačar"
+     },
+     {
+      "rank": 2,
+      "nom": "Jonas Vingegaard",
+      "pcs_id": "Jonas_Vingegaard"
+     },
+     {
+      "rank": 3,
+      "nom": "Richard Carapaz",
+      "pcs_id": "Richard_Carapaz"
+     },
+     {
+      "rank": 4,
+      "nom": "Valentin Paret-Peintre",
+      "pcs_id": "Valentin_Paret-Peintre"
+     },
+     {
+      "rank": 5,
+      "nom": "Paul Seixas",
+      "pcs_id": "Paul_Seixas"
+     },
+     {
+      "rank": 6,
+      "nom": "Nicolas Prodhomme",
+      "pcs_id": "Nicolas_Prodhomme"
+     },
+     {
+      "rank": 7,
+      "nom": "Alex Baudin",
+      "pcs_id": "Alex_Baudin"
+     },
+     {
+      "rank": 8,
+      "nom": "Lenny Martinez",
+      "pcs_id": "Lenny_Martinez_(cyclist)"
+     },
+     {
+      "rank": 9,
+      "nom": "Isaac del Toro",
+      "pcs_id": "Isaac_del_Toro"
+     },
+     {
+      "rank": 10,
+      "nom": "Florian Lipowitz",
+      "pcs_id": "Florian_Lipowitz"
+     }
+    ]
+   }
   },
   "13": {
    "res": [
@@ -1555,6 +3215,36 @@
      "pcs_id": "Luke_Plapp",
      "nom": "Luke Plapp",
      "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 11,
+     "nom": "Raúl García Pierna",
+     "pcs_id": "Raúl_García_Pierna",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 12,
+     "nom": "Michael Valgren",
+     "pcs_id": "Michael_Valgren",
+     "equipe": "EF Education–EasyPost"
+    },
+    {
+     "rank": 13,
+     "nom": "Michael Matthews",
+     "pcs_id": "Michael_Matthews_(cyclist)",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 14,
+     "nom": "Nicolas Breuillard",
+     "pcs_id": "Nicolas_Breuillard",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 15,
+     "nom": "Marc Hirschi",
+     "pcs_id": "Marc_Hirschi",
+     "equipe": "Tudor Pro Cycling Team"
     }
    ],
    "cg": [
@@ -1618,7 +3308,135 @@
      "nom": "Lenny Martinez",
      "equipe": "Team Bahrain Victorious"
     }
-   ]
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Mads_Pedersen",
+     "nom": "Mads Pedersen"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Tadej_Pogačar",
+     "nom": "Tadej Pogačar"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Juan_Ayuso",
+     "nom": "Juan Ayuso"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "Tom_Pidcock",
+     "nom": "Tom Pidcock"
+    }
+   },
+   "annexes": {
+    "pts": [
+     {
+      "rank": 1,
+      "nom": "Mads Pedersen",
+      "pcs_id": "Mads_Pedersen"
+     },
+     {
+      "rank": 2,
+      "nom": "Jasper Philipsen",
+      "pcs_id": "Jasper_Philipsen"
+     },
+     {
+      "rank": 3,
+      "nom": "Biniam Girmay",
+      "pcs_id": "Biniam_Girmay"
+     },
+     {
+      "rank": 4,
+      "nom": "Tim Merlier",
+      "pcs_id": "Tim_Merlier"
+     },
+     {
+      "rank": 5,
+      "nom": "Max Kanter",
+      "pcs_id": "Max_Kanter"
+     },
+     {
+      "rank": 6,
+      "nom": "Olav Kooij",
+      "pcs_id": "Olav_Kooij"
+     },
+     {
+      "rank": 7,
+      "nom": "Søren Wærenskjold",
+      "pcs_id": "Søren_Wærenskjold"
+     },
+     {
+      "rank": 8,
+      "nom": "Anthony Turgis",
+      "pcs_id": "Anthony_Turgis"
+     },
+     {
+      "rank": 9,
+      "nom": "Milan Fretin",
+      "pcs_id": "Milan_Fretin"
+     },
+     {
+      "rank": 10,
+      "nom": "Tadej Pogačar",
+      "pcs_id": "Tadej_Pogačar"
+     }
+    ],
+    "mont": [
+     {
+      "rank": 1,
+      "nom": "Tadej Pogačar",
+      "pcs_id": "Tadej_Pogačar"
+     },
+     {
+      "rank": 2,
+      "nom": "Jonas Vingegaard",
+      "pcs_id": "Jonas_Vingegaard"
+     },
+     {
+      "rank": 3,
+      "nom": "Richard Carapaz",
+      "pcs_id": "Richard_Carapaz"
+     },
+     {
+      "rank": 4,
+      "nom": "Tom Pidcock",
+      "pcs_id": "Tom_Pidcock"
+     },
+     {
+      "rank": 5,
+      "nom": "Valentin Paret-Peintre",
+      "pcs_id": "Valentin_Paret-Peintre"
+     },
+     {
+      "rank": 6,
+      "nom": "Paul Seixas",
+      "pcs_id": "Paul_Seixas"
+     },
+     {
+      "rank": 7,
+      "nom": "Nicolas Prodhomme",
+      "pcs_id": "Nicolas_Prodhomme"
+     },
+     {
+      "rank": 8,
+      "nom": "Alex Baudin",
+      "pcs_id": "Alex_Baudin"
+     },
+     {
+      "rank": 9,
+      "nom": "Lenny Martinez",
+      "pcs_id": "Lenny_Martinez_(cyclist)"
+     },
+     {
+      "rank": 10,
+      "nom": "Isaac del Toro",
+      "pcs_id": "Isaac_del_Toro"
+     }
+    ]
+   }
   },
   "14": {
    "res": [
@@ -1744,7 +3562,135 @@
      "nom": "Lenny Martinez",
      "equipe": "Team Bahrain Victorious"
     }
-   ]
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Mads_Pedersen",
+     "nom": "Mads Pedersen"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Tadej_Pogačar",
+     "nom": "Tadej Pogačar"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Paul_Seixas",
+     "nom": "Paul Seixas"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "Richard_Carapaz",
+     "nom": "Richard Carapaz"
+    }
+   },
+   "annexes": {
+    "pts": [
+     {
+      "rank": 1,
+      "nom": "Mads Pedersen",
+      "pcs_id": "Mads_Pedersen"
+     },
+     {
+      "rank": 2,
+      "nom": "Jasper Philipsen",
+      "pcs_id": "Jasper_Philipsen"
+     },
+     {
+      "rank": 3,
+      "nom": "Biniam Girmay",
+      "pcs_id": "Biniam_Girmay"
+     },
+     {
+      "rank": 4,
+      "nom": "Tim Merlier",
+      "pcs_id": "Tim_Merlier"
+     },
+     {
+      "rank": 5,
+      "nom": "Max Kanter",
+      "pcs_id": "Max_Kanter"
+     },
+     {
+      "rank": 6,
+      "nom": "Olav Kooij",
+      "pcs_id": "Olav_Kooij"
+     },
+     {
+      "rank": 7,
+      "nom": "Søren Wærenskjold",
+      "pcs_id": "Søren_Wærenskjold"
+     },
+     {
+      "rank": 8,
+      "nom": "Anthony Turgis",
+      "pcs_id": "Anthony_Turgis"
+     },
+     {
+      "rank": 9,
+      "nom": "Tadej Pogačar",
+      "pcs_id": "Tadej_Pogačar"
+     },
+     {
+      "rank": 10,
+      "nom": "Milan Fretin",
+      "pcs_id": "Milan_Fretin"
+     }
+    ],
+    "mont": [
+     {
+      "rank": 1,
+      "nom": "Tadej Pogačar",
+      "pcs_id": "Tadej_Pogačar"
+     },
+     {
+      "rank": 2,
+      "nom": "Valentin Paret-Peintre",
+      "pcs_id": "Valentin_Paret-Peintre"
+     },
+     {
+      "rank": 3,
+      "nom": "Richard Carapaz",
+      "pcs_id": "Richard_Carapaz"
+     },
+     {
+      "rank": 4,
+      "nom": "Jonas Vingegaard",
+      "pcs_id": "Jonas_Vingegaard"
+     },
+     {
+      "rank": 5,
+      "nom": "Paul Seixas",
+      "pcs_id": "Paul_Seixas"
+     },
+     {
+      "rank": 6,
+      "nom": "Tom Pidcock",
+      "pcs_id": "Tom_Pidcock"
+     },
+     {
+      "rank": 7,
+      "nom": "Isaac del Toro",
+      "pcs_id": "Isaac_del_Toro"
+     },
+     {
+      "rank": 8,
+      "nom": "Nicolas Prodhomme",
+      "pcs_id": "Nicolas_Prodhomme"
+     },
+     {
+      "rank": 9,
+      "nom": "Alex Baudin",
+      "pcs_id": "Alex_Baudin"
+     },
+     {
+      "rank": 10,
+      "nom": "Lenny Martinez",
+      "pcs_id": "Lenny_Martinez_(cyclist)"
+     }
+    ]
+   }
   },
   "15": {
    "res": [
@@ -1807,6 +3753,36 @@
      "pcs_id": "Quinn_Simmons",
      "nom": "Quinn Simmons",
      "equipe": "Lidl–Trek"
+    },
+    {
+     "rank": 11,
+     "nom": "Yannis Voisard",
+     "pcs_id": "Yannis_Voisard",
+     "equipe": "Tudor Pro Cycling Team"
+    },
+    {
+     "rank": 12,
+     "nom": "Richard Carapaz",
+     "pcs_id": "Richard_Carapaz",
+     "equipe": "EF Education–EasyPost"
+    },
+    {
+     "rank": 13,
+     "nom": "Tom Pidcock",
+     "pcs_id": "Tom_Pidcock",
+     "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+    },
+    {
+     "rank": 14,
+     "nom": "Jordan Jegat",
+     "pcs_id": "Jordan_Jegat",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 15,
+     "nom": "Antonio Tiberi",
+     "pcs_id": "Antonio_Tiberi",
+     "equipe": "Team Bahrain Victorious"
     }
    ],
    "cg": [
@@ -1870,7 +3846,135 @@
      "nom": "Jordan Jegat",
      "equipe": "Team TotalEnergies"
     }
-   ]
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Mads_Pedersen",
+     "nom": "Mads Pedersen"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Tadej_Pogačar",
+     "nom": "Tadej Pogačar"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Isaac_del_Toro",
+     "nom": "Isaac del Toro"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "Quinn_Simmons",
+     "nom": "Quinn Simmons"
+    }
+   },
+   "annexes": {
+    "pts": [
+     {
+      "rank": 1,
+      "nom": "Mads Pedersen",
+      "pcs_id": "Mads_Pedersen"
+     },
+     {
+      "rank": 2,
+      "nom": "Jasper Philipsen",
+      "pcs_id": "Jasper_Philipsen"
+     },
+     {
+      "rank": 3,
+      "nom": "Biniam Girmay",
+      "pcs_id": "Biniam_Girmay"
+     },
+     {
+      "rank": 4,
+      "nom": "Max Kanter",
+      "pcs_id": "Max_Kanter"
+     },
+     {
+      "rank": 5,
+      "nom": "Olav Kooij",
+      "pcs_id": "Olav_Kooij"
+     },
+     {
+      "rank": 6,
+      "nom": "Søren Wærenskjold",
+      "pcs_id": "Søren_Wærenskjold"
+     },
+     {
+      "rank": 7,
+      "nom": "Tadej Pogačar",
+      "pcs_id": "Tadej_Pogačar"
+     },
+     {
+      "rank": 8,
+      "nom": "Anthony Turgis",
+      "pcs_id": "Anthony_Turgis"
+     },
+     {
+      "rank": 9,
+      "nom": "Milan Fretin",
+      "pcs_id": "Milan_Fretin"
+     },
+     {
+      "rank": 10,
+      "nom": "Isaac del Toro",
+      "pcs_id": "Isaac_del_Toro"
+     }
+    ],
+    "mont": [
+     {
+      "rank": 1,
+      "nom": "Tadej Pogačar",
+      "pcs_id": "Tadej_Pogačar"
+     },
+     {
+      "rank": 2,
+      "nom": "Valentin Paret-Peintre",
+      "pcs_id": "Valentin_Paret-Peintre"
+     },
+     {
+      "rank": 3,
+      "nom": "Richard Carapaz",
+      "pcs_id": "Richard_Carapaz"
+     },
+     {
+      "rank": 4,
+      "nom": "Paul Seixas",
+      "pcs_id": "Paul_Seixas"
+     },
+     {
+      "rank": 5,
+      "nom": "Remco Evenepoel",
+      "pcs_id": "Remco_Evenepoel"
+     },
+     {
+      "rank": 6,
+      "nom": "Isaac del Toro",
+      "pcs_id": "Isaac_del_Toro"
+     },
+     {
+      "rank": 7,
+      "nom": "Tom Pidcock",
+      "pcs_id": "Tom_Pidcock"
+     },
+     {
+      "rank": 8,
+      "nom": "Lenny Martinez",
+      "pcs_id": "Lenny_Martinez_(cyclist)"
+     },
+     {
+      "rank": 9,
+      "nom": "Florian Lipowitz",
+      "pcs_id": "Florian_Lipowitz"
+     },
+     {
+      "rank": 10,
+      "nom": "Nicolas Prodhomme",
+      "pcs_id": "Nicolas_Prodhomme"
+     }
+    ]
+   }
   },
   "16": {
    "res": [
@@ -1996,7 +4100,130 @@
      "nom": "Yannis Voisard",
      "equipe": "Tudor Pro Cycling Team"
     }
-   ]
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Mads_Pedersen",
+     "nom": "Mads Pedersen"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Tadej_Pogačar",
+     "nom": "Tadej Pogačar"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Isaac_del_Toro",
+     "nom": "Isaac del Toro"
+    }
+   },
+   "annexes": {
+    "pts": [
+     {
+      "rank": 1,
+      "nom": "Mads Pedersen",
+      "pcs_id": "Mads_Pedersen"
+     },
+     {
+      "rank": 2,
+      "nom": "Jasper Philipsen",
+      "pcs_id": "Jasper_Philipsen"
+     },
+     {
+      "rank": 3,
+      "nom": "Biniam Girmay",
+      "pcs_id": "Biniam_Girmay"
+     },
+     {
+      "rank": 4,
+      "nom": "Max Kanter",
+      "pcs_id": "Max_Kanter"
+     },
+     {
+      "rank": 5,
+      "nom": "Olav Kooij",
+      "pcs_id": "Olav_Kooij"
+     },
+     {
+      "rank": 6,
+      "nom": "Tadej Pogačar",
+      "pcs_id": "Tadej_Pogačar"
+     },
+     {
+      "rank": 7,
+      "nom": "Søren Wærenskjold",
+      "pcs_id": "Søren_Wærenskjold"
+     },
+     {
+      "rank": 8,
+      "nom": "Anthony Turgis",
+      "pcs_id": "Anthony_Turgis"
+     },
+     {
+      "rank": 9,
+      "nom": "Isaac del Toro",
+      "pcs_id": "Isaac_del_Toro"
+     },
+     {
+      "rank": 10,
+      "nom": "Remco Evenepoel",
+      "pcs_id": "Remco_Evenepoel"
+     }
+    ],
+    "mont": [
+     {
+      "rank": 1,
+      "nom": "Tadej Pogačar",
+      "pcs_id": "Tadej_Pogačar"
+     },
+     {
+      "rank": 2,
+      "nom": "Valentin Paret-Peintre",
+      "pcs_id": "Valentin_Paret-Peintre"
+     },
+     {
+      "rank": 3,
+      "nom": "Richard Carapaz",
+      "pcs_id": "Richard_Carapaz"
+     },
+     {
+      "rank": 4,
+      "nom": "Remco Evenepoel",
+      "pcs_id": "Remco_Evenepoel"
+     },
+     {
+      "rank": 5,
+      "nom": "Paul Seixas",
+      "pcs_id": "Paul_Seixas"
+     },
+     {
+      "rank": 6,
+      "nom": "Isaac del Toro",
+      "pcs_id": "Isaac_del_Toro"
+     },
+     {
+      "rank": 7,
+      "nom": "Lenny Martinez",
+      "pcs_id": "Lenny_Martinez_(cyclist)"
+     },
+     {
+      "rank": 8,
+      "nom": "Tom Pidcock",
+      "pcs_id": "Tom_Pidcock"
+     },
+     {
+      "rank": 9,
+      "nom": "Nicolas Prodhomme",
+      "pcs_id": "Nicolas_Prodhomme"
+     },
+     {
+      "rank": 10,
+      "nom": "Alex Baudin",
+      "pcs_id": "Alex_Baudin"
+     }
+    ]
+   }
   },
   "17": {
    "res": [
@@ -2059,6 +4286,36 @@
      "pcs_id": "Aaron_Gate",
      "nom": "Aaron Gate",
      "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 11,
+     "nom": "Mathieu van der Poel",
+     "pcs_id": "Mathieu_van_der_Poel",
+     "equipe": "Alpecin–Premier Tech"
+    },
+    {
+     "rank": 12,
+     "nom": "Hugo Page",
+     "pcs_id": "Hugo_Page",
+     "equipe": "Cofidis"
+    },
+    {
+     "rank": 13,
+     "nom": "Matej Mohorič",
+     "pcs_id": "Matej_Mohorič",
+     "equipe": "Team Bahrain Victorious"
+    },
+    {
+     "rank": 14,
+     "nom": "Jordan Jegat",
+     "pcs_id": "Jordan_Jegat",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 15,
+     "nom": "Abel Balderstone",
+     "pcs_id": "Abel_Balderstone",
+     "equipe": "Caja Rural–Seguros RGA"
     }
    ],
    "cg": [
@@ -2122,7 +4379,135 @@
      "nom": "Yannis Voisard",
      "equipe": "Tudor Pro Cycling Team"
     }
-   ]
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Mads_Pedersen",
+     "nom": "Mads Pedersen"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Tadej_Pogačar",
+     "nom": "Tadej Pogačar"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Isaac_del_Toro",
+     "nom": "Isaac del Toro"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "Mads_Pedersen",
+     "nom": "Mads Pedersen"
+    }
+   },
+   "annexes": {
+    "pts": [
+     {
+      "rank": 1,
+      "nom": "Mads Pedersen",
+      "pcs_id": "Mads_Pedersen"
+     },
+     {
+      "rank": 2,
+      "nom": "Jasper Philipsen",
+      "pcs_id": "Jasper_Philipsen"
+     },
+     {
+      "rank": 3,
+      "nom": "Biniam Girmay",
+      "pcs_id": "Biniam_Girmay"
+     },
+     {
+      "rank": 4,
+      "nom": "Max Kanter",
+      "pcs_id": "Max_Kanter"
+     },
+     {
+      "rank": 5,
+      "nom": "Olav Kooij",
+      "pcs_id": "Olav_Kooij"
+     },
+     {
+      "rank": 6,
+      "nom": "Tadej Pogačar",
+      "pcs_id": "Tadej_Pogačar"
+     },
+     {
+      "rank": 7,
+      "nom": "Søren Wærenskjold",
+      "pcs_id": "Søren_Wærenskjold"
+     },
+     {
+      "rank": 8,
+      "nom": "Anthony Turgis",
+      "pcs_id": "Anthony_Turgis"
+     },
+     {
+      "rank": 9,
+      "nom": "Isaac del Toro",
+      "pcs_id": "Isaac_del_Toro"
+     },
+     {
+      "rank": 10,
+      "nom": "Remco Evenepoel",
+      "pcs_id": "Remco_Evenepoel"
+     }
+    ],
+    "mont": [
+     {
+      "rank": 1,
+      "nom": "Tadej Pogačar",
+      "pcs_id": "Tadej_Pogačar"
+     },
+     {
+      "rank": 2,
+      "nom": "Valentin Paret-Peintre",
+      "pcs_id": "Valentin_Paret-Peintre"
+     },
+     {
+      "rank": 3,
+      "nom": "Richard Carapaz",
+      "pcs_id": "Richard_Carapaz"
+     },
+     {
+      "rank": 4,
+      "nom": "Remco Evenepoel",
+      "pcs_id": "Remco_Evenepoel"
+     },
+     {
+      "rank": 5,
+      "nom": "Paul Seixas",
+      "pcs_id": "Paul_Seixas"
+     },
+     {
+      "rank": 6,
+      "nom": "Isaac del Toro",
+      "pcs_id": "Isaac_del_Toro"
+     },
+     {
+      "rank": 7,
+      "nom": "Lenny Martinez",
+      "pcs_id": "Lenny_Martinez_(cyclist)"
+     },
+     {
+      "rank": 8,
+      "nom": "Tom Pidcock",
+      "pcs_id": "Tom_Pidcock"
+     },
+     {
+      "rank": 9,
+      "nom": "Nicolas Prodhomme",
+      "pcs_id": "Nicolas_Prodhomme"
+     },
+     {
+      "rank": 10,
+      "nom": "Alex Baudin",
+      "pcs_id": "Alex_Baudin"
+     }
+    ]
+   }
   },
   "18": {
    "res": [
@@ -2248,7 +4633,135 @@
      "nom": "Richard Carapaz",
      "equipe": "EF Education–EasyPost"
     }
-   ]
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Mads_Pedersen",
+     "nom": "Mads Pedersen"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Tadej_Pogačar",
+     "nom": "Tadej Pogačar"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Isaac_del_Toro",
+     "nom": "Isaac del Toro"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "Richard_Carapaz",
+     "nom": "Richard Carapaz"
+    }
+   },
+   "annexes": {
+    "pts": [
+     {
+      "rank": 1,
+      "nom": "Mads Pedersen",
+      "pcs_id": "Mads_Pedersen"
+     },
+     {
+      "rank": 2,
+      "nom": "Jasper Philipsen",
+      "pcs_id": "Jasper_Philipsen"
+     },
+     {
+      "rank": 3,
+      "nom": "Biniam Girmay",
+      "pcs_id": "Biniam_Girmay"
+     },
+     {
+      "rank": 4,
+      "nom": "Max Kanter",
+      "pcs_id": "Max_Kanter"
+     },
+     {
+      "rank": 5,
+      "nom": "Olav Kooij",
+      "pcs_id": "Olav_Kooij"
+     },
+     {
+      "rank": 6,
+      "nom": "Tadej Pogačar",
+      "pcs_id": "Tadej_Pogačar"
+     },
+     {
+      "rank": 7,
+      "nom": "Søren Wærenskjold",
+      "pcs_id": "Søren_Wærenskjold"
+     },
+     {
+      "rank": 8,
+      "nom": "Mauro Schmid",
+      "pcs_id": "Mauro_Schmid"
+     },
+     {
+      "rank": 9,
+      "nom": "Remco Evenepoel",
+      "pcs_id": "Remco_Evenepoel"
+     },
+     {
+      "rank": 10,
+      "nom": "Anthony Turgis",
+      "pcs_id": "Anthony_Turgis"
+     }
+    ],
+    "mont": [
+     {
+      "rank": 1,
+      "nom": "Tadej Pogačar",
+      "pcs_id": "Tadej_Pogačar"
+     },
+     {
+      "rank": 2,
+      "nom": "Valentin Paret-Peintre",
+      "pcs_id": "Valentin_Paret-Peintre"
+     },
+     {
+      "rank": 3,
+      "nom": "Richard Carapaz",
+      "pcs_id": "Richard_Carapaz"
+     },
+     {
+      "rank": 4,
+      "nom": "Remco Evenepoel",
+      "pcs_id": "Remco_Evenepoel"
+     },
+     {
+      "rank": 5,
+      "nom": "Paul Seixas",
+      "pcs_id": "Paul_Seixas"
+     },
+     {
+      "rank": 6,
+      "nom": "Isaac del Toro",
+      "pcs_id": "Isaac_del_Toro"
+     },
+     {
+      "rank": 7,
+      "nom": "Lenny Martinez",
+      "pcs_id": "Lenny_Martinez_(cyclist)"
+     },
+     {
+      "rank": 8,
+      "nom": "Mauro Schmid",
+      "pcs_id": "Mauro_Schmid"
+     },
+     {
+      "rank": 9,
+      "nom": "Tom Pidcock",
+      "pcs_id": "Tom_Pidcock"
+     },
+     {
+      "rank": 10,
+      "nom": "Tobias Johannessen",
+      "pcs_id": ""
+     }
+    ]
+   }
   },
   "19": {
    "res": [
@@ -2374,7 +4887,135 @@
      "nom": "Jordan Jegat",
      "equipe": "Team TotalEnergies"
     }
-   ]
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Mads_Pedersen",
+     "nom": "Mads Pedersen"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Richard_Carapaz",
+     "nom": "Richard Carapaz"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Isaac_del_Toro",
+     "nom": "Isaac del Toro"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "Richard_Carapaz",
+     "nom": "Richard Carapaz"
+    }
+   },
+   "annexes": {
+    "pts": [
+     {
+      "rank": 1,
+      "nom": "Mads Pedersen",
+      "pcs_id": "Mads_Pedersen"
+     },
+     {
+      "rank": 2,
+      "nom": "Jasper Philipsen",
+      "pcs_id": "Jasper_Philipsen"
+     },
+     {
+      "rank": 3,
+      "nom": "Biniam Girmay",
+      "pcs_id": "Biniam_Girmay"
+     },
+     {
+      "rank": 4,
+      "nom": "Max Kanter",
+      "pcs_id": "Max_Kanter"
+     },
+     {
+      "rank": 5,
+      "nom": "Olav Kooij",
+      "pcs_id": "Olav_Kooij"
+     },
+     {
+      "rank": 6,
+      "nom": "Tadej Pogačar",
+      "pcs_id": "Tadej_Pogačar"
+     },
+     {
+      "rank": 7,
+      "nom": "Søren Wærenskjold",
+      "pcs_id": "Søren_Wærenskjold"
+     },
+     {
+      "rank": 8,
+      "nom": "Remco Evenepoel",
+      "pcs_id": "Remco_Evenepoel"
+     },
+     {
+      "rank": 9,
+      "nom": "Isaac del Toro",
+      "pcs_id": "Isaac_del_Toro"
+     },
+     {
+      "rank": 10,
+      "nom": "Mauro Schmid",
+      "pcs_id": "Mauro_Schmid"
+     }
+    ],
+    "mont": [
+     {
+      "rank": 1,
+      "nom": "Richard Carapaz",
+      "pcs_id": "Richard_Carapaz"
+     },
+     {
+      "rank": 2,
+      "nom": "Tadej Pogačar",
+      "pcs_id": "Tadej_Pogačar"
+     },
+     {
+      "rank": 3,
+      "nom": "Valentin Paret-Peintre",
+      "pcs_id": "Valentin_Paret-Peintre"
+     },
+     {
+      "rank": 4,
+      "nom": "Remco Evenepoel",
+      "pcs_id": "Remco_Evenepoel"
+     },
+     {
+      "rank": 5,
+      "nom": "Lenny Martinez",
+      "pcs_id": "Lenny_Martinez_(cyclist)"
+     },
+     {
+      "rank": 6,
+      "nom": "Isaac del Toro",
+      "pcs_id": "Isaac_del_Toro"
+     },
+     {
+      "rank": 7,
+      "nom": "Paul Seixas",
+      "pcs_id": "Paul_Seixas"
+     },
+     {
+      "rank": 8,
+      "nom": "Tobias Johannessen",
+      "pcs_id": ""
+     },
+     {
+      "rank": 9,
+      "nom": "Mauro Schmid",
+      "pcs_id": "Mauro_Schmid"
+     },
+     {
+      "rank": 10,
+      "nom": "Tom Pidcock",
+      "pcs_id": "Tom_Pidcock"
+     }
+    ]
+   }
   },
   "20": {
    "res": [
@@ -2437,6 +5078,36 @@
      "pcs_id": "Paul_Seixas",
      "nom": "Paul Seixas",
      "equipe": "Decathlon CMA CGM"
+    },
+    {
+     "rank": 11,
+     "nom": "Tobias Johannessen",
+     "pcs_id": "",
+     "equipe": ""
+    },
+    {
+     "rank": 12,
+     "nom": "Matthew Riccitello",
+     "pcs_id": "Matthew_Riccitello",
+     "equipe": "Decathlon CMA CGM"
+    },
+    {
+     "rank": 13,
+     "nom": "Nicolas Prodhomme",
+     "pcs_id": "Nicolas_Prodhomme",
+     "equipe": "Decathlon CMA CGM"
+    },
+    {
+     "rank": 14,
+     "nom": "Tiesj Benoot",
+     "pcs_id": "Tiesj_Benoot",
+     "equipe": "Decathlon CMA CGM"
+    },
+    {
+     "rank": 15,
+     "nom": "Davide Piganzoli",
+     "pcs_id": "Davide_Piganzoli",
+     "equipe": "Visma–Lease a Bike"
     }
    ],
    "cg": [
@@ -2500,7 +5171,135 @@
      "nom": "Jordan Jegat",
      "equipe": "Team TotalEnergies"
     }
-   ]
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Mads_Pedersen",
+     "nom": "Mads Pedersen"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Richard_Carapaz",
+     "nom": "Richard Carapaz"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Isaac_del_Toro",
+     "nom": "Isaac del Toro"
+    },
+    "combatif": {
+     "rank": 1,
+     "pcs_id": "Sepp_Kuss",
+     "nom": "Sepp Kuss"
+    }
+   },
+   "annexes": {
+    "pts": [
+     {
+      "rank": 1,
+      "nom": "Mads Pedersen",
+      "pcs_id": "Mads_Pedersen"
+     },
+     {
+      "rank": 2,
+      "nom": "Jasper Philipsen",
+      "pcs_id": "Jasper_Philipsen"
+     },
+     {
+      "rank": 3,
+      "nom": "Biniam Girmay",
+      "pcs_id": "Biniam_Girmay"
+     },
+     {
+      "rank": 4,
+      "nom": "Max Kanter",
+      "pcs_id": "Max_Kanter"
+     },
+     {
+      "rank": 5,
+      "nom": "Olav Kooij",
+      "pcs_id": "Olav_Kooij"
+     },
+     {
+      "rank": 6,
+      "nom": "Tadej Pogačar",
+      "pcs_id": "Tadej_Pogačar"
+     },
+     {
+      "rank": 7,
+      "nom": "Søren Wærenskjold",
+      "pcs_id": "Søren_Wærenskjold"
+     },
+     {
+      "rank": 8,
+      "nom": "Remco Evenepoel",
+      "pcs_id": "Remco_Evenepoel"
+     },
+     {
+      "rank": 9,
+      "nom": "Isaac del Toro",
+      "pcs_id": "Isaac_del_Toro"
+     },
+     {
+      "rank": 10,
+      "nom": "Tobias Johannessen",
+      "pcs_id": ""
+     }
+    ],
+    "mont": [
+     {
+      "rank": 1,
+      "nom": "Richard Carapaz",
+      "pcs_id": "Richard_Carapaz"
+     },
+     {
+      "rank": 2,
+      "nom": "Tadej Pogačar",
+      "pcs_id": "Tadej_Pogačar"
+     },
+     {
+      "rank": 3,
+      "nom": "Valentin Paret-Peintre",
+      "pcs_id": "Valentin_Paret-Peintre"
+     },
+     {
+      "rank": 4,
+      "nom": "Sepp Kuss",
+      "pcs_id": "Sepp_Kuss"
+     },
+     {
+      "rank": 5,
+      "nom": "Remco Evenepoel",
+      "pcs_id": "Remco_Evenepoel"
+     },
+     {
+      "rank": 6,
+      "nom": "Lenny Martinez",
+      "pcs_id": "Lenny_Martinez_(cyclist)"
+     },
+     {
+      "rank": 7,
+      "nom": "Isaac del Toro",
+      "pcs_id": "Isaac_del_Toro"
+     },
+     {
+      "rank": 8,
+      "nom": "Paul Seixas",
+      "pcs_id": "Paul_Seixas"
+     },
+     {
+      "rank": 9,
+      "nom": "Tobias Johannessen",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "Jai Hindley",
+      "pcs_id": "Jai_Hindley"
+     }
+    ]
+   }
   },
   "21": {
    "res": [
@@ -2563,6 +5362,36 @@
      "pcs_id": "Clément_Russo",
      "nom": "Clément Russo",
      "equipe": "Groupama–FDJ United"
+    },
+    {
+     "rank": 11,
+     "nom": "Biniam Girmay",
+     "pcs_id": "Biniam_Girmay",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 12,
+     "nom": "Jasper Stuyven",
+     "pcs_id": "Jasper_Stuyven",
+     "equipe": "Soudal–Quick-Step"
+    },
+    {
+     "rank": 13,
+     "nom": "Michael Matthews",
+     "pcs_id": "Michael_Matthews_(cyclist)",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 14,
+     "nom": "Filippo Ganna",
+     "pcs_id": "Filippo_Ganna",
+     "equipe": "Netcompany INEOS"
+    },
+    {
+     "rank": 15,
+     "nom": "Huub Artz",
+     "pcs_id": "Huub_Artz",
+     "equipe": "Lotto–Intermarché"
     }
    ],
    "cg": [
@@ -2626,7 +5455,130 @@
      "nom": "Jordan Jegat",
      "equipe": "Team TotalEnergies"
     }
-   ]
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Mads_Pedersen",
+     "nom": "Mads Pedersen"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Richard_Carapaz",
+     "nom": "Richard Carapaz"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Isaac_del_Toro",
+     "nom": "Isaac del Toro"
+    }
+   },
+   "annexes": {
+    "pts": [
+     {
+      "rank": 1,
+      "nom": "Mads Pedersen",
+      "pcs_id": "Mads_Pedersen"
+     },
+     {
+      "rank": 2,
+      "nom": "Jasper Philipsen",
+      "pcs_id": "Jasper_Philipsen"
+     },
+     {
+      "rank": 3,
+      "nom": "Biniam Girmay",
+      "pcs_id": "Biniam_Girmay"
+     },
+     {
+      "rank": 4,
+      "nom": "Max Kanter",
+      "pcs_id": "Max_Kanter"
+     },
+     {
+      "rank": 5,
+      "nom": "Olav Kooij",
+      "pcs_id": "Olav_Kooij"
+     },
+     {
+      "rank": 6,
+      "nom": "Tadej Pogačar",
+      "pcs_id": "Tadej_Pogačar"
+     },
+     {
+      "rank": 7,
+      "nom": "Søren Wærenskjold",
+      "pcs_id": "Søren_Wærenskjold"
+     },
+     {
+      "rank": 8,
+      "nom": "Remco Evenepoel",
+      "pcs_id": "Remco_Evenepoel"
+     },
+     {
+      "rank": 9,
+      "nom": "Isaac del Toro",
+      "pcs_id": "Isaac_del_Toro"
+     },
+     {
+      "rank": 10,
+      "nom": "Anthony Turgis",
+      "pcs_id": "Anthony_Turgis"
+     }
+    ],
+    "mont": [
+     {
+      "rank": 1,
+      "nom": "Richard Carapaz",
+      "pcs_id": "Richard_Carapaz"
+     },
+     {
+      "rank": 2,
+      "nom": "Tadej Pogačar",
+      "pcs_id": "Tadej_Pogačar"
+     },
+     {
+      "rank": 3,
+      "nom": "Valentin Paret-Peintre",
+      "pcs_id": "Valentin_Paret-Peintre"
+     },
+     {
+      "rank": 4,
+      "nom": "Sepp Kuss",
+      "pcs_id": "Sepp_Kuss"
+     },
+     {
+      "rank": 5,
+      "nom": "Remco Evenepoel",
+      "pcs_id": "Remco_Evenepoel"
+     },
+     {
+      "rank": 6,
+      "nom": "Lenny Martinez",
+      "pcs_id": "Lenny_Martinez_(cyclist)"
+     },
+     {
+      "rank": 7,
+      "nom": "Isaac del Toro",
+      "pcs_id": "Isaac_del_Toro"
+     },
+     {
+      "rank": 8,
+      "nom": "Paul Seixas",
+      "pcs_id": "Paul_Seixas"
+     },
+     {
+      "rank": 9,
+      "nom": "Tobias Johannessen",
+      "pcs_id": ""
+     },
+     {
+      "rank": 10,
+      "nom": "Jai Hindley",
+      "pcs_id": "Jai_Hindley"
+     }
+    ]
+   }
   }
  },
  "finals": {
@@ -2877,6 +5829,13 @@
     "nom": "Kévin Vauquelin",
     "equipe": "Netcompany INEOS"
    }
+  ],
+  "super": [
+   {
+    "rank": 1,
+    "pcs_id": "Richard_Carapaz",
+    "nom": "Richard Carapaz"
+   }
   ]
  },
  "result": [],
@@ -2899,7 +5858,8 @@
   {
    "pcs_id": "Brandon_McNulty",
    "nom": "Brandon McNulty",
-   "equipe": "UAE Team Emirates XRG"
+   "equipe": "UAE Team Emirates XRG",
+   "out": 19
   },
   {
    "pcs_id": "Nils_Politt",
@@ -2924,12 +5884,14 @@
   {
    "pcs_id": "Jonas_Vingegaard",
    "nom": "Jonas Vingegaard",
-   "equipe": "Visma–Lease a Bike"
+   "equipe": "Visma–Lease a Bike",
+   "out": 16
   },
   {
    "pcs_id": "Edoardo_Affini",
    "nom": "Edoardo Affini",
-   "equipe": "Visma–Lease a Bike"
+   "equipe": "Visma–Lease a Bike",
+   "out": 20
   },
   {
    "pcs_id": "Bruno_Armirail",
@@ -2984,7 +5946,8 @@
   {
    "pcs_id": "Florian_Lipowitz",
    "nom": "Florian Lipowitz",
-   "equipe": "Red Bull–Bora–Hansgrohe"
+   "equipe": "Red Bull–Bora–Hansgrohe",
+   "out": 17
   },
   {
    "pcs_id": "Jan_Tratnik",
@@ -3244,7 +6207,8 @@
   {
    "pcs_id": "Tim_Merlier",
    "nom": "Tim Merlier",
-   "equipe": "Soudal–Quick-Step"
+   "equipe": "Soudal–Quick-Step",
+   "out": 16
   },
   {
    "pcs_id": "Pascal_Eenkhoorn",
@@ -3269,12 +6233,14 @@
   {
    "pcs_id": "Bert_Van_Lerberghe",
    "nom": "Bert Van Lerberghe",
-   "equipe": "Soudal–Quick-Step"
+   "equipe": "Soudal–Quick-Step",
+   "out": 7
   },
   {
    "pcs_id": "Ilan_Van_Wilder",
    "nom": "Ilan Van Wilder",
-   "equipe": "Soudal–Quick-Step"
+   "equipe": "Soudal–Quick-Step",
+   "out": 21
   },
   {
    "pcs_id": "Louis_Vervaeke",
@@ -3289,7 +6255,8 @@
   {
    "pcs_id": "Ramses_Debruyne",
    "nom": "Ramses Debruyne",
-   "equipe": "Alpecin–Premier Tech"
+   "equipe": "Alpecin–Premier Tech",
+   "out": 14
   },
   {
    "pcs_id": "Silvan_Dillier",
@@ -3329,7 +6296,8 @@
   {
    "pcs_id": "Pascal_Ackermann",
    "nom": "Pascal Ackermann",
-   "equipe": "Team Jayco–AlUla"
+   "equipe": "Team Jayco–AlUla",
+   "out": 21
   },
   {
    "pcs_id": "Luke_Durbridge",
@@ -3349,7 +6317,8 @@
   {
    "pcs_id": "Kelland_O'Brien",
    "nom": "Kelland O'Brien",
-   "equipe": "Team Jayco–AlUla"
+   "equipe": "Team Jayco–AlUla",
+   "out": 5
   },
   {
    "pcs_id": "Luke_Plapp",
@@ -3374,7 +6343,8 @@
   {
    "pcs_id": "Anthon_Charmig",
    "nom": "Anthon Charmig",
-   "equipe": "Uno-X Mobility"
+   "equipe": "Uno-X Mobility",
+   "out": 15
   },
   {
    "pcs_id": "Magnus_Cort",
@@ -3394,7 +6364,8 @@
   {
    "pcs_id": "Torstein_Træen",
    "nom": "Torstein Træen",
-   "equipe": "Uno-X Mobility"
+   "equipe": "Uno-X Mobility",
+   "out": 7
   },
   {
    "pcs_id": "Søren_Wærenskjold",
@@ -3439,12 +6410,14 @@
   {
    "pcs_id": "Tom_Van_Asbroeck",
    "nom": "Tom Van Asbroeck",
-   "equipe": "NSN Cycling Team"
+   "equipe": "NSN Cycling Team",
+   "out": 16
   },
   {
    "pcs_id": "Cian_Uijtdebroeks",
    "nom": "Cian Uijtdebroeks",
-   "equipe": "Movistar Team"
+   "equipe": "Movistar Team",
+   "out": 7
   },
   {
    "pcs_id": "Pablo_Castrillo",
@@ -3479,12 +6452,14 @@
   {
    "pcs_id": "Einer_Rubio",
    "nom": "Einer Rubio",
-   "equipe": "Movistar Team"
+   "equipe": "Movistar Team",
+   "out": 20
   },
   {
    "pcs_id": "Arnaud_De_Lie",
    "nom": "Arnaud De Lie",
-   "equipe": "Lotto–Intermarché"
+   "equipe": "Lotto–Intermarché",
+   "out": 4
   },
   {
    "pcs_id": "Huub_Artz",
@@ -3494,12 +6469,14 @@
   {
    "pcs_id": "Jenno_Berckmoes",
    "nom": "Jenno Berckmoes",
-   "equipe": "Lotto–Intermarché"
+   "equipe": "Lotto–Intermarché",
+   "out": 13
   },
   {
    "pcs_id": "Lars_Craps",
    "nom": "Lars Craps",
-   "equipe": "Lotto–Intermarché"
+   "equipe": "Lotto–Intermarché",
+   "out": 16
   },
   {
    "pcs_id": "Liam_Slock",
@@ -3574,7 +6551,8 @@
   {
    "pcs_id": "Chris_Harper_(cyclist)",
    "nom": "Chris Harper",
-   "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team",
+   "out": 11
   },
   {
    "pcs_id": "Quinten_Hermans",
@@ -3609,7 +6587,8 @@
   {
    "pcs_id": "Clément_Berthet",
    "nom": "Clément Berthet",
-   "equipe": "Groupama–FDJ United"
+   "equipe": "Groupama–FDJ United",
+   "out": 2
   },
   {
    "pcs_id": "Clément_Braz_Afonso",
@@ -3649,7 +6628,8 @@
   {
    "pcs_id": "Arvid_de_Kleijn",
    "nom": "Arvid de Kleijn",
-   "equipe": "Tudor Pro Cycling Team"
+   "equipe": "Tudor Pro Cycling Team",
+   "out": 7
   },
   {
    "pcs_id": "Marco_Haller_(cyclist)",
@@ -3674,7 +6654,8 @@
   {
    "pcs_id": "Matteo_Trentin",
    "nom": "Matteo Trentin",
-   "equipe": "Tudor Pro Cycling Team"
+   "equipe": "Tudor Pro Cycling Team",
+   "out": 10
   },
   {
    "pcs_id": "Yannis_Voisard",
@@ -3729,7 +6710,8 @@
   {
    "pcs_id": "Frits_Biesterbos",
    "nom": "Frits Biesterbos",
-   "equipe": "Team Picnic–PostNL"
+   "equipe": "Team Picnic–PostNL",
+   "out": 13
   },
   {
    "pcs_id": "Pavel_Bittner",
@@ -3764,7 +6746,8 @@
   {
    "pcs_id": "Fernando_Gaviria",
    "nom": "Fernando Gaviria",
-   "equipe": "Caja Rural–Seguros RGA"
+   "equipe": "Caja Rural–Seguros RGA",
+   "out": 13
   },
   {
    "pcs_id": "Abel_Balderstone",
@@ -3779,7 +6762,8 @@
   {
    "pcs_id": "Alex_Molenaar",
    "nom": "Alex Molenaar",
-   "equipe": "Caja Rural–Seguros RGA"
+   "equipe": "Caja Rural–Seguros RGA",
+   "out": 6
   },
   {
    "pcs_id": "Joel_Nicolau",
@@ -3799,7 +6783,8 @@
   {
    "pcs_id": "José_Félix_Parra",
    "nom": "José Félix Parra",
-   "equipe": "Caja Rural–Seguros RGA"
+   "equipe": "Caja Rural–Seguros RGA",
+   "out": 18
   }
  ]
 }

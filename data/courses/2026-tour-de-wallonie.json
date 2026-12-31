@@ -1,0 +1,1659 @@
+{
+ "id": "2026-tour-de-wallonie",
+ "nom": "Tour de Wallonie 2026",
+ "stages": {
+  "1": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Jordi_Meeus",
+     "nom": "Jordi Meeus",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Anders_Foldager",
+     "nom": "Anders Foldager",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Kim_Heiduk",
+     "nom": "Kim Heiduk",
+     "equipe": "Netcompany INEOS"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Ben_Oliver_(cyclist)",
+     "nom": "Ben Oliver",
+     "equipe": "Modern Adventure Pro Cycling"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Milan_Menten",
+     "nom": "Milan Menten",
+     "equipe": "Lotto–Intermarché"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Liam_Slock",
+     "nom": "Liam Slock",
+     "equipe": "Lotto–Intermarché"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Joppe_Heremans",
+     "nom": "Joppe Heremans",
+     "equipe": "Van Rysel–Roubaix"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Niels_Vandeputte",
+     "nom": "Niels Vandeputte",
+     "equipe": "Alpecin–Premier Tech"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Natnael_Tesfatsion",
+     "nom": "Natnael Tesfatsion",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Carlos_Canal",
+     "nom": "Carlos Canal",
+     "equipe": "Movistar Team"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Jordi_Meeus",
+     "nom": "Jordi Meeus",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Anders_Foldager",
+     "nom": "Anders Foldager",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Kim_Heiduk",
+     "nom": "Kim Heiduk",
+     "equipe": "Netcompany INEOS"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Krists_Neilands",
+     "nom": "Krists Neilands",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Ben_Oliver_(cyclist)",
+     "nom": "Ben Oliver",
+     "equipe": "Modern Adventure Pro Cycling"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Milan_Menten",
+     "nom": "Milan Menten",
+     "equipe": "Lotto–Intermarché"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Liam_Slock",
+     "nom": "Liam Slock",
+     "equipe": "Lotto–Intermarché"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Joppe_Heremans",
+     "nom": "Joppe Heremans",
+     "equipe": "Van Rysel–Roubaix"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Niels_Vandeputte",
+     "nom": "Niels Vandeputte",
+     "equipe": "Alpecin–Premier Tech"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Natnael_Tesfatsion",
+     "nom": "Natnael Tesfatsion",
+     "equipe": "Movistar Team"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Jordi_Meeus",
+     "nom": "Jordi Meeus"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Samuel Flórez"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Joppe_Heremans",
+     "nom": "Joppe Heremans"
+    }
+   }
+  },
+  "2": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Ben_Oliver_(cyclist)",
+     "nom": "Ben Oliver",
+     "equipe": "Modern Adventure Pro Cycling"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "",
+     "nom": "Yorben Lauryssen",
+     "equipe": "Tarteletto–Isorex"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Riley_Sheehan",
+     "nom": "Riley Sheehan",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Sente_Sentjens",
+     "nom": "Sente Sentjens",
+     "equipe": "Alpecin–Premier Tech"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Jordi_Meeus",
+     "nom": "Jordi Meeus",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Arnaud_De_Lie",
+     "nom": "Arnaud De Lie",
+     "equipe": "Lotto–Intermarché"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Tom_Crabbe",
+     "nom": "Tom Crabbe",
+     "equipe": "Team Flanders–Baloise"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Daan Depuydt",
+     "equipe": "Baloise Verzekeringen–Het Poetsbureau Lions"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Kim_Heiduk",
+     "nom": "Kim Heiduk",
+     "equipe": "Netcompany INEOS"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "",
+     "nom": "Kilian Théot",
+     "equipe": "Van Rysel–Roubaix"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Ben_Oliver_(cyclist)",
+     "nom": "Ben Oliver",
+     "equipe": "Modern Adventure Pro Cycling"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Jordi_Meeus",
+     "nom": "Jordi Meeus",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Asbjørn_Hellemose",
+     "nom": "Asbjørn Hellemose",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Kim_Heiduk",
+     "nom": "Kim Heiduk",
+     "equipe": "Netcompany INEOS"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Anders_Foldager",
+     "nom": "Anders Foldager",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "",
+     "nom": "Yorben Lauryssen",
+     "equipe": "Tarteletto–Isorex"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Riley_Sheehan",
+     "nom": "Riley Sheehan",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Krists_Neilands",
+     "nom": "Krists Neilands",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Tom_Crabbe",
+     "nom": "Tom Crabbe",
+     "equipe": "Team Flanders–Baloise"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Liam_Slock",
+     "nom": "Liam Slock",
+     "equipe": "Lotto–Intermarché"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Ben_Oliver_(cyclist)",
+     "nom": "Ben Oliver"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Samuel Flórez"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Tom_Crabbe",
+     "nom": "Tom Crabbe"
+    }
+   }
+  },
+  "3": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Laurence_Pithie",
+     "nom": "Laurence Pithie",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Kim_Heiduk",
+     "nom": "Kim Heiduk",
+     "equipe": "Netcompany INEOS"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Krists_Neilands",
+     "nom": "Krists Neilands",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Axel_Laurance",
+     "nom": "Axel Laurance",
+     "equipe": "Netcompany INEOS"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Danny_van_Poppel",
+     "nom": "Danny van Poppel",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "",
+     "nom": "Halvor Dolven",
+     "equipe": "Lotto–Intermarché"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Florian_Sénéchal",
+     "nom": "Florian Sénéchal",
+     "equipe": "Alpecin–Premier Tech"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Adrien_Boichis",
+     "nom": "Adrien Boichis",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "",
+     "nom": "Noah Ramsay",
+     "equipe": "Alpecin–Premier Tech"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Jordi_Meeus",
+     "nom": "Jordi Meeus",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Kim_Heiduk",
+     "nom": "Kim Heiduk",
+     "equipe": "Netcompany INEOS"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Jordi_Meeus",
+     "nom": "Jordi Meeus",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Ben_Oliver_(cyclist)",
+     "nom": "Ben Oliver",
+     "equipe": "Modern Adventure Pro Cycling"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Laurence_Pithie",
+     "nom": "Laurence Pithie",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Asbjørn_Hellemose",
+     "nom": "Asbjørn Hellemose",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Anders_Foldager",
+     "nom": "Anders Foldager",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Krists_Neilands",
+     "nom": "Krists Neilands",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Senne Thonnon",
+     "equipe": "Team Flanders–Baloise"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Riley_Sheehan",
+     "nom": "Riley Sheehan",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Tom_Crabbe",
+     "nom": "Tom Crabbe",
+     "equipe": "Team Flanders–Baloise"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Kim_Heiduk",
+     "nom": "Kim Heiduk"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Senne Thonnon"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Laurence_Pithie",
+     "nom": "Laurence Pithie"
+    }
+   }
+  },
+  "4": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Arnaud_De_Lie",
+     "nom": "Arnaud De Lie",
+     "equipe": "Lotto–Intermarché"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Riley_Sheehan",
+     "nom": "Riley Sheehan",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Ben_Oliver_(cyclist)",
+     "nom": "Ben Oliver",
+     "equipe": "Modern Adventure Pro Cycling"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Carlos_Canal",
+     "nom": "Carlos Canal",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Adrien_Boichis",
+     "nom": "Adrien Boichis",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Laurence_Pithie",
+     "nom": "Laurence Pithie",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Anders_Foldager",
+     "nom": "Anders Foldager",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Daan Depuyst",
+     "equipe": "Baloise Verzekeringen–Het Poetsbureau Lions"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Lennert_Teugels",
+     "nom": "Lennert Teugels",
+     "equipe": "Tarteletto–Isorex"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Kim_Heiduk",
+     "nom": "Kim Heiduk",
+     "equipe": "Netcompany INEOS"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Riley_Sheehan",
+     "nom": "Riley Sheehan",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Ben_Oliver_(cyclist)",
+     "nom": "Ben Oliver",
+     "equipe": "Modern Adventure Pro Cycling"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Arnaud_De_Lie",
+     "nom": "Arnaud De Lie",
+     "equipe": "Lotto–Intermarché"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Laurence_Pithie",
+     "nom": "Laurence Pithie",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Anders_Foldager",
+     "nom": "Anders Foldager",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Kim_Heiduk",
+     "nom": "Kim Heiduk",
+     "equipe": "Netcompany INEOS"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Carlos_Canal",
+     "nom": "Carlos Canal",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Adrien_Boichis",
+     "nom": "Adrien Boichis",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Lennert_Teugels",
+     "nom": "Lennert Teugels",
+     "equipe": "Tarteletto–Isorex"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Henri_Vandenabeele",
+     "nom": "Henri Vandenabeele",
+     "equipe": "Team Flanders–Baloise"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Ben_Oliver_(cyclist)",
+     "nom": "Ben Oliver"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Samuel Flórez"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Laurence_Pithie",
+     "nom": "Laurence Pithie"
+    }
+   }
+  },
+  "5": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Ben_Oliver_(cyclist)",
+     "nom": "Ben Oliver",
+     "equipe": "Modern Adventure Pro Cycling"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "",
+     "nom": "Kilian Théot",
+     "equipe": "Van Rysel–Roubaix"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Arnaud_De_Lie",
+     "nom": "Arnaud De Lie",
+     "equipe": "Lotto–Intermarché"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Anders_Foldager",
+     "nom": "Anders Foldager",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "",
+     "nom": "Daan Depuydt",
+     "equipe": "Baloise Verzekeringen–Het Poetsbureau Lions"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "",
+     "nom": "Yorben Lauryssen",
+     "equipe": "Tarteletto–Isorex"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "",
+     "nom": "Michiel Lambrecht",
+     "equipe": "Team Flanders–Baloise"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Pelayo_Sánchez",
+     "nom": "Pelayo Sánchez",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "",
+     "nom": "Francesco Parravano",
+     "equipe": "MG.K Vis Costruzioni e Ambiente"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "",
+     "nom": "Olivier Godfroid",
+     "equipe": "Baloise Verzekeringen–Het Poetsbureau Lions"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Ben_Oliver_(cyclist)",
+     "nom": "Ben Oliver",
+     "equipe": "Modern Adventure Pro Cycling"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Riley_Sheehan",
+     "nom": "Riley Sheehan",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Arnaud_De_Lie",
+     "nom": "Arnaud De Lie",
+     "equipe": "Lotto–Intermarché"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Laurence_Pithie",
+     "nom": "Laurence Pithie",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Anders_Foldager",
+     "nom": "Anders Foldager",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Kim_Heiduk",
+     "nom": "Kim Heiduk",
+     "equipe": "Netcompany INEOS"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Adrien_Boichis",
+     "nom": "Adrien Boichis",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Carlos_Canal",
+     "nom": "Carlos Canal",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Lennert_Teugels",
+     "nom": "Lennert Teugels",
+     "equipe": "Tarteletto–Isorex"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Henri_Vandenabeele",
+     "nom": "Henri Vandenabeele",
+     "equipe": "Team Flanders–Baloise"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Ben_Oliver_(cyclist)",
+     "nom": "Ben Oliver"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "George Wood"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Laurence_Pithie",
+     "nom": "Laurence Pithie"
+    }
+   }
+  }
+ },
+ "finals": {
+  "cg": [
+   {
+    "rank": 1,
+    "pcs_id": "Ben_Oliver_(cyclist)",
+    "nom": "Ben Oliver",
+    "equipe": "Modern Adventure Pro Cycling"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Riley_Sheehan",
+    "nom": "Riley Sheehan",
+    "equipe": "NSN Cycling Team"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Arnaud_De_Lie",
+    "nom": "Arnaud De Lie",
+    "equipe": "Lotto–Intermarché"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Laurence_Pithie",
+    "nom": "Laurence Pithie",
+    "equipe": "Red Bull–Bora–Hansgrohe"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Anders_Foldager",
+    "nom": "Anders Foldager",
+    "equipe": "Team Jayco–AlUla"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Kim_Heiduk",
+    "nom": "Kim Heiduk",
+    "equipe": "Netcompany INEOS"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Adrien_Boichis",
+    "nom": "Adrien Boichis",
+    "equipe": "Red Bull–Bora–Hansgrohe"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Carlos_Canal",
+    "nom": "Carlos Canal",
+    "equipe": "Movistar Team"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Lennert_Teugels",
+    "nom": "Lennert Teugels",
+    "equipe": "Tarteletto–Isorex"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Henri_Vandenabeele",
+    "nom": "Henri Vandenabeele",
+    "equipe": "Team Flanders–Baloise"
+   }
+  ],
+  "pts": [
+   {
+    "rank": 1,
+    "pcs_id": "Ben_Oliver_(cyclist)",
+    "nom": "Ben Oliver",
+    "equipe": "Modern Adventure Pro Cycling"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Arnaud_De_Lie",
+    "nom": "Arnaud De Lie",
+    "equipe": "Lotto–Intermarché"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Kim_Heiduk",
+    "nom": "Kim Heiduk",
+    "equipe": "Netcompany INEOS"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Riley_Sheehan",
+    "nom": "Riley Sheehan",
+    "equipe": "NSN Cycling Team"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Jordi_Meeus",
+    "nom": "Jordi Meeus",
+    "equipe": "Red Bull–Bora–Hansgrohe"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Anders_Foldager",
+    "nom": "Anders Foldager",
+    "equipe": "Team Jayco–AlUla"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Laurence_Pithie",
+    "nom": "Laurence Pithie",
+    "equipe": "Red Bull–Bora–Hansgrohe"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "",
+    "nom": "Yorben Lauryssen",
+    "equipe": "Tarteletto–Isorex"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "",
+    "nom": "Kilian Théot",
+    "equipe": "Van Rysel–Roubaix"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Krists_Neilands",
+    "nom": "Krists Neilands",
+    "equipe": "NSN Cycling Team"
+   }
+  ],
+  "mont": [
+   {
+    "rank": 1,
+    "pcs_id": "",
+    "nom": "George Wood",
+    "equipe": "MG.K Vis Costruzioni e Ambiente"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "",
+    "nom": "Jonah Killy",
+    "equipe": "Tarteletto–Isorex"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "",
+    "nom": "Samuel Flórez",
+    "equipe": "Modern Adventure Pro Cycling"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "",
+    "nom": "Senne Thonnon",
+    "equipe": "Team Flanders–Baloise"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Gianni_Marchand",
+    "nom": "Gianni Marchand",
+    "equipe": "Tarteletto–Isorex"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Pim_Ronhaar",
+    "nom": "Pim Ronhaar",
+    "equipe": "Baloise Verzekeringen–Het Poetsbureau Lions"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "",
+    "nom": "Alvaro Sagrado",
+    "equipe": "Team Storck–MRW BAU"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "",
+    "nom": "Siebe Deweirdt",
+    "equipe": "Team Flanders–Baloise"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Kenny_Molly",
+    "nom": "Kenny Molly",
+    "equipe": "Van Rysel–Roubaix"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Dries_De_Bondt",
+    "nom": "Dries De Bondt",
+    "equipe": "Team Jayco–AlUla"
+   }
+  ],
+  "jeunes": [
+   {
+    "rank": 1,
+    "pcs_id": "Laurence_Pithie",
+    "nom": "Laurence Pithie",
+    "equipe": "Red Bull–Bora–Hansgrohe"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Adrien_Boichis",
+    "nom": "Adrien Boichis",
+    "equipe": "Red Bull–Bora–Hansgrohe"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "",
+    "nom": "Senne Thonnon",
+    "equipe": "Team Flanders–Baloise"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "",
+    "nom": "Kay De Bruyckere",
+    "equipe": "Pauwels Sauzen–Altez Industriebouw Cycling Team"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "",
+    "nom": "Lucas Jacques",
+    "equipe": "Color Code–Alu Center"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "",
+    "nom": "Kieran Haug",
+    "equipe": "Modern Adventure Pro Cycling"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "",
+    "nom": "Noah Ramsay",
+    "equipe": "Alpecin–Premier Tech"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "",
+    "nom": "Daan Depuydt",
+    "equipe": "Baloise Verzekeringen–Het Poetsbureau Lions"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "",
+    "nom": "Michiel Lambrecht",
+    "equipe": "Team Flanders–Baloise"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Joppe_Heremans",
+    "nom": "Joppe Heremans",
+    "equipe": "Van Rysel–Roubaix"
+   }
+  ]
+ },
+ "result": [],
+ "startlist": [
+  {
+   "pcs_id": "Alexey_Lutsenko",
+   "nom": "Alexey Lutsenko",
+   "equipe": "NSN Cycling Team"
+  },
+  {
+   "pcs_id": "Krists_Neilands",
+   "nom": "Krists Neilands",
+   "equipe": "NSN Cycling Team"
+  },
+  {
+   "pcs_id": "Riley_Sheehan",
+   "nom": "Riley Sheehan",
+   "equipe": "NSN Cycling Team"
+  },
+  {
+   "pcs_id": "Tom_Van_Asbroeck",
+   "nom": "Tom Van Asbroeck",
+   "equipe": "NSN Cycling Team"
+  },
+  {
+   "pcs_id": "Moritz_Kretschy",
+   "nom": "Moritz Kretschy",
+   "equipe": "NSN Cycling Team",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Zac Marriage",
+   "equipe": "NSN Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jens Verbrugghe",
+   "equipe": "NSN Cycling Team",
+   "out": 6
+  },
+  {
+   "pcs_id": "Maurice_Ballerstedt",
+   "nom": "Maurice Ballerstedt",
+   "equipe": "Alpecin–Premier Tech",
+   "out": 6
+  },
+  {
+   "pcs_id": "Simon_Dehairs",
+   "nom": "Simon Dehairs",
+   "equipe": "Alpecin–Premier Tech",
+   "out": 6
+  },
+  {
+   "pcs_id": "Aaron_Dockx",
+   "nom": "Aaron Dockx",
+   "equipe": "Alpecin–Premier Tech"
+  },
+  {
+   "pcs_id": "Florian_Sénéchal",
+   "nom": "Florian Sénéchal",
+   "equipe": "Alpecin–Premier Tech"
+  },
+  {
+   "pcs_id": "Sente_Sentjens",
+   "nom": "Sente Sentjens",
+   "equipe": "Alpecin–Premier Tech",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Noah Ramsay",
+   "equipe": "Alpecin–Premier Tech"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Niels Vandeputte",
+   "equipe": "Alpecin–Premier Tech"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Jens Keukeleire",
+   "equipe": "Alpecin–Premier Tech"
+  },
+  {
+   "pcs_id": "Arnaud_De_Lie",
+   "nom": "Arnaud De Lie",
+   "equipe": "Lotto–Intermarché"
+  },
+  {
+   "pcs_id": "Robin_Orins",
+   "nom": "Robin Orins",
+   "equipe": "Lotto–Intermarché"
+  },
+  {
+   "pcs_id": "Liam_Slock",
+   "nom": "Liam Slock",
+   "equipe": "Lotto–Intermarché"
+  },
+  {
+   "pcs_id": "Lionel_Taminiaux",
+   "nom": "Lionel Taminiaux",
+   "equipe": "Lotto–Intermarché"
+  },
+  {
+   "pcs_id": "Milan_Menten",
+   "nom": "Milan Menten",
+   "equipe": "Lotto–Intermarché",
+   "out": 4
+  },
+  {
+   "pcs_id": "",
+   "nom": "Victor Van de Putte",
+   "equipe": "Lotto–Intermarché"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Halvor Dolven",
+   "equipe": "Lotto–Intermarché",
+   "out": 6
+  },
+  {
+   "pcs_id": "Jon_Barrenetxea",
+   "nom": "Jon Barrenetxea",
+   "equipe": "Movistar Team",
+   "out": 4
+  },
+  {
+   "pcs_id": "Carlos_Canal",
+   "nom": "Carlos Canal",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "Pelayo_Sánchez",
+   "nom": "Pelayo Sánchez",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "Gonzalo_Serrano",
+   "nom": "Gonzalo Serrano",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "Natnael_Tesfatsion",
+   "nom": "Natnael Tesfatsion",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jonathan Guatibonza",
+   "equipe": "Movistar Team",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mattia Proietti Gagliardoni",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : José Vicente García Acosta",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "Tobias_Foss",
+   "nom": "Tobias Foss",
+   "equipe": "Netcompany INEOS"
+  },
+  {
+   "pcs_id": "Lucas_Hamilton",
+   "nom": "Lucas Hamilton",
+   "equipe": "Netcompany INEOS"
+  },
+  {
+   "pcs_id": "Kim_Heiduk",
+   "nom": "Kim Heiduk",
+   "equipe": "Netcompany INEOS"
+  },
+  {
+   "pcs_id": "Axel_Laurance",
+   "nom": "Axel Laurance",
+   "equipe": "Netcompany INEOS"
+  },
+  {
+   "pcs_id": "Óscar_Rodríguez_(cyclist)",
+   "nom": "Óscar Rodríguez",
+   "equipe": "Netcompany INEOS"
+  },
+  {
+   "pcs_id": "Ben_Swift",
+   "nom": "Ben Swift",
+   "equipe": "Netcompany INEOS"
+  },
+  {
+   "pcs_id": "Sam_Welsford",
+   "nom": "Sam Welsford",
+   "equipe": "Netcompany INEOS",
+   "out": 6
+  },
+  {
+   "pcs_id": "Adrien_Boichis",
+   "nom": "Adrien Boichis",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "pcs_id": "Alexander_Hajek",
+   "nom": "Alexander Hajek",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "pcs_id": "Arne_Marit",
+   "nom": "Arne Marit",
+   "equipe": "Red Bull–Bora–Hansgrohe",
+   "out": 4
+  },
+  {
+   "pcs_id": "Jordi_Meeus",
+   "nom": "Jordi Meeus",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "pcs_id": "Laurence_Pithie",
+   "nom": "Laurence Pithie",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "pcs_id": "Danny_van_Poppel",
+   "nom": "Danny van Poppel",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "pcs_id": "Frederik_Wandahl",
+   "nom": "Frederik Wandahl",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Sven Vanthourenhout",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "pcs_id": "Filippo_Conca",
+   "nom": "Filippo Conca",
+   "equipe": "Team Jayco–AlUla",
+   "out": 6
+  },
+  {
+   "pcs_id": "Dries_De_Bondt",
+   "nom": "Dries De Bondt",
+   "equipe": "Team Jayco–AlUla"
+  },
+  {
+   "pcs_id": "Dries_De_Pooter",
+   "nom": "Dries De Pooter",
+   "equipe": "Team Jayco–AlUla",
+   "out": 6
+  },
+  {
+   "pcs_id": "Davide_De_Pretto",
+   "nom": "Davide De Pretto",
+   "equipe": "Team Jayco–AlUla"
+  },
+  {
+   "pcs_id": "Anders_Foldager",
+   "nom": "Anders Foldager",
+   "equipe": "Team Jayco–AlUla"
+  },
+  {
+   "pcs_id": "Asbjørn_Hellemose",
+   "nom": "Asbjørn Hellemose",
+   "equipe": "Team Jayco–AlUla",
+   "out": 4
+  },
+  {
+   "pcs_id": "Rudy_Porter",
+   "nom": "Rudy Porter",
+   "equipe": "Team Jayco–AlUla"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Alessandro De Marchi",
+   "equipe": "Team Jayco–AlUla"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ezra Caudell",
+   "equipe": "Modern Adventure Pro Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Samuel Flórez",
+   "equipe": "Modern Adventure Pro Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Kieran Haug",
+   "equipe": "Modern Adventure Pro Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ben Oliver",
+   "equipe": "Modern Adventure Pro Cycling"
+  },
+  {
+   "pcs_id": "Riley_Pickrell",
+   "nom": "Riley Pickrell",
+   "equipe": "Modern Adventure Pro Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lucas Towers",
+   "equipe": "Modern Adventure Pro Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Paul Wright",
+   "equipe": "Modern Adventure Pro Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Tyler Magner",
+   "equipe": "Modern Adventure Pro Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Tom Crabbe",
+   "equipe": "Team Flanders-Baloise",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Siebe Deweirdt",
+   "equipe": "Team Flanders-Baloise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Michiel Lambrecht",
+   "equipe": "Team Flanders-Baloise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Senne Thonnon",
+   "equipe": "Team Flanders-Baloise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Henri Vandenabeele",
+   "equipe": "Team Flanders-Baloise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Dylan Vandenstorme",
+   "equipe": "Team Flanders-Baloise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ward Vanhoof",
+   "equipe": "Team Flanders-Baloise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Hans De Clercq",
+   "equipe": "Team Flanders-Baloise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Michael Vanthourenhout",
+   "equipe": "Pauwels Sauzen-Altez Industriebouw",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Gerben Kuypers",
+   "equipe": "Pauwels Sauzen-Altez Industriebouw"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Viktor Vandenberghe",
+   "equipe": "Pauwels Sauzen-Altez Industriebouw",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Kay De Bruyckere",
+   "equipe": "Pauwels Sauzen-Altez Industriebouw"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lars Daelmans",
+   "equipe": "Pauwels Sauzen-Altez Industriebouw",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sil de Brauwere",
+   "equipe": "Pauwels Sauzen-Altez Industriebouw",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Loïc Vanlaere",
+   "equipe": "Pauwels Sauzen-Altez Industriebouw",
+   "out": 5
+  },
+  {
+   "pcs_id": "",
+   "nom": "Pim Ronhaar",
+   "equipe": "Baloise Verzekeringen-Het Poetsbureau Lions"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Arthur van den Boer",
+   "equipe": "Baloise Verzekeringen-Het Poetsbureau Lions",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Arne Baers",
+   "equipe": "Baloise Verzekeringen-Het Poetsbureau Lions"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Olivier Godfroid",
+   "equipe": "Baloise Verzekeringen-Het Poetsbureau Lions"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Daan Depuydt",
+   "equipe": "Baloise Verzekeringen-Het Poetsbureau Lions"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jarno Bellens",
+   "equipe": "Baloise Verzekeringen-Het Poetsbureau Lions",
+   "out": 5
+  },
+  {
+   "pcs_id": "",
+   "nom": "Kristiāns Belohvoščiks",
+   "equipe": "Bike Aid",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Nahom Efriem",
+   "equipe": "Bike Aid"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Yoel Habteab",
+   "equipe": "Bike Aid"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Anton Theo Lennemann",
+   "equipe": "Bike Aid",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Oscar Schempp",
+   "equipe": "Bike Aid",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Victor Vidal",
+   "equipe": "Bike Aid"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Even Yemane",
+   "equipe": "Bike Aid"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Color Code",
+   "equipe": "Bike Aid"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Matteo Melotte",
+   "equipe": "Color Code"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lucas Jacques",
+   "equipe": "Color Code"
+  },
+  {
+   "pcs_id": "",
+   "nom": "William Graff",
+   "equipe": "Color Code",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Julien Desmarets",
+   "equipe": "Color Code",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Louis Marx",
+   "equipe": "Color Code",
+   "out": 4
+  },
+  {
+   "pcs_id": "",
+   "nom": "Léo Schyns",
+   "equipe": "Color Code",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Théo Demarcin",
+   "equipe": "Color Code"
+  },
+  {
+   "pcs_id": "",
+   "nom": "MG.K Vis Costruzioni e Ambiente",
+   "equipe": "Color Code"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Matteo Spreafico",
+   "equipe": "MG.K Vis Costruzioni e Ambiente",
+   "out": 5
+  },
+  {
+   "pcs_id": "",
+   "nom": "Andrea Cantoni",
+   "equipe": "MG.K Vis Costruzioni e Ambiente"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Francesco Parravano",
+   "equipe": "MG.K Vis Costruzioni e Ambiente"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Matthew Kingston",
+   "equipe": "MG.K Vis Costruzioni e Ambiente",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mattia Marcozzi",
+   "equipe": "MG.K Vis Costruzioni e Ambiente",
+   "out": 2
+  },
+  {
+   "pcs_id": "",
+   "nom": "Giuseppe Alessandro Carmeni",
+   "equipe": "MG.K Vis Costruzioni e Ambiente",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "George Wood",
+   "equipe": "MG.K Vis Costruzioni e Ambiente"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Paolo Tiralongo",
+   "equipe": "MG.K Vis Costruzioni e Ambiente"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lennert Teugels",
+   "equipe": "Tarteletto-Isorex"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Gianni Marchand",
+   "equipe": "Tarteletto-Isorex"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jonah Killy",
+   "equipe": "Tarteletto-Isorex"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Iben Rommelaere",
+   "equipe": "Tarteletto-Isorex",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jelle Harteel",
+   "equipe": "Tarteletto-Isorex",
+   "out": 3
+  },
+  {
+   "pcs_id": "",
+   "nom": "Yorben Lauryssen",
+   "equipe": "Tarteletto-Isorex"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Axandre Van Petegem",
+   "equipe": "Tarteletto-Isorex",
+   "out": 4
+  },
+  {
+   "pcs_id": "",
+   "nom": "Álvaro Sagrado",
+   "equipe": "Team Storck-Metropol Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Paul Keller",
+   "equipe": "Team Storck-Metropol Cycling",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Matthew Walls",
+   "equipe": "Team Storck-Metropol Cycling",
+   "out": 3
+  },
+  {
+   "pcs_id": "",
+   "nom": "Edgar Cadena",
+   "equipe": "Team Storck-Metropol Cycling",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jakob Neumann",
+   "equipe": "Team Storck-Metropol Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Robin Kull",
+   "equipe": "Team Storck-Metropol Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Noé Ury",
+   "equipe": "Team Storck-Metropol Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Olivier Kaisen",
+   "equipe": "Team Storck-Metropol Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Kévin Avoine",
+   "equipe": "Van Rysel-Roubaix"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Joppe Heremans",
+   "equipe": "Van Rysel-Roubaix"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Maxime Jarnet",
+   "equipe": "Van Rysel-Roubaix"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Kenny Molly",
+   "equipe": "Van Rysel-Roubaix"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Joes Oosterlinck",
+   "equipe": "Van Rysel-Roubaix",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Antoine Raugel",
+   "equipe": "Van Rysel-Roubaix"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Killian Théot",
+   "equipe": "Van Rysel-Roubaix"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Arnaud Molmy",
+   "equipe": "Van Rysel-Roubaix"
+  }
+ ]
+}
