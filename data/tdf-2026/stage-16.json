@@ -1,0 +1,52 @@
+[
+ {
+  "rank": 1,
+  "pcs_id": "Remco_Evenepoel",
+  "nom": "Remco Evenepoel"
+ },
+ {
+  "rank": 2,
+  "pcs_id": "Tadej_Pogačar",
+  "nom": "Tadej Pogačar"
+ },
+ {
+  "rank": 3,
+  "pcs_id": "Mattias_Skjelmose",
+  "nom": "Mattias Skjelmose"
+ },
+ {
+  "rank": 4,
+  "pcs_id": "Paul_Seixas",
+  "nom": "Paul Seixas"
+ },
+ {
+  "rank": 5,
+  "pcs_id": "Isaac_del_Toro",
+  "nom": "Isaac del Toro"
+ },
+ {
+  "rank": 6,
+  "pcs_id": "Mattia_Cattaneo",
+  "nom": "Mattia Cattaneo"
+ },
+ {
+  "rank": 7,
+  "pcs_id": "Thymen_Arensman",
+  "nom": "Thymen Arensman"
+ },
+ {
+  "rank": 8,
+  "pcs_id": "Bruno_Armirail",
+  "nom": "Bruno Armirail"
+ },
+ {
+  "rank": 9,
+  "pcs_id": "Pablo_Castrillo",
+  "nom": "Pablo Castrillo"
+ },
+ {
+  "rank": 10,
+  "pcs_id": "Josh_Tarling",
+  "nom": "Josh Tarling"
+ }
+]

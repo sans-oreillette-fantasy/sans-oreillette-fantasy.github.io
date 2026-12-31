@@ -1,0 +1,52 @@
+[
+ {
+  "rank": 1,
+  "pcs_id": "Richard_Carapaz",
+  "nom": "Richard Carapaz"
+ },
+ {
+  "rank": 2,
+  "pcs_id": "Mauro_Schmid",
+  "nom": "Mauro Schmid"
+ },
+ {
+  "rank": 3,
+  "pcs_id": "Matteo_Jorgenson",
+  "nom": "Matteo Jorgenson"
+ },
+ {
+  "rank": 4,
+  "pcs_id": "Valentin_Paret-Peintre",
+  "nom": "Valentin Paret-Peintre"
+ },
+ {
+  "rank": 5,
+  "pcs_id": "Tobias_Halland_Johannessen",
+  "nom": "Tobias Halland Johannessen"
+ },
+ {
+  "rank": 6,
+  "pcs_id": "Raúl_García_Pierna",
+  "nom": "Raúl García Pierna"
+ },
+ {
+  "rank": 7,
+  "pcs_id": "Pablo_Castrillo",
+  "nom": "Pablo Castrillo"
+ },
+ {
+  "rank": 8,
+  "pcs_id": "Lenny_Martinez_(cyclist)",
+  "nom": "Lenny Martinez"
+ },
+ {
+  "rank": 9,
+  "pcs_id": "Remco_Evenepoel",
+  "nom": "Remco Evenepoel"
+ },
+ {
+  "rank": 10,
+  "pcs_id": "Tom_Pidcock",
+  "nom": "Tom Pidcock"
+ }
+]

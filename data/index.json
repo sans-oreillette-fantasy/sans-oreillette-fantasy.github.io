@@ -1,4 +1,136 @@
 {
-  "generated_at": null,
-  "courses": []
+ "generated_at": "2026-12-31T09:01:51Z",
+ "source": "Wikipédia (CC BY-SA)",
+ "courses": [
+  {
+   "id": "tdf-2026",
+   "nom": "Tour de France 2026",
+   "startlist_count": 184,
+   "stages": [
+    {
+     "id": "stage-1",
+     "nom": "Étape 1",
+     "has_results": false,
+     "note": "par équipes, à saisir à la main"
+    },
+    {
+     "id": "stage-2",
+     "nom": "Étape 2",
+     "has_results": true
+    },
+    {
+     "id": "stage-3",
+     "nom": "Étape 3",
+     "has_results": true
+    },
+    {
+     "id": "stage-4",
+     "nom": "Étape 4",
+     "has_results": true
+    },
+    {
+     "id": "stage-5",
+     "nom": "Étape 5",
+     "has_results": true
+    },
+    {
+     "id": "stage-6",
+     "nom": "Étape 6",
+     "has_results": true
+    },
+    {
+     "id": "stage-7",
+     "nom": "Étape 7",
+     "has_results": true
+    },
+    {
+     "id": "stage-8",
+     "nom": "Étape 8",
+     "has_results": true
+    },
+    {
+     "id": "stage-9",
+     "nom": "Étape 9",
+     "has_results": true
+    },
+    {
+     "id": "stage-10",
+     "nom": "Étape 10",
+     "has_results": true
+    },
+    {
+     "id": "stage-11",
+     "nom": "Étape 11",
+     "has_results": true
+    },
+    {
+     "id": "stage-12",
+     "nom": "Étape 12",
+     "has_results": true
+    },
+    {
+     "id": "stage-13",
+     "nom": "Étape 13",
+     "has_results": true
+    },
+    {
+     "id": "stage-14",
+     "nom": "Étape 14",
+     "has_results": true
+    },
+    {
+     "id": "stage-15",
+     "nom": "Étape 15",
+     "has_results": true
+    },
+    {
+     "id": "stage-16",
+     "nom": "Étape 16",
+     "has_results": true
+    },
+    {
+     "id": "stage-17",
+     "nom": "Étape 17",
+     "has_results": true
+    },
+    {
+     "id": "stage-18",
+     "nom": "Étape 18",
+     "has_results": true
+    },
+    {
+     "id": "stage-19",
+     "nom": "Étape 19",
+     "has_results": true
+    },
+    {
+     "id": "stage-20",
+     "nom": "Étape 20",
+     "has_results": true
+    },
+    {
+     "id": "stage-21",
+     "nom": "Étape 21",
+     "has_results": true
+    },
+    {
+     "id": "gc",
+     "nom": "Classement général",
+     "has_results": true
+    }
+   ]
+  },
+  {
+   "id": "paris-roubaix-2026",
+   "nom": "Paris-Roubaix 2026",
+   "startlist_count": 0,
+   "stages": [
+    {
+     "id": "result",
+     "nom": "Résultat",
+     "has_results": true
+    }
+   ]
+  }
+ ]
 }

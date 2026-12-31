@@ -1,0 +1,52 @@
+[
+ {
+  "rank": 1,
+  "pcs_id": "Wout_van_Aert",
+  "nom": "Wout van Aert"
+ },
+ {
+  "rank": 2,
+  "pcs_id": "Tadej_Pogačar",
+  "nom": "Tadej Pogačar"
+ },
+ {
+  "rank": 3,
+  "pcs_id": "Jasper_Stuyven",
+  "nom": "Jasper Stuyven"
+ },
+ {
+  "rank": 4,
+  "pcs_id": "Mathieu_van_der_Poel",
+  "nom": "Mathieu van der Poel"
+ },
+ {
+  "rank": 5,
+  "pcs_id": "Christophe_Laporte",
+  "nom": "Christophe Laporte"
+ },
+ {
+  "rank": 6,
+  "pcs_id": "Mick_van_Dijke",
+  "nom": "Mick van Dijke"
+ },
+ {
+  "rank": 7,
+  "pcs_id": "Mads_Pedersen",
+  "nom": "Mads Pedersen"
+ },
+ {
+  "rank": 8,
+  "pcs_id": "Stefan_Bissegger",
+  "nom": "Stefan Bissegger"
+ },
+ {
+  "rank": 9,
+  "pcs_id": "Nils_Politt",
+  "nom": "Nils Politt"
+ },
+ {
+  "rank": 10,
+  "pcs_id": "Mike_Teunissen",
+  "nom": "Mike Teunissen"
+ }
+]
