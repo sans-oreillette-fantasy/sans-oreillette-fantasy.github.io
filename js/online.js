@@ -68,12 +68,15 @@
 
   var account = {
     signUp: function (email, password, pseudo) {
-      return call('/auth/v1/signup', 'POST', { email: email, password: password, data: { pseudo: pseudo } }).then(function (d) {
+      return call('/auth/v1/signup?redirect_to=' + encodeURIComponent(location.href.split('#')[0]), 'POST', { email: email, password: password, data: { pseudo: pseudo } }).then(function (d) {
         if (!d || !d.access_token) { var e = new Error('confirm'); e.code = 'confirm'; throw e; }
         return store(d);
       });
     },
     signIn: function (email, password) { return call('/auth/v1/token?grant_type=password', 'POST', { email: email, password: password }).then(store); },
+    resend: function (email) {
+      return call('/auth/v1/resend?redirect_to=' + encodeURIComponent(location.href.split('#')[0]), 'POST', { type: 'signup', email: email });
+    },
     // Envoie l'e-mail de réinitialisation ; le lien ramène ici avec une session temporaire dans l'adresse
     recover: function (email) {
       return call('/auth/v1/recover?redirect_to=' + encodeURIComponent(location.href.split('#')[0]), 'POST', { email: email });
@@ -86,7 +89,7 @@
       if (!t) return Promise.resolve({ error: q.get('error_code') || 'otp_expired' });
       return call('/auth/v1/user', 'GET', null, t).then(function (u) {
         store({ access_token: t, refresh_token: q.get('refresh_token'), expires_in: Number(q.get('expires_in')), user: u });
-        return { ok: true };
+        return { ok: true, type: q.get('type') };
       }, function (e) { return { error: e.status ? 'otp_expired' : 'reseau' }; });
     },
     signOut: function () {

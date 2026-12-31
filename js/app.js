@@ -351,9 +351,8 @@
     email_exists: 'Un compte existe déjà avec cet e-mail : connecte-toi.', weak_password: 'Mot de passe trop simple : choisis-en un plus long.',
     same_password: 'C’est déjà ton mot de passe actuel.', email_address_invalid: 'Cette adresse e-mail n’est pas acceptée.', validation_failed: 'Vérifie l’adresse e-mail.',
     signup_disabled: 'Les inscriptions sont fermées. Demande à l’organisateur.', over_request_rate_limit: 'Trop d’essais : attends quelques minutes.',
-    confirm: 'Compte créé, mais le site attend une confirmation par e-mail. L’organisateur doit désactiver « Confirm email » dans Supabase.',
-    email_not_confirmed: 'Compte pas encore validé. L’organisateur doit désactiver « Confirm email » dans Supabase.',
-    over_email_send_rate_limit: 'L’organisateur doit désactiver « Confirm email » dans Supabase.', email_address_not_authorized: 'L’organisateur doit désactiver « Confirm email » dans Supabase.',
+    over_email_send_rate_limit: 'Trop d’e-mails envoyés : réessaie dans une heure.',
+    email_address_not_authorized: 'Le site ne peut pas encore envoyer d’e-mail à cette adresse. Préviens l’organisateur.',
     otp_expired: 'Ce lien n’est plus valable : demande un nouvel e-mail.',
     session: 'Ta session a expiré : reconnecte-toi.'
   };
@@ -368,9 +367,9 @@
     }
   }
 
-  function viewLogin() {
+  function viewLogin(signIn) {
     app.onclick = null;
-    var up = /rejoindre/.test(location.hash) || !state.known;
+    var up = !signIn && (/rejoindre/.test(location.hash) || !state.known);
     function render() {
       app.innerHTML = '<section class="panel login"><h1>' + (up ? 'Créer mon compte' : 'Se connecter') + '</h1>' +
         '<p class="sub">' + (/rejoindre/.test(location.hash) ? 'Tu es invité à un draft ! ' : '') + 'Il faut un compte pour entrer sur le site.</p>' +
@@ -391,17 +390,35 @@
         btn.disabled = true; $('#a_err').textContent = '';
         (up ? O.account.signUp(email, pass, pseudo) : O.account.signIn(email, pass)).then(function (u) {
           dropOnline(u.id); state.known = true; S.save(); toast('Bienvenue ' + u.pseudo + ' !'); route(); loadMine();
-        }).catch(function (err) { btn.disabled = false; if ($('#a_err')) $('#a_err').textContent = authError(err); });
+        }).catch(function (err) {
+          if (err.code === 'confirm' || err.code === 'email_not_confirmed') return viewCheckMail(email, err.code === 'confirm');
+          btn.disabled = false;
+          if ($('#a_err')) $('#a_err').textContent = err.status === 500 ? 'L’e-mail de confirmation n’a pas pu partir. Préviens l’organisateur.' : authError(err);
+        });
       };
     }
     render();
+  }
+
+  function viewCheckMail(email, sent) {
+    // Pour revenir au lobby de l'invitation après la confirmation
+    var m = location.hash.match(/^#\/rejoindre\/\w+/); if (m) { state.after = m[0]; S.save(); }
+    app.innerHTML = '<section class="panel login"><h1>Confirme ton e-mail</h1><p>' + (sent ? 'Un e-mail vient d’être envoyé à ' : 'Ton compte attend la confirmation de ') + '<strong>' + esc(email) + '</strong>.</p>' +
+      '<p>Ouvre-le et clique sur le lien : tu arriveras directement sur le site. Regarde aussi dans les indésirables.</p>' +
+      '<p class="hint">Rien reçu ? Si tu as déjà un compte avec cette adresse, connecte-toi simplement.</p>' +
+      '<div class="tools"><button class="btn small" id="again">Renvoyer l’e-mail</button><button class="btn ghost small" id="back">Se connecter</button></div></section>';
+    $('#again').onclick = function () {
+      this.disabled = true;
+      O.account.resend(email).then(function () { toast('E-mail renvoyé.'); }).catch(function (x) { toast(x.status === 429 ? 'Attends une minute avant de redemander.' : authError(x)); });
+    };
+    $('#back').onclick = function () { state.known = true; S.save(); viewLogin(true); };
   }
 
   function viewForgot(email) {
     app.innerHTML = '<section class="panel login"><h1>Mot de passe oublié</h1><p class="sub">Tu vas recevoir un e-mail avec un lien pour en choisir un nouveau.</p>' +
       '<form id="ff"><div class="field"><label for="r_email">E-mail de ton compte</label><input type="email" id="r_email" required autocomplete="email" value="' + esc(email) + '"></div>' +
       '<p class="form-err" id="r_err" role="alert"></p><button class="btn">Envoyer l’e-mail</button></form><p class="swap"><button class="link" id="back">Retour à la connexion</button></p></section>';
-    $('#back').onclick = route;
+    $('#back').onclick = function () { viewLogin(true); };
     $('#ff').onsubmit = function (e) {
       e.preventDefault();
       var btn = $('#ff .btn'); btn.disabled = true; $('#r_err').textContent = '';
@@ -1384,7 +1401,13 @@
   });
   if (O.ready() && /access_token=|error_code=|error=/.test(location.hash)) {
     O.account.fromLink().then(function (r) {
-      if (r.ok) { dropOnline(O.user().id); state.known = true; S.save(); location.hash = '#/compte'; route(); loadMine(); toast('Choisis ton nouveau mot de passe.'); if ($('#c_pass')) $('#c_pass').focus(); }
+      if (r.ok) {
+        var reset = r.type === 'recovery', next = reset ? '#/compte' : state.after || '#/';
+        dropOnline(O.user().id); state.known = true; delete state.after; S.save();
+        history.replaceState(null, '', location.pathname + location.search + next); route(); loadMine();
+        toast(reset ? 'Choisis ton nouveau mot de passe.' : 'E-mail confirmé. Bienvenue ' + O.user().pseudo + ' !');
+        if (reset && $('#c_pass')) $('#c_pass').focus();
+      }
       else { route(); toast(AUTH_ERR[r.error] || (r.error === 'reseau' ? OFFLINE : AUTH_ERR.otp_expired)); }
     });
   } else { route(); loadMine(); }

@@ -94,7 +94,7 @@ Ensuite, le script tourne tout seul 3 fois par jour. Si l'exécution est rouge d
 Chacun joue depuis son téléphone, avec un code ou un lien d'invitation. Il faut un projet Supabase (gratuit) :
 
 1. Dans Supabase, **SQL Editor** : colle `supabase/installation.sql`, puis **Run**.
-2. **Authentication → Sign In / Providers** : désactive **Confirm email** (l'offre gratuite n'envoie pas d'e-mails à tes amis).
+2. **Authentication** : règle un SMTP (Emails → SMTP Settings) et mets l'adresse du site dans **Site URL** (URL Configuration), pour les e-mails de confirmation. Sans SMTP, il faut désactiver **Confirm email**.
 3. Dans `js/data.js`, remplis `supabaseUrl` et `supabaseKey` (clé **publishable** uniquement, jamais la clé secrète).
 
 - L'**hôte** (celui qui crée le lobby) lance le draft, peut annuler un choix, choisir pour un absent, libérer une place et corriger les points.
