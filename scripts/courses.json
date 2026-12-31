@@ -1,0 +1,10 @@
+{
+  "courses": [
+    {
+      "id": "paris-roubaix-2026",
+      "nom": "Paris-Roubaix 2026",
+      "pcs_race": "race/paris-roubaix/2026",
+      "type": "oneday"
+    }
+  ]
+}

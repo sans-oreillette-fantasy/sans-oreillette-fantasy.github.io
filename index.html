@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#6B1A2B">
+  <title>Sans Oreillette Fantasy</title>
+  <meta name="claude:search" content="Site de fantasy cyclisme : on crée un lobby entre amis, on drafte des coureurs à tour de rôle en ordre serpent avec un chrono, puis on suit le classement course après course. Thème bordeaux et doré, utilisable sur téléphone. Aussi appelé jeu de draft cyclisme ou Sans Oreillette Fantasy.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#/"><span class="brand-ico">🚴</span><span id="brandName">Sans Oreillette Fantasy</span></a>
+    <nav>
+      <a href="#/" data-nav="">Lobbies</a>
+      <a href="#/coureurs" data-nav="coureurs">Coureurs</a>
+    </nav>
+  </header>
+
+  <main id="app" class="wrap"></main>
+
+  <footer class="foot">
+    <span>Version 1 · les données sont enregistrées dans ce navigateur</span>
+  </footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/logic.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/feed.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
