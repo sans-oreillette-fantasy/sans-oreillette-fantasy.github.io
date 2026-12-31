@@ -15,6 +15,7 @@
 
   root.CFFeed = {
     riders: function () { return getJSON('riders.json'); },
+    women: function () { return getJSON('riders-femmes.json'); },
     index: function () { return getJSON('index.json'); },
     race: function (id) { return getJSON('courses/' + encodeURIComponent(id) + '.json'); }
   };

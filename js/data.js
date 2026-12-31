@@ -7,6 +7,14 @@
    ============================================================ */
 window.CF_CONFIG = {
   brand: 'Sans Oreillette Fantasy',
+  // Liens du podcast, affichés en bas de chaque page. Pour en ajouter un : ['Instagram', 'https://…'],
+  liens: [
+    ['X (Twitter)', 'https://x.com/SOreillette'],
+    ['Spotify', 'https://open.spotify.com/show/7fM254cVSMV2rDTKNATXLG'],
+    ['Apple Podcasts', 'https://podcasts.apple.com/fr/podcast/sans-oreillette/id1685721190'],
+    ['Deezer', 'https://www.deezer.com/fr/show/6004597']
+  ],
+  mention: 'Jeu entre amis, non officiel. Logo et nom : podcast Sans Oreillette.',
   defaultMaxPicks: 9,   // coureurs par joueur
   defaultTimer: 0,       // secondes par pick (0 = sans limite)
   // Multijoueur (Supabase). Uniquement la clé PUBLIQUE « sb_publishable_… », jamais la clé secrète.

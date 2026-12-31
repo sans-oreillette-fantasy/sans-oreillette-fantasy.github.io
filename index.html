@@ -4,18 +4,24 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#6B1A2B">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="logo.png">
+  <link rel="apple-touch-icon" href="icone-192.png">
   <title>Sans Oreillette Fantasy</title>
   <meta name="claude:search" content="Site de fantasy cyclisme : on crée un lobby entre amis, on drafte des coureurs à tour de rôle en ordre serpent avec un chrono, puis on suit le classement course après course. Thème bordeaux et doré, utilisable sur téléphone. Aussi appelé jeu de draft cyclisme ou Sans Oreillette Fantasy.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=12">
+  <link rel="stylesheet" href="css/style.css?v=25">
 </head>
 <body>
   <header class="top">
-    <a class="brand" href="#/"><span class="brand-ico">🚴</span><span id="brandName">Sans Oreillette Fantasy</span></a>
+    <a class="brand" href="#/"><img class="brand-logo" src="logo.png" alt="" width="42" height="42"><span id="brandName">Sans Oreillette Fantasy</span></a>
     <nav>
       <a href="#/" data-nav="">Lobbies</a>
+      <a href="#/saison" data-nav="saison">Saison</a>
+      <a href="#/equipe" data-nav="equipe">Équipe</a>
+      <a href="#/courses" data-nav="courses">Courses</a>
       <a href="#/coureurs" data-nav="coureurs">Coureurs</a>
     </nav>
   </header>
@@ -23,15 +29,17 @@
   <main id="app" class="wrap"></main>
 
   <footer class="foot">
+    <div id="links"></div>
+    <span id="mention"></span>
     <span>Résultats : Wikipédia (CC BY-SA)</span>
   </footer>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-  <script src="js/data.js?v=12"></script>
-  <script src="js/logic.js?v=12"></script>
-  <script src="js/store.js?v=12"></script>
-  <script src="js/feed.js?v=12"></script>
-  <script src="js/online.js?v=12"></script>
-  <script src="js/app.js?v=12"></script>
+  <script src="js/data.js?v=25"></script>
+  <script src="js/logic.js?v=25"></script>
+  <script src="js/store.js?v=25"></script>
+  <script src="js/feed.js?v=25"></script>
+  <script src="js/online.js?v=25"></script>
+  <script src="js/app.js?v=25"></script>
 </body>
 </html>

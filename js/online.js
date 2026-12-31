@@ -104,14 +104,75 @@
     remove: function () { return rpc('cf_delete_me').then(function () { store(null); }); }
   };
 
+  /* ---------- Notifications du téléphone ou de l'ordinateur ---------- */
+  var FN = CFG.supabaseUrl ? CFG.supabaseUrl.replace(/\/+$/, '') + '/functions/v1/prevenir' : '', noFn = false;
+  function bytes(s) {
+    var b = root.atob(s.replace(/-/g, '+').replace(/_/g, '/')), a = new Uint8Array(b.length);
+    for (var i = 0; i < b.length; i++) a[i] = b.charCodeAt(i);
+    return a;
+  }
+  function fnCall(code) {
+    return fetch(FN, { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json', apikey: CFG.supabaseKey }, body: JSON.stringify({ code: code || '' }) })
+      .then(function (r) { if (r.status === 404 || r.status === 401) noFn = true; return r.ok; });
+  }
+  function worker() { return root.navigator.serviceWorker.register('sw.js').then(function () { return root.navigator.serviceWorker.ready; }); }
+  var push = {
+    ok: function () { return !!(FN && root.isSecureContext && 'serviceWorker' in root.navigator && 'PushManager' in root && 'Notification' in root); },
+    // iPhone et iPad : seulement si le site a été ajouté à l'écran d'accueil
+    iosHint: function () { return !push.ok() && /iPhone|iPad|iPod/.test(root.navigator.userAgent); },
+    active: function () {
+      if (!push.ok() || root.Notification.permission !== 'granted') return Promise.resolve(false);
+      return root.navigator.serviceWorker.getRegistration().then(function (r) { return r ? r.pushManager.getSubscription() : null; }).then(function (s) { return !!s; }, function () { return false; });
+    },
+    on: function () {
+      return root.Notification.requestPermission().then(function (p) {
+        if (p !== 'granted') { var e = new Error('refus'); e.code = 'refus'; throw e; }
+        return rpc('cf_push_key');
+      }).then(function (k) {
+        if (k) return k;
+        return fnCall('').then(function (ok) { if (!ok) { var e = new Error('fonction'); e.code = 'fonction'; throw e; } return rpc('cf_push_key'); }, function () { var e = new Error('fonction'); e.code = 'fonction'; throw e; });
+      }).then(function (k) {
+        return worker().then(function (r) {
+          return r.pushManager.getSubscription().then(function (old) { return old ? old.unsubscribe() : null; })
+            .then(function () { return r.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: bytes(k) }); });
+        });
+      }).then(function (s) {
+        var j = s.toJSON();
+        return rpc('cf_push_sub', { p_endpoint: j.endpoint, p_p256dh: j.keys.p256dh, p_auth: j.keys.auth });
+      }).then(function (r) { if (r.error) throw new Error(r.error); });
+    },
+    off: function () {
+      return root.navigator.serviceWorker.getRegistration().then(function (r) { return r ? r.pushManager.getSubscription() : null; }).then(function (s) {
+        if (!s) return;
+        return rpc('cf_push_sub', { p_endpoint: s.endpoint, p_p256dh: '', p_auth: '', p_off: true }).catch(function () {}).then(function () { return s.unsubscribe(); });
+      });
+    },
+    // Après un choix ou une invitation : la fonction regarde elle-même qui doit être prévenu
+    ping: function (code) { if (FN && !noFn) fnCall(code).catch(function () {}); }
+  };
+
   // Les données viennent d'autres appareils : on refuse tout ce qui n'a pas la forme attendue.
+  var ID = /^[\w-]{1,60}$/;
+  function cleanPronos(p) {
+    var o = {}; Object.keys(p || {}).forEach(function (id) { if (ID.test(id) && Array.isArray(p[id])) o[id] = p[id].slice(0, 30).filter(function (x) { return ID.test(x); }); });
+    return Object.keys(o).length ? o : null;
+  }
   function clean(d) {
-    var ID = /^[\w-]{1,60}$/;
     function ids(list, k) { return Array.isArray(list) && list.every(function (x) { return x && typeof x === 'object' && ID.test(x[k]); }); }
     var ok = d && ID.test(d.id) && ids(d.players, 'id') && Array.isArray(d.order) && d.order.length > 0 && d.order.every(function (x) { return ID.test(x); }) &&
       Array.isArray(d.riders) && ids(d.picks, 'playerId') && ids(d.courses, 'id') && (!d.customCats || ids(d.customCats, 'k'));
     if (!ok) throw new Error('Lobby illisible.');
     d.maxPicks = Math.max(1, Math.min(30, parseInt(d.maxPicks, 10) || 1));
+    d.subs = Math.max(0, Math.min(5, parseInt(d.subs, 10) || 0));
+    ['outs', 'outsManual'].forEach(function (k) {
+      var o = {}; Object.keys(d[k] || {}).forEach(function (id) { if (ID.test(id)) o[id] = Number(d[k][id]) || 0; }); d[k] = o;
+    });
+    var txt = function (x, n) { return String(x === undefined || x === null ? '' : x).slice(0, n); };
+    d.trophies = (Array.isArray(d.trophies) ? d.trophies : []).slice(0, 30).filter(function (t) { return t && ID.test(t.k); }).map(function (t) {
+      return { k: t.k, emoji: txt(t.emoji, 8), nom: txt(t.nom, 40), stat: ID.test(t.stat) ? t.stat : 'main', dir: t.dir === 'min' ? 'min' : 'max', who: ID.test(t.who) ? t.who : '' };
+    });
+    d.prono = d.prono && typeof d.prono === 'object' ? { pts: Math.max(0, Number(d.prono.pts) || 0), limit: Number(d.prono.limit) || null } : null;
+    d.pronos = cleanPronos(d.pronos);
     d.timerSec = Math.max(0, Number(d.timerSec) || 0);
     d.turnStartedAt = Number(d.turnStartedAt) || 0;
     var rules = {};
@@ -128,6 +189,6 @@
     ready: function () { return !!(CFG.supabaseUrl && CFG.supabaseKey); },
     now: function () { return Date.now() + offset; },
     user: function () { return ses; },
-    account: account, clean: clean, rpc: rpc
+    account: account, clean: clean, cleanPronos: cleanPronos, rpc: rpc, push: push
   };
 })(window);
