@@ -25,8 +25,8 @@ jobs:
           python-version: "3.12"
 
       - name: Installer la bibliothèque
-        run: pip install procyclingstats
-
+        run: pip install -r scripts/requirements.txt
+        
       - name: Récupérer startlists et résultats
         run: python scripts/fetch_pcs.py
 
