@@ -485,3 +485,8 @@ input[type=email], input[type=password] { width: 100%; font: inherit; color: inh
 .swap-box { margin: 20px 0 14px; padding-top: 16px; border-top: 1px solid var(--line); text-align: center; }
 .swap-box p { margin: 0 0 8px; font-weight: 600; }
 .swap-box .btn { width: 100%; }
+.race-links { align-items: center; margin: 12px 0; }
+.race-links span { color: var(--muted); font-size: .92rem; }
+/* Logos blancs officiels : ils demandent un fond sombre */
+.pod-links a { background: #161616; border-color: #161616; color: #fff; padding: 9px 16px 9px 12px; gap: 9px; }
+.pod-links a:hover { background: #333; border-color: #333; color: #fff; }

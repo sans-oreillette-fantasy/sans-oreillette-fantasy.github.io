@@ -180,6 +180,7 @@
     });
     d.colles = colles;
     d.flash = /^[a-z0-9-]{3,120}$/.test(d.flash || '') ? d.flash : '';
+    d.pcs = /^[a-z0-9-]{2,120}\/\d{4}$/.test(d.pcs || '') ? d.pcs : '';
     d.timerSec = Math.max(0, Number(d.timerSec) || 0);
     d.turnStartedAt = Number(d.turnStartedAt) || 0;
     var rules = {};

@@ -21,8 +21,8 @@
     casque: '<path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/>'
   };
   function linkIcon(k) {
-    if (ICONES[k]) return '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true">' + ICONES[k] + '</svg>';
-    return k ? '<img src="' + esc(k) + '" alt="" width="18" height="18">' : '';
+    if (ICONES[k]) return '<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true">' + ICONES[k] + '</svg>';
+    return k ? '<img src="' + esc(k) + '" alt="" width="26" height="26">' : '';
   }
   document.getElementById('links').innerHTML = (CFG.liens || []).length ? '<p>Retrouve le podcast Sans Oreillette</p><div class="pod-links">' + CFG.liens.map(function (x) {
     return '<a href="' + esc(x[1]) + '" target="_blank" rel="noopener">' + linkIcon(x[2]) + esc(x[0]) + '</a>'; }).join('') + '</div>' : '';
@@ -326,13 +326,27 @@
   function flashSlug(v) { var m = /^https?:\/\/(?:www\.)?cyclingflash\.com\/(?:[a-z]{2}\/)?(?:embed\/)?race\/([a-z0-9-]{3,120})(?:[\/?#]|$)/i.exec(String(v).trim()); return m ? m[1].toLowerCase() : ''; }
   // l : le lobby, si on est dans un lobby (le lien corrigé par un admin sert alors à tous les joueurs)
   function flashOf(c, l) { return (l && l.flash) || (state.flash || {})[c.id] || flashGuess(c); }
+  /* ProCyclingStats : un simple lien, rien n'est lu là-bas. Adresse connue pour les grandes courses hommes, sinon une recherche sur leur site. */
+  var PCS = {}; ('tour-down-under uae-tour omloop-het-nieuwsblad strade-bianche paris-nice tirreno-adriatico volta-a-catalunya gent-wevelgem dwars-door-vlaanderen paris-roubaix amstel-gold-race ' +
+    'la-fleche-wallonne liege-bastogne-liege tour-de-romandie giro-d-italia tour-de-suisse tour-de-france tour-de-pologne renewi-tour vuelta-a-espana il-lombardia tour-of-guangxi bretagne-classic ' +
+    'cadel-evans-great-ocean-road-race:great-ocean-race milan-san-remo:milano-sanremo e3-saxo-classic:e3-harelbeke tour-of-flanders-men-s-race:ronde-van-vlaanderen tour-of-the-basque-country:itzulia-basque-country ' +
+    'eschborn-frankfurt:Eschborn-Frankfurt clasica-de-san-sebastian:san-sebastian hamburg-cyclassics:cyclassics-hamburg bretagne-classic-ouest-france:bretagne-classic ' +
+    'grand-prix-cycliste-de-quebec:gp-quebec grand-prix-cycliste-de-montreal:gp-montreal').split(' ').forEach(function (x) { var p = x.split(':'); PCS[p[0]] = p[1] || p[0]; });
+  function pcsSlug(v) { var m = /^https?:\/\/(?:www\.)?procyclingstats\.com\/race\/([a-z0-9-]{2,120}\/\d{4})(?:[\/?#]|$)/i.exec(String(v).trim()); return m ? m[1].toLowerCase() : ''; }
+  function pcsLink(c, l) {
+    var y = c.id.slice(0, 4), known = (l && l.pcs) || (state.pcs || {})[c.id] || (PCS[c.id.slice(5)] && PCS[c.id.slice(5)] + '/' + y);
+    return known ? 'https://www.procyclingstats.com/race/' + known : 'https://www.google.com/search?q=' + encodeURIComponent('site:procyclingstats.com/race ' + c.nom);
+  }
   function flashBox(box, c, l, open) {
     var tab = 'result', slug = flashOf(c, l);
-    box.innerHTML = '<details class="panel flash"' + (open ? ' open' : '') + '><summary>Résultats et partants (Cyclingflash)</summary><div class="seg"><button type="button" data-ft="result" class="on">Résultats</button><button type="button" data-ft="startlist">Partants</button></div>' +
-      '<div class="flash-in"></div><div class="flash-fix"><p class="hint">Cadre vide ou mauvaise course ? Trouve la course sur <a href="https://cyclingflash.com/calendar" target="_blank" rel="noopener">cyclingflash.com</a> et colle son lien :</p>' +
-      '<div class="inline-form"><input type="url" placeholder="https://cyclingflash.com/race/…" aria-label="Lien Cyclingflash"><button type="button" class="btn small ghost">Utiliser</button></div></div></details>';
+    box.innerHTML = '<div class="tools race-links"><span>Voir la course sur</span><a class="btn small ghost" data-ln="cf" target="_blank" rel="noopener">Cyclingflash ↗</a><a class="btn small ghost" data-ln="pcs" target="_blank" rel="noopener">ProCyclingStats ↗</a></div>' +
+      '<details class="panel flash"' + (open ? ' open' : '') + '><summary>Résultats et partants (Cyclingflash)</summary><div class="seg"><button type="button" data-ft="result" class="on">Résultats</button><button type="button" data-ft="startlist">Partants</button></div>' +
+      '<div class="flash-in"></div><div class="flash-fix"><p class="hint">Cadre vide ou mauvaise course ? Trouve la course sur <a href="https://cyclingflash.com/calendar" target="_blank" rel="noopener">cyclingflash.com</a> et colle son lien. Tu peux aussi coller ici le bon lien ProCyclingStats :</p>' +
+      '<div class="inline-form"><input type="url" placeholder="https://cyclingflash.com/race/…" aria-label="Lien Cyclingflash ou ProCyclingStats"><button type="button" class="btn small ghost">Utiliser</button></div></div></details>';
     var d = $('details', box);
     function draw() {
+      $('[data-ln=cf]', box).href = 'https://cyclingflash.com/race/' + slug;
+      $('[data-ln=pcs]', box).href = pcsLink(c, l);
       if (!d.open) return;
       $('.flash-in', box).innerHTML = '<iframe title="' + (tab === 'result' ? 'Résultats' : 'Partants') + ' de ' + esc(c.nom) + ' par Cyclingflash" loading="lazy" src="https://cyclingflash.com/embed/race/' + slug + '/' + tab + '?theme=transparent-light&utm_source=embed&utm_medium=iframe"></iframe>' +
         '<p class="hint">Données : <a href="https://cyclingflash.com/race/' + slug + '/' + tab + '" target="_blank" rel="noopener">Cyclingflash</a></p>';
@@ -340,8 +354,13 @@
     d.ontoggle = draw; draw();
     $$('[data-ft]', box).forEach(function (b) { b.onclick = function () { tab = b.getAttribute('data-ft'); $$('[data-ft]', box).forEach(function (x) { x.classList.toggle('on', x === b); }); draw(); }; });
     $('.flash-fix .btn', box).onclick = function () {
-      var s = flashSlug($('.flash-fix input', box).value);
-      if (!s) return toast('Colle le lien d’une course de cyclingflash.com.');
+      var v = $('.flash-fix input', box).value, s = flashSlug(v), ps = pcsSlug(v);
+      if (ps) {
+        state.pcs = state.pcs || {}; state.pcs[c.id] = ps;
+        if (l && isHost(l)) { l.pcs = ps; persist(l); } else S.save();
+        draw(); return toast('Lien ProCyclingStats enregistré' + (l && isHost(l) ? ' pour tout le lobby.' : ' sur cet appareil.'));
+      }
+      if (!s) return toast('Colle le lien d’une course de cyclingflash.com ou procyclingstats.com.');
       slug = s; state.flash = state.flash || {}; state.flash[c.id] = s;
       if (l && isHost(l)) { l.flash = s; persist(l); } else S.save();
       draw(); toast('Lien enregistré' + (l && isHost(l) ? ' pour tout le lobby.' : ' sur cet appareil.'));
@@ -2015,7 +2034,7 @@
       info.textContent = 'Mise à jour…';
       F.race(id).catch(function () { return { id: id }; }).then(function (d) {
         if (!$('#frInfo')) return;
-        if (l.raceId && l.raceId !== id) { l.colles = {}; l.flash = ''; }
+        if (l.raceId && l.raceId !== id) { l.colles = {}; l.flash = ''; l.pcs = ''; }
         if (l.raceId && l.raceId !== id) l.courses = l.courses.filter(function (c) { return !c.feed; });
         var before = JSON.stringify([l.raceId, l.courses, l.outs]); lastFeed = d;
         l.raceId = id;
@@ -2719,7 +2738,7 @@
           if (!l.picks.length) { l.order = order.slice(); l.turn = turn; l.snake = turn === 'serpent'; }
           l.players.forEach(function (p) { p.pseudo = String(names[p.id]).trim(); });
           if (known && (race ? race.id : '') !== (l.raceId || '')) {
-            l.colles = {}; l.flash = ''; l.raceId = race ? race.id : ''; if (race) l.course = race.nom;
+            l.colles = {}; l.flash = ''; l.pcs = ''; l.raceId = race ? race.id : ''; if (race) l.course = race.nom;
             l.courses = l.courses.filter(function (c) { return !c.feed; }); l.outs = {};
           }
           var ex = fun.read();

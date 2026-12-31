@@ -486,7 +486,8 @@ TYPES = [("sprint", "Sprint"), ("puncheur", "Puncheur"), ("classic", "Puncheur")
 
 def type_of(text):
     """Catégorie d'après le début de la fiche : case « ridertype », sinon « role », sinon « specialising as a ... »."""
-    found = [m.group(1) for m in (re.search(r"\|\s*%s\s*=([^\n]*)" % k, text, re.I) for k in ("ridertype", "role")) if m]
+    found = [m.group(1)[:600] for m in (re.search(r"\|\s*%s\s*=(.*?)(?=\n\s*\|\s*\w[\w \-]*=|\n\}\}|\Z)" % k, text, re.I | re.S)
+                                        for k in (r"rider[ _]?type", "role")) if m]
     found += re.findall(r"speciali[sz]\w*\s+(?:as|in)\s+([^.\n]{0,60})", text, re.I)[:1]
     for f in found:
         low = f.lower()
@@ -521,11 +522,15 @@ def fetch_types(titles):
 
 def add_categories(riders, entries, old, today):
     """Remplit r["cat"]. Les fiches ne sont relues qu'une fois par semaine (ou pour un nouveau coureur)."""
-    known = {r["pcs_id"]: r["cat"] for r in old.get("coureurs", []) if r.get("pcs_id") and r.get("cat")}
-    asked = set(old.get("fiches", []))
-    last = old.get("fiches_le")
+    known = {r["pcs_id"] or r["nom"].replace(" ", "_"): r["cat"] for r in old.get("coureurs", []) if r.get("cat")}
+    same = old.get("fiches_v") == VERSION                   # la lecture a changé : on redemande tout
+    asked = set(old.get("fiches", [])) if same else set()
+    last = old.get("fiches_le") if same else None
     due = not last or (today - datetime.date.fromisoformat(last)).days >= 7
-    ids = [r["pcs_id"] for r in riders if r["pcs_id"]]
+    def key(r):                                            # sans lien vers sa fiche, on essaie son nom
+        return r["pcs_id"] or r["nom"].replace(" ", "_")
+
+    ids = [key(r) for r in riders if NAME.search(r["nom"])]
     todo = ids if due else [i for i in ids if i not in asked]
     if todo:
         try:
@@ -544,11 +549,40 @@ def add_categories(riders, entries, old, today):
         if big and int(e["id"][:4]) >= today.year - 1:
             gc |= {x["pcs_id"] or x["nom"] for x in read_json(race_path(e["id"]), {}).get("finals", {}).get("cg", [])}
     for r in riders:
-        cat = "GC" if (r["pcs_id"] or r["nom"]) in gc else known.get(r["pcs_id"])
+        cat = "GC" if (r["pcs_id"] or r["nom"]) in gc else known.get(key(r))
         if cat:
             r["cat"] = cat
     log("  catégories : %d coureurs sur %d" % (sum(1 for r in riders if r.get("cat")), len(riders)))
-    return {"fiches_le": last, "fiches": sorted(asked & set(ids))}
+    return {"fiches_v": VERSION, "fiches_le": last, "fiches": sorted(asked & set(ids))}
+
+
+def same_teams(riders):
+    """Une seule écriture par équipe (« Lidl–Trek » et « Lidl-Trek »). « ___ » veut dire équipe inconnue."""
+    names = {}
+    for r in riders:
+        if not NAME.search(r["equipe"]):
+            r["equipe"] = "—"
+        names.setdefault(plain(r["equipe"]), []).append(r["equipe"])
+    best = {k: max(sorted(set(v)), key=v.count) for k, v in names.items()}
+    for r in riders:
+        r["equipe"] = best[plain(r["equipe"])]
+
+
+def scrub(d):
+    """Retire d'une course déjà enregistrée les classements où des numéros ont été lus à la place des noms."""
+    def ok(li):
+        return all(NAME.search(x.get("nom", "")) for x in li)
+    if not ok(d.get("result", [])):
+        d["result"] = []
+    d["finals"] = {k: v for k, v in d.get("finals", {}).items() if ok(v)}
+    for st in d.get("stages", {}).values():
+        for k in ("res", "cg"):
+            if not ok(st.get(k, [])):
+                del st[k]
+        if st.get("annexes"):
+            st["annexes"] = {k: v for k, v in st["annexes"].items() if ok(v)}
+    d["stages"] = {n: st for n, st in d.get("stages", {}).items() if st}
+    return d
 
 
 def collect_riders(entries):
@@ -575,15 +609,15 @@ def collect_riders(entries):
     if not riders:
         raise RuntimeError("liste des coureurs illisible, l'ancienne est conservée")
     by_id = {r["pcs_id"]: r for r in riders if r["pcs_id"]}
-    by_name = {r["nom"]: r for r in riders}
+    by_name = {plain(r["nom"]): r for r in riders}
 
     def entry(nom, wid, team):
         r = by_id.get(wid) if wid else None
-        r = r or by_name.get(nom)
+        r = r or by_name.get(plain(nom))
         if r is None:                                  # coureur d'une équipe hors WorldTour
             r = {"pcs_id": wid, "nom": nom, "equipe": team or "—"}
             riders.append(r)
-            by_name[nom] = r
+            by_name[plain(nom)] = r
             if wid:
                 by_id[wid] = r
         return r
@@ -597,7 +631,7 @@ def collect_riders(entries):
     top = min((v[0] for v in ranking.values()), default=0)
     form = season_form(entries, datetime.date.today())
     for f in form:
-        if f["points"] < 40 and f["pcs_id"] not in by_id and f["nom"] not in by_name:
+        if f["points"] < 40 and f["pcs_id"] not in by_id and plain(f["nom"]) not in by_name:
             continue                                       # petit résultat d'un coureur continental : la liste resterait lisible
         r = entry(f["nom"], f["pcs_id"], f["equipe"])
         if id(r) not in official:
@@ -606,6 +640,7 @@ def collect_riders(entries):
         for r in riders:
             r.setdefault("points", 0)
     log("  total : %d coureurs, dont %d avec des points" % (len(riders), sum(1 for r in riders if r.get("points"))))
+    same_teams(riders)
     riders.sort(key=lambda r: (-r.get("points", 0), r["nom"]))
     path = os.path.join(DATA, "riders.json")
     more = add_categories(riders, entries, read_json(path, {}), datetime.date.today())
@@ -651,6 +686,7 @@ def collect_women(entries):
     if len(riders) < 50:
         log("  coureuses : liste trop courte, l'ancienne est conservée")
         return
+    same_teams(riders)
     riders.sort(key=lambda r: (-r["points"], r["nom"]))
     path = os.path.join(DATA, "riders-femmes.json")
     more = add_categories(riders, [e for e in entries if e.get("sexe") == "F"], read_json(path, {}), today)
@@ -749,7 +785,8 @@ def read_dossards(html):
             while j > 0 and re.fullmatch(r"\(?[A-Z0-9]{3}\)?", lines[j][1]):
                 j -= 1
             name = lines[j][1] if j >= 0 else ""
-            team, on = squash(re.sub(r"\s*\(?\b[A-Z0-9]{3}\)?$", "", name)) or name, True
+            code = r"\s*\([A-Z0-9]{3}\)$" if re.search(r" (ADQ|XRG|FDJ)$", name) else r"\s*\(?\b[A-Z0-9]{3}\)?$"
+            team, on = squash(re.sub(code, "", name)) or name, True
             i += 2
             continue
         if key.startswith(("directeur sportif", "director deportivo")):
@@ -791,9 +828,14 @@ def french_tables(page):
         for r in rows[i + 1:]:
             if len(r) <= x or not r[0] or not r[x]:
                 continue
+            at = x                                         # « Coureur » peut couvrir aussi la colonne des places
+            while at + 1 < len(r) and at + 1 < len(rows[i]) and rows[i][at + 1] is rows[i][x] and r[at] and not NAME.search(r[at]["text"]):
+                at += 1
+            if not r[at] or not NAME.search(r[at]["text"]):
+                continue
             m = re.match(r"(\d{1,3})\s*(?:er|re|e|\.|º)?$", squash(r[0]["text"]))
-            nom, _ = rider_of(r[x])
-            if m and nom:
+            nom, _ = rider_of(r[at])
+            if m and NAME.search(nom):
                 y = {"rank": int(m.group(1)), "nom": nom}
                 if tm is not None and len(r) > tm and r[tm]:
                     y["equipe"] = team_of(r[tm])
@@ -803,12 +845,13 @@ def french_tables(page):
     return out
 
 
+NAME = re.compile(r"[^\W\d_]{2}")         # au moins deux lettres : jamais un numéro
 RIDER_COL = ("coureur", "coureurs", "coureuse", "coureuses")
 
 
 def annexe_of(title):
     """pts, mont ou jeunes si le titre est celui d'un classement annexe individuel."""
-    if "classement" not in title or "equipe" in title or "general" in title:
+    if "classement" not in title or "equipe" in title:
         return None
     return next((k for k, words in ANNEXES if any(w in title for w in words)), None)
 
@@ -904,7 +947,7 @@ def add_french(e, new, old, titles):
         for n, x in links.items():
             st = new["stages"].get(n)
             have = old.get("stages", {}).get(n, {}).get("annexes")
-            if st is None or (have and int(n) < last - 1):   # une étape passée depuis deux jours ne bouge plus
+            if st is None or (have and e.get("v") == VERSION and int(n) < last - 1):   # une étape passée depuis deux jours ne bouge plus
                 continue
             page = get_page(x, "fr")
             if not page:
@@ -1099,7 +1142,7 @@ def all_calendars(y):
                 got = []
                 for x in read_series(page, y):
                     n = level(x["classe"], niv)
-                    if not n or n == "WT" or (not niv and n == "Pro" and pro) or re.search(r"championna?t|olymp|jeux", plain(x["nom"])):
+                    if not n or n == "WT" or (not niv and n == "Pro" and pro) or re.search(r"championna?t|championship|olymp|jeux|\bgames\b", plain(x["nom"])):
                         continue
                     e = {"nom": "%s %d" % (x["nom"], y), "start": x["start"], "end": x["end"], "classe": x["classe"] or niv, "niv": n, "vainqueur": x["vainqueur"]}
                     if x["article"]:
@@ -1199,7 +1242,7 @@ def read_calendar(page, year, women=False):
     return out
 
 
-VERSION = 2        # à augmenter pour faire relire une fois les courses déjà récupérées
+VERSION = 3        # à augmenter pour faire relire une fois les courses déjà récupérées
 
 
 def is_due(e, today):
@@ -1257,7 +1300,7 @@ def state_of(e, d, today):
 
 def collect(e):
     """Lit une course et enregistre son fichier. Renvoie le contenu à jour."""
-    title, old, titles = e.get("page"), read_json(race_path(e["id"]), {}), {}
+    title, old, titles = e.get("page"), scrub(read_json(race_path(e["id"]), {})), {}
     if e.get("fr"):
         titles = dict(lang_titles(e["fr"], "fr"), fr=e["fr"])
         if not title and e["id"][:4] in titles.get("en", ""):
@@ -1373,7 +1416,10 @@ def main():
             errors += 1
     entries = []
     for e in sorted(races.values(), key=lambda x: (x.get("start") or "", x["nom"])):
-        d = read_json(race_path(e["id"]), {})
+        raw = read_json(race_path(e["id"]), {})
+        d = scrub(json.loads(json.dumps(raw)))
+        if d != raw and raw:
+            save(race_path(e["id"]), d)
         e["gt"] = race_kind(e.get("page") or "") in ("tour", "gt")
         e["oneday"] = e.get("type") == "oneday" or bool(e.get("start") and e["start"] == e["end"])
         e["partants"] = len(d.get("startlist", []))
