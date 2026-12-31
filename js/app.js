@@ -16,8 +16,16 @@
 
   document.getElementById('brandName').textContent = CFG.brand;
   document.title = CFG.brand;
+  var ICONES = {      // pictogrammes neutres
+    bulle: '<path d="M4 5h16v11H11l-5 4v-4H4z"/>',
+    casque: '<path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/>'
+  };
+  function linkIcon(k) {
+    if (ICONES[k]) return '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true">' + ICONES[k] + '</svg>';
+    return k ? '<img src="' + esc(k) + '" alt="" width="18" height="18">' : '';
+  }
   document.getElementById('links').innerHTML = (CFG.liens || []).length ? '<p>Retrouve le podcast Sans Oreillette</p><div class="pod-links">' + CFG.liens.map(function (x) {
-    return '<a href="' + esc(x[1]) + '" target="_blank" rel="noopener">' + esc(x[0]) + '</a>'; }).join('') + '</div>' : '';
+    return '<a href="' + esc(x[1]) + '" target="_blank" rel="noopener">' + linkIcon(x[2]) + esc(x[0]) + '</a>'; }).join('') + '</div>' : '';
   document.getElementById('mention').textContent = CFG.mention || '';
 
   /* ---------- Outils ---------- */
@@ -288,6 +296,58 @@
     })(doc.body);
     return rows.some(function (r) { return r.k === 'coureur'; }) ? rows : [];
   }
+  /* Classement copié d'une page web : le tableau qui a le plus de lignes « place + coureur » */
+  function resultFromHTML(html) {
+    var doc = new DOMParser().parseFromString(html, 'text/html'), best = [];
+    Array.prototype.forEach.call(doc.querySelectorAll('table'), function (t) {
+      var out = [], seen = {};
+      Array.prototype.forEach.call(t.querySelectorAll('tr'), function (tr) {
+        var cell = tr.querySelector('td,th'), m = /^\s*(\d{1,3})[.)]?\s*$/.exec(cell ? cell.textContent : ''), a = null;
+        Array.prototype.forEach.call(tr.querySelectorAll('a[href]'), function (x) { if (!a && /(^|\/)rider\//.test(x.getAttribute('href'))) a = x; });
+        if (!m || !a || seen[m[1]]) return;
+        seen[m[1]] = true;
+        out.push({ rank: Number(m[1]), nom: a.textContent.replace(/\s+/g, ' ').trim(), alt: a.getAttribute('href').split(/[?#]/)[0].split('rider/')[1].split('/')[0].replace(/-/g, ' ') });
+      });
+      if (out.length > best.length && out[0].rank === 1) best = out;
+    });
+    return best;
+  }
+
+  /* ---------- Cyclingflash : cadres gratuits (résultats et partants) ----------
+     Leur adresse = nom de la course + « -we » pour les femmes + année. Si elle est fausse, un lien collé la remplace. */
+  var FLASH = { 'milan-san-remo': 'milano-sanremo', 'tour-of-flanders-men-s-race': 'ronde-van-vlaanderen', 'tour-of-flanders-women-s-race': 'ronde-van-vlaanderen-we', 'tour-of-flanders-women': 'ronde-van-vlaanderen-we' };
+  function flashGuess(c) {
+    var y = c.id.slice(0, 4), k = c.id.slice(5);
+    if (FLASH[k]) return FLASH[k] + '-' + y;
+    var nom = c.page ? c.page.replace(/^\d{4}\s/, '') : c.nom.replace(/\s*\d{4}(\s*\(femmes\))?$/, '');
+    nom = nom.replace(/\s*\([^)]*\)/g, '').replace(/['’]/g, '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+    return nom + (sexeOf(c) === 'F' ? '-we' : '') + '-' + y;
+  }
+  function flashSlug(v) { var m = /^https?:\/\/(?:www\.)?cyclingflash\.com\/(?:[a-z]{2}\/)?(?:embed\/)?race\/([a-z0-9-]{3,120})(?:[\/?#]|$)/i.exec(String(v).trim()); return m ? m[1].toLowerCase() : ''; }
+  // l : le lobby, si on est dans un lobby (le lien corrigé par un admin sert alors à tous les joueurs)
+  function flashOf(c, l) { return (l && l.flash) || (state.flash || {})[c.id] || flashGuess(c); }
+  function flashBox(box, c, l, open) {
+    var tab = 'result', slug = flashOf(c, l);
+    box.innerHTML = '<details class="panel flash"' + (open ? ' open' : '') + '><summary>Résultats et partants (Cyclingflash)</summary><div class="seg"><button type="button" data-ft="result" class="on">Résultats</button><button type="button" data-ft="startlist">Partants</button></div>' +
+      '<div class="flash-in"></div><div class="flash-fix"><p class="hint">Cadre vide ou mauvaise course ? Trouve la course sur <a href="https://cyclingflash.com/calendar" target="_blank" rel="noopener">cyclingflash.com</a> et colle son lien :</p>' +
+      '<div class="inline-form"><input type="url" placeholder="https://cyclingflash.com/race/…" aria-label="Lien Cyclingflash"><button type="button" class="btn small ghost">Utiliser</button></div></div></details>';
+    var d = $('details', box);
+    function draw() {
+      if (!d.open) return;
+      $('.flash-in', box).innerHTML = '<iframe title="' + (tab === 'result' ? 'Résultats' : 'Partants') + ' de ' + esc(c.nom) + ' par Cyclingflash" loading="lazy" src="https://cyclingflash.com/embed/race/' + slug + '/' + tab + '?theme=transparent-light&utm_source=embed&utm_medium=iframe"></iframe>' +
+        '<p class="hint">Données : <a href="https://cyclingflash.com/race/' + slug + '/' + tab + '" target="_blank" rel="noopener">Cyclingflash</a></p>';
+    }
+    d.ontoggle = draw; draw();
+    $$('[data-ft]', box).forEach(function (b) { b.onclick = function () { tab = b.getAttribute('data-ft'); $$('[data-ft]', box).forEach(function (x) { x.classList.toggle('on', x === b); }); draw(); }; });
+    $('.flash-fix .btn', box).onclick = function () {
+      var s = flashSlug($('.flash-fix input', box).value);
+      if (!s) return toast('Colle le lien d’une course de cyclingflash.com.');
+      slug = s; state.flash = state.flash || {}; state.flash[c.id] = s;
+      if (l && isHost(l)) { l.flash = s; persist(l); } else S.save();
+      draw(); toast('Lien enregistré' + (l && isHost(l) ? ' pour tout le lobby.' : ' sur cet appareil.'));
+    };
+  }
+
   function pasteBox(box, done) {
     box.innerHTML = '<ol class="paste-steps"><li>Ouvre la page de la startlist (ProCyclingStats par exemple).<div class="inline-form"><input type="url" data-pl="url" placeholder="Colle son lien ici : https://…" aria-label="Lien de la startlist"><button type="button" class="btn small ghost" data-pl="open">Ouvrir la page</button></div></li>' +
       '<li>Sur cette page : <strong>Ctrl+A</strong> (tout sélectionner), puis <strong>Ctrl+C</strong> (copier).</li>' +
@@ -354,7 +414,7 @@
 
   // Dernière version en ligne d'un lobby, puis derniers résultats de sa course
   function freshen(l) {
-    return (l.online ? pull(l).catch(function () {}) : Promise.resolve()).then(function () { return l.raceId ? F.race(l.raceId) : null; }).then(function (d) {
+    return (l.online ? pull(l).catch(function () {}) : Promise.resolve()).then(function () { return l.raceId ? F.race(l.raceId).catch(function () { return { id: l.raceId }; }) : null; }).then(function (d) {
       if (!d) return;
       var before = JSON.stringify(l.courses);
       L.syncRace(l, d);
@@ -656,18 +716,28 @@
     }
   }
 
-  function viewLogin(signIn) {
+  // Mot de passe avec un bouton pour l'afficher
+  function passHTML(id, attrs) {
+    return '<span class="pass"><input type="password" id="' + id + '" ' + attrs + '><button type="button" data-eye="' + id + '" aria-pressed="false">Afficher</button></span>';
+  }
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('[data-eye]'); if (!b) return;
+    var i = document.getElementById(b.getAttribute('data-eye')), on = i.type === 'password';
+    i.type = on ? 'text' : 'password'; b.textContent = on ? 'Masquer' : 'Afficher'; b.setAttribute('aria-pressed', on); i.focus();
+  });
+
+  function viewLogin() {
     app.onclick = null;
-    var up = !signIn && (/rejoindre/.test(location.hash) || !state.known);
+    var up = false;      // la connexion d'abord ; un bouton mène à la création de compte
     function render() {
       app.innerHTML = '<section class="panel login"><img class="logo-big" src="logo.png" alt="Logo Sans Oreillette" width="128" height="128"><h1>' + (up ? 'Créer mon compte' : 'Se connecter') + '</h1>' +
         '<p class="sub">' + (/equipe\/rejoindre/.test(location.hash) ? 'Tu es invité dans une équipe ! ' : /rejoindre/.test(location.hash) ? 'Tu es invité à un draft ! ' : '') + 'Il faut un compte pour entrer sur le site.</p>' +
         '<form id="lf">' + (up ? '<div class="field"><label for="a_pseudo">Pseudo</label><input type="text" id="a_pseudo" required maxlength="24" autocomplete="nickname"></div>' : '') +
         '<div class="field"><label for="a_email">E-mail</label><input type="email" id="a_email" required autocomplete="email"></div>' +
-        '<div class="field"><label for="a_pass">Mot de passe</label><input type="password" id="a_pass" required minlength="' + (up ? 8 : 1) + '" autocomplete="' + (up ? 'new-password' : 'current-password') + '">' +
+        '<div class="field"><label for="a_pass">Mot de passe</label>' + passHTML('a_pass', 'required minlength="' + (up ? 8 : 1) + '" autocomplete="' + (up ? 'new-password' : 'current-password') + '"') +
         (up ? '<p class="hint">8 caractères minimum. N’utilise pas celui de ta boîte mail.</p>' : '') + '</div>' +
         '<p class="form-err" id="a_err" role="alert"></p><button class="btn">' + (up ? 'Créer mon compte' : 'Se connecter') + '</button></form>' +
-        '<p class="swap">' + (up ? 'Déjà un compte ?' : 'Pas encore de compte ?') + ' <button class="link" id="swap">' + (up ? 'Se connecter' : 'Créer mon compte') + '</button></p>' +
+        '<div class="swap-box"><p>' + (up ? 'Tu as déjà un compte ?' : 'Première fois ici ?') + '</p><button type="button" class="btn ghost" id="swap">' + (up ? 'Se connecter' : 'Créer un compte') + '</button></div>' +
         '<p class="hint">' + (up ? 'Ton e-mail sert seulement à te connecter. Tu peux supprimer ton compte à tout moment.' : '<button class="link" id="forgot">Mot de passe oublié ?</button>') + '</p></section>';
       if ($('#forgot')) $('#forgot').onclick = function () { viewForgot($('#a_email').value); };
       $('#swap').onclick = function () { var m = $('#a_email').value; up = !up; render(); $('#a_email').value = m; };
@@ -700,14 +770,14 @@
       this.disabled = true;
       O.account.resend(email).then(function () { toast('E-mail renvoyé.'); }).catch(function (x) { toast(x.status === 429 ? 'Attends une minute avant de redemander.' : authError(x)); });
     };
-    $('#back').onclick = function () { state.known = true; S.save(); viewLogin(true); };
+    $('#back').onclick = function () { state.known = true; S.save(); viewLogin(); };
   }
 
   function viewForgot(email) {
     app.innerHTML = '<section class="panel login"><h1>Mot de passe oublié</h1><p class="sub">Tu vas recevoir un e-mail avec un lien pour en choisir un nouveau.</p>' +
       '<form id="ff"><div class="field"><label for="r_email">E-mail de ton compte</label><input type="email" id="r_email" required autocomplete="email" value="' + esc(email) + '"></div>' +
       '<p class="form-err" id="r_err" role="alert"></p><button class="btn">Envoyer l’e-mail</button></form><p class="swap"><button class="link" id="back">Retour à la connexion</button></p></section>';
-    $('#back').onclick = function () { viewLogin(true); };
+    $('#back').onclick = function () { viewLogin(); };
     $('#ff').onsubmit = function (e) {
       e.preventDefault();
       var btn = $('#ff .btn'); btn.disabled = true; $('#r_err').textContent = '';
@@ -752,7 +822,7 @@
     var u = O.user(); if (!u) return viewNotFound();
     app.innerHTML = '<h1>Mon compte</h1><p class="sub" style="margin-bottom:14px">' + esc(u.email) + '</p>' +
       '<form class="panel login" id="cf1"><div class="field"><label for="c_pseudo">Pseudo</label><input type="text" id="c_pseudo" required maxlength="24" value="' + esc(u.pseudo) + '"></div><button class="btn small">Enregistrer</button></form>' +
-      '<form class="panel login" id="cf2"><div class="field"><label for="c_pass">Nouveau mot de passe</label><input type="password" id="c_pass" required minlength="8" autocomplete="new-password"></div><button class="btn small">Changer</button></form>' +
+      '<form class="panel login" id="cf2"><div class="field"><label for="c_pass">Nouveau mot de passe</label>' + passHTML('c_pass', 'required minlength="8" autocomplete="new-password"') + '</div><button class="btn small">Changer</button></form>' +
       '<section class="panel login" id="notif" style="margin:0 0 16px"><h2>Notifications</h2><div id="notifBody"></div></section>' +
       '<div class="tools"><button class="btn ghost small" id="out">Se déconnecter</button><button class="link danger" id="kill">Supprimer mon compte</button></div>';
     $('#cf1').onsubmit = function (e) { e.preventDefault(); O.account.update({ data: { pseudo: $('#c_pseudo').value.trim() } }).then(function () { toast('Pseudo enregistré.'); drawAccount(); }).catch(function (x) { toast(authError(x)); }); };
@@ -865,7 +935,7 @@
     var cards = shown.map(function (l) { return lobbyCard(l, false); }).join('');
 
     app.innerHTML =
-      '<section class="hero"><img class="logo-big" src="logo.png" alt="Logo Sans Oreillette" width="128" height="128"><h1>Le fantasy cyclisme entre potes</h1>' +
+      '<section class="hero"><img class="logo-big" src="logo.png" alt="Logo Sans Oreillette" width="128" height="128"><h1>Le fantasy cyclisme entre véloistes</h1>' +
       '<p>Crée un lobby, drafte tes coureurs à tour de rôle et suis le classement étape après étape.</p>' +
       '<div class="hero-actions"><a class="btn" href="#/nouveau">+ Créer un lobby</a>' + (O.ready() ? '<a class="btn" href="#/rejoindre">Rejoindre avec un code</a>' : '') + '</div></section>' +
       '<div id="invites"></div><h2>Mes lobbies</h2>' +
@@ -1790,7 +1860,7 @@
       '<section class="panel" id="proBox"></section><section class="panel" id="troBox"></section>' +
       '<section class="panel"><h2>Sélections</h2><div class="teams" id="teams"></div><div id="outs"></div></section>' +
       '<section class="panel" id="feedRes"><h2>Résultats automatiques</h2><div class="inline-form"><select id="frCourse" aria-label="Course"><option value="">Chargement…</option></select>' +
-      '<button class="btn small" id="frGo" type="button">Mettre à jour</button></div><p class="hint" id="frInfo"></p></section>' +
+      '<button class="btn small" id="frGo" type="button">Mettre à jour</button></div><p class="hint" id="frInfo"></p></section><div id="flash"></div>' + (host ? '<details class="panel" id="colBox"><summary>Coller un résultat</summary><div id="colIn"></div></details>' : '') +
       '<details class="panel rules"><summary>Règles des points</summary>' + rulesHTML(l) + '</details>' +
       '<section class="panel"><h2>Courses et points</h2>' +
       '<p class="muted" id="coursesNote">Points avant multiplicateur. « + Points par catégorie » sert à ce qui n’est pas importé (2e à 5e des maillots du jour, tes catégories…). Tes ajouts et corrections sont gardés lors des mises à jour.</p>' +
@@ -1943,26 +2013,98 @@
       var id = $('#frCourse').value, info = $('#frInfo');
       if (!id) { info.textContent = 'Choisis la course de ce lobby pour importer ses points.'; return; }
       info.textContent = 'Mise à jour…';
-      F.race(id).then(function (d) {
+      F.race(id).catch(function () { return { id: id }; }).then(function (d) {
         if (!$('#frInfo')) return;
+        if (l.raceId && l.raceId !== id) { l.colles = {}; l.flash = ''; }
         if (l.raceId && l.raceId !== id) l.courses = l.courses.filter(function (c) { return !c.feed; });
         var before = JSON.stringify([l.raceId, l.courses, l.outs]); lastFeed = d;
         l.raceId = id;
         var n = L.syncRace(l, d);
         // Un seul appareil enregistre l'import automatique (celui du créateur), sinon les admins se gênent
-        if ((isOwner(l) || (host && asked)) && JSON.stringify([l.raceId, l.courses, l.outs]) !== before) persist(l); else S.save(); renderCourses(); refresh();
+        if ((isOwner(l) || (host && asked)) && JSON.stringify([l.raceId, l.courses, l.outs]) !== before) persist(l); else S.save(); renderCourses(); refresh(); drawExtra();
         info.textContent = n ? n + ' résultat(s) à jour. Source : Wikipédia (top 10 uniquement).' : 'Pas encore de résultat pour cette course.';
         if (asked) toast(n ? 'Points mis à jour.' : 'Pas encore de résultat.');
       }).catch(function () { if ($('#frInfo')) info.textContent = 'Pas encore de résultat pour cette course.'; });
     }
     loadRaces().then(function (cs) {
       if (!$('#frCourse')) return;
+      races = cs; drawExtra();
       if (!cs.length) { $('#frCourse').innerHTML = '<option value="">Aucune course</option>'; $('#frInfo').textContent = 'Les résultats automatiques sont disponibles sur le site en ligne.'; return; }
       if (host) raceSelect($('#frCourse'), cs, l.raceId, '<option value="">Choisir la course…</option>', '', true);
       else { $('#frCourse').innerHTML = '<option value="">Choisir la course…</option>' + raceOptions(cs.filter(function (c) { return c.id === l.raceId; })); $('#frCourse').value = $('#frCourse optgroup') ? l.raceId : ''; }
       sync(false);
     });
     $('#frGo').onclick = function () { sync(true); };
+
+    /* ----- Coller un résultat : le classement copié devient des points ----- */
+    var shown = null, races = [];
+    function drawExtra() {
+      var c = races.filter(function (x) { return x.id === l.raceId; })[0];
+      if (shown === l.raceId || !$('#flash')) return;
+      shown = l.raceId;
+      if (c) flashBox($('#flash'), c, l, false); else $('#flash').innerHTML = '';
+      if (host) drawPaste(c);
+    }
+    var COLS = [['res', 'Arrivée de l’étape', ''], ['cg', 'Classement général', '/gc'], ['pts', 'Classement par points', '/points'], ['mont', 'Meilleur grimpeur', '/mountain'], ['jeunes', 'Meilleur jeune', '/youth']];
+    function keyName(k) {
+      var p = k.split('-'), n = function (x) { return COLS.filter(function (y) { return y[0] === x; })[0][1]; };
+      return k === 'result' ? 'Résultat de la course' : p[0] === 'f' ? 'Final : ' + n(p[1]) : 'Étape ' + p[1] + ' : ' + n(p[2]);
+    }
+    function drawPaste(c) {
+      var box = $('#colIn'), read = null, one = c ? c.oneday : !!(l.rules && l.rules.course && !l.rules.etape), stages = '';
+      for (var i = 0; i <= 21; i++) stages += '<option value="s-' + i + '"' + (i === 1 ? ' selected' : '') + '>' + (i ? 'Étape ' + i : 'Prologue') + '</option>';
+      box.innerHTML = '<p class="muted">Les points se calculent tout seuls avec les règles du lobby. Ce que tu colles remplace le résultat automatique.</p><div class="inline-form">' +
+        (one ? '<select id="colWhen" aria-label="Quoi"><option value="result">Résultat de la course</option></select>' : '<select id="colWhen" aria-label="Quand">' + stages + '<option value="f">Classements finaux</option></select><select id="colWhat" aria-label="Classement"></select>') + '</div>' +
+        '<ol class="paste-steps"><li>Ouvre ce classement : <a id="colLink" target="_blank" rel="noopener">page Cyclingflash</a> (ou un autre site).</li><li>Sur cette page : <strong>Ctrl+A</strong>, puis <strong>Ctrl+C</strong>.</li>' +
+        '<li>Clique dans ce cadre, puis <strong>Ctrl+V</strong> :<textarea id="colTxt" aria-label="Classement copié" placeholder="Colle ici"></textarea></li></ol><div id="colSee" role="status"></div><button class="btn small" type="button" id="colOk" disabled>Enregistrer ces points</button><div id="colList"></div>';
+      function key() { var w = $('#colWhen').value; return w === 'result' ? w : w + '-' + $('#colWhat').value; }
+      function link() {
+        var w = $('#colWhen').value, what = $('#colWhat') ? $('#colWhat').value : '', tail = (COLS.filter(function (x) { return x[0] === what; })[0] || ['', '', ''])[2];
+        $('#colLink').href = c ? 'https://cyclingflash.com/race/' + flashOf(c, l) + '/result' + (w === 'result' ? '' : w === 'f' ? tail : '/stage-' + w.slice(2) + tail) : 'https://cyclingflash.com/calendar';
+      }
+      function what() {
+        if ($('#colWhat')) { var f = $('#colWhen').value === 'f', was = $('#colWhat').value; $('#colWhat').innerHTML = COLS.filter(function (x) { return !f || x[0] !== 'res'; }).map(function (x) { return '<option value="' + x[0] + '">' + x[1] + '</option>'; }).join(''); if (was && !(f && was === 'res')) $('#colWhat').value = was; }
+        link();
+      }
+      function see(list) {
+        read = list.length ? L.matchResult(list, l.riders).slice(0, 30) : null; $('#colOk').disabled = !read;
+        $('#colSee').innerHTML = read ? '<table><tbody>' + read.slice(0, 10).map(function (r) { return '<tr><td class="rank">' + r.rank + '</td><td>' + esc(r.nom) + (r.ok ? '' : ' <small class="muted">pas dans la liste du lobby</small>') + '</td></tr>'; }).join('') + '</tbody></table>'
+          : $('#colTxt').value.trim() ? '<p class="notice">Aucun classement reconnu : copie bien toute la page du classement.</p>' : '';
+      }
+      function list() {
+        $('#colList').innerHTML = Object.keys(l.colles || {}).map(function (k) { return '<div class="orow"><span class="oname">' + esc(keyName(k)) + ' <small class="muted">1er : ' + esc((l.colles[k][0] || {}).nom || '') + '</small></span><button type="button" class="link txt danger" data-cx="' + k + '">Retirer</button></div>'; }).join('');
+      }
+      // Repart de la dernière version en ligne pour ne rien écraser
+      function save(change, msg) {
+        (l.online ? (l.online.busy || l.online.dirty ? Promise.reject(new Error('busy')) : pull(l)) : Promise.resolve()).then(function () {
+          if (!isHost(l)) return toast(ERR.role);
+          l.colles = l.colles || {}; change();
+          L.syncRace(l, lastFeed && lastFeed.id === l.raceId ? lastFeed : { id: l.raceId || 'perso' });
+          persist(l); renderCourses(); refresh(); list(); toast(msg);
+        }).catch(function (e) { toast(e.message === 'busy' ? 'Enregistrement en cours, réessaie dans deux secondes.' : OFFLINE); });
+      }
+      $('#colWhen').onchange = what; if ($('#colWhat')) $('#colWhat').onchange = link; what(); list();
+      $('#colTxt').onpaste = function (e) {
+        var html = e.clipboardData && e.clipboardData.getData('text/html'), got = html ? resultFromHTML(html) : [];
+        if (got.length < 3) return;
+        e.preventDefault(); this.value = got.map(function (r) { return r.rank + ' ' + r.nom; }).join('\n'); see(got);
+      };
+      $('#colTxt').oninput = function () { see(L.parseResult(this.value, l.riders)); };
+      $('#colOk').onclick = function () {
+        var k = key(), rows = read.map(function (r) { return { rank: r.rank, nom: r.nom }; });
+        save(function () { l.colles[k] = rows; }, keyName(k) + ' : points enregistrés.'); $('#colTxt').value = ''; see([]);
+      };
+      $('#colList').onclick = function (e) {
+        var b = e.target.closest('[data-cx]'); if (!b) return;
+        var k = b.getAttribute('data-cx');
+        save(function () {
+          delete l.colles[k];
+          var f = (l.raceId || 'perso') + '/' + (k === 'result' ? 'result' : k[0] === 'f' ? 'final' : 'stage-' + k.split('-')[1]);
+          l.courses.forEach(function (x) { if (x.feed === f) x.points = Object.assign({}, x.manual); });
+          l.courses = l.courses.filter(function (x) { return x.feed !== f || (x.bonus || []).length || Object.keys(x.manual || {}).length; });
+        }, 'Résultat retiré.');
+      };
+    }
 
     if (!host) {
       $('#addCourse').style.display = 'none'; $('#frCourse').disabled = true;
@@ -2017,7 +2159,7 @@
       var list = Object.keys(fresh).map(function (k) { return fresh[k]; });
       return Promise.all(list.map(function (e) {
         var id = e.l.raceId; if (!id) return null;
-        races[id] = races[id] || F.race(id).catch(function () { return null; });
+        races[id] = races[id] || F.race(id).catch(function () { return { id: id }; });
         return races[id].then(function (d) { if (d) L.syncRace(e.l, d); });
       })).then(function () { list.forEach(function (e) { e.over = raceOver(e.l); }); return list; });
     });
@@ -2058,7 +2200,7 @@
       if (!id && list.length === 1) { location.replace('#/equipe/' + list[0].id); return; }
       var t = list.filter(function (x) { return x.id === id; })[0];
       if (t) return memberId ? viewMember(t, memberId, here) : viewTeamPage(t, list, here);
-      app.innerHTML = '<div id="teamPage"><h1>Mes équipes</h1><p class="sub" style="margin-bottom:14px">Un groupe d’amis pour s’inviter en un clic et comparer ses stats.</p>' +
+      app.innerHTML = '<div id="teamPage"><h1>Mes équipes</h1><p class="sub" style="margin-bottom:14px">Un groupe d’amis pour s’inviter en un clic et comparer ses stats. Tu peux faire partie de 20 équipes.</p>' +
         (list.length ? '<div class="grid" style="margin-bottom:16px">' + list.map(function (x) { return '<a class="card team-link" href="#/equipe/' + esc(x.id) + '"><h3>' + esc(x.nom) + '</h3><p class="muted">' + x.membres.length + ' membre' + (x.membres.length > 1 ? 's' : '') + '</p></a>'; }).join('') + '</div>' : '') +
         '<div class="fav-grid"><form class="panel" id="tNew"><h2>Créer une équipe</h2><div class="field"><label for="t_nom">Nom</label><input type="text" id="t_nom" maxlength="40" required placeholder="Ex. Les Grimpeurs du dimanche"></div><button class="btn">Créer</button></form>' +
         '<form class="panel" id="tJoin"><h2>Rejoindre une équipe</h2><div class="field"><label for="t_code">Code à 8 caractères</label><input type="text" id="t_code" class="code-in" maxlength="9" required autocomplete="off"></div><button class="btn">Rejoindre</button></form></div></div>';
@@ -2081,14 +2223,16 @@
   function viewTeamPage(t, list, here) {
     var admin = t.role > 0, owner = t.role === 2, year = null;
     var entries = teamCache[t.id] ? Object.keys(teamCache[t.id]).map(function (k) { return teamCache[t.id][k]; }) : null;
-    app.innerHTML = '<div id="teamPage"><div class="draft-head"><div><h1>' + esc(t.nom) + '</h1><p class="sub">Équipe · ' + t.membres.length + ' membre' + (t.membres.length > 1 ? 's' : '') + '</p></div>' +
+    app.innerHTML = '<div id="teamPage"><nav class="team-tabs" aria-label="Mes équipes">' + list.map(function (x) {
+        return '<a class="pill' + (x.id === t.id ? ' on" aria-current="page' : '') + '" href="#/equipe/' + esc(x.id) + '">' + esc(x.nom) + '</a>'; }).join('') + '<a class="pill add" href="#/equipe/toutes">+ Autre équipe</a></nav>' +
+      '<div class="draft-head"><div><h1>' + esc(t.nom) + '</h1><p class="sub">Équipe · ' + t.membres.length + ' membre' + (t.membres.length > 1 ? 's' : '') + '</p></div>' +
       '<div class="head-tools"><a class="btn small" href="#/nouveau/' + esc(t.id) + '">+ Lobby avec l’équipe</a><button class="btn small ghost" id="tShare">Inviter des amis</button></div></div>' +
       '<section class="panel"><div class="draft-head" style="margin-bottom:4px"><h2 style="margin:0">Classement</h2><select id="tYear" aria-label="Saison" style="width:auto;display:none"></select></div><div id="tRank"><p class="muted">Chargement des résultats…</p></div></section>' +
       '<section class="panel"><h2>Lobbies de l’équipe</h2><div id="tLob"></div></section>' +
       '<section class="panel"><h2>Membres</h2><div id="tMem"></div><p class="hint">Code : <strong>' + esc(t.code) + '</strong></p>' +
       (admin ? '<div class="tools" style="margin-top:10px"><button class="btn small ghost" id="tName">Renommer</button><button class="btn small ghost" id="tCode">Changer le code</button></div>' : '') +
       '<div class="tools"><button class="link danger" id="tQuit">Quitter l’équipe</button>' + (owner ? '<button class="link danger" id="tKill">Supprimer l’équipe</button>' : '') + '</div></section>' +
-      '<p><a href="#/equipe/toutes">' + (list.length > 1 ? 'Mes autres équipes' : 'Créer ou rejoindre une autre équipe') + '</a></p></div>';
+      '</div>';
     $('#tMem').innerHTML = t.membres.map(function (m) {
       return '<div class="orow"><span class="oname"><a href="#/equipe/' + esc(t.id) + '/' + esc(m.id) + '">' + esc(m.pseudo) + '</a>' + (m.moi ? ' <span class="muted">(toi)</span>' : '') + (m.role === 2 ? ' <span class="tag">Créateur</span>' : m.role ? ' <span class="tag">Admin</span>' : '') + '</span>' +
         (m.moi || m.role === 2 || !admin ? '' : (m.role ? (owner ? '<button class="link txt" data-a="simple" data-m="' + esc(m.id) + '">Retirer admin</button>' : '') : '<button class="link txt" data-a="admin" data-m="' + esc(m.id) + '">Nommer admin</button>') +
@@ -2405,6 +2549,7 @@
         '<a class="btn ghost small" href="#/courses">← Courses</a></div>' +
         '<p class="notice">' + q.ic + ' ' + esc(q.txt) + '.' + (q.k === 'calendrier' ? ' Tu peux jouer cette course, mais les points seront à saisir à la main.' : '') + '</p>' +
         '<div class="tools"><a class="btn" href="#/nouveau/course/' + esc(id) + '">Créer un lobby</a>' + lobbies.map(function (l) { return '<a class="btn ghost" href="#/' + (L.isDone(l) ? 'resultats' : 'draft') + '/' + l.id + '">' + esc(l.nom) + '</a>'; }).join('') + '</div>' +
+        '<div id="flash"></div>' +
         (win ? '<p style="margin:14px 0"><strong>' + (sexeOf(c) === 'F' ? 'Gagnante' : 'Vainqueur') + ' :</strong> ' + name(win) + '</p>' : '') +
         (d.result && d.result.length ? '<section class="panel"><h2>Résultat</h2>' + table(d.result, true) + '</section>' : '') +
         ['cg', 'pts', 'mont', 'jeunes'].map(function (k) { return fin[k] && fin[k].length ? '<details class="panel"' + (k === 'cg' ? ' open' : '') + '><summary>' + noms[k] + '</summary>' + table(fin[k]) + '</details>' : ''; }).join('') +
@@ -2415,6 +2560,7 @@
         '<section class="panel"><h2>Partants' + (list.length ? ' (' + list.length + ')' : '') + '</h2>' + (list.length ? '<div class="start-grid">' + Object.keys(teams).sort().map(function (t) {
           return '<div><h3>' + esc(t) + '</h3>' + teams[t].map(function (r) { return '<p class="' + (r.out ? 'gone' : '') + '">' + name(r.nom) + (r.categorie !== 'Autre' ? ' <small class="muted">' + esc(r.categorie) + '</small>' : '') + (r.out ? ' <small>abandon ét. ' + esc(r.out) + '</small>' : '') + '</p>'; }).join('') + '</div>';
         }).join('') + '</div>' : '<p class="muted">Pas de liste publiée pour cette course.</p>') + '</section>';
+      flashBox($('#flash'), c, null, !(d.result && d.result.length) && !(fin.cg && fin.cg.length) && !ns.length);
     }
   }
 
@@ -2573,7 +2719,7 @@
           if (!l.picks.length) { l.order = order.slice(); l.turn = turn; l.snake = turn === 'serpent'; }
           l.players.forEach(function (p) { p.pseudo = String(names[p.id]).trim(); });
           if (known && (race ? race.id : '') !== (l.raceId || '')) {
-            l.raceId = race ? race.id : ''; if (race) l.course = race.nom;
+            l.colles = {}; l.flash = ''; l.raceId = race ? race.id : ''; if (race) l.course = race.nom;
             l.courses = l.courses.filter(function (c) { return !c.feed; }); l.outs = {};
           }
           var ex = fun.read();

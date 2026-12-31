@@ -91,7 +91,7 @@ label { display: block; font-weight: 600; margin-bottom: 4px; }
 /* ---------- Accueil ---------- */
 .hero { background: linear-gradient(135deg, var(--bd) 0%, var(--bd-dark) 100%); color: #fff; border-radius: var(--radius); padding: 26px 22px; margin-bottom: 22px; box-shadow: var(--shadow); }
 .hero h1 { color: var(--gold); font-size: 2.3rem; }
-.hero p { margin: .3rem 0 1rem; max-width: 52ch; opacity: .92; }
+.hero p { margin: .3rem 0 1rem; opacity: .92; text-wrap: balance; }
 .hero .btn { background: var(--gold); color: var(--bd); }
 .hero .btn:hover { background: #ffe39b; }
 
@@ -465,3 +465,23 @@ input[type=email], input[type=password] { width: 100%; font: inherit; color: inh
 @media (max-width: 560px) { .top .brand { display: flex; } .brand-logo { width: 34px; height: 34px; } .logo-big { width: 104px; height: 104px; } }
 @media (max-width: 560px) { .top .brand { overflow: visible; } .brand-logo { margin: 0; } }
 @media (min-width: 700px) { .hero { position: relative; padding-right: 210px; min-height: 180px; } .hero .logo-big { position: absolute; right: 40px; top: 50%; transform: translateY(-50%); margin: 0; } }
+.pod-links a { display: inline-flex; align-items: center; gap: 7px; }
+/* Passer d'une équipe à l'autre */
+.team-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+.team-tabs .pill { text-decoration: none; }
+.team-tabs .add { border-style: dashed; }
+
+/* Cyclingflash */
+.flash iframe { width: 100%; height: 560px; border: 0; background: #fff; border-radius: 10px; }
+.flash-fix .inline-form { margin: 6px 0 0; }
+#colSee table { max-width: 520px; margin-bottom: 12px; }
+#colList { margin-top: 12px; }
+
+/* Connexion */
+.pass { position: relative; display: block; }
+.pass input { width: 100%; padding-right: 92px; }
+.pass button { position: absolute; right: 6px; top: 50%; transform: translateY(-50%); border: 0; background: none; color: var(--bd); font: inherit; font-size: .88rem; font-weight: 600; padding: 8px; cursor: pointer; text-decoration: underline; }
+#lf .btn { width: 100%; }
+.swap-box { margin: 20px 0 14px; padding-top: 16px; border-top: 1px solid var(--line); text-align: center; }
+.swap-box p { margin: 0 0 8px; font-weight: 600; }
+.swap-box .btn { width: 100%; }

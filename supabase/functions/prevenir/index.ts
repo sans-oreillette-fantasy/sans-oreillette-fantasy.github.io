@@ -4,7 +4,7 @@
 // qu'une fois par tour, quel que soit l'appelant. Elle ne renvoie aucune donnée.
 import postgres from "npm:postgres@3.4.5";
 
-const SITE = "https://cyclingfantasy.github.io/Fantasy-Cycling/";
+const SITE = "https://sans-oreillette-fantasy.github.io/";
 const sql = postgres(Deno.env.get("SUPABASE_DB_URL")!, { prepare: false, max: 1, idle_timeout: 20 });
 const CORS = { "Access-Control-Allow-Origin": "*", "Access-Control-Allow-Headers": "authorization, apikey, content-type" };
 const enc = new TextEncoder();

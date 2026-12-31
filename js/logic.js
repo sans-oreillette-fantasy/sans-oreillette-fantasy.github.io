@@ -740,7 +740,55 @@
 
   /* Met à jour les points du lobby à partir du fichier d'une course.
      Une valeur corrigée à la main (c.manual) n'est jamais écrasée. Renvoie le nombre d'étapes à jour. */
+  /* Résultats collés à la main (l.colles), dans la même forme que les données automatiques. Ils passent avant elles.
+     Clés : 'result', 's-3-res' (étape 3), 's-3-cg', 's-3-pts', 's-3-mont', 's-3-jeunes', 'f-cg', 'f-pts', 'f-mont', 'f-jeunes' */
+  function withPasted(l, race) {
+    var keys = Object.keys(l.colles || {});
+    if (!keys.length) return race;
+    race = JSON.parse(JSON.stringify(race || {})); race.id = race.id || l.raceId || 'perso'; race.stages = race.stages || {}; race.finals = race.finals || {};
+    keys.forEach(function (k) {
+      var p = k.split('-'), list = l.colles[k];
+      if (k === 'result') race.result = list;
+      else if (p[0] === 'f') race.finals[p[1]] = list;
+      else {
+        var st = race.stages[p[1]] = race.stages[p[1]] || {};
+        if (p[2] === 'res') { st.res = list; delete st.ttt; } else if (p[2] === 'cg') st.cg = list; else { st.annexes = st.annexes || {}; st.annexes[p[2]] = list; }
+      }
+    });
+    return race;
+  }
+  /* Classement collé : [{ rank, nom, alt }] -> noms remplacés par ceux des coureurs du lobby quand on les reconnaît */
+  function matchResult(list, riders) {
+    var idx = indexRiders(riders), words = riders.map(function (r) { return normName(r.nom).split(' '); });
+    return list.map(function (x) {
+      var names = [x.alt, x.nom].filter(Boolean).map(normName), r = null;
+      names.forEach(function (n) { r = r || idx.byName[n]; });
+      names.forEach(function (n) {
+        if (r) return;
+        var w = n.split(' '), hits = riders.filter(function (_, i) {
+          var a = words[i].length < w.length ? words[i] : w, b = a === w ? words[i] : w;
+          return a.length > 1 && a.every(function (y) { return b.indexOf(y) >= 0; });
+        });
+        if (hits.length === 1) r = hits[0];
+      });
+      return { rank: x.rank, nom: r ? r.nom : x.nom, ok: !!r };
+    });
+  }
+  // Texte simple : une ligne par coureur, qui commence par sa place
+  function parseResult(text, riders) {
+    var out = [], seen = {}, words = riders.map(function (r) { return normName(r.nom).split(' '); });
+    String(text || '').split(/[\r\n]+/).forEach(function (line) {
+      var m = /^\s*(\d{1,3})[.)]?\s+(\S.*)$/.exec(line); if (!m || seen[m[1]]) return;
+      var w = normName(m[2]).split(' '), best = -1;
+      words.forEach(function (a, i) { if (a.length > 1 && a.every(function (y) { return w.indexOf(y) >= 0; }) && (best < 0 || a.length > words[best].length)) best = i; });
+      seen[m[1]] = true;
+      out.push({ rank: Number(m[1]), nom: best >= 0 ? riders[best].nom : m[2].split('\t')[0].slice(0, 60).trim() });
+    });
+    return out.length && out[0].rank === 1 ? out : [];
+  }
+
   function syncRace(l, race) {
+    race = withPasted(l, race || {});
     var rules = rulesOf(l), done = 0, idx = indexRiders(l.riders);
     var outs = {};
     (race.startlist || []).forEach(function (f) {
@@ -876,7 +924,7 @@
     resize: resize, swapPick: swapPick, replacePool: replacePool, setRules: setRules, TRAMES: TRAMES, trameMults: trameMults,
     seasonOf: seasonOf, seasonTable: seasonTable,
     turnMode: turnMode, multAt: multAt, orderPlayers: orderPlayers, defaultRules: defaultRules, rulesOf: rulesOf,
-    RULE_CATS: RULE_CATS, RULE_GROUPS: RULE_GROUPS, catsOf: catsOf, advisedMult: advisedMult, coursePoints: coursePoints, syncRace: syncRace,
+    RULE_CATS: RULE_CATS, RULE_GROUPS: RULE_GROUPS, catsOf: catsOf, advisedMult: advisedMult, coursePoints: coursePoints, syncRace: syncRace, matchResult: matchResult, parseResult: parseResult,
     DEFAULT_SCALE: DEFAULT_SCALE, DEFAULT_SCALE_GC: DEFAULT_SCALE_GC,
     normName: normName, parseScale: parseScale,
     ridersFromFeed: ridersFromFeed, pointsFromResults: pointsFromResults,

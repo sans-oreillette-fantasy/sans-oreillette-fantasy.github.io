@@ -173,6 +173,13 @@
     });
     d.prono = d.prono && typeof d.prono === 'object' ? { pts: Math.max(0, Number(d.prono.pts) || 0), limit: Number(d.prono.limit) || null } : null;
     d.pronos = cleanPronos(d.pronos);
+    var colles = {};
+    Object.keys(d.colles || {}).slice(0, 200).forEach(function (k) {
+      if (!/^(result|f-(cg|pts|mont|jeunes)|s-\d{1,2}-(res|cg|pts|mont|jeunes))$/.test(k) || !Array.isArray(d.colles[k])) return;
+      colles[k] = d.colles[k].slice(0, 30).map(function (x) { return { rank: Number((x || {}).rank) || 0, nom: txt((x || {}).nom, 80) }; });
+    });
+    d.colles = colles;
+    d.flash = /^[a-z0-9-]{3,120}$/.test(d.flash || '') ? d.flash : '';
     d.timerSec = Math.max(0, Number(d.timerSec) || 0);
     d.turnStartedAt = Number(d.turnStartedAt) || 0;
     var rules = {};
