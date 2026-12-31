@@ -7,8 +7,11 @@
    ============================================================ */
 window.CF_CONFIG = {
   brand: 'Sans Oreillette Fantasy',
-  defaultMaxPicks: 5,   // coureurs par joueur
-  defaultTimer: 60      // secondes par pick (0 = sans limite)
+  defaultMaxPicks: 9,   // coureurs par joueur
+  defaultTimer: 0,       // secondes par pick (0 = sans limite)
+  // Multijoueur (Supabase). Uniquement la clé PUBLIQUE « sb_publishable_… », jamais la clé secrète.
+  supabaseUrl: 'https://khyzqjjjyllhgrexibni.supabase.co',
+  supabaseKey: 'sb_publishable_LkaeCbH5L-fIWqVqVZ6Clw_Owt44E-E'
 };
 
 window.CF_SEED_RIDERS = [

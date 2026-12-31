@@ -89,18 +89,19 @@ Ensuite, le script tourne tout seul 3 fois par jour. Si l'exécution est rouge d
 - Les nouveaux coureurs arrivent en « Autre » à 50 points. Modifie-les via l'import CSV si tu veux filtrer par profil.
 - Contenu Wikipédia sous licence CC BY-SA.
 
-## Limite de la V1 (important)
+## Multijoueur en ligne
 
-Les données (lobbies, picks, scores) sont enregistrées **dans le navigateur de l'appareil** (localStorage) :
-- le draft se joue **sur un seul appareil** (on se passe le téléphone ou on partage l'écran) ;
-- chaque appareil a ses propres données ; vider les données du navigateur les efface ;
-- l'accueil propose **Exporter / Importer une sauvegarde** pour déplacer ou conserver les données.
+Chacun joue depuis son téléphone, avec un code ou un lien d'invitation. Il faut un projet Supabase (gratuit) :
 
-## Étape suivante : jouer en ligne, chacun sur son téléphone
+1. Dans Supabase, **SQL Editor** : colle `supabase/installation.sql`, puis **Run**.
+2. **Authentication → Sign In / Providers** : désactive **Confirm email** (l'offre gratuite n'envoie pas d'e-mails à tes amis).
+3. Dans `js/data.js`, remplis `supabaseUrl` et `supabaseKey` (clé **publishable** uniquement, jamais la clé secrète).
 
-Il faut une base de données partagée. Piste recommandée : **Supabase** (offre gratuite) pour la base + les comptes.
-Grâce à la séparation du code, seul `js/store.js` est à remplacer : les pages et les règles du jeu ne changent pas.
-Il faudra aussi des comptes joueurs (connexion) et rafraîchir l'écran quand un autre joueur fait un pick.
+- L'**hôte** (celui qui crée le lobby) lance le draft, peut annuler un choix, choisir pour un absent, libérer une place et corriger les points.
+- Les autres choisissent seulement à leur tour : c'est vérifié par la base de données.
+- Un **compte** (e-mail, mot de passe, pseudo) est demandé pour entrer. Places et lobbies sont liés au compte : on les retrouve sur un autre appareil.
+- Mot de passe oublié : automatique par e-mail si un SMTP est réglé dans Supabase (Authentication → Emails) et que **Site URL** est l'adresse du site. Sinon, à la main avec `supabase/mot-de-passe-oublie.sql`.
+- Le compte protège les lobbies, qui sont dans la base. Le code du site et les données Wikipédia restent publics, puisqu'ils sont sur GitHub.
 
 ## Personnaliser
 

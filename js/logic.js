@@ -101,15 +101,23 @@
 
   function round2(n) { return Math.round(n * 100) / 100; }
 
+  // Multiplicateur conseillé : choix 1 à 4 ×1, 5 à 8 ×2, à partir du 9e ×3.
+  function advisedMult(i) { return i < 4 ? 1 : i < 8 ? 2 : 3; }
+
+  // Points d'un coureur sur une course ou étape : import/saisie + points ajoutés par catégorie.
+  function coursePoints(c, riderId) {
+    return round2((c.bonus || []).reduce(function (s, b) { return b.riderId === riderId ? s + num(b.pts) : s; }, num(c.points[riderId])));
+  }
+
   function riderTotal(l, riderId) {
-    return l.courses.reduce(function (s, c) { return s + num(c.points[riderId]); }, 0);
+    return l.courses.reduce(function (s, c) { return round2(s + coursePoints(c, riderId)); }, 0);
   }
 
   function scores(l) {
     var rows = l.order.map(function (pid) {
       var team = teamOf(l, pid);
       var perCourse = l.courses.map(function (c) {
-        return round2(team.reduce(function (s, t, i) { return s + num(c.points[t.pick.riderId]) * multAt(l, i); }, 0));
+        return round2(team.reduce(function (s, t, i) { return s + coursePoints(c, t.pick.riderId) * multAt(l, i); }, 0));
       });
       var total = round2(perCourse.reduce(function (a, b) { return a + b; }, 0));
       return { playerId: pid, perCourse: perCourse, total: total, rank: 0 };
@@ -171,6 +179,7 @@
       raceId: opts.raceId || '',
       mults: opts.mults || [],
       rules: opts.rules || null,
+      customCats: opts.customCats || [],
       riders: riders.map(function (r) { return JSON.parse(JSON.stringify(r)); }),
       picks: [],
       turnStartedAt: Date.now(),
@@ -374,21 +383,40 @@
     cgjour: [15, 12, 10, 8, 6, 5, 4, 3, 2, 1],
     ttt: [25, 20, 15, 12, 10, 8, 6, 4, 2, 1]
   };
-  var RULE_LABELS = {
-    etape: 'Étape', cgjour: 'Classement général du jour', ttt: 'Contre-la-montre par équipes (chaque coureur de l’équipe)',
-    cg: 'Classement général final', pts: 'Maillot à points final', mont: 'Maillot de la montagne final',
-    jeunes: 'Maillot du meilleur jeune final', course: 'Classement de la course'
-  };
+  // auto : rempli par les résultats automatiques. Les autres se saisissent dans la page Classement.
+  var RULE_CATS = [
+    { k: 'etape', g: 'etape', label: 'Étape', auto: true },
+    { k: 'cgjour', g: 'etape', label: 'Général du jour', auto: true },
+    { k: 'ttt', g: 'etape', label: 'Chrono par équipes', auto: true },
+    { k: 'ptsjour', g: 'etape', label: 'Points du jour' },
+    { k: 'montjour', g: 'etape', label: 'Montagne du jour' },
+    { k: 'jeunesjour', g: 'etape', label: 'Jeunes du jour' },
+    { k: 'combatif', g: 'etape', label: 'Combatif du jour' },
+    { k: 'cg', g: 'final', label: 'Général final', auto: true },
+    { k: 'pts', g: 'final', label: 'Points final', auto: true },
+    { k: 'mont', g: 'final', label: 'Montagne final', auto: true },
+    { k: 'jeunes', g: 'final', label: 'Jeunes final', auto: true },
+    { k: 'super', g: 'final', label: 'Super combatif' },
+    { k: 'course', g: 'course', label: 'Classement', auto: true }
+  ];
+  var RULE_GROUPS = { etape: 'À chaque étape', final: 'À la fin de la course', course: 'Classement de la course' };
+
+  // Catégories réellement utilisées, personnalisées comprises, dans l'ordre d'affichage.
+  function catsOf(rules, custom) {
+    return RULE_CATS.concat(custom || []).filter(function (c) { return rules[c.k]; });
+  }
 
   // type : 'gt' (Grand Tour), 'etapes' (autre course par étapes), 'jour' (classique)
   function defaultRules(type) {
     var autre = [100, 75, 50, 40, 30, 25, 20, 15, 12, 10], r;
     if (type === 'jour') return { course: autre };
     r = JSON.parse(JSON.stringify(BASE_RULES));
+    r.ptsjour = [5, 4, 3, 2, 1]; r.montjour = [5, 4, 3, 2, 1]; r.jeunesjour = [5, 4, 3, 2, 1]; r.combatif = [10];
     if (type === 'gt') {
       r.cg = [150, 120, 100, 75, 60, 50, 45, 40, 35, 30];
       r.pts = [50, 25, 20, 15, 10]; r.mont = [50, 25, 20, 15, 10]; r.jeunes = [50, 25, 20, 12, 10];
     } else { r.cg = autre; r.pts = MAILLOT.slice(); r.mont = MAILLOT.slice(); r.jeunes = MAILLOT.slice(); }
+    r.super = [30];
     return r;
   }
 
@@ -436,7 +464,7 @@
 
   var api = {
     multAt: multAt, orderPlayers: orderPlayers, defaultRules: defaultRules, rulesOf: rulesOf,
-    RULE_LABELS: RULE_LABELS, syncRace: syncRace,
+    RULE_CATS: RULE_CATS, RULE_GROUPS: RULE_GROUPS, catsOf: catsOf, advisedMult: advisedMult, coursePoints: coursePoints, syncRace: syncRace,
     DEFAULT_SCALE: DEFAULT_SCALE, DEFAULT_SCALE_GC: DEFAULT_SCALE_GC,
     normName: normName, parseScale: parseScale,
     ridersFromFeed: ridersFromFeed, pointsFromResults: pointsFromResults,

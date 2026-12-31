@@ -613,7 +613,23 @@ def collect(e):
     return new
 
 
+def ping_online():
+    """Signe de vie à Supabase : un projet gratuit sans activité pendant une semaine est mis en pause."""
+    try:
+        with open(os.path.join(ROOT, "js", "data.js"), encoding="utf-8") as f:
+            js = f.read()
+        url, key = (re.search(k + r":\s*'([^']*)'", js).group(1) for k in ("supabaseUrl", "supabaseKey"))
+        if url and key:
+            req = urllib.request.Request(url.rstrip("/") + "/rest/v1/rpc/cf_ping", b"{}",
+                                         {"apikey": key, "Content-Type": "application/json"})
+            with urllib.request.urlopen(req, timeout=20) as r:
+                log("Multijoueur : en marche (%s lobbies)." % r.read().decode().strip())
+    except Exception as x:  # noqa: BLE001 - ne doit jamais bloquer les données
+        log("Multijoueur : pas de réponse (%s)." % x)
+
+
 def main():
+    ping_online()
     today = datetime.date.today()
     custom = [c for c in (read_json(CONFIG) or {}).get("courses", []) if c.get("page")]
     old = read_json(os.path.join(DATA, "index.json"), {})

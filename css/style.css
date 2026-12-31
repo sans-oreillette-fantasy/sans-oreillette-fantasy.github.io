@@ -295,3 +295,43 @@ details.panel[open] summary { margin-bottom: 12px; }
 .choice:hover { border-color: var(--bd); }
 .choice span { display: block; color: var(--muted); font-size: .92rem; }
 .inline-form select { flex: 1; min-width: 0; }
+
+.rt { width: auto; min-width: 100%; border-collapse: collapse; }
+.rt th, .rt td { text-align: center; padding: 5px 8px; border-bottom: 1px solid var(--line); }
+.rt thead th { vertical-align: bottom; font-size: .82rem; line-height: 1.15; min-width: 84px; white-space: normal; letter-spacing: .02em; }
+.rt thead th small { display: block; font-weight: 400; color: var(--muted); font-size: .74rem; text-transform: none; }
+.rt th:first-child { text-align: left; white-space: nowrap; min-width: 52px; position: sticky; left: 0; background: var(--paper); }
+.rt td { font-weight: 600; }
+.rt input { width: 62px; padding: 5px 6px; text-align: center; }
+.rt .link { font-size: .74rem; font-weight: 400; text-transform: none; }
+.rt-small { min-width: 0; margin-bottom: 8px; }
+.rt-small th, .rt-small td { padding: 5px 18px 5px 0; min-width: 0; }
+.rt-title { margin: 14px 0 4px; font-size: 1rem; color: var(--bd); }
+.rules .rt-title:first-of-type { margin-top: 0; }
+#rulesForm .tools { margin: 8px 0 4px; }
+.bonus { margin-top: 10px; }
+.bonus ul { list-style: none; margin: 0 0 8px; padding: 0; }
+.bonus li { display: flex; gap: 10px; align-items: center; padding: 4px 0; border-bottom: 1px solid var(--line); }
+.bonus li span { flex: 1; min-width: 0; }
+.bonus-form { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
+.bonus-form select { flex: 1 1 200px; width: auto; min-width: 0; }
+
+/* ---------- Multijoueur ---------- */
+.hero-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+.code { font-family: 'Barlow Condensed', sans-serif; font-size: 2.6rem; font-weight: 700; letter-spacing: .22em; color: var(--bd); margin: 0 0 8px; }
+.code-in { text-transform: uppercase; font-size: 1.5rem; letter-spacing: .2em; font-weight: 700; }
+.seat { display: flex; align-items: center; gap: 10px; }
+.seat strong { flex: 1; }
+.seat:disabled { opacity: .5; cursor: not-allowed; }
+.orow button.txt { width: auto; height: auto; border: 0; background: none; font-size: .9rem; }
+.banner.me { background: var(--bd); border-color: var(--bd); color: var(--gold); }
+
+/* ---------- Compte ---------- */
+.login { max-width: 460px; }
+section.login { margin: 4vh auto 0; }
+.login .sub { margin-bottom: 16px; }
+.form-err { color: var(--danger); font-weight: 600; margin: 0 0 10px; min-height: 0; }
+.form-err:empty { display: none; }
+.swap { margin: 16px 0 6px; }
+input[type=email], input[type=password] { width: 100%; font: inherit; color: inherit; background: #fff; border: 1.5px solid var(--line); border-radius: 10px; padding: 10px 12px; }
+#navAccount { background: var(--gold); color: var(--bd); opacity: 1; min-width: 36px; text-align: center; }
