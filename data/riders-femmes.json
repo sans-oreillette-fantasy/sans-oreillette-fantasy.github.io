@@ -93,6 +93,12 @@
    "points": 1157
   },
   {
+   "pcs_id": "Lara_Gillespie",
+   "nom": "Lara Gillespie",
+   "equipe": "UAE Team ADQ",
+   "points": 1123
+  },
+  {
    "pcs_id": "",
    "nom": "Elisa Balsamo",
    "equipe": "Lidl-Trek",
@@ -104,12 +110,6 @@
    "equipe": "Team Visma | Lease a Bike",
    "points": 1034,
    "cat": "Polyvalent"
-  },
-  {
-   "pcs_id": "Lara_Gillespie",
-   "nom": "Lara Gillespie",
-   "equipe": "UAE Team ADQ",
-   "points": 998
   },
   {
    "pcs_id": "",
@@ -281,6 +281,12 @@
   },
   {
    "pcs_id": "",
+   "nom": "Clara Copponi",
+   "equipe": "Lidl-Trek",
+   "points": 470
+  },
+  {
+   "pcs_id": "",
    "nom": "Lauren Dickson",
    "equipe": "FDJ United-Suez",
    "points": 458
@@ -296,6 +302,12 @@
    "nom": "Magdeleine Vallieres",
    "equipe": "EF Education-Oatly",
    "points": 432
+  },
+  {
+   "pcs_id": "",
+   "nom": "Caroline Andersson",
+   "equipe": "Liv AlUla Jayco",
+   "points": 424
   },
   {
    "pcs_id": "",
@@ -315,18 +327,6 @@
    "nom": "Mavi García",
    "equipe": "UAE Team",
    "points": 376
-  },
-  {
-   "pcs_id": "",
-   "nom": "Caroline Andersson",
-   "equipe": "Liv AlUla Jayco",
-   "points": 364
-  },
-  {
-   "pcs_id": "",
-   "nom": "Clara Copponi",
-   "equipe": "Lidl-Trek",
-   "points": 345
   },
   {
    "pcs_id": "",
@@ -363,6 +363,13 @@
    "nom": "Lieke Nooijen",
    "equipe": "Team Visma | Lease a Bike",
    "points": 300
+  },
+  {
+   "pcs_id": "",
+   "nom": "Amalie Dideriksen",
+   "equipe": "Cofidis",
+   "points": 295,
+   "cat": "Sprint"
   },
   {
    "pcs_id": "Kim_Le_Court",
@@ -483,13 +490,6 @@
   },
   {
    "pcs_id": "",
-   "nom": "Amalie Dideriksen",
-   "equipe": "Cofidis",
-   "points": 170,
-   "cat": "Sprint"
-  },
-  {
-   "pcs_id": "",
    "nom": "Maëva Squiban",
    "equipe": "UAE Team",
    "points": 170,
@@ -600,6 +600,24 @@
   },
   {
    "pcs_id": "",
+   "nom": "Susanne Andersen",
+   "equipe": "Uno-X Mobility",
+   "points": 93
+  },
+  {
+   "pcs_id": "",
+   "nom": "Quinty Ton",
+   "equipe": "Liv AlUla Jayco",
+   "points": 90
+  },
+  {
+   "pcs_id": "",
+   "nom": "Justine Gegu",
+   "equipe": "Mayenne Monbana My Pie",
+   "points": 88
+  },
+  {
+   "pcs_id": "",
    "nom": "Barbara Malcotti",
    "equipe": "Human Powered Health",
    "points": 86
@@ -618,9 +636,27 @@
   },
   {
    "pcs_id": "",
+   "nom": "Marthe Goossens",
+   "equipe": "AG Insurance-Soudal Team",
+   "points": 85
+  },
+  {
+   "pcs_id": "",
    "nom": "Nienke Vinke",
    "equipe": "Team SD Worx-Protime",
    "points": 82
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alessia Vigilia",
+   "equipe": "Uno-X Mobility",
+   "points": 80
+  },
+  {
+   "pcs_id": "",
+   "nom": "Amber van der Hulst",
+   "equipe": "VolkerWessels Cycling Team",
+   "points": 80
   },
   {
    "pcs_id": "Henrietta_Colborne",
@@ -659,6 +695,12 @@
    "points": 76
   },
   {
+   "pcs_id": "",
+   "nom": "Marta Jaskulska",
+   "equipe": "Human Powered Health",
+   "points": 75
+  },
+  {
    "pcs_id": "Alexandra_Volstad",
    "nom": "Alexandra Volstad",
    "equipe": "EF Education-Oatly",
@@ -678,14 +720,32 @@
   },
   {
    "pcs_id": "",
+   "nom": "Alicia González",
+   "equipe": "St Michel-Preference Home-Auber 93",
+   "points": 70
+  },
+  {
+   "pcs_id": "",
    "nom": "Marine Allione",
    "equipe": "Mayenne Monbana My Pie",
    "points": 70
   },
   {
    "pcs_id": "",
+   "nom": "Marthe Truyen",
+   "equipe": "Fenix-Premier Tech",
+   "points": 70
+  },
+  {
+   "pcs_id": "",
    "nom": "Nika Bobnar",
    "equipe": "Nexetis",
+   "points": 70
+  },
+  {
+   "pcs_id": "",
+   "nom": "Océane Goergen",
+   "equipe": "Vendée Féminine RVC",
    "points": 70
   },
   {
@@ -714,8 +774,20 @@
   },
   {
    "pcs_id": "",
+   "nom": "Clara Lundmark",
+   "equipe": "Minimax Cycling Team",
+   "points": 60
+  },
+  {
+   "pcs_id": "",
    "nom": "Célia Le Mouel",
    "equipe": "Ma Petite Entreprise",
+   "points": 60
+  },
+  {
+   "pcs_id": "",
+   "nom": "Florien Bolks",
+   "equipe": "VolkerWessels Cycling Team",
    "points": 60
   },
   {
@@ -753,12 +825,6 @@
   },
   {
    "pcs_id": "",
-   "nom": "Alessia Vigilia",
-   "equipe": "Uno-X Mobility",
-   "points": 50
-  },
-  {
-   "pcs_id": "",
    "nom": "Anne Knijnenburg",
    "equipe": "VolkerWessels Cycling Team",
    "points": 50
@@ -767,6 +833,18 @@
    "pcs_id": "",
    "nom": "Camilla Ranes Bye",
    "equipe": "Minimax Cycling Team",
+   "points": 50
+  },
+  {
+   "pcs_id": "",
+   "nom": "Emma Jeffers",
+   "equipe": "Liv-AlUla-Jayco Women's Continental Team",
+   "points": 50
+  },
+  {
+   "pcs_id": "",
+   "nom": "Fiona Mangan",
+   "equipe": "Mayenne Monbana My Pie",
    "points": 50
   },
   {
@@ -783,14 +861,14 @@
   },
   {
    "pcs_id": "",
-   "nom": "Babette van der Wolf",
-   "equipe": "EF Education-Oatly",
+   "nom": "Anna Vanderaerden",
+   "equipe": "Fenix-Premier Tech Development Team",
    "points": 40
   },
   {
    "pcs_id": "",
-   "nom": "Clara Lundmark",
-   "equipe": "Minimax Cycling Team",
+   "nom": "Babette van der Wolf",
+   "equipe": "EF Education-Oatly",
    "points": 40
   },
   {
@@ -801,14 +879,14 @@
   },
   {
    "pcs_id": "",
-   "nom": "Marta Jaskulska",
-   "equipe": "Human Powered Health",
+   "nom": "Kamilla Aasebø",
+   "equipe": "Uno-X Mobility",
    "points": 40
   },
   {
    "pcs_id": "",
-   "nom": "Quinty Ton",
-   "equipe": "Liv AlUla Jayco",
+   "nom": "Lauren Bates",
+   "equipe": "Minimax Cycling Team",
    "points": 40
   },
   {
@@ -831,8 +909,20 @@
   },
   {
    "pcs_id": "",
+   "nom": "Ilona Rouat",
+   "equipe": "Ma Petite Entreprise",
+   "points": 35
+  },
+  {
+   "pcs_id": "",
    "nom": "Lonneke Uneken",
    "equipe": "VolkerWessels Cycling Team",
+   "points": 35
+  },
+  {
+   "pcs_id": "",
+   "nom": "Olga Wankiewicz",
+   "equipe": "MAT Atom Deweloper Wrocław",
    "points": 35
   },
   {
@@ -845,6 +935,18 @@
    "pcs_id": "",
    "nom": "Chantal Pegolo",
    "equipe": "Isolmant-Premac-Vittoria",
+   "points": 30
+  },
+  {
+   "pcs_id": "",
+   "nom": "Eilidh Shaw",
+   "equipe": "UAE Development Team",
+   "points": 30
+  },
+  {
+   "pcs_id": "",
+   "nom": "Julia Borgström",
+   "equipe": "Kasseien Fiets Huis CT",
    "points": 30
   },
   {
@@ -872,6 +974,12 @@
    "points": 25
   },
   {
+   "pcs_id": "",
+   "nom": "Elynor Bäckstedt",
+   "equipe": "UAE Team ADQ",
+   "points": 25
+  },
+  {
    "pcs_id": "Kate_Courtney_(cyclist)",
    "nom": "Kate Courtney",
    "equipe": "FDJ United-Suez",
@@ -879,8 +987,20 @@
   },
   {
    "pcs_id": "",
+   "nom": "Laura Lizette Sander",
+   "equipe": "Hitec Products-Fluid Control",
+   "points": 25
+  },
+  {
+   "pcs_id": "",
    "nom": "Laura Molenaar",
    "equipe": "VolkerWessels Cycling Team",
+   "points": 25
+  },
+  {
+   "pcs_id": "",
+   "nom": "Maurène Trégouët",
+   "equipe": "O'Shea Red Chilli Bikes",
    "points": 25
   },
   {
@@ -894,6 +1014,12 @@
    "nom": "Barbora Němcová",
    "equipe": "Dukla Women Cycling",
    "points": 24
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alizée Rigaux",
+   "equipe": "Breizh Ladies",
+   "points": 20
   },
   {
    "pcs_id": "",
@@ -1028,12 +1154,6 @@
   },
   {
    "pcs_id": "",
-   "nom": "Susanne Andersen",
-   "equipe": "Uno-X Mobility",
-   "points": 8
-  },
-  {
-   "pcs_id": "",
    "nom": "Teuntje Beekhuis",
    "equipe": "Uno-X Mobility",
    "points": 8,
@@ -1100,12 +1220,6 @@
    "pcs_id": "",
    "nom": "Hélène Hesters",
    "equipe": "Liv-AlUla-Jayco Women's Continental Team",
-   "points": 3
-  },
-  {
-   "pcs_id": "",
-   "nom": "Justine Gegu",
-   "equipe": "Mayenne Monbana My Pie",
    "points": 3
   },
   {
@@ -1196,20 +1310,8 @@
   },
   {
    "pcs_id": "",
-   "nom": "Alicia González",
-   "equipe": "St Michel-Preference Home-Auber 93",
-   "points": 0
-  },
-  {
-   "pcs_id": "",
    "nom": "Alison Avoine",
    "equipe": "Ma Petite Entreprise",
-   "points": 0
-  },
-  {
-   "pcs_id": "",
-   "nom": "Alizée Rigaux",
-   "equipe": "—",
    "points": 0
   },
   {
@@ -1319,12 +1421,6 @@
    "pcs_id": "",
    "nom": "Anna Bruneel",
    "equipe": "AG Insurance-Soudal Team",
-   "points": 0
-  },
-  {
-   "pcs_id": "",
-   "nom": "Anna Vanderaerden",
-   "equipe": "Fenix-Premier Tech Development Team",
    "points": 0
   },
   {
@@ -1819,12 +1915,6 @@
   },
   {
    "pcs_id": "",
-   "nom": "Elynor Bäckstedt",
-   "equipe": "UAE Team",
-   "points": 0
-  },
-  {
-   "pcs_id": "",
    "nom": "Emeline Detilleux",
    "equipe": "—",
    "points": 0
@@ -1833,12 +1923,6 @@
    "pcs_id": "",
    "nom": "Emilie Fortin",
    "equipe": "Minimax Cycling Team",
-   "points": 0
-  },
-  {
-   "pcs_id": "",
-   "nom": "Emma Jeffers",
-   "equipe": "Liv-AlUla-Jayco Women's Continental Team",
    "points": 0
   },
   {
@@ -1973,12 +2057,6 @@
   },
   {
    "pcs_id": "",
-   "nom": "Fiona Mangan",
-   "equipe": "Mayenne Monbana My Pie",
-   "points": 0
-  },
-  {
-   "pcs_id": "",
    "nom": "Fkadu Brhan Abrha",
    "equipe": "Team Amani",
    "points": 0
@@ -1999,12 +2077,6 @@
    "pcs_id": "",
    "nom": "Florencia Monsalvez",
    "equipe": "Centre mondial du cyclisme",
-   "points": 0
-  },
-  {
-   "pcs_id": "",
-   "nom": "Florien Bolks",
-   "equipe": "VolkerWessels Cycling Team",
    "points": 0
   },
   {
@@ -2225,12 +2297,6 @@
   },
   {
    "pcs_id": "",
-   "nom": "Ilona Rouat",
-   "equipe": "Ma Petite Entreprise",
-   "points": 0
-  },
-  {
-   "pcs_id": "",
    "nom": "Ilse Grit",
    "equipe": "Citymesh-Customm Pro Cycling Team",
    "points": 0
@@ -2373,12 +2439,6 @@
    "pcs_id": "",
    "nom": "Julia Aubry",
    "equipe": "Team Abadie Magnan",
-   "points": 0
-  },
-  {
-   "pcs_id": "",
-   "nom": "Julia Borgström",
-   "equipe": "Hitec Products-Fluid Control",
    "points": 0
   },
   {
@@ -2609,12 +2669,6 @@
    "pcs_id": "",
    "nom": "Laura Tomasi",
    "equipe": "Uno-X Mobility",
-   "points": 0
-  },
-  {
-   "pcs_id": "",
-   "nom": "Lauren Bates",
-   "equipe": "Minimax Cycling Team",
    "points": 0
   },
   {
@@ -2943,18 +2997,6 @@
   },
   {
    "pcs_id": "",
-   "nom": "Marthe Goossens",
-   "equipe": "AG Insurance-Soudal Team",
-   "points": 0
-  },
-  {
-   "pcs_id": "",
-   "nom": "Marthe Truyen",
-   "equipe": "Fenix-Premier Tech",
-   "points": 0
-  },
-  {
-   "pcs_id": "",
    "nom": "Marthe Verhaeghe",
    "equipe": "—",
    "points": 0
@@ -2994,12 +3036,6 @@
    "pcs_id": "",
    "nom": "Maud Rijnbeek",
    "equipe": "VolkerWessels Cycling Team",
-   "points": 0
-  },
-  {
-   "pcs_id": "",
-   "nom": "Maurène Trégouët",
-   "equipe": "O'Shea Red Chilli Bikes",
    "points": 0
   },
   {
@@ -3266,12 +3302,6 @@
    "pcs_id": "",
    "nom": "O'Shea Red Chilli Bikes",
    "equipe": "Hitec Products-Fluid Control",
-   "points": 0
-  },
-  {
-   "pcs_id": "",
-   "nom": "Océane Goergen",
-   "equipe": "Vendée Féminine",
    "points": 0
   },
   {
@@ -3904,6 +3934,7 @@
   "Amandine_Muller",
   "Amber_Kraak",
   "Amber_Pate",
+  "Amber_van_der_Hulst",
   "Ambre_Jouault",
   "Amelia_Tyler",
   "Amelie_Sanders",
@@ -4010,6 +4041,7 @@
   "Dina_Scavone",
   "Dominika_Włodarczyk",
   "Dukla_Women_Cycling",
+  "Eilidh_Shaw",
   "Eleanor_Wiseman",
   "Elena_Cecchini",
   "Elena_De_Laurentiis",
@@ -4162,6 +4194,7 @@
   "Justyna_Czapla",
   "Kaia_Schmid",
   "Kaja_Rysz",
+  "Kamilla_Aasebø",
   "Kamma_Bergholt",
   "Karin_Söderqvist",
   "Karlijn_Koops",
@@ -4198,6 +4231,7 @@
   "Lara_Gillespie",
   "Laura_Asencio",
   "Laura_Auerbach-Lind",
+  "Laura_Lizette_Sander",
   "Laura_Molenaar",
   "Laura_Poncet",
   "Laura_Ruiz_Pérez",
@@ -4369,6 +4403,7 @@
   "Océane_Goergen",
   "Océane_Mahé",
   "Oda_Aune_Gissinger",
+  "Olga_Wankiewicz",
   "Olivia_Baril",
   "Olivia_Schoppe",
   "Olivia_Vercruysse",

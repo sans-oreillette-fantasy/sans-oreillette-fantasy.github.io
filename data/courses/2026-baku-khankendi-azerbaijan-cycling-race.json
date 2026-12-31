@@ -1,0 +1,973 @@
+{
+ "id": "2026-baku-khankendi-azerbaijan-cycling-race",
+ "nom": "Baku-Khankendi Azerbaijan Cycling Race 2026",
+ "stages": {
+  "1": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Aliaksei_Shnyrko",
+     "nom": "Aliaksei Shnyrko",
+     "equipe": "Li-Ning Star"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Gleb_Syritsa",
+     "nom": "Gleb Syritsa",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Timothy_Dupont",
+     "nom": "Timothy Dupont",
+     "equipe": "Tarteletto–Isorex"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "",
+     "nom": "Filippo Cettolin",
+     "equipe": "Bardiani–CSF 7 Saber"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Cristian_Pita",
+     "nom": "Cristian Pita",
+     "equipe": "Roojai Insurance Winspace"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Tilen_Finkšt",
+     "nom": "Tilen Finkšt",
+     "equipe": "Solution Tech NIPPO Rali"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Marco_Manenti",
+     "nom": "Marco Manenti",
+     "equipe": "Bardiani–CSF 7 Saber"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Sander Inion",
+     "equipe": "Madar Pro Cycling Team"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Iñigo_Elosegui",
+     "nom": "Iñigo Elosegui",
+     "equipe": "Equipo Kern Pharma"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Yevgeniy_Fedorov",
+     "nom": "Yevgeniy Fedorov",
+     "equipe": "XDS Astana Team"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Aliaksei_Shnyrko",
+     "nom": "Aliaksei Shnyrko",
+     "equipe": "Li-Ning Star"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Gleb_Syritsa",
+     "nom": "Gleb Syritsa",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Timothy_Dupont",
+     "nom": "Timothy Dupont",
+     "equipe": "Tarteletto–Isorex"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "",
+     "nom": "Filippo Cettolin",
+     "equipe": "Bardiani–CSF 7 Saber"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Cristian_Pita",
+     "nom": "Cristian Pita",
+     "equipe": "Roojai Insurance Winspace"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Tilen_Finkšt",
+     "nom": "Tilen Finkšt",
+     "equipe": "Solution Tech NIPPO Rali"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Marco_Manenti",
+     "nom": "Marco Manenti",
+     "equipe": "Bardiani–CSF 7 Saber"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Sander Inion",
+     "equipe": "Madar Pro Cycling Team"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Iñigo_Elosegui",
+     "nom": "Iñigo Elosegui",
+     "equipe": "Equipo Kern Pharma"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Yevgeniy_Fedorov",
+     "nom": "Yevgeniy Fedorov",
+     "equipe": "XDS Astana Team"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Aliaksei_Shnyrko",
+     "nom": "Aliaksei Shnyrko"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Yorben Lauryssen"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Ksawier Garnek"
+    }
+   }
+  },
+  "2": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Yevgeniy_Fedorov",
+     "nom": "Yevgeniy Fedorov",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Alexandre_Balmer",
+     "nom": "Alexandre Balmer",
+     "equipe": "Solution Tech NIPPO Rali"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Eric_Fagúndez",
+     "nom": "Eric Fagúndez",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Santiago_Umba",
+     "nom": "Santiago Umba",
+     "equipe": "Solution Tech NIPPO Rali"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Aaron_Gate",
+     "nom": "Aaron Gate",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Cristian_Raileanu",
+     "nom": "Cristian Raileanu",
+     "equipe": "Li-Ning Star"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Henok_Mulueberhan",
+     "nom": "Henok Mulueberhan",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Lennert_Teugels",
+     "nom": "Lennert Teugels",
+     "equipe": "Tarteletto–Isorex"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "",
+     "nom": "David Delgado",
+     "equipe": "Quick Pro Team"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "",
+     "nom": "Calum Johnston",
+     "equipe": "Li-Ning Star"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Yevgeniy_Fedorov",
+     "nom": "Yevgeniy Fedorov",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Alexandre_Balmer",
+     "nom": "Alexandre Balmer",
+     "equipe": "Solution Tech NIPPO Rali"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Henok_Mulueberhan",
+     "nom": "Henok Mulueberhan",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Eric_Fagúndez",
+     "nom": "Eric Fagúndez",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Aaron_Gate",
+     "nom": "Aaron Gate",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "",
+     "nom": "Hugo Aznar",
+     "equipe": "Equipo Kern Pharma"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Luca_Covili",
+     "nom": "Luca Covili",
+     "equipe": "Bardiani–CSF 7 Saber"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Santiago_Umba",
+     "nom": "Santiago Umba",
+     "equipe": "Solution Tech NIPPO Rali"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "",
+     "nom": "Calum Johnston",
+     "equipe": "Li-Ning Star"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Josh_Burnett",
+     "nom": "Josh Burnett",
+     "equipe": "Burgos Burpellet BH"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Yevgeniy_Fedorov",
+     "nom": "Yevgeniy Fedorov"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Lennert_Teugels",
+     "nom": "Lennert Teugels"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Iker Gómez"
+    }
+   }
+  },
+  "3": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Gleb_Syritsa",
+     "nom": "Gleb Syritsa",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Timothy_Dupont",
+     "nom": "Timothy Dupont",
+     "equipe": "Tarteletto–Isorex"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Cristian_Pita",
+     "nom": "Cristian Pita",
+     "equipe": "Roojai Insurance Winspace"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "",
+     "nom": "Muhammad Hafizh",
+     "equipe": "ASC Monsters Indonesia"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Marco_Manenti",
+     "nom": "Marco Manenti",
+     "equipe": "Bardiani–CSF 7 Saber"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Eric_Fagúndez",
+     "nom": "Eric Fagúndez",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "",
+     "nom": "Filippo Cettolin",
+     "equipe": "Bardiani–CSF 7 Saber"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Hubert Grygowski",
+     "equipe": "Mazowsze Serce Polski"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "",
+     "nom": "Alvaro Navas",
+     "equipe": "Óbidos Cycling Team"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "",
+     "nom": "Tom Wijfje",
+     "equipe": "Universe Cycling Team"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Yevgeniy_Fedorov",
+     "nom": "Yevgeniy Fedorov",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Alexandre_Balmer",
+     "nom": "Alexandre Balmer",
+     "equipe": "Solution Tech NIPPO Rali"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Henok_Mulueberhan",
+     "nom": "Henok Mulueberhan",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Eric_Fagúndez",
+     "nom": "Eric Fagúndez",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Aaron_Gate",
+     "nom": "Aaron Gate",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "",
+     "nom": "Hugo Aznar",
+     "equipe": "Equipo Kern Pharma"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Luca_Covili",
+     "nom": "Luca Covili",
+     "equipe": "Bardiani–CSF 7 Saber"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Josh_Burnett",
+     "nom": "Josh Burnett",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Santiago_Umba",
+     "nom": "Santiago Umba",
+     "equipe": "Solution Tech NIPPO Rali"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Urko_Berrade",
+     "nom": "Urko Berrade",
+     "equipe": "Equipo Kern Pharma"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Gleb_Syritsa",
+     "nom": "Gleb Syritsa"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Lennert_Teugels",
+     "nom": "Lennert Teugels"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Iker Gómez"
+    }
+   }
+  },
+  "4": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Marco_Manenti",
+     "nom": "Marco Manenti",
+     "equipe": "Bardiani–CSF 7 Saber"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Henok_Mulueberhan",
+     "nom": "Henok Mulueberhan",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Cristian_Pita",
+     "nom": "Cristian Pita",
+     "equipe": "Roojai Insurance Winspace"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "",
+     "nom": "Sander Inion",
+     "equipe": "Madar Pro Cycling Team"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "",
+     "nom": "Muhammad Hafizh",
+     "equipe": "ASC Monsters Indonesia"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "",
+     "nom": "Hugo Aznar",
+     "equipe": "Equipo Kern Pharma"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Yevgeniy_Fedorov",
+     "nom": "Yevgeniy Fedorov",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Franciszek Kaczorowski",
+     "equipe": "Mazowsze Serce Polski"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "",
+     "nom": "Fabrice Lefevre",
+     "equipe": "Tarteletto–Isorex"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Tilen_Finkšt",
+     "nom": "Tilen Finkšt",
+     "equipe": "Solution Tech NIPPO Rali"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Yevgeniy_Fedorov",
+     "nom": "Yevgeniy Fedorov",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Alexandre_Balmer",
+     "nom": "Alexandre Balmer",
+     "equipe": "Solution Tech NIPPO Rali"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Henok_Mulueberhan",
+     "nom": "Henok Mulueberhan",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Eric_Fagúndez",
+     "nom": "Eric Fagúndez",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Aaron_Gate",
+     "nom": "Aaron Gate",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "",
+     "nom": "Hugo Aznar",
+     "equipe": "Equipo Kern Pharma"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Luca_Covili",
+     "nom": "Luca Covili",
+     "equipe": "Bardiani–CSF 7 Saber"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Urko_Berrade",
+     "nom": "Urko Berrade",
+     "equipe": "Equipo Kern Pharma"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Josh_Burnett",
+     "nom": "Josh Burnett",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Lennert_Teugels",
+     "nom": "Lennert Teugels",
+     "equipe": "Tarteletto–Isorex"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Marco_Manenti",
+     "nom": "Marco Manenti"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Lennert_Teugels",
+     "nom": "Lennert Teugels"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Iker Gómez"
+    }
+   }
+  },
+  "5": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Josh_Burnett",
+     "nom": "Josh Burnett",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Henok_Mulueberhan",
+     "nom": "Henok Mulueberhan",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Eric_Fagúndez",
+     "nom": "Eric Fagúndez",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Alessio_Martinelli",
+     "nom": "Alessio Martinelli",
+     "equipe": "Bardiani–CSF 7 Saber"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Santiago_Umba",
+     "nom": "Santiago Umba",
+     "equipe": "Solution Tech NIPPO Rali"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Gianni_Marchand",
+     "nom": "Gianni Marchand",
+     "equipe": "Tarteletto–Isorex"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Luca_Covili",
+     "nom": "Luca Covili",
+     "equipe": "Bardiani–CSF 7 Saber"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Alex_Tolio",
+     "nom": "Alex Tolio",
+     "equipe": "Bardiani–CSF 7 Saber"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Urko_Berrade",
+     "nom": "Urko Berrade",
+     "equipe": "Equipo Kern Pharma"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Diego_Uriarte",
+     "nom": "Diego Uriarte",
+     "equipe": "Equipo Kern Pharma"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Josh_Burnett",
+     "nom": "Josh Burnett",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Henok_Mulueberhan",
+     "nom": "Henok Mulueberhan",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Alexandre_Balmer",
+     "nom": "Alexandre Balmer",
+     "equipe": "Solution Tech NIPPO Rali"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Eric_Fagúndez",
+     "nom": "Eric Fagúndez",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Luca_Covili",
+     "nom": "Luca Covili",
+     "equipe": "Bardiani–CSF 7 Saber"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Urko_Berrade",
+     "nom": "Urko Berrade",
+     "equipe": "Equipo Kern Pharma"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Santiago_Umba",
+     "nom": "Santiago Umba",
+     "equipe": "Solution Tech NIPPO Rali"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Diego_Uriarte",
+     "nom": "Diego Uriarte",
+     "equipe": "Equipo Kern Pharma"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Alessio_Martinelli",
+     "nom": "Alessio Martinelli",
+     "equipe": "Bardiani–CSF 7 Saber"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Carlos_García_Pierna",
+     "nom": "Carlos García Pierna",
+     "equipe": "Burgos Burpellet BH"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Henok_Mulueberhan",
+     "nom": "Henok Mulueberhan"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Lennert_Teugels",
+     "nom": "Lennert Teugels"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Iker Gómez"
+    }
+   }
+  }
+ },
+ "finals": {
+  "cg": [
+   {
+    "rank": 1,
+    "pcs_id": "Josh_Burnett",
+    "nom": "Josh Burnett",
+    "equipe": "Burgos Burpellet BH"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Henok_Mulueberhan",
+    "nom": "Henok Mulueberhan",
+    "equipe": "XDS Astana Team"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Alexandre_Balmer",
+    "nom": "Alexandre Balmer",
+    "equipe": "Solution Tech NIPPO Rali"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Eric_Fagúndez",
+    "nom": "Eric Fagúndez",
+    "equipe": "Burgos Burpellet BH"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Luca_Covili",
+    "nom": "Luca Covili",
+    "equipe": "Bardiani–CSF 7 Saber"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Urko_Berrade",
+    "nom": "Urko Berrade",
+    "equipe": "Equipo Kern Pharma"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Santiago_Umba",
+    "nom": "Santiago Umba",
+    "equipe": "Solution Tech NIPPO Rali"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Diego_Uriarte",
+    "nom": "Diego Uriarte",
+    "equipe": "Equipo Kern Pharma"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Alessio_Martinelli",
+    "nom": "Alessio Martinelli",
+    "equipe": "Bardiani–CSF 7 Saber"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Carlos_García_Pierna",
+    "nom": "Carlos García Pierna",
+    "equipe": "Burgos Burpellet BH"
+   }
+  ],
+  "pts": [
+   {
+    "rank": 1,
+    "pcs_id": "Henok_Mulueberhan",
+    "nom": "Henok Mulueberhan",
+    "equipe": "XDS Astana Team"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Cristian_Pita",
+    "nom": "Cristian Pita",
+    "equipe": "Roojai Insurance Winspace"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Eric_Fagúndez",
+    "nom": "Eric Fagúndez",
+    "equipe": "Burgos Burpellet BH"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Marco_Manenti",
+    "nom": "Marco Manenti",
+    "equipe": "Bardiani–CSF 7 Saber"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Gleb_Syritsa",
+    "nom": "Gleb Syritsa",
+    "equipe": "XDS Astana Team"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Yevgeniy_Fedorov",
+    "nom": "Yevgeniy Fedorov",
+    "equipe": "XDS Astana Team"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Timothy_Dupont",
+    "nom": "Timothy Dupont",
+    "equipe": "Tarteletto–Isorex"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Santiago_Umba",
+    "nom": "Santiago Umba",
+    "equipe": "Solution Tech NIPPO Rali"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "",
+    "nom": "Muhammad Hafizh",
+    "equipe": "ASC Monsters Indonesia"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "",
+    "nom": "Filippo Cettolin",
+    "equipe": "Bardiani–CSF 7 Saber"
+   }
+  ],
+  "mont": [
+   {
+    "rank": 1,
+    "pcs_id": "Lennert_Teugels",
+    "nom": "Lennert Teugels",
+    "equipe": "Tarteletto–Isorex"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Josh_Burnett",
+    "nom": "Josh Burnett",
+    "equipe": "Burgos Burpellet BH"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "",
+    "nom": "David Delgado",
+    "equipe": "Quick Pro Team"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Alexandre_Balmer",
+    "nom": "Alexandre Balmer",
+    "equipe": "Solution Tech NIPPO Rali"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Luca_Covili",
+    "nom": "Luca Covili",
+    "equipe": "Bardiani–CSF 7 Saber"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "",
+    "nom": "David Alejandro Gonzalez",
+    "equipe": "Team Medellín–EPM"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "",
+    "nom": "Mustafa Tekin",
+    "equipe": "Spor Toto Cycling Team"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Santiago_Umba",
+    "nom": "Santiago Umba",
+    "equipe": "Solution Tech NIPPO Rali"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Jambaljamts_Sainbayar",
+    "nom": "Jambaljamts Sainbayar",
+    "equipe": "Burgos Burpellet BH"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Eric_Fagúndez",
+    "nom": "Eric Fagúndez",
+    "equipe": "Burgos Burpellet BH"
+   }
+  ],
+  "jeunes": [
+   {
+    "rank": 1,
+    "pcs_id": "",
+    "nom": "Iker Gómez",
+    "equipe": "Equipo Kern Pharma"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "",
+    "nom": "Franciszek Matuszewski",
+    "equipe": "Mazowsze Serce Polski"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "",
+    "nom": "Antoni Muryj",
+    "equipe": "Mazowsze Serce Polski"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "",
+    "nom": "Muhammad Syelhan",
+    "equipe": "ASC Monsters Indonesia"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "",
+    "nom": "Luca Verrando",
+    "equipe": "Solution Tech NIPPO Rali"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "",
+    "nom": "Yegor Logachyev",
+    "equipe": "Team Vino–North Qazaqstan Region"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "",
+    "nom": "Ksawier Garnek",
+    "equipe": "Mazowsze Serce Polski"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "",
+    "nom": "Diyor Takhirov",
+    "equipe": "Uzbekistan"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "",
+    "nom": "Samandar Janikulov",
+    "equipe": "Uzbekistan"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "",
+    "nom": "Oskar Küüt",
+    "equipe": "Quick Pro Team"
+   }
+  ]
+ },
+ "result": [],
+ "startlist": []
+}

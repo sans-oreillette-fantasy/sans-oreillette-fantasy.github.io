@@ -1,0 +1,69 @@
+{
+ "id": "2026-region-pays-de-la-loire-tour-feminin",
+ "nom": "Région Pays de la Loire Tour-Féminin 2026",
+ "stages": {},
+ "finals": {},
+ "result": [
+  {
+   "rank": 1,
+   "nom": "Amalie Dideriksen",
+   "equipe": "Cofidis",
+   "pcs_id": ""
+  },
+  {
+   "rank": 2,
+   "nom": "Justine Gegu",
+   "equipe": "Mayenne Monbana My Pie",
+   "pcs_id": ""
+  },
+  {
+   "rank": 3,
+   "nom": "Océane Goergen",
+   "equipe": "Vendée Féminine RVC",
+   "pcs_id": ""
+  },
+  {
+   "rank": 4,
+   "nom": "Florien Bolks",
+   "equipe": "VolkerWessels Cycling Team",
+   "pcs_id": ""
+  },
+  {
+   "rank": 5,
+   "nom": "Fiona Mangan",
+   "equipe": "Mayenne Monbana My Pie",
+   "pcs_id": ""
+  },
+  {
+   "rank": 6,
+   "nom": "Lauren Bates",
+   "equipe": "Minimax Cycling Team",
+   "pcs_id": ""
+  },
+  {
+   "rank": 7,
+   "nom": "Ilona Rouat",
+   "equipe": "Ma Petite Entreprise",
+   "pcs_id": ""
+  },
+  {
+   "rank": 8,
+   "nom": "Julia Borgström",
+   "equipe": "Kasseien Fiets Huis CT",
+   "pcs_id": ""
+  },
+  {
+   "rank": 9,
+   "nom": "Maurène Trégouët",
+   "equipe": "O'Shea Red Chilli Bikes",
+   "pcs_id": ""
+  },
+  {
+   "rank": 10,
+   "nom": "Alizée Rigaux",
+   "equipe": "Breizh Ladies",
+   "pcs_id": ""
+  }
+ ],
+ "startlist": []
+}

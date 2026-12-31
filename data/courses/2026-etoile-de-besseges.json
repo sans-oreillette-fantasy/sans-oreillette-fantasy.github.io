@@ -1,0 +1,1604 @@
+{
+ "id": "2026-etoile-de-besseges",
+ "nom": "Étoile de Bessèges 2026",
+ "stages": {
+  "1": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Tom_Crabbe",
+     "nom": "Tom Crabbe",
+     "equipe": "Team Flanders–Baloise"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Lukáš_Kubiš",
+     "nom": "Lukáš Kubiš",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Clément_Izquierdo",
+     "nom": "Clément Izquierdo",
+     "equipe": "Cofidis"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Maxime_Decomble",
+     "nom": "Maxime Decomble",
+     "equipe": "Groupama–FDJ United"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Paul_Lapeira",
+     "nom": "Paul Lapeira",
+     "equipe": "Decathlon CMA CGM"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Sandy_Dujardin",
+     "nom": "Sandy Dujardin",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Léandre_Lozouet",
+     "nom": "Léandre Lozouet",
+     "equipe": "CIC Pro Cycling Academy"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Louis Hardouin",
+     "equipe": "Van Rysel–Roubaix"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Matys_Grisel",
+     "nom": "Matys Grisel",
+     "equipe": "Lotto–Intermarché"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Joppe_Heremans",
+     "nom": "Joppe Heremans",
+     "equipe": "Van Rysel–Roubaix"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Tom_Crabbe",
+     "nom": "Tom Crabbe",
+     "equipe": "Team Flanders–Baloise"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Lukáš_Kubiš",
+     "nom": "Lukáš Kubiš",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Clément_Izquierdo",
+     "nom": "Clément Izquierdo",
+     "equipe": "Cofidis"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Maxime_Decomble",
+     "nom": "Maxime Decomble",
+     "equipe": "Groupama–FDJ United"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Paul_Lapeira",
+     "nom": "Paul Lapeira",
+     "equipe": "Decathlon CMA CGM"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Sandy_Dujardin",
+     "nom": "Sandy Dujardin",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Léandre_Lozouet",
+     "nom": "Léandre Lozouet",
+     "equipe": "CIC Pro Cycling Academy"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Louis Hardouin",
+     "equipe": "Van Rysel–Roubaix"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Matys_Grisel",
+     "nom": "Matys Grisel",
+     "equipe": "Lotto–Intermarché"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Joppe_Heremans",
+     "nom": "Joppe Heremans",
+     "equipe": "Van Rysel–Roubaix"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Tom_Crabbe",
+     "nom": "Tom Crabbe"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Victor_Vercouillie",
+     "nom": "Victor Vercouillie"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Tom_Crabbe",
+     "nom": "Tom Crabbe"
+    }
+   }
+  },
+  "2": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Mathieu_Kockelmann",
+     "nom": "Mathieu Kockelmann",
+     "equipe": "Lotto–Intermarché"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Dylan_Groenewegen",
+     "nom": "Dylan Groenewegen",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Matteo_Moschetti",
+     "nom": "Matteo Moschetti",
+     "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Rasmus_Søjberg_Pedersen",
+     "nom": "Rasmus Søjberg Pedersen",
+     "equipe": "Decathlon CMA CGM"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Henri_Uhlig",
+     "nom": "Henri Uhlig",
+     "equipe": "Alpecin–Premier Tech"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Elmar_Reinders",
+     "nom": "Elmar Reinders",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Alexis_Renard",
+     "nom": "Alexis Renard",
+     "equipe": "Cofidis"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Kilian Théot",
+     "equipe": "Van Rysel–Roubaix"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Lukáš_Kubiš",
+     "nom": "Lukáš Kubiš",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Cyril_Barthe",
+     "nom": "Cyril Barthe",
+     "equipe": "Groupama–FDJ United"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Tom_Crabbe",
+     "nom": "Tom Crabbe",
+     "equipe": "Team Flanders–Baloise"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Lukáš_Kubiš",
+     "nom": "Lukáš Kubiš",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Clément_Izquierdo",
+     "nom": "Clément Izquierdo",
+     "equipe": "Cofidis"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Mathieu_Kockelmann",
+     "nom": "Mathieu Kockelmann",
+     "equipe": "Lotto–Intermarché"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Matys_Grisel",
+     "nom": "Matys Grisel",
+     "equipe": "Lotto–Intermarché"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Francisco_Muñoz_(cyclist)",
+     "nom": "Francisco Muñoz",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Sandy_Dujardin",
+     "nom": "Sandy Dujardin",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Louis Hardouin",
+     "equipe": "Van Rysel–Roubaix"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Léandre_Lozouet",
+     "nom": "Léandre Lozouet",
+     "equipe": "CIC Pro Cycling Academy"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Paul_Lapeira",
+     "nom": "Paul Lapeira",
+     "equipe": "Decathlon CMA CGM"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Lukáš_Kubiš",
+     "nom": "Lukáš Kubiš"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Maël Guégan"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Tom_Crabbe",
+     "nom": "Tom Crabbe"
+    }
+   }
+  },
+  "3": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Henri_Uhlig",
+     "nom": "Henri Uhlig",
+     "equipe": "Alpecin–Premier Tech"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Lukáš_Kubiš",
+     "nom": "Lukáš Kubiš",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "",
+     "nom": "Louis Hardouin",
+     "equipe": "Van Rysel–Roubaix"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "",
+     "nom": "Victor Loulergue",
+     "equipe": "Groupama–FDJ United"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Jenthe_Biermans",
+     "nom": "Jenthe Biermans",
+     "equipe": "Cofidis"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Léandre_Lozouet",
+     "nom": "Léandre Lozouet",
+     "equipe": "CIC Pro Cycling Academy"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Andrea_Mifsud",
+     "nom": "Andrea Mifsud",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Andrea Piras",
+     "equipe": "Solution Tech NIPPO Rali"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Noa_Isidore",
+     "nom": "Noa Isidore",
+     "equipe": "Decathlon CMA CGM"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Matys_Grisel",
+     "nom": "Matys Grisel",
+     "equipe": "Lotto–Intermarché"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Lukáš_Kubiš",
+     "nom": "Lukáš Kubiš",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Henri_Uhlig",
+     "nom": "Henri Uhlig",
+     "equipe": "Alpecin–Premier Tech"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "",
+     "nom": "Louis Hardouin",
+     "equipe": "Van Rysel–Roubaix"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Clément_Izquierdo",
+     "nom": "Clément Izquierdo",
+     "equipe": "Cofidis"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Mathieu_Kockelmann",
+     "nom": "Mathieu Kockelmann",
+     "equipe": "Lotto–Intermarché"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Matys_Grisel",
+     "nom": "Matys Grisel",
+     "equipe": "Lotto–Intermarché"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Sandy_Dujardin",
+     "nom": "Sandy Dujardin",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Léandre_Lozouet",
+     "nom": "Léandre Lozouet",
+     "equipe": "CIC Pro Cycling Academy"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Francisco_Muñoz_(cyclist)",
+     "nom": "Francisco Muñoz",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Ewen_Costiou",
+     "nom": "Ewen Costiou",
+     "equipe": "Groupama–FDJ United"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Lukáš_Kubiš",
+     "nom": "Lukáš Kubiš"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Victor_Papon",
+     "nom": "Victor Papon"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Mathieu_Kockelmann",
+     "nom": "Mathieu Kockelmann"
+    }
+   }
+  },
+  "4": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Joppe_Heremans",
+     "nom": "Joppe Heremans",
+     "equipe": "Van Rysel–Roubaix"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Lukáš_Kubiš",
+     "nom": "Lukáš Kubiš",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Paul_Lapeira",
+     "nom": "Paul Lapeira",
+     "equipe": "Decathlon CMA CGM"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Matteo_Moschetti",
+     "nom": "Matteo Moschetti",
+     "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "",
+     "nom": "Louis Hardouin",
+     "equipe": "Van Rysel–Roubaix"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Mathieu_Kockelmann",
+     "nom": "Mathieu Kockelmann",
+     "equipe": "Lotto–Intermarché"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Axel_Huens",
+     "nom": "Axel Huens",
+     "equipe": "Groupama–FDJ United"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Léandre_Lozouet",
+     "nom": "Léandre Lozouet",
+     "equipe": "CIC Pro Cycling Academy"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Sandy_Dujardin",
+     "nom": "Sandy Dujardin",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Henri_Uhlig",
+     "nom": "Henri Uhlig",
+     "equipe": "Alpecin–Premier Tech"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Lukáš_Kubiš",
+     "nom": "Lukáš Kubiš",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Henri_Uhlig",
+     "nom": "Henri Uhlig",
+     "equipe": "Alpecin–Premier Tech"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "",
+     "nom": "Louis Hardouin",
+     "equipe": "Van Rysel–Roubaix"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Clément_Izquierdo",
+     "nom": "Clément Izquierdo",
+     "equipe": "Cofidis"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Paul_Lapeira",
+     "nom": "Paul Lapeira",
+     "equipe": "Decathlon CMA CGM"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Mathieu_Kockelmann",
+     "nom": "Mathieu Kockelmann",
+     "equipe": "Lotto–Intermarché"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Sandy_Dujardin",
+     "nom": "Sandy Dujardin",
+     "equipe": "Team TotalEnergies"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Matys_Grisel",
+     "nom": "Matys Grisel",
+     "equipe": "Lotto–Intermarché"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Léandre_Lozouet",
+     "nom": "Léandre Lozouet",
+     "equipe": "CIC Pro Cycling Academy"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Francisco_Muñoz_(cyclist)",
+     "nom": "Francisco Muñoz",
+     "equipe": "Team Polti VisitMalta"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Lukáš_Kubiš",
+     "nom": "Lukáš Kubiš"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Victor_Papon",
+     "nom": "Victor Papon"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Mathieu_Kockelmann",
+     "nom": "Mathieu Kockelmann"
+    }
+   }
+  },
+  "5": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Ewen_Costiou",
+     "nom": "Ewen Costiou",
+     "equipe": "Groupama–FDJ United"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Maxime_Decomble",
+     "nom": "Maxime Decomble",
+     "equipe": "Groupama–FDJ United"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Paul_Lapeira",
+     "nom": "Paul Lapeira",
+     "equipe": "Decathlon CMA CGM"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Niklas_Larsen",
+     "nom": "Niklas Larsen",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Jordan_Labrosse",
+     "nom": "Jordan Labrosse",
+     "equipe": "Decathlon CMA CGM"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Sander_De_Pestel",
+     "nom": "Sander De Pestel",
+     "equipe": "Decathlon CMA CGM"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Wessel_Mouris",
+     "nom": "Wessel Mouris",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Dylan_Teuns",
+     "nom": "Dylan Teuns",
+     "equipe": "Cofidis"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "",
+     "nom": "Victor Loulergue",
+     "equipe": "Groupama–FDJ United"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Xabier_Azparren",
+     "nom": "Xabier Azparren",
+     "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Ewen_Costiou",
+     "nom": "Ewen Costiou",
+     "equipe": "Groupama–FDJ United"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Paul_Lapeira",
+     "nom": "Paul Lapeira",
+     "equipe": "Decathlon CMA CGM"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Maxime_Decomble",
+     "nom": "Maxime Decomble",
+     "equipe": "Groupama–FDJ United"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Lukáš_Kubiš",
+     "nom": "Lukáš Kubiš",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Niklas_Larsen",
+     "nom": "Niklas Larsen",
+     "equipe": "Unibet Rose Rockets"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Dylan_Teuns",
+     "nom": "Dylan Teuns",
+     "equipe": "Cofidis"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Mathieu_Kockelmann",
+     "nom": "Mathieu Kockelmann",
+     "equipe": "Lotto–Intermarché"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Clément_Izquierdo",
+     "nom": "Clément Izquierdo",
+     "equipe": "Cofidis"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Xabier_Azparren",
+     "nom": "Xabier Azparren",
+     "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Léandre_Lozouet",
+     "nom": "Léandre Lozouet",
+     "equipe": "CIC Pro Cycling Academy"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Lukáš_Kubiš",
+     "nom": "Lukáš Kubiš"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Victor_Papon",
+     "nom": "Victor Papon"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Maxime_Decomble",
+     "nom": "Maxime Decomble"
+    }
+   }
+  }
+ },
+ "finals": {
+  "cg": [
+   {
+    "rank": 1,
+    "pcs_id": "Ewen_Costiou",
+    "nom": "Ewen Costiou",
+    "equipe": "Groupama–FDJ United"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Paul_Lapeira",
+    "nom": "Paul Lapeira",
+    "equipe": "Decathlon CMA CGM"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Maxime_Decomble",
+    "nom": "Maxime Decomble",
+    "equipe": "Groupama–FDJ United"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Lukáš_Kubiš",
+    "nom": "Lukáš Kubiš",
+    "equipe": "Unibet Rose Rockets"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Niklas_Larsen",
+    "nom": "Niklas Larsen",
+    "equipe": "Unibet Rose Rockets"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Dylan_Teuns",
+    "nom": "Dylan Teuns",
+    "equipe": "Cofidis"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Mathieu_Kockelmann",
+    "nom": "Mathieu Kockelmann",
+    "equipe": "Lotto–Intermarché"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Clément_Izquierdo",
+    "nom": "Clément Izquierdo",
+    "equipe": "Cofidis"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Xabier_Azparren",
+    "nom": "Xabier Azparren",
+    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Léandre_Lozouet",
+    "nom": "Léandre Lozouet",
+    "equipe": "CIC Pro Cycling Academy"
+   }
+  ],
+  "pts": [
+   {
+    "rank": 1,
+    "pcs_id": "Lukáš_Kubiš",
+    "nom": "Lukáš Kubiš",
+    "equipe": "Unibet Rose Rockets"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Henri_Uhlig",
+    "nom": "Henri Uhlig",
+    "equipe": "Alpecin–Premier Tech"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Paul_Lapeira",
+    "nom": "Paul Lapeira",
+    "equipe": "Decathlon CMA CGM"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Mathieu_Kockelmann",
+    "nom": "Mathieu Kockelmann",
+    "equipe": "Lotto–Intermarché"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "",
+    "nom": "Louis Hardouin",
+    "equipe": "Van Rysel–Roubaix"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Maxime_Decomble",
+    "nom": "Maxime Decomble",
+    "equipe": "Groupama–FDJ United"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Joppe_Heremans",
+    "nom": "Joppe Heremans",
+    "equipe": "Van Rysel–Roubaix"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Ewen_Costiou",
+    "nom": "Ewen Costiou",
+    "equipe": "Groupama–FDJ United"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Matteo_Moschetti",
+    "nom": "Matteo Moschetti",
+    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Léandre_Lozouet",
+    "nom": "Léandre Lozouet",
+    "equipe": "CIC Pro Cycling Academy"
+   }
+  ],
+  "mont": [
+   {
+    "rank": 1,
+    "pcs_id": "Victor_Papon",
+    "nom": "Victor Papon",
+    "equipe": "Nice Métropole Côte d'Azur"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Ewen_Costiou",
+    "nom": "Ewen Costiou",
+    "equipe": "Groupama–FDJ United"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Paul_Lapeira",
+    "nom": "Paul Lapeira",
+    "equipe": "Decathlon CMA CGM"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "",
+    "nom": "Maël Guégan",
+    "equipe": "CIC Pro Cycling Academy"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Alexys_Brunel",
+    "nom": "Alexys Brunel",
+    "equipe": "Team TotalEnergies"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "",
+    "nom": "Kasper Haugland",
+    "equipe": "Decathlon CMA CGM"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Ramses_Debruyne",
+    "nom": "Ramses Debruyne",
+    "equipe": "Alpecin–Premier Tech"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Maxime_Decomble",
+    "nom": "Maxime Decomble",
+    "equipe": "Groupama–FDJ United"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Arnaud_Tendon",
+    "nom": "Arnaud Tendon",
+    "equipe": "Van Rysel–Roubaix"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "",
+    "nom": "Tommaso Bessega",
+    "equipe": "Team Polti VisitMalta"
+   }
+  ],
+  "jeunes": [
+   {
+    "rank": 1,
+    "pcs_id": "Maxime_Decomble",
+    "nom": "Maxime Decomble",
+    "equipe": "Groupama–FDJ United"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Mathieu_Kockelmann",
+    "nom": "Mathieu Kockelmann",
+    "equipe": "Lotto–Intermarché"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Léandre_Lozouet",
+    "nom": "Léandre Lozouet",
+    "equipe": "CIC Pro Cycling Academy"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Matys_Grisel",
+    "nom": "Matys Grisel",
+    "equipe": "Lotto–Intermarché"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "",
+    "nom": "Baptiste Gillet",
+    "equipe": "Nice Métropole Côte d'Azur"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "",
+    "nom": "Victor Loulergue",
+    "equipe": "Groupama–FDJ United"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Noa_Isidore",
+    "nom": "Noa Isidore",
+    "equipe": "Decathlon CMA CGM"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "",
+    "nom": "Nils Aebersold",
+    "equipe": "Elite Fondations Cycling Team"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Joppe_Heremans",
+    "nom": "Joppe Heremans",
+    "equipe": "Van Rysel–Roubaix"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "",
+    "nom": "Dario Giuliano",
+    "equipe": "Team Polti VisitMalta"
+   }
+  ]
+ },
+ "result": [],
+ "startlist": [
+  {
+   "pcs_id": "Ewen_Costiou",
+   "nom": "Ewen Costiou",
+   "equipe": "Groupama–FDJ United"
+  },
+  {
+   "pcs_id": "Cyril_Barthe",
+   "nom": "Cyril Barthe",
+   "equipe": "Groupama–FDJ United"
+  },
+  {
+   "pcs_id": "Maxime_Decomble",
+   "nom": "Maxime Decomble",
+   "equipe": "Groupama–FDJ United"
+  },
+  {
+   "pcs_id": "Lorenzo_Germani",
+   "nom": "Lorenzo Germani",
+   "equipe": "Groupama–FDJ United"
+  },
+  {
+   "pcs_id": "Axel_Huens",
+   "nom": "Axel Huens",
+   "equipe": "Groupama–FDJ United"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Blake Agnoletto",
+   "equipe": "Groupama–FDJ United"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Victor Loulergue",
+   "equipe": "Groupama–FDJ United"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alpecin-Premier Tech",
+   "equipe": "Groupama–FDJ United"
+  },
+  {
+   "pcs_id": "Hugo_Houle",
+   "nom": "Hugo Houle",
+   "equipe": "Alpecin–Premier Tech",
+   "out": 1
+  },
+  {
+   "pcs_id": "Tobias_Bayer",
+   "nom": "Tobias Bayer",
+   "equipe": "Alpecin–Premier Tech"
+  },
+  {
+   "pcs_id": "Lennert_Belmans",
+   "nom": "Lennert Belmans",
+   "equipe": "Alpecin–Premier Tech"
+  },
+  {
+   "pcs_id": "Ramses_Debruyne",
+   "nom": "Ramses Debruyne",
+   "equipe": "Alpecin–Premier Tech"
+  },
+  {
+   "pcs_id": "Henri_Uhlig",
+   "nom": "Henri Uhlig",
+   "equipe": "Alpecin–Premier Tech"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Siebe Roesems",
+   "equipe": "Alpecin–Premier Tech",
+   "out": 2
+  },
+  {
+   "pcs_id": "",
+   "nom": "Noah Ramsay",
+   "equipe": "Alpecin–Premier Tech",
+   "out": 2
+  },
+  {
+   "pcs_id": "Paul_Lapeira",
+   "nom": "Paul Lapeira",
+   "equipe": "Decathlon CMA CGM"
+  },
+  {
+   "pcs_id": "Sander_De_Pestel",
+   "nom": "Sander De Pestel",
+   "equipe": "Decathlon CMA CGM"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Kasper Haugland",
+   "equipe": "Decathlon CMA CGM"
+  },
+  {
+   "pcs_id": "Noa_Isidore",
+   "nom": "Noa Isidore",
+   "equipe": "Decathlon CMA CGM"
+  },
+  {
+   "pcs_id": "Jordan_Labrosse",
+   "nom": "Jordan Labrosse",
+   "equipe": "Decathlon CMA CGM"
+  },
+  {
+   "pcs_id": "Rasmus_Søjberg_Pedersen",
+   "nom": "Rasmus Søjberg Pedersen",
+   "equipe": "Decathlon CMA CGM"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Nate Pringle",
+   "equipe": "Decathlon CMA CGM",
+   "out": 5
+  },
+  {
+   "pcs_id": "Sébastien_Grignard",
+   "nom": "Sébastien Grignard",
+   "equipe": "Lotto–Intermarché"
+  },
+  {
+   "pcs_id": "Matys_Grisel",
+   "nom": "Matys Grisel",
+   "equipe": "Lotto–Intermarché"
+  },
+  {
+   "pcs_id": "Mathieu_Kockelmann",
+   "nom": "Mathieu Kockelmann",
+   "equipe": "Lotto–Intermarché"
+  },
+  {
+   "pcs_id": "Lorenzo_Rota",
+   "nom": "Lorenzo Rota",
+   "equipe": "Lotto–Intermarché"
+  },
+  {
+   "pcs_id": "Liam_Slock",
+   "nom": "Liam Slock",
+   "equipe": "Lotto–Intermarché"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Shunsuke Imamura",
+   "equipe": "Lotto–Intermarché"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lotto-Groupe Wanty",
+   "equipe": "Lotto–Intermarché"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lorenz Van de Wynkele",
+   "equipe": "Lotto-Groupe Wanty"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Cofidis",
+   "equipe": "Lotto-Groupe Wanty"
+  },
+  {
+   "pcs_id": "Dylan_Teuns",
+   "nom": "Dylan Teuns",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "Jenthe_Biermans",
+   "nom": "Jenthe Biermans",
+   "equipe": "Cofidis",
+   "out": 5
+  },
+  {
+   "pcs_id": "Alexis_Renard",
+   "nom": "Alexis Renard",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "Clément_Izquierdo",
+   "nom": "Clément Izquierdo",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jan Maas",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Paul Ourselin",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Pinarello-Q36.5 Pro Cycling Team",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "Xabier_Azparren",
+   "nom": "Xabier Azparren",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+  },
+  {
+   "pcs_id": "Walter_Calzoni",
+   "nom": "Walter Calzoni",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+  },
+  {
+   "pcs_id": "Aimé_De_Gendt",
+   "nom": "Aimé De Gendt",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Kamil Małecki",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team",
+   "out": 5
+  },
+  {
+   "pcs_id": "",
+   "nom": "Nicolò Parisini",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team",
+   "out": 4
+  },
+  {
+   "pcs_id": "Matteo_Moschetti",
+   "nom": "Matteo Moschetti",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Nickolas Zukowsky",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team",
+   "out": 5
+  },
+  {
+   "pcs_id": "Alexandre_Delettre",
+   "nom": "Alexandre Delettre",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sandy Dujardin",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Samuel Leroux",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "pcs_id": "Baptiste_Vadic",
+   "nom": "Baptiste Vadic",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alexys Brunel",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Valentin Retailleau",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Nicola Marcerou",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Team Flanders-Baloise",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "pcs_id": "Tom_Crabbe",
+   "nom": "Tom Crabbe",
+   "equipe": "Team Flanders–Baloise",
+   "out": 4
+  },
+  {
+   "pcs_id": "",
+   "nom": "Siebe Deweirdt",
+   "equipe": "Team Flanders–Baloise",
+   "out": 5
+  },
+  {
+   "pcs_id": "",
+   "nom": "Brem Deman",
+   "equipe": "Team Flanders–Baloise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Vincent Van Hemelen",
+   "equipe": "Team Flanders–Baloise",
+   "out": 4
+  },
+  {
+   "pcs_id": "",
+   "nom": "Dylan Vandenstorme",
+   "equipe": "Team Flanders–Baloise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ward Vanhoof",
+   "equipe": "Team Flanders–Baloise"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Victor Vercouillie",
+   "equipe": "Team Flanders–Baloise",
+   "out": 4
+  },
+  {
+   "pcs_id": "",
+   "nom": "Tommaso Bessega",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Dario Giuliano",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "Francisco_Muñoz_(cyclist)",
+   "nom": "Francisco Muñoz",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "Manuel_Peñalver",
+   "nom": "Manuel Peñalver",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Gabriele Raccagni",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Andrea Mifsud",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Davide Bais",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Unibet Rose Rockets",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "Dylan_Groenewegen",
+   "nom": "Dylan Groenewegen",
+   "equipe": "Unibet Rose Rockets",
+   "out": 5
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ronan Augé",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Elmar Reinders",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "pcs_id": "Tomáš_Kopecký_(cyclist)",
+   "nom": "Tomáš Kopecký",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "pcs_id": "Lukáš_Kubiš",
+   "nom": "Lukáš Kubiš",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Niklas Larsen",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "pcs_id": "Wessel_Mouris",
+   "nom": "Wessel Mouris",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Solution Tech NIPPO Rali",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Attilio Viviani",
+   "equipe": "Solution Tech NIPPO Rali",
+   "out": 5
+  },
+  {
+   "pcs_id": "",
+   "nom": "Luca Verrando",
+   "equipe": "Solution Tech NIPPO Rali"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alexandre Balmer",
+   "equipe": "Solution Tech NIPPO Rali"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Felix James Meo",
+   "equipe": "Solution Tech NIPPO Rali"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ben Granger",
+   "equipe": "Solution Tech NIPPO Rali"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Andrea Piras",
+   "equipe": "Solution Tech NIPPO Rali"
+  },
+  {
+   "pcs_id": "Dušan_Rajović",
+   "nom": "Dušan Rajović",
+   "equipe": "Solution Tech NIPPO Rali",
+   "out": 5
+  },
+  {
+   "pcs_id": "",
+   "nom": "Joppe Heremans",
+   "equipe": "Van Rysel–Roubaix"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Arnaud Tendon",
+   "equipe": "Van Rysel–Roubaix"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Antoine Raugel",
+   "equipe": "Van Rysel–Roubaix"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Louis Hardouin",
+   "equipe": "Van Rysel–Roubaix"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Killian Théot",
+   "equipe": "Van Rysel–Roubaix",
+   "out": 4
+  },
+  {
+   "pcs_id": "",
+   "nom": "Léandre Huck",
+   "equipe": "Van Rysel–Roubaix"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Kévin Avoine",
+   "equipe": "Van Rysel–Roubaix",
+   "out": 3
+  },
+  {
+   "pcs_id": "",
+   "nom": "Romain Cardis",
+   "equipe": "St. Michel-Preference Home-Auber 93"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Axel Bouquet",
+   "equipe": "St. Michel-Preference Home-Auber 93"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Théo Delacroix",
+   "equipe": "St. Michel-Preference Home-Auber 93"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Simon Guglielmi",
+   "equipe": "St. Michel-Preference Home-Auber 93"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jérémy Lecroq",
+   "equipe": "St. Michel-Preference Home-Auber 93"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Thomas Champion",
+   "equipe": "St. Michel-Preference Home-Auber 93"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Morne van Niekerk",
+   "equipe": "St. Michel-Preference Home-Auber 93"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Nice Métropole Côte d'Azur",
+   "equipe": "St. Michel-Preference Home-Auber 93"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jaakko Hänninen",
+   "equipe": "Nice Métropole Côte d'Azur"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alexander Konijn",
+   "equipe": "Nice Métropole Côte d'Azur"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Tom Mainguenaud",
+   "equipe": "Nice Métropole Côte d'Azur"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Laurens Huys",
+   "equipe": "Nice Métropole Côte d'Azur"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Baptiste Gillet",
+   "equipe": "Nice Métropole Côte d'Azur"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Victor Papon",
+   "equipe": "Nice Métropole Côte d'Azur"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Clément Davy",
+   "equipe": "Nice Métropole Côte d'Azur"
+  },
+  {
+   "pcs_id": "",
+   "nom": "CIC Pro Cycling Academy",
+   "equipe": "Nice Métropole Côte d'Azur"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Maxime Vezie",
+   "equipe": "CIC Pro Cycling Academy",
+   "out": 5
+  },
+  {
+   "pcs_id": "",
+   "nom": "Victor Guernalec",
+   "equipe": "CIC Pro Cycling Academy",
+   "out": 5
+  },
+  {
+   "pcs_id": "",
+   "nom": "Maël Guégan",
+   "equipe": "CIC Pro Cycling Academy"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mathias Sanlaville",
+   "equipe": "CIC Pro Cycling Academy",
+   "out": 5
+  },
+  {
+   "pcs_id": "",
+   "nom": "Léandre Lozouet",
+   "equipe": "CIC Pro Cycling Academy"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lenaïc Langella",
+   "equipe": "CIC Pro Cycling Academy",
+   "out": 5
+  },
+  {
+   "pcs_id": "",
+   "nom": "Similien Hamon",
+   "equipe": "CIC Pro Cycling Academy",
+   "out": 5
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alfie George",
+   "equipe": "Elite Fondations Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Arnaud Tissières",
+   "equipe": "Elite Fondations Cycling Team",
+   "out": 3
+  },
+  {
+   "pcs_id": "",
+   "nom": "Guillaume Bagou",
+   "equipe": "Elite Fondations Cycling Team",
+   "out": 4
+  },
+  {
+   "pcs_id": "",
+   "nom": "Nils Aebersold",
+   "equipe": "Elite Fondations Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jan Sommer",
+   "equipe": "Elite Fondations Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Victor Jean",
+   "equipe": "Elite Fondations Cycling Team",
+   "out": 4
+  },
+  {
+   "pcs_id": "",
+   "nom": "Valentin Darbellay",
+   "equipe": "Elite Fondations Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Références",
+   "equipe": "Elite Fondations Cycling Team"
+  }
+ ]
+}

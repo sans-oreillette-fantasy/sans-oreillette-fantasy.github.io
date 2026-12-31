@@ -1,0 +1,1388 @@
+{
+ "id": "2026-tour-de-bretagne",
+ "nom": "Tour de Bretagne 2026",
+ "stages": {
+  "1": {
+   "res": [
+    {
+     "rank": 1,
+     "nom": "Alessio Magagnotti",
+     "equipe": "Red Bull-Bora-Hansgrohe Rookies",
+     "pcs_id": "Alessio_Magagnotti"
+    },
+    {
+     "rank": 2,
+     "nom": "Liam Van Bylen",
+     "equipe": "Decathlon CMA CGM Development Team",
+     "pcs_id": ""
+    },
+    {
+     "rank": 3,
+     "nom": "Aubin Sparfel",
+     "equipe": "Decathlon CMA CGM Development Team",
+     "pcs_id": "Aubin_Sparfel"
+    },
+    {
+     "rank": 4,
+     "nom": "Keije Solen",
+     "equipe": "Lotto-Groupe Wanty",
+     "pcs_id": ""
+    },
+    {
+     "rank": 5,
+     "nom": "Louis Hardouin",
+     "equipe": "Van Rysel-Roubaix",
+     "pcs_id": ""
+    },
+    {
+     "rank": 6,
+     "nom": "Jed Smithson",
+     "equipe": "Hagens Berman Jayco",
+     "pcs_id": ""
+    },
+    {
+     "rank": 7,
+     "nom": "Axel Van den Broek",
+     "equipe": "Aarco",
+     "pcs_id": ""
+    },
+    {
+     "rank": 8,
+     "nom": "Matijs Van Strijthem",
+     "equipe": "Soudal Quick-Step Devo Team",
+     "pcs_id": ""
+    },
+    {
+     "rank": 9,
+     "nom": "Cameron Rogers",
+     "equipe": "Netcompany INEOS Racing Academy",
+     "pcs_id": ""
+    },
+    {
+     "rank": 10,
+     "nom": "Valentin Hofer",
+     "equipe": "Bahrain Victorious Development Team",
+     "pcs_id": ""
+    }
+   ]
+  },
+  "2": {
+   "res": [
+    {
+     "rank": 1,
+     "nom": "Halvor Dolven",
+     "equipe": "Lotto-Groupe Wanty",
+     "pcs_id": ""
+    },
+    {
+     "rank": 2,
+     "nom": "Sebastian Veslum",
+     "equipe": "Team Drali-Repsol",
+     "pcs_id": ""
+    },
+    {
+     "rank": 3,
+     "nom": "Léandre Huck",
+     "equipe": "Van Rysel-Roubaix",
+     "pcs_id": ""
+    },
+    {
+     "rank": 4,
+     "nom": "Alessio Magagnotti",
+     "equipe": "Red Bull-Bora-Hansgrohe Rookies",
+     "pcs_id": "Alessio_Magagnotti"
+    },
+    {
+     "rank": 5,
+     "nom": "Jed Smithson",
+     "equipe": "Hagens Berman Jayco",
+     "pcs_id": ""
+    },
+    {
+     "rank": 6,
+     "nom": "Eliott Boulet",
+     "equipe": "Groupama-FDJ United",
+     "pcs_id": ""
+    },
+    {
+     "rank": 7,
+     "nom": "Jocelyn Baguelin",
+     "equipe": "Aarco",
+     "pcs_id": ""
+    },
+    {
+     "rank": 8,
+     "nom": "Matijs Van Strijthem",
+     "equipe": "Soudal Quick-Step Devo Team",
+     "pcs_id": ""
+    },
+    {
+     "rank": 9,
+     "nom": "Thor Michielsen",
+     "equipe": "Lidl-Trek Future Racing",
+     "pcs_id": ""
+    },
+    {
+     "rank": 10,
+     "nom": "Milkias Maekele",
+     "equipe": "Netcompany INEOS Racing Academy",
+     "pcs_id": ""
+    }
+   ]
+  },
+  "3": {
+   "res": [
+    {
+     "rank": 1,
+     "nom": "Alessio Magagnotti",
+     "equipe": "Red Bull-Bora-Hansgrohe Rookies",
+     "pcs_id": "Alessio_Magagnotti"
+    },
+    {
+     "rank": 2,
+     "nom": "Aubin Sparfel",
+     "equipe": "Decathlon CMA CGM Development Team",
+     "pcs_id": "Aubin_Sparfel"
+    },
+    {
+     "rank": 3,
+     "nom": "Blake Agnoletto",
+     "equipe": "Groupama-FDJ United",
+     "pcs_id": ""
+    },
+    {
+     "rank": 4,
+     "nom": "Guus van den Eijnden",
+     "equipe": "Alpecin-Premier Tech Development Team",
+     "pcs_id": ""
+    },
+    {
+     "rank": 5,
+     "nom": "Evan Pavis",
+     "equipe": "Vendée U Primeo Energie",
+     "pcs_id": ""
+    },
+    {
+     "rank": 6,
+     "nom": "Keije Solen",
+     "equipe": "Lotto-Groupe Wanty",
+     "pcs_id": ""
+    },
+    {
+     "rank": 7,
+     "nom": "Valentin Hofer",
+     "equipe": "Bahrain Victorious Development Team",
+     "pcs_id": ""
+    },
+    {
+     "rank": 8,
+     "nom": "Seppe Van den Boer",
+     "equipe": "Tudor Pro Cycling U23",
+     "pcs_id": ""
+    },
+    {
+     "rank": 9,
+     "nom": "Mathias Sanlaville",
+     "equipe": "CIC Pro Cycling Academy",
+     "pcs_id": ""
+    },
+    {
+     "rank": 10,
+     "nom": "Louis Hardouin",
+     "equipe": "Van Rysel-Roubaix",
+     "pcs_id": ""
+    }
+   ]
+  },
+  "4": {
+   "res": [
+    {
+     "rank": 1,
+     "nom": "Mathéo Barusseau",
+     "equipe": "Vendée U Primeo Energie",
+     "pcs_id": ""
+    },
+    {
+     "rank": 2,
+     "nom": "Bogdan Zabelinskiy",
+     "equipe": "Aarco",
+     "pcs_id": ""
+    },
+    {
+     "rank": 3,
+     "nom": "Aubin Sparfel",
+     "equipe": "Decathlon CMA CGM Development Team",
+     "pcs_id": "Aubin_Sparfel"
+    },
+    {
+     "rank": 4,
+     "nom": "Federico Savino",
+     "equipe": "Soudal Quick-Step Devo Team",
+     "pcs_id": ""
+    },
+    {
+     "rank": 5,
+     "nom": "Axel Källberg",
+     "equipe": "Lucky Sport Cycling Team",
+     "pcs_id": ""
+    },
+    {
+     "rank": 6,
+     "nom": "Louis Leidert",
+     "equipe": "Lidl-Trek Future Racing",
+     "pcs_id": ""
+    },
+    {
+     "rank": 7,
+     "nom": "Gavin Hlady",
+     "equipe": "EF Education-Aevolo",
+     "pcs_id": ""
+    },
+    {
+     "rank": 8,
+     "nom": "Milkias Maekele",
+     "equipe": "Netcompany INEOS Racing Academy",
+     "pcs_id": ""
+    },
+    {
+     "rank": 9,
+     "nom": "Thor Michielsen",
+     "equipe": "Lidl-Trek Future Racing",
+     "pcs_id": ""
+    },
+    {
+     "rank": 10,
+     "nom": "Guus van den Eijnden",
+     "equipe": "Alpecin-Premier Tech Development Team",
+     "pcs_id": ""
+    }
+   ]
+  },
+  "5": {
+   "res": [
+    {
+     "rank": 1,
+     "nom": "Aubin Sparfel",
+     "equipe": "Decathlon CMA CGM Development Team",
+     "pcs_id": "Aubin_Sparfel"
+    },
+    {
+     "rank": 2,
+     "nom": "Jesper Stiansen",
+     "equipe": "Tudor Pro Cycling U23",
+     "pcs_id": ""
+    },
+    {
+     "rank": 3,
+     "nom": "Louis Hardouin",
+     "equipe": "Van Rysel-Roubaix",
+     "pcs_id": ""
+    },
+    {
+     "rank": 4,
+     "nom": "Axel Källberg",
+     "equipe": "Lucky Sport Cycling Team",
+     "pcs_id": ""
+    },
+    {
+     "rank": 5,
+     "nom": "Rémi Capron",
+     "equipe": "Van Rysel-Roubaix",
+     "pcs_id": ""
+    },
+    {
+     "rank": 6,
+     "nom": "Federico Savino",
+     "equipe": "Soudal Quick-Step Devo Team",
+     "pcs_id": ""
+    },
+    {
+     "rank": 7,
+     "nom": "Milkias Maekele",
+     "equipe": "Netcompany INEOS Racing Academy",
+     "pcs_id": ""
+    },
+    {
+     "rank": 8,
+     "nom": "Maxime Vezie",
+     "equipe": "CIC Pro Cycling Academy",
+     "pcs_id": ""
+    },
+    {
+     "rank": 9,
+     "nom": "Louis Leidert",
+     "equipe": "Lidl-Trek Future Racing",
+     "pcs_id": ""
+    },
+    {
+     "rank": 10,
+     "nom": "Gavin Hlady",
+     "equipe": "EF Education-Aevolo",
+     "pcs_id": ""
+    }
+   ]
+  },
+  "6": {
+   "res": [
+    {
+     "rank": 1,
+     "nom": "Killian Théot",
+     "equipe": "Van Rysel-Roubaix",
+     "pcs_id": ""
+    },
+    {
+     "rank": 2,
+     "nom": "Seppe Van den Boer",
+     "equipe": "Tudor Pro Cycling U23",
+     "pcs_id": ""
+    },
+    {
+     "rank": 3,
+     "nom": "Rémi Capron",
+     "equipe": "Van Rysel-Roubaix",
+     "pcs_id": ""
+    },
+    {
+     "rank": 4,
+     "nom": "Guus van den Eijnden",
+     "equipe": "Alpecin-Premier Tech Development Team",
+     "pcs_id": ""
+    },
+    {
+     "rank": 5,
+     "nom": "Aubin Sparfel",
+     "equipe": "Decathlon CMA CGM Development Team",
+     "pcs_id": "Aubin_Sparfel"
+    },
+    {
+     "rank": 6,
+     "nom": "Seth Dunwoody",
+     "equipe": "Bahrain Victorious Development Team",
+     "pcs_id": ""
+    },
+    {
+     "rank": 7,
+     "nom": "Lenaïc Langella",
+     "equipe": "CIC Pro Cycling Academy",
+     "pcs_id": ""
+    },
+    {
+     "rank": 8,
+     "nom": "Alessio Magagnotti",
+     "equipe": "Red Bull-Bora-Hansgrohe Rookies",
+     "pcs_id": "Alessio_Magagnotti"
+    },
+    {
+     "rank": 9,
+     "nom": "Jed Smithson",
+     "equipe": "Hagens Berman Jayco",
+     "pcs_id": ""
+    },
+    {
+     "rank": 10,
+     "nom": "Henry Hobbs",
+     "equipe": "Team Visma | Lease a Bike Development",
+     "pcs_id": ""
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "nom": "Aubin Sparfel",
+     "equipe": "Decathlon CMA CGM Development Team",
+     "pcs_id": "Aubin_Sparfel"
+    },
+    {
+     "rank": 2,
+     "nom": "Halvor Dolven",
+     "equipe": "Lotto-Groupe Wanty",
+     "pcs_id": ""
+    },
+    {
+     "rank": 3,
+     "nom": "Victor Van de Putte",
+     "equipe": "Lotto-Intermarché",
+     "pcs_id": ""
+    },
+    {
+     "rank": 4,
+     "nom": "Jesper Stiansen",
+     "equipe": "Tudor Pro Cycling U23",
+     "pcs_id": ""
+    },
+    {
+     "rank": 5,
+     "nom": "Louis Hardouin",
+     "equipe": "Van Rysel-Roubaix",
+     "pcs_id": ""
+    },
+    {
+     "rank": 6,
+     "nom": "Gavin Hlady",
+     "equipe": "EF Education-Aevolo",
+     "pcs_id": ""
+    },
+    {
+     "rank": 7,
+     "nom": "Federico Savino",
+     "equipe": "Soudal Quick-Step Devo Team",
+     "pcs_id": ""
+    },
+    {
+     "rank": 8,
+     "nom": "Guus van den Eijnden",
+     "equipe": "Alpecin-Premier Tech Development Team",
+     "pcs_id": ""
+    },
+    {
+     "rank": 9,
+     "nom": "Eliott Boulet",
+     "equipe": "Groupama-FDJ United",
+     "pcs_id": ""
+    },
+    {
+     "rank": 10,
+     "nom": "Maxime Vezie",
+     "equipe": "CIC Pro Cycling Academy",
+     "pcs_id": ""
+    }
+   ]
+  },
+  "7": {
+   "res": [
+    {
+     "rank": 1,
+     "nom": "Pierre Choblet",
+     "equipe": "VC Pays de Loudéac",
+     "pcs_id": ""
+    },
+    {
+     "rank": 2,
+     "nom": "Aubin Sparfel",
+     "equipe": "Decathlon CMA CGM Development Team",
+     "pcs_id": "Aubin_Sparfel"
+    },
+    {
+     "rank": 3,
+     "nom": "Federico Savino",
+     "equipe": "Soudal Quick-Step Devo Team",
+     "pcs_id": ""
+    },
+    {
+     "rank": 4,
+     "nom": "Maxime Vezie",
+     "equipe": "CIC Pro Cycling Academy",
+     "pcs_id": ""
+    },
+    {
+     "rank": 5,
+     "nom": "Reef Roberts",
+     "equipe": "Équipe continentale Groupama-FDJ United",
+     "pcs_id": ""
+    },
+    {
+     "rank": 6,
+     "nom": "Adam Rafferty",
+     "equipe": "Hagens Berman Jayco",
+     "pcs_id": ""
+    },
+    {
+     "rank": 7,
+     "nom": "Paul Fietzke",
+     "equipe": "Red Bull-Bora-Hansgrohe Rookies",
+     "pcs_id": ""
+    },
+    {
+     "rank": 8,
+     "nom": "Léandre Lozouet",
+     "equipe": "CIC Pro Cycling Academy",
+     "pcs_id": ""
+    },
+    {
+     "rank": 9,
+     "nom": "Gavin Hlady",
+     "equipe": "EF Education-Aevolo",
+     "pcs_id": ""
+    },
+    {
+     "rank": 10,
+     "nom": "Louis Leidert",
+     "equipe": "Lidl-Trek Future Racing",
+     "pcs_id": ""
+    }
+   ]
+  }
+ },
+ "finals": {
+  "cg": [
+   {
+    "rank": 1,
+    "nom": "Aubin Sparfel",
+    "equipe": "Decathlon CMA CGM Development Team",
+    "pcs_id": "Aubin_Sparfel"
+   },
+   {
+    "rank": 2,
+    "nom": "Federico Savino",
+    "equipe": "Soudal Quick-Step Devo Team",
+    "pcs_id": ""
+   },
+   {
+    "rank": 3,
+    "nom": "Maxime Vezie",
+    "equipe": "CIC Pro Cycling Academy",
+    "pcs_id": ""
+   },
+   {
+    "rank": 4,
+    "nom": "Halvor Dolven",
+    "equipe": "Lotto-Groupe Wanty",
+    "pcs_id": ""
+   },
+   {
+    "rank": 5,
+    "nom": "Jesper Stiansen",
+    "equipe": "Tudor Pro Cycling U23",
+    "pcs_id": ""
+   },
+   {
+    "rank": 6,
+    "nom": "Gavin Hlady",
+    "equipe": "EF Education-Aevolo",
+    "pcs_id": ""
+   },
+   {
+    "rank": 7,
+    "nom": "Victor Van de Putte",
+    "equipe": "Lotto-Intermarché",
+    "pcs_id": ""
+   },
+   {
+    "rank": 8,
+    "nom": "Louis Leidert",
+    "equipe": "Lidl-Trek Future Racing",
+    "pcs_id": ""
+   },
+   {
+    "rank": 9,
+    "nom": "Adam Rafferty",
+    "equipe": "Hagens Berman Jayco",
+    "pcs_id": ""
+   },
+   {
+    "rank": 10,
+    "nom": "Eliott Boulet",
+    "equipe": "Groupama-FDJ United",
+    "pcs_id": ""
+   }
+  ]
+ },
+ "result": [],
+ "startlist": [
+  {
+   "pcs_id": "",
+   "nom": "Sebastian Putz",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Paul Fietzke",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "pcs_id": "Alessio_Magagnotti",
+   "nom": "Alessio Magagnotti",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "pcs_id": "Michiel_Mouris",
+   "nom": "Michiel Mouris",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Romet Pajur",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Gijs Schoonvelde",
+   "equipe": "Red Bull–Bora–Hansgrohe",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Thibaut Bernard",
+   "equipe": "Lotto–Intermarché"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mauro Cuylits",
+   "equipe": "Lotto–Intermarché"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Halvor Dolven",
+   "equipe": "Lotto–Intermarché"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Keije Solen",
+   "equipe": "Lotto–Intermarché"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Victor Van de Putte",
+   "equipe": "Lotto–Intermarché"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Victor Vaneeckhoutte",
+   "equipe": "Lotto–Intermarché",
+   "out": 2
+  },
+  {
+   "pcs_id": "",
+   "nom": "Gabriele Scagliola",
+   "equipe": "Lidl–Trek",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sebastian Grindley",
+   "equipe": "Lidl–Trek"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Louis Leidert",
+   "equipe": "Lidl–Trek"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Thor Michielsen",
+   "equipe": "Lidl–Trek"
+  },
+  {
+   "pcs_id": "Mads_Pedersen_(cyclist)",
+   "nom": "Mads Pedersen",
+   "equipe": "Lidl–Trek"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mats Vanden Eynde",
+   "equipe": "Lidl–Trek"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Bahrain Victorious Development Team",
+   "equipe": "Lidl–Trek"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Seth Dunwoody",
+   "equipe": "Bahrain Victorious Development Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Santiago Basso",
+   "equipe": "Bahrain Victorious Development Team",
+   "out": 2
+  },
+  {
+   "pcs_id": "",
+   "nom": "Leonardo Consolidani",
+   "equipe": "Bahrain Victorious Development Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Valentin Hofer",
+   "equipe": "Bahrain Victorious Development Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jan Michał Jackowiak",
+   "equipe": "Bahrain Victorious Development Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Leander De Gendt",
+   "equipe": "Bahrain Victorious Development Team",
+   "out": 2
+  },
+  {
+   "pcs_id": "",
+   "nom": "Eliott Boulet",
+   "equipe": "équipe continentale Groupama-FDJ United"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Blake Agnoletto",
+   "equipe": "équipe continentale Groupama-FDJ United",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Soan Ruesche",
+   "equipe": "équipe continentale Groupama-FDJ United",
+   "out": 4
+  },
+  {
+   "pcs_id": "",
+   "nom": "Esteban Foucher",
+   "equipe": "équipe continentale Groupama-FDJ United"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Reef Roberts",
+   "equipe": "équipe continentale Groupama-FDJ United"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Karl Sagnier",
+   "equipe": "équipe continentale Groupama-FDJ United"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Soudal Quick-Step Devo Team",
+   "equipe": "équipe continentale Groupama-FDJ United"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Marc Zafra",
+   "equipe": "Soudal Quick-Step Devo Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Cériel Desal",
+   "equipe": "Soudal Quick-Step Devo Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Luc Royer",
+   "equipe": "Soudal Quick-Step Devo Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Federico Savino",
+   "equipe": "Soudal Quick-Step Devo Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Joeri Schaper",
+   "equipe": "Soudal Quick-Step Devo Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Matijs Van Strijthem",
+   "equipe": "Soudal Quick-Step Devo Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Decathlon CMA CGM Development Team",
+   "equipe": "Soudal Quick-Step Devo Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Louis Chaleil",
+   "equipe": "Decathlon CMA CGM"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Marius Innhaug Dahl",
+   "equipe": "Decathlon CMA CGM"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Kasper Haugland",
+   "equipe": "Decathlon CMA CGM"
+  },
+  {
+   "pcs_id": "Aubin_Sparfel",
+   "nom": "Aubin Sparfel",
+   "equipe": "Decathlon CMA CGM"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Liam Van Bylen",
+   "equipe": "Decathlon CMA CGM"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Théophile Vassal",
+   "equipe": "Decathlon CMA CGM"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Team Visma | Lease a Bike Development",
+   "equipe": "Decathlon CMA CGM"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ashlin Barry",
+   "equipe": "Team Visma | Lease a Bike Development",
+   "out": 5
+  },
+  {
+   "pcs_id": "",
+   "nom": "Henry Hobbs",
+   "equipe": "Team Visma | Lease a Bike Development"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Francesco Baruzzi",
+   "equipe": "Team Visma | Lease a Bike Development"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Cedric Keppens",
+   "equipe": "Team Visma | Lease a Bike Development"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ian Kings",
+   "equipe": "Team Visma | Lease a Bike Development"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mikal Grimstad Uglehus",
+   "equipe": "Team Visma | Lease a Bike Development"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alpecin-Premier Tech Development Team",
+   "equipe": "Team Visma | Lease a Bike Development"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Aless De Bock",
+   "equipe": "Alpecin-Premier Tech Development Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Timo Behrens",
+   "equipe": "Alpecin-Premier Tech Development Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Siebe Roesems",
+   "equipe": "Alpecin-Premier Tech Development Team",
+   "out": 2
+  },
+  {
+   "pcs_id": "",
+   "nom": "William Salter",
+   "equipe": "Alpecin-Premier Tech Development Team",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Guus van den Eijnden",
+   "equipe": "Alpecin-Premier Tech Development Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Stefano Viezzi",
+   "equipe": "Alpecin-Premier Tech Development Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lotto Kern-Haus Outlet Montabaur",
+   "equipe": "Alpecin-Premier Tech Development Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alexandre Kess",
+   "equipe": "Lotto Kern-Haus Outlet Montabaur"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Joshua Huppertz",
+   "equipe": "Lotto Kern-Haus Outlet Montabaur"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ben Felix Jochum",
+   "equipe": "Lotto Kern-Haus Outlet Montabaur"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Silas Koech",
+   "equipe": "Lotto Kern-Haus Outlet Montabaur"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mil Morang",
+   "equipe": "Lotto Kern-Haus Outlet Montabaur"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Arno Wallenborn",
+   "equipe": "Lotto Kern-Haus Outlet Montabaur"
+  },
+  {
+   "pcs_id": "",
+   "nom": "CIC Pro Cycling Academy",
+   "equipe": "Lotto Kern-Haus Outlet Montabaur"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Maël Guégan",
+   "equipe": "CIC Pro Cycling Academy"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Similien Hamon",
+   "equipe": "CIC Pro Cycling Academy"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lenaïc Langella",
+   "equipe": "CIC Pro Cycling Academy"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Léandre Lozouet",
+   "equipe": "CIC Pro Cycling Academy"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mathias Sanlaville",
+   "equipe": "CIC Pro Cycling Academy"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Maxime Vezie",
+   "equipe": "CIC Pro Cycling Academy"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Tudor Pro Cycling U23",
+   "equipe": "CIC Pro Cycling Academy"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Diego Casagrande",
+   "equipe": "Tudor Pro Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mathias Guillemette",
+   "equipe": "Tudor Pro Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Bruno Keßler",
+   "equipe": "Tudor Pro Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jackson Medway",
+   "equipe": "Tudor Pro Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jesper Stiansen",
+   "equipe": "Tudor Pro Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Seppe Van den Boer",
+   "equipe": "Tudor Pro Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "EF Education-Aevolo",
+   "equipe": "Tudor Pro Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Gavin Hlady",
+   "equipe": "EF Education-Aevolo"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Peyton Burckel",
+   "equipe": "EF Education-Aevolo"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Magnus Carstensen",
+   "equipe": "EF Education-Aevolo",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Linus Larsson",
+   "equipe": "EF Education-Aevolo"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Miguel Ángel Marín",
+   "equipe": "EF Education-Aevolo"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Noah Streif",
+   "equipe": "EF Education-Aevolo"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Van Rysel-Roubaix",
+   "equipe": "EF Education-Aevolo"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Rémi Capron",
+   "equipe": "Van Rysel–Roubaix"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Louis Hardouin",
+   "equipe": "Van Rysel–Roubaix"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Léandre Huck",
+   "equipe": "Van Rysel–Roubaix"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Arnaud Tendon",
+   "equipe": "Van Rysel–Roubaix"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Killian Théot",
+   "equipe": "Van Rysel–Roubaix"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Hagens Berman Jayco",
+   "equipe": "Van Rysel–Roubaix"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Kieran Gordge",
+   "equipe": "Hagens Berman Jayco"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Wil Holmes",
+   "equipe": "Hagens Berman Jayco"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Adam Rafferty",
+   "equipe": "Hagens Berman Jayco"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jed Smithson",
+   "equipe": "Hagens Berman Jayco"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mattia Sambinello",
+   "equipe": "Hagens Berman Jayco"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ben Wiggins",
+   "equipe": "Hagens Berman Jayco"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Development Team Picnic PostNL",
+   "equipe": "Hagens Berman Jayco"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mees Vlot",
+   "equipe": "Development Team Picnic PostNL"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Milan De Ceuster",
+   "equipe": "Development Team Picnic PostNL"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ko Molenaar",
+   "equipe": "Development Team Picnic PostNL"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Rick Versloot",
+   "equipe": "Development Team Picnic PostNL"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Xander Scheldeman",
+   "equipe": "Development Team Picnic PostNL",
+   "out": 2
+  },
+  {
+   "pcs_id": "",
+   "nom": "Thom van der Werff",
+   "equipe": "Development Team Picnic PostNL"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Team Drali-Repsol",
+   "equipe": "Development Team Picnic PostNL"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Karl Emil Kjeldsand",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sander Granberg",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Toralf Rydningen Martinsen",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Håkon Eiksund Øksnes",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sebastian Veslum",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Eirik Vang Aas",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lucky Sport Cycling Team",
+   "equipe": "Uno-X Mobility"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Axel Källberg",
+   "equipe": "Lucky Sport Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Simen Evertsen-Hegreberg",
+   "equipe": "Lucky Sport Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Gustav Thompson",
+   "equipe": "Lucky Sport Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Joel Mellby",
+   "equipe": "Lucky Sport Cycling Team",
+   "out": 2
+  },
+  {
+   "pcs_id": "",
+   "nom": "Frank Aron Ragilo",
+   "equipe": "Lucky Sport Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Vilgot Reinhold",
+   "equipe": "Lucky Sport Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Vendée U Primeo Energie",
+   "equipe": "Lucky Sport Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mathéo Barusseau",
+   "equipe": "Vendée U Primeo Energie"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Gabin Gicquel",
+   "equipe": "Vendée U Primeo Energie"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Paul Conor",
+   "equipe": "Vendée U Primeo Energie",
+   "out": 5
+  },
+  {
+   "pcs_id": "",
+   "nom": "Swann Guefveneu",
+   "equipe": "Vendée U Primeo Energie"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Adam Mitchell",
+   "equipe": "Vendée U Primeo Energie",
+   "out": 7
+  },
+  {
+   "pcs_id": "",
+   "nom": "Evan Pavis",
+   "equipe": "Vendée U Primeo Energie"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Aarco",
+   "equipe": "Vendée U Primeo Energie"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Arthur Blaise",
+   "equipe": "Aarco"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jocelyn Baguelin",
+   "equipe": "Aarco"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Victor Hannes",
+   "equipe": "Aarco"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Johan Meens",
+   "equipe": "Aarco",
+   "out": 3
+  },
+  {
+   "pcs_id": "",
+   "nom": "Axel Van den Broek",
+   "equipe": "Aarco"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Bogdan Zabelinskiy",
+   "equipe": "Aarco"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Netcompany INEOS Racing Academy",
+   "equipe": "Aarco"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Josh Charlton",
+   "equipe": "Netcompany INEOS Racing Academy"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mattie Dodd",
+   "equipe": "Netcompany INEOS Racing Academy"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Milkias Maekele",
+   "equipe": "Netcompany INEOS Racing Academy"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Fletcher Medway",
+   "equipe": "Netcompany INEOS Racing Academy"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Dylan Sage",
+   "equipe": "Netcompany INEOS Racing Academy"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Cameron Rogers",
+   "equipe": "Netcompany INEOS Racing Academy"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Equipo Cortizo",
+   "equipe": "Netcompany INEOS Racing Academy"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Maksym Bilyi",
+   "equipe": "___"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Bernardo Gastón Cambareri",
+   "equipe": "___",
+   "out": 5
+  },
+  {
+   "pcs_id": "",
+   "nom": "Iván Belmonte",
+   "equipe": "___",
+   "out": 2
+  },
+  {
+   "pcs_id": "",
+   "nom": "Presley Evans",
+   "equipe": "___"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Hector Fernandez Sanchez",
+   "equipe": "___",
+   "out": 5
+  },
+  {
+   "pcs_id": "",
+   "nom": "Pablo Ortega Sanz",
+   "equipe": "___"
+  },
+  {
+   "pcs_id": "",
+   "nom": "VC Pays de Loudéac",
+   "equipe": "___"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Pierre Choblet",
+   "equipe": "VC Pays de Loudéac"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Tom Herteler",
+   "equipe": "VC Pays de Loudéac",
+   "out": 5
+  },
+  {
+   "pcs_id": "",
+   "nom": "Loris Mahoudo",
+   "equipe": "VC Pays de Loudéac"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ludovic Morice",
+   "equipe": "VC Pays de Loudéac"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Félix Rouinsard",
+   "equipe": "VC Pays de Loudéac"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Malo Stevant",
+   "equipe": "VC Pays de Loudéac"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Notes et références",
+   "equipe": "VC Pays de Loudéac"
+  }
+ ]
+}

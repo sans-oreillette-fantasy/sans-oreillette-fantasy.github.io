@@ -1,0 +1,69 @@
+{
+ "id": "2026-ronde-de-mouscron-femmes",
+ "nom": "Ronde de Mouscron 2026 (femmes)",
+ "stages": {},
+ "finals": {},
+ "result": [
+  {
+   "rank": 1,
+   "nom": "Clara Copponi",
+   "equipe": "Lidl-Trek",
+   "pcs_id": ""
+  },
+  {
+   "rank": 2,
+   "nom": "Susanne Andersen",
+   "equipe": "Uno-X Mobility",
+   "pcs_id": ""
+  },
+  {
+   "rank": 3,
+   "nom": "Alicia González",
+   "equipe": "St Michel-Preference Home-Auber 93",
+   "pcs_id": ""
+  },
+  {
+   "rank": 4,
+   "nom": "Amber van der Hulst",
+   "equipe": "VolkerWessels Cycling Team",
+   "pcs_id": ""
+  },
+  {
+   "rank": 5,
+   "nom": "Emma Jeffers",
+   "equipe": "Liv-AlUla-Jayco Women's Continental Team",
+   "pcs_id": ""
+  },
+  {
+   "rank": 6,
+   "nom": "Anna Vanderaerden",
+   "equipe": "Fenix-Premier Tech Development Team",
+   "pcs_id": ""
+  },
+  {
+   "rank": 7,
+   "nom": "Olga Wankiewicz",
+   "equipe": "MAT Atom Deweloper Wrocław",
+   "pcs_id": ""
+  },
+  {
+   "rank": 8,
+   "nom": "Eilidh Shaw",
+   "equipe": "UAE Development Team",
+   "pcs_id": ""
+  },
+  {
+   "rank": 9,
+   "nom": "Laura Lizette Sander",
+   "equipe": "Hitec Products-Fluid Control",
+   "pcs_id": ""
+  },
+  {
+   "rank": 10,
+   "nom": "Clara Lundmark",
+   "equipe": "Minimax Cycling Team",
+   "pcs_id": ""
+  }
+ ],
+ "startlist": []
+}

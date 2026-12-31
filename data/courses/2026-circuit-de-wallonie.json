@@ -1,0 +1,39 @@
+{
+ "id": "2026-circuit-de-wallonie",
+ "nom": "Circuit de Wallonie 2026",
+ "stages": {},
+ "finals": {},
+ "result": [
+  {
+   "rank": 1,
+   "nom": "Riley Sheehan",
+   "equipe": "NSN Cycling Team",
+   "pcs_id": "Riley_Sheehan"
+  },
+  {
+   "rank": 2,
+   "nom": "Gerben Thijssen",
+   "equipe": "Alpecin-Premier Tech",
+   "pcs_id": "Gerben_Thijssen"
+  },
+  {
+   "rank": 3,
+   "nom": "Joren Bloem",
+   "equipe": "Unibet Rose Rockets",
+   "pcs_id": ""
+  },
+  {
+   "rank": 4,
+   "nom": "Jochem Kerckhaert",
+   "equipe": "BEAT CC p/b Saxo",
+   "pcs_id": ""
+  },
+  {
+   "rank": 5,
+   "nom": "Emīls Liepiņš",
+   "equipe": "Pinarello-Q36.5 Pro Cycling Team",
+   "pcs_id": ""
+  }
+ ],
+ "startlist": []
+}

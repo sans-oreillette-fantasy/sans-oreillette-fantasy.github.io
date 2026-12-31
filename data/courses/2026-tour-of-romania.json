@@ -1,0 +1,973 @@
+{
+ "id": "2026-tour-of-romania",
+ "nom": "Tour of Romania 2026",
+ "stages": {
+  "1": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Radosław Frątczak",
+     "equipe": "Wibatech Lubelskie Perła Polski"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "",
+     "nom": "Liam Punnewaert",
+     "equipe": "Kings of the Flemish Mountains"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "",
+     "nom": "Alessio Menghini",
+     "equipe": "Italy"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "",
+     "nom": "Christopher Ringkjøb Bruun",
+     "equipe": "NCF Region Vest"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "",
+     "nom": "András Gusztáv Pakot",
+     "equipe": "Team United Shipping"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "",
+     "nom": "Filippo Dignani",
+     "equipe": "Vega–Vitalcare–Dynatek"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "",
+     "nom": "Sander Gysland",
+     "equipe": "NCF Region Vest"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Gerhard-Cristin_Moldansky",
+     "nom": "Gerhard-Cristin Moldansky",
+     "equipe": "MENtoRISE Teem CCN"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "",
+     "nom": "Gabriele De Fabritiis",
+     "equipe": "Albania"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "",
+     "nom": "Wesley Van Dyck",
+     "equipe": "Kings of the Flemish Mountains"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Radosław Frątczak",
+     "equipe": "Wibatech Lubelskie Perła Polski"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "",
+     "nom": "Liam Punnewaert",
+     "equipe": "Kings of the Flemish Mountains"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "",
+     "nom": "Alessio Menghini",
+     "equipe": "Italy"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "",
+     "nom": "Christopher Ringkjøb Bruun",
+     "equipe": "NCF Region Vest"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "",
+     "nom": "András Gusztáv Pakot",
+     "equipe": "Team United Shipping"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "",
+     "nom": "Filippo Dignani",
+     "equipe": "Vega–Vitalcare–Dynatek"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "",
+     "nom": "Sander Gysland",
+     "equipe": "NCF Region Vest"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Gerhard-Cristin_Moldansky",
+     "nom": "Gerhard-Cristin Moldansky",
+     "equipe": "MENtoRISE Teem CCN"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "",
+     "nom": "Gabriele De Fabritiis",
+     "equipe": "Albania"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "",
+     "nom": "Wesley Van Dyck",
+     "equipe": "Kings of the Flemish Mountains"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Radosław Frątczak"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Barnabás Vas"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Liam Punnewaert"
+    }
+   }
+  },
+  "2": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Rutger Wouters",
+     "equipe": "Kings of the Flemish Mountains"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "",
+     "nom": "Ronan O'Connor",
+     "equipe": "APS Pro Cycling by Team Cadence Cyclery"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "",
+     "nom": "András Gusztáv Pakot",
+     "equipe": "Team United Shipping"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "",
+     "nom": "Enea Sambinello",
+     "equipe": "Italy"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "",
+     "nom": "Gabriele De Fabritiis",
+     "equipe": "Albania"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "",
+     "nom": "Luca Fraticelli",
+     "equipe": "Vega–Vitalcare–Dynatek"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Cristian_Raileanu",
+     "nom": "Cristian Raileanu",
+     "equipe": "Romania"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Lorenzo Basso",
+     "equipe": "UC Monaco"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "",
+     "nom": "Luca Bagnara",
+     "equipe": "Vega–Vitalcare–Dynatek"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "",
+     "nom": "Mykhailo Basaraba",
+     "equipe": "UC Monaco"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Rutger Wouters",
+     "equipe": "Kings of the Flemish Mountains"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "",
+     "nom": "Ronan O'Connor",
+     "equipe": "APS Pro Cycling by Team Cadence Cyclery"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "",
+     "nom": "András Gusztáv Pakot",
+     "equipe": "Team United Shipping"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "",
+     "nom": "Gabriele De Fabritiis",
+     "equipe": "Albania"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Cristian_Raileanu",
+     "nom": "Cristian Raileanu",
+     "equipe": "Romania"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "",
+     "nom": "Mykhailo Basaraba",
+     "equipe": "UC Monaco"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "",
+     "nom": "Enea Sambinello",
+     "equipe": "Italy"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Luca Fraticelli",
+     "equipe": "Vega–Vitalcare–Dynatek"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "",
+     "nom": "Lorenzo Basso",
+     "equipe": "UC Monaco"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "",
+     "nom": "Iustin-Ioan Văidian",
+     "equipe": "MENtoRISE Teem CCN"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Rutger Wouters"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Barnabás Vas"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "András Gusztáv Pakot"
+    }
+   }
+  },
+  "3": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Barnabás Vas",
+     "equipe": "Team United Shipping"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "",
+     "nom": "Enea Sambinello",
+     "equipe": "Italy"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "",
+     "nom": "András Gusztáv Pakot",
+     "equipe": "Team United Shipping"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "",
+     "nom": "Mattew-Denis Piciu",
+     "equipe": "MENtoRISE Teem CCN"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "",
+     "nom": "Tord Aasgaard Wikander",
+     "equipe": "NCF Region Vest"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "",
+     "nom": "Jaume Barcelo Gascon",
+     "equipe": "UC Monaco"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "",
+     "nom": "Kevin Andrés Estupiñán",
+     "equipe": "UC Monaco"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Mykhailo Basaraba",
+     "equipe": "UC Monaco"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "",
+     "nom": "Luca Fraticelli",
+     "equipe": "Vega–Vitalcare–Dynatek"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "",
+     "nom": "Luca Bagnara",
+     "equipe": "Vega–Vitalcare–Dynatek"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "András Gusztáv Pakot",
+     "equipe": "Team United Shipping"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "",
+     "nom": "Enea Sambinello",
+     "equipe": "Italy"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "",
+     "nom": "Ronan O'Connor",
+     "equipe": "APS Pro Cycling by Team Cadence Cyclery"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "",
+     "nom": "Mykhailo Basaraba",
+     "equipe": "UC Monaco"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "",
+     "nom": "Luca Fraticelli",
+     "equipe": "Vega–Vitalcare–Dynatek"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Cristian_Raileanu",
+     "nom": "Cristian Raileanu",
+     "equipe": "Romania"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "",
+     "nom": "Rutger Wouters",
+     "equipe": "Kings of the Flemish Mountains"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Barnabás Vas",
+     "equipe": "Team United Shipping"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "",
+     "nom": "Iustin-Ioan Văidian",
+     "equipe": "MENtoRISE Teem CCN"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "",
+     "nom": "Jaume Barcelo Gascon",
+     "equipe": "UC Monaco"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Rutger Wouters"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Barnabás Vas"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "András Gusztáv Pakot"
+    }
+   }
+  },
+  "4": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Barnabás Vas",
+     "equipe": "Team United Shipping"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Cristian_Raileanu",
+     "nom": "Cristian Raileanu",
+     "equipe": "Romania"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "",
+     "nom": "Enea Sambinello",
+     "equipe": "Italy"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "",
+     "nom": "Jaume Barcelo Gascon",
+     "equipe": "UC Monaco"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "",
+     "nom": "Lorenzo Basso",
+     "equipe": "UC Monaco"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "",
+     "nom": "Andrea Alfio Bruno",
+     "equipe": "Italy"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "",
+     "nom": "Mykhailo Basaraba",
+     "equipe": "UC Monaco"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Mustafa Tekin",
+     "equipe": "Spor Toto Cycling Team"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "",
+     "nom": "Mattew-Denis Piciu",
+     "equipe": "MENtoRISE Teem CCN"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "",
+     "nom": "Tord Aasgaard Wikander",
+     "equipe": "NCF Region Vest"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Barnabás Vas",
+     "equipe": "Team United Shipping"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Cristian_Raileanu",
+     "nom": "Cristian Raileanu",
+     "equipe": "Romania"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "",
+     "nom": "Enea Sambinello",
+     "equipe": "Italy"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "",
+     "nom": "András Gusztáv Pakot",
+     "equipe": "Team United Shipping"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "",
+     "nom": "Ronan O'Connor",
+     "equipe": "APS Pro Cycling by Team Cadence Cyclery"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "",
+     "nom": "Mykhailo Basaraba",
+     "equipe": "UC Monaco"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "",
+     "nom": "Luca Fraticelli",
+     "equipe": "Vega–Vitalcare–Dynatek"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Jaume Barcelo Gascon",
+     "equipe": "UC Monaco"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "",
+     "nom": "Mattew-Denis Piciu",
+     "equipe": "MENtoRISE Teem CCN"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "",
+     "nom": "Kevin Andrés Estupiñán",
+     "equipe": "UC Monaco"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Barnabás Vas"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Barnabás Vas"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Barnabás Vas"
+    }
+   }
+  },
+  "5": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Radosław Frątczak",
+     "equipe": "Wibatech Lubelskie Perła Polski"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "",
+     "nom": "András Gusztáv Pakot",
+     "equipe": "Team United Shipping"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "",
+     "nom": "Christopher Ringkjøb Bruun",
+     "equipe": "NCF Region Vest"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "",
+     "nom": "Liam Punnewaert",
+     "equipe": "Kings of the Flemish Mountains"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "",
+     "nom": "Alessio Menghini",
+     "equipe": "Italy"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "",
+     "nom": "Gabriele De Fabritiis",
+     "equipe": "Albania"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "",
+     "nom": "Fabian Steininger",
+     "equipe": "Schwingshandl Intralogistics"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Bartłomiej Proć",
+     "equipe": "Wibatech Lubelskie Perła Polski"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "",
+     "nom": "Filippo Dignani",
+     "equipe": "Vega–Vitalcare–Dynatek"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "",
+     "nom": "Sander Gysland",
+     "equipe": "NCF Region Vest"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Barnabás Vas",
+     "equipe": "Team United Shipping"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Cristian_Raileanu",
+     "nom": "Cristian Raileanu",
+     "equipe": "Romania"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "",
+     "nom": "András Gusztáv Pakot",
+     "equipe": "Team United Shipping"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "",
+     "nom": "Enea Sambinello",
+     "equipe": "Italy"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "",
+     "nom": "Ronan O'Connor",
+     "equipe": "APS Pro Cycling by Team Cadence Cyclery"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "",
+     "nom": "Mykhailo Basaraba",
+     "equipe": "UC Monaco"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "",
+     "nom": "Luca Fraticelli",
+     "equipe": "Vega–Vitalcare–Dynatek"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Jaume Barcelo Gascon",
+     "equipe": "UC Monaco"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "",
+     "nom": "Mattew-Denis Piciu",
+     "equipe": "MENtoRISE Teem CCN"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "",
+     "nom": "Kevin Andrés Estupiñán",
+     "equipe": "UC Monaco"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Barnabás Vas"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Barnabás Vas"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Barnabás Vas"
+    }
+   }
+  }
+ },
+ "finals": {
+  "cg": [
+   {
+    "rank": 1,
+    "pcs_id": "",
+    "nom": "Barnabás Vas",
+    "equipe": "Team United Shipping"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Cristian_Raileanu",
+    "nom": "Cristian Raileanu",
+    "equipe": "Romania"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "",
+    "nom": "András Gusztáv Pakot",
+    "equipe": "Team United Shipping"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "",
+    "nom": "Enea Sambinello",
+    "equipe": "Italy"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "",
+    "nom": "Ronan O'Connor",
+    "equipe": "APS Pro Cycling by Team Cadence Cyclery"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "",
+    "nom": "Mykhailo Basaraba",
+    "equipe": "UC Monaco"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "",
+    "nom": "Luca Fraticelli",
+    "equipe": "Vega–Vitalcare–Dynatek"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "",
+    "nom": "Jaume Barcelo Gascon",
+    "equipe": "UC Monaco"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "",
+    "nom": "Mattew-Denis Piciu",
+    "equipe": "MENtoRISE Teem CCN"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "",
+    "nom": "Kevin Andrés Estupiñán",
+    "equipe": "UC Monaco"
+   }
+  ],
+  "pts": [
+   {
+    "rank": 1,
+    "pcs_id": "",
+    "nom": "Barnabás Vas",
+    "equipe": "Team United Shipping"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "",
+    "nom": "András Gusztáv Pakot",
+    "equipe": "Team United Shipping"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "",
+    "nom": "Radosław Frątczak",
+    "equipe": "Wibatech Lubelskie Perła Polski"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "",
+    "nom": "Enea Sambinello",
+    "equipe": "Italy"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "",
+    "nom": "Rutger Wouters",
+    "equipe": "Kings of the Flemish Mountains"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Cristian_Raileanu",
+    "nom": "Cristian Raileanu",
+    "equipe": "Romania"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "",
+    "nom": "Andrea Alfio Bruno",
+    "equipe": "Italy"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "",
+    "nom": "Liam Punnewaert",
+    "equipe": "Kings of the Flemish Mountains"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "",
+    "nom": "Christopher Ringkjøb Bruun",
+    "equipe": "NCF Region Vest"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "",
+    "nom": "Mattew-Denis Piciu",
+    "equipe": "MENtoRISE Teem CCN"
+   }
+  ],
+  "mont": [
+   {
+    "rank": 1,
+    "pcs_id": "",
+    "nom": "Barnabás Vas",
+    "equipe": "Team United Shipping"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "",
+    "nom": "Kevin Andrés Estupiñán",
+    "equipe": "UC Monaco"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "",
+    "nom": "Andrea Alfio Bruno",
+    "equipe": "Italy"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "",
+    "nom": "Enea Sambinello",
+    "equipe": "Italy"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "",
+    "nom": "Mustafa Tekin",
+    "equipe": "Spor Toto Cycling Team"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "",
+    "nom": "Roberto Capello",
+    "equipe": "Italy"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "",
+    "nom": "Ethan Dunham",
+    "equipe": "APS Pro Cycling by Team Cadence Cyclery"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "",
+    "nom": "Catalin Buta",
+    "equipe": "MENtoRISE Teem CCN"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "",
+    "nom": "Matthew Walls",
+    "equipe": "APS Pro Cycling by Team Cadence Cyclery"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "",
+    "nom": "Zétény Szijártó",
+    "equipe": "Team United Shipping"
+   }
+  ],
+  "jeunes": [
+   {
+    "rank": 1,
+    "pcs_id": "",
+    "nom": "Barnabás Vas",
+    "equipe": "Team United Shipping"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "",
+    "nom": "András Gusztáv Pakot",
+    "equipe": "Team United Shipping"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "",
+    "nom": "Enea Sambinello",
+    "equipe": "Italy"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "",
+    "nom": "Mykhailo Basaraba",
+    "equipe": "UC Monaco"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "",
+    "nom": "Luca Fraticelli",
+    "equipe": "Vega–Vitalcare–Dynatek"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "",
+    "nom": "Jaume Barcelo Gascon",
+    "equipe": "UC Monaco"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "",
+    "nom": "Kevin Andrés Estupiñán",
+    "equipe": "UC Monaco"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "",
+    "nom": "Tord Aasgaard Wikander",
+    "equipe": "NCF Region Vest"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "",
+    "nom": "Roberto Capello",
+    "equipe": "Italy"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Nicolas_Milesi",
+    "nom": "Nicolas Milesi",
+    "equipe": "Italy"
+   }
+  ]
+ },
+ "result": [],
+ "startlist": []
+}

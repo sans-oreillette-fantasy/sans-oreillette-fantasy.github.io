@@ -108,17 +108,17 @@
    "cat": "Grimpeur"
   },
   {
+   "pcs_id": "Mauro_Schmid",
+   "nom": "Mauro Schmid",
+   "equipe": "Team Jayco–AlUla",
+   "points": 2212,
+   "cat": "Puncheur"
+  },
+  {
    "pcs_id": "Christian_Scaroni",
    "nom": "Christian Scaroni",
    "equipe": "XDS Astana Team",
    "points": 2086,
-   "cat": "Puncheur"
-  },
-  {
-   "pcs_id": "Mauro_Schmid",
-   "nom": "Mauro Schmid",
-   "equipe": "Team Jayco–AlUla",
-   "points": 1973,
    "cat": "Puncheur"
   },
   {
@@ -192,6 +192,13 @@
    "cat": "Sprint"
   },
   {
+   "pcs_id": "Jordi_Meeus",
+   "nom": "Jordi Meeus",
+   "equipe": "Red Bull–Bora–Hansgrohe",
+   "points": 1583,
+   "cat": "Sprint"
+  },
+  {
    "pcs_id": "Laurence_Pithie",
    "nom": "Laurence Pithie",
    "equipe": "Red Bull–Bora–Hansgrohe",
@@ -218,13 +225,6 @@
    "equipe": "Lidl–Trek",
    "points": 1460,
    "cat": "GC"
-  },
-  {
-   "pcs_id": "Jordi_Meeus",
-   "nom": "Jordi Meeus",
-   "equipe": "Red Bull–Bora–Hansgrohe",
-   "points": 1458,
-   "cat": "Sprint"
   },
   {
    "pcs_id": "Matteo_Jorgenson",
@@ -416,7 +416,7 @@
    "pcs_id": "Dylan_Groenewegen",
    "nom": "Dylan Groenewegen",
    "equipe": "Unibet Rose Rockets",
-   "points": 963,
+   "points": 968,
    "cat": "Sprint"
   },
   {
@@ -525,6 +525,26 @@
    "cat": "GC"
   },
   {
+   "pcs_id": "Jordan_Jegat",
+   "nom": "Jordan Jegat",
+   "equipe": "Team TotalEnergies",
+   "points": 795,
+   "cat": "GC"
+  },
+  {
+   "pcs_id": "Bryan_Coquard",
+   "nom": "Bryan Coquard",
+   "equipe": "Cofidis",
+   "points": 771,
+   "cat": "Sprint"
+  },
+  {
+   "pcs_id": "Paul_Lapeira",
+   "nom": "Paul Lapeira",
+   "equipe": "Decathlon CMA CGM",
+   "points": 765
+  },
+  {
    "pcs_id": "Pavel_Bittner",
    "nom": "Pavel Bittner",
    "equipe": "Team Picnic–PostNL",
@@ -584,12 +604,6 @@
    "cat": "Puncheur"
   },
   {
-   "pcs_id": "Paul_Lapeira",
-   "nom": "Paul Lapeira",
-   "equipe": "Decathlon CMA CGM",
-   "points": 674
-  },
-  {
    "pcs_id": "Lewis_Askey",
    "nom": "Lewis Askey",
    "equipe": "NSN Cycling Team",
@@ -603,10 +617,10 @@
    "cat": "Sprint"
   },
   {
-   "pcs_id": "Bryan_Coquard",
-   "nom": "Bryan Coquard",
-   "equipe": "Cofidis",
-   "points": 646,
+   "pcs_id": "Matteo_Moschetti",
+   "nom": "Matteo Moschetti",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team",
+   "points": 649,
    "cat": "Sprint"
   },
   {
@@ -656,13 +670,6 @@
    "cat": "Sprint"
   },
   {
-   "pcs_id": "Jordan_Jegat",
-   "nom": "Jordan Jegat",
-   "equipe": "Team TotalEnergies",
-   "points": 600,
-   "cat": "GC"
-  },
-  {
    "pcs_id": "Orluis_Aular",
    "nom": "Orluis Aular",
    "equipe": "Movistar Team",
@@ -683,11 +690,16 @@
    "cat": "Puncheur"
   },
   {
-   "pcs_id": "Matteo_Moschetti",
-   "nom": "Matteo Moschetti",
-   "equipe": "Pinarello–Q36.5 Pro Cycling Team",
-   "points": 571,
-   "cat": "Sprint"
+   "pcs_id": "Iván_Romeo",
+   "nom": "Iván Romeo",
+   "equipe": "Movistar Team",
+   "points": 573
+  },
+  {
+   "pcs_id": "Anders_Foldager",
+   "nom": "Anders Foldager",
+   "equipe": "Team Jayco–AlUla",
+   "points": 568
   },
   {
    "pcs_id": "Alec_Segaert",
@@ -695,6 +707,12 @@
    "equipe": "Team Bahrain Victorious",
    "points": 565,
    "cat": "Rouleur"
+  },
+  {
+   "pcs_id": "Lukáš_Kubiš",
+   "nom": "Lukáš Kubiš",
+   "equipe": "Unibet Rose Rockets",
+   "points": 560
   },
   {
    "pcs_id": "Frits_Biesterbos",
@@ -736,6 +754,20 @@
    "cat": "Grimpeur"
   },
   {
+   "pcs_id": "Hugo_Hofstetter",
+   "nom": "Hugo Hofstetter",
+   "equipe": "NSN Cycling Team",
+   "points": 518,
+   "cat": "Sprint"
+  },
+  {
+   "pcs_id": "Adam_Yates",
+   "nom": "Adam Yates",
+   "equipe": "UAE Team Emirates XRG",
+   "points": 517,
+   "cat": "Grimpeur"
+  },
+  {
    "pcs_id": "Andrea_Vendrame",
    "nom": "Andrea Vendrame",
    "equipe": "Team Jayco–AlUla",
@@ -743,16 +775,24 @@
    "cat": "Puncheur"
   },
   {
-   "pcs_id": "Iván_Romeo",
-   "nom": "Iván Romeo",
-   "equipe": "Movistar Team",
-   "points": 509
+   "pcs_id": "Clément_Berthet",
+   "nom": "Clément Berthet",
+   "equipe": "Groupama–FDJ United",
+   "points": 516,
+   "cat": "GC"
   },
   {
-   "pcs_id": "Anders_Foldager",
-   "nom": "Anders Foldager",
-   "equipe": "Team Jayco–AlUla",
-   "points": 508
+   "pcs_id": "Steffen_De_Schuyteneer",
+   "nom": "Steffen De Schuyteneer",
+   "equipe": "Lotto–Intermarché",
+   "points": 511
+  },
+  {
+   "pcs_id": "Matthew_Riccitello",
+   "nom": "Matthew Riccitello",
+   "equipe": "Decathlon CMA CGM",
+   "points": 507,
+   "cat": "Grimpeur"
   },
   {
    "pcs_id": "Sam_Welsford",
@@ -789,13 +829,6 @@
    "cat": "Grimpeur"
   },
   {
-   "pcs_id": "Clément_Berthet",
-   "nom": "Clément Berthet",
-   "equipe": "Groupama–FDJ United",
-   "points": 486,
-   "cat": "GC"
-  },
-  {
    "pcs_id": "Ramses_Debruyne",
    "nom": "Ramses Debruyne",
    "equipe": "Alpecin–Premier Tech",
@@ -814,6 +847,12 @@
    "equipe": "UAE Team Emirates XRG",
    "points": 470,
    "cat": "Puncheur"
+  },
+  {
+   "pcs_id": "Alessandro_Pinarello",
+   "nom": "Alessandro Pinarello",
+   "equipe": "NSN Cycling Team",
+   "points": 469
   },
   {
    "pcs_id": "Arvid_de_Kleijn",
@@ -849,13 +888,6 @@
    "cat": "Sprint"
   },
   {
-   "pcs_id": "Hugo_Hofstetter",
-   "nom": "Hugo Hofstetter",
-   "equipe": "NSN Cycling Team",
-   "points": 448,
-   "cat": "Sprint"
-  },
-  {
    "pcs_id": "Pau_Miquel",
    "nom": "Pau Miquel",
    "equipe": "Team Bahrain Victorious",
@@ -870,15 +902,16 @@
    "cat": "Puncheur"
   },
   {
+   "pcs_id": "Axel_Laurance",
+   "nom": "Axel Laurance",
+   "equipe": "Netcompany INEOS",
+   "points": 443,
+   "cat": "Puncheur"
+  },
+  {
    "pcs_id": "Alessandro_Borgo",
    "nom": "Alessandro Borgo",
    "equipe": "Team Bahrain Victorious",
-   "points": 435
-  },
-  {
-   "pcs_id": "Lukáš_Kubiš",
-   "nom": "Lukáš Kubiš",
-   "equipe": "Unibet Rose Rockets",
    "points": 435
   },
   {
@@ -895,6 +928,12 @@
    "cat": "Grimpeur"
   },
   {
+   "pcs_id": "Laurenz_Rex",
+   "nom": "Laurenz Rex",
+   "equipe": "Soudal–Quick-Step",
+   "points": 425
+  },
+  {
    "pcs_id": "Axel_Zingle",
    "nom": "Axel Zingle",
    "equipe": "Visma–Lease a Bike",
@@ -908,10 +947,29 @@
    "points": 420
   },
   {
+   "pcs_id": "Huub_Artz",
+   "nom": "Huub Artz",
+   "equipe": "Lotto–Intermarché",
+   "points": 418
+  },
+  {
+   "pcs_id": "Léo_Bisiaux",
+   "nom": "Léo Bisiaux",
+   "equipe": "Decathlon CMA CGM",
+   "points": 418
+  },
+  {
    "pcs_id": "Gianni_Vermeersch",
    "nom": "Gianni Vermeersch",
    "equipe": "Red Bull–Bora–Hansgrohe",
    "points": 415,
+   "cat": "Puncheur"
+  },
+  {
+   "pcs_id": "Riley_Sheehan",
+   "nom": "Riley Sheehan",
+   "equipe": "NSN Cycling Team",
+   "points": 413,
    "cat": "Puncheur"
   },
   {
@@ -935,17 +993,18 @@
    "cat": "Puncheur"
   },
   {
-   "pcs_id": "Steffen_De_Schuyteneer",
-   "nom": "Steffen De Schuyteneer",
-   "equipe": "Lotto–Intermarché",
-   "points": 406
-  },
-  {
    "pcs_id": "Georg_Zimmermann",
    "nom": "Georg Zimmermann",
    "equipe": "Lotto–Intermarché",
    "points": 400,
    "cat": "Grimpeur"
+  },
+  {
+   "pcs_id": "Julius_Johansen",
+   "nom": "Julius Johansen",
+   "equipe": "UAE Team Emirates XRG",
+   "points": 397,
+   "cat": "Rouleur"
   },
   {
    "pcs_id": "Jonas_Abrahamsen",
@@ -955,30 +1014,17 @@
    "cat": "Rouleur"
   },
   {
+   "pcs_id": "AJ_August",
+   "nom": "Andrew August",
+   "equipe": "Netcompany INEOS",
+   "points": 389,
+   "cat": "Puncheur"
+  },
+  {
    "pcs_id": "Luke_Tuckwell",
    "nom": "Luke Tuckwell",
    "equipe": "Red Bull–Bora–Hansgrohe",
    "points": 382,
-   "cat": "Grimpeur"
-  },
-  {
-   "pcs_id": "Julius_Johansen",
-   "nom": "Julius Johansen",
-   "equipe": "UAE Team Emirates XRG",
-   "points": 378,
-   "cat": "Rouleur"
-  },
-  {
-   "pcs_id": "Alessandro_Pinarello",
-   "nom": "Alessandro Pinarello",
-   "equipe": "NSN Cycling Team",
-   "points": 377
-  },
-  {
-   "pcs_id": "Adam_Yates",
-   "nom": "Adam Yates",
-   "equipe": "UAE Team Emirates XRG",
-   "points": 375,
    "cat": "Grimpeur"
   },
   {
@@ -1014,10 +1060,18 @@
    "points": 368
   },
   {
-   "pcs_id": "Huub_Artz",
-   "nom": "Huub Artz",
-   "equipe": "Lotto–Intermarché",
-   "points": 368
+   "pcs_id": "Diego_Ulissi",
+   "nom": "Diego Ulissi",
+   "equipe": "XDS Astana Team",
+   "points": 367,
+   "cat": "Puncheur"
+  },
+  {
+   "pcs_id": "Ludovico_Crescioli",
+   "nom": "Ludovico Crescioli",
+   "equipe": "Team Polti VisitMalta",
+   "points": 365,
+   "cat": "Grimpeur"
   },
   {
    "pcs_id": "Pascal_Ackermann",
@@ -1060,13 +1114,6 @@
    "points": 355
   },
   {
-   "pcs_id": "AJ_August",
-   "nom": "Andrew August",
-   "equipe": "Netcompany INEOS",
-   "points": 354,
-   "cat": "Puncheur"
-  },
-  {
    "pcs_id": "Michael_Valgren",
    "nom": "Michael Valgren",
    "equipe": "EF Education–EasyPost",
@@ -1074,22 +1121,15 @@
    "cat": "Puncheur"
   },
   {
-   "pcs_id": "Diego_Ulissi",
-   "nom": "Diego Ulissi",
-   "equipe": "XDS Astana Team",
-   "points": 341,
-   "cat": "Puncheur"
+   "pcs_id": "Jørgen_Nordhagen",
+   "nom": "Jørgen Nordhagen",
+   "equipe": "Visma–Lease a Bike",
+   "points": 343
   },
   {
    "pcs_id": "Henrik_Pedersen_(cyclist)",
    "nom": "Henrik Pedersen",
    "equipe": "Uno-X Mobility",
-   "points": 340
-  },
-  {
-   "pcs_id": "Laurenz_Rex",
-   "nom": "Laurenz Rex",
-   "equipe": "Soudal–Quick-Step",
    "points": 340
   },
   {
@@ -1133,10 +1173,10 @@
    "cat": "Sprint"
   },
   {
-   "pcs_id": "Axel_Laurance",
-   "nom": "Axel Laurance",
-   "equipe": "Netcompany INEOS",
-   "points": 325,
+   "pcs_id": "Matys_Grisel",
+   "nom": "Matys Grisel",
+   "equipe": "Lotto–Intermarché",
+   "points": 322,
    "cat": "Puncheur"
   },
   {
@@ -1166,6 +1206,12 @@
    "cat": "Sprint"
   },
   {
+   "pcs_id": "Xabier_Berasategi",
+   "nom": "Xabier Berasategi",
+   "equipe": "Euskaltel–Euskadi",
+   "points": 316
+  },
+  {
    "pcs_id": "Raúl_García_Pierna",
    "nom": "Raúl García Pierna",
    "equipe": "Movistar Team",
@@ -1180,9 +1226,21 @@
    "cat": "Grimpeur"
   },
   {
+   "pcs_id": "Henri_Uhlig",
+   "nom": "Henri Uhlig",
+   "equipe": "Alpecin–Premier Tech",
+   "points": 310
+  },
+  {
    "pcs_id": "Marcel_Camprubí",
    "nom": "Marcel Camprubí",
    "equipe": "Pinarello–Q36.5 Pro Cycling Team",
+   "points": 310
+  },
+  {
+   "pcs_id": "Urko_Berrade",
+   "nom": "Urko Berrade",
+   "equipe": "Equipo Kern Pharma",
    "points": 310
   },
   {
@@ -1208,13 +1266,6 @@
    "pcs_id": "Jay_Vine",
    "nom": "Jay Vine",
    "equipe": "UAE Team Emirates XRG",
-   "points": 305,
-   "cat": "Grimpeur"
-  },
-  {
-   "pcs_id": "Ludovico_Crescioli",
-   "nom": "Ludovico Crescioli",
-   "equipe": "Team Polti VisitMalta",
    "points": 305,
    "cat": "Grimpeur"
   },
@@ -1246,17 +1297,10 @@
    "cat": "Polyvalent"
   },
   {
-   "pcs_id": "Matthew_Riccitello",
-   "nom": "Matthew Riccitello",
-   "equipe": "Decathlon CMA CGM",
-   "points": 297,
-   "cat": "Grimpeur"
-  },
-  {
-   "pcs_id": "Henri_Uhlig",
-   "nom": "Henri Uhlig",
-   "equipe": "Alpecin–Premier Tech",
-   "points": 296
+   "pcs_id": "Jenthe_Biermans",
+   "nom": "Jenthe Biermans",
+   "equipe": "Cofidis",
+   "points": 295
   },
   {
    "pcs_id": "Sergio_Higuita",
@@ -1279,11 +1323,11 @@
    "cat": "Rouleur"
   },
   {
-   "pcs_id": "Riley_Sheehan",
-   "nom": "Riley Sheehan",
-   "equipe": "NSN Cycling Team",
+   "pcs_id": "Milan_Menten",
+   "nom": "Milan Menten",
+   "equipe": "Lotto–Intermarché",
    "points": 288,
-   "cat": "Puncheur"
+   "cat": "Sprint"
   },
   {
    "pcs_id": "Alexandre_Delettre",
@@ -1297,6 +1341,20 @@
    "nom": "Emil Herzog",
    "equipe": "Red Bull–Bora–Hansgrohe",
    "points": 285
+  },
+  {
+   "pcs_id": "Clément_Braz_Afonso",
+   "nom": "Clément Braz Afonso",
+   "equipe": "Groupama–FDJ United",
+   "points": 284,
+   "cat": "Grimpeur"
+  },
+  {
+   "pcs_id": "Gerben_Thijssen",
+   "nom": "Gerben Thijssen",
+   "equipe": "Alpecin–Premier Tech",
+   "points": 283,
+   "cat": "Sprint"
   },
   {
    "pcs_id": "Thomas_Pidcock",
@@ -1352,16 +1410,10 @@
    "cat": "Rouleur"
   },
   {
-   "pcs_id": "Urko_Berrade",
-   "nom": "Urko Berrade",
-   "equipe": "Equipo Kern Pharma",
+   "pcs_id": "Tibor_Del_Grosso",
+   "nom": "Tibor Del Grosso",
+   "equipe": "Alpecin–Premier Tech",
    "points": 270
-  },
-  {
-   "pcs_id": "Xabier_Berasategi",
-   "nom": "Xabier Berasategi",
-   "equipe": "Euskaltel–Euskadi",
-   "points": 266
   },
   {
    "pcs_id": "Ben_Oliver_(cyclist)",
@@ -1383,10 +1435,10 @@
    "points": 264
   },
   {
-   "pcs_id": "Léo_Bisiaux",
-   "nom": "Léo Bisiaux",
-   "equipe": "Decathlon CMA CGM",
-   "points": 263
+   "pcs_id": "Aubin_Sparfel",
+   "nom": "Aubin Sparfel",
+   "equipe": "Decathlon CMA CGM Development Team",
+   "points": 262
   },
   {
    "pcs_id": "Artem_Shmidt",
@@ -1460,12 +1512,6 @@
    "cat": "Puncheur"
   },
   {
-   "pcs_id": "Jørgen_Nordhagen",
-   "nom": "Jørgen Nordhagen",
-   "equipe": "Visma–Lease a Bike",
-   "points": 248
-  },
-  {
    "pcs_id": "Jensen_Plowright",
    "nom": "Jensen Plowright",
    "equipe": "Alpecin–Premier Tech",
@@ -1524,13 +1570,6 @@
    "cat": "Sprint"
   },
   {
-   "pcs_id": "Milan_Menten",
-   "nom": "Milan Menten",
-   "equipe": "Lotto–Intermarché",
-   "points": 238,
-   "cat": "Sprint"
-  },
-  {
    "pcs_id": "Maxim_Van_Gils",
    "nom": "Maxim Van Gils",
    "equipe": "Red Bull–Bora–Hansgrohe",
@@ -1538,16 +1577,17 @@
    "cat": "Grimpeur"
   },
   {
-   "pcs_id": "Jenthe_Biermans",
-   "nom": "Jenthe Biermans",
-   "equipe": "Cofidis",
-   "points": 235
-  },
-  {
    "pcs_id": "Jonathan_Klever_Caicedo",
    "nom": "Jonathan Klever Caicedo",
    "equipe": "Wheeltop Rotor Chengdu Team",
    "points": 230
+  },
+  {
+   "pcs_id": "Abel_Balderstone",
+   "nom": "Abel Balderstone",
+   "equipe": "Caja Rural–Seguros RGA",
+   "points": 228,
+   "cat": "Rouleur"
   },
   {
    "pcs_id": "Florian_Stork",
@@ -1560,6 +1600,13 @@
    "nom": "Francesco Busatto",
    "equipe": "Alpecin–Premier Tech",
    "points": 225
+  },
+  {
+   "pcs_id": "Dušan_Rajović",
+   "nom": "Dušan Rajović",
+   "equipe": "Solution Tech NIPPO Rali",
+   "points": 221,
+   "cat": "Sprint"
   },
   {
    "pcs_id": "Sam_Maisonobe",
@@ -1581,6 +1628,12 @@
    "points": 220
   },
   {
+   "pcs_id": "Ewen_Costiou",
+   "nom": "Ewen Costiou",
+   "equipe": "Groupama–FDJ United",
+   "points": 219
+  },
+  {
    "pcs_id": "Eddie_Dunbar",
    "nom": "Eddie Dunbar",
    "equipe": "Pinarello–Q36.5 Pro Cycling Team",
@@ -1588,11 +1641,10 @@
    "cat": "Grimpeur"
   },
   {
-   "pcs_id": "Clément_Braz_Afonso",
-   "nom": "Clément Braz Afonso",
-   "equipe": "Groupama–FDJ United",
-   "points": 214,
-   "cat": "Grimpeur"
+   "pcs_id": "Josh_Burnett",
+   "nom": "Josh Burnett",
+   "equipe": "Burgos Burpellet BH",
+   "points": 214
   },
   {
    "pcs_id": "Liam_Slock",
@@ -1606,6 +1658,20 @@
    "nom": "Maikel Zijlaard",
    "equipe": "Tudor Pro Cycling Team",
    "points": 211
+  },
+  {
+   "pcs_id": "",
+   "nom": "Joren Bloem",
+   "equipe": "Unibet Rose Rockets",
+   "points": 210,
+   "cat": "Sprint"
+  },
+  {
+   "pcs_id": "Thomas_Pesenti",
+   "nom": "Thomas Pesenti",
+   "equipe": "Team Polti VisitMalta",
+   "points": 210,
+   "cat": "Grimpeur"
   },
   {
    "pcs_id": "Lukas_Nerurkar",
@@ -1642,10 +1708,10 @@
    "cat": "Polyvalent"
   },
   {
-   "pcs_id": "Aubin_Sparfel",
-   "nom": "Aubin Sparfel",
-   "equipe": "Decathlon CMA CGM",
-   "points": 200
+   "pcs_id": "Tommaso_Dati",
+   "nom": "Tommaso Dati",
+   "equipe": "Team UKYO",
+   "points": 202
   },
   {
    "pcs_id": "Chris_Harper_(cyclist)",
@@ -1674,13 +1740,6 @@
    "points": 195
   },
   {
-   "pcs_id": "Dušan_Rajović",
-   "nom": "Dušan Rajović",
-   "equipe": "Solution Tech NIPPO Rali",
-   "points": 193,
-   "cat": "Sprint"
-  },
-  {
    "pcs_id": "Pau_Martí_(cyclist)",
    "nom": "Pau Martí",
    "equipe": "NSN Cycling Team",
@@ -1692,12 +1751,6 @@
    "equipe": "Bardiani–CSF 7 Saber",
    "points": 188,
    "cat": "Grimpeur"
-  },
-  {
-   "pcs_id": "Tommaso_Dati",
-   "nom": "Tommaso Dati",
-   "equipe": "Team UKYO",
-   "points": 188
   },
   {
    "pcs_id": "Cees_Bol",
@@ -1793,11 +1846,11 @@
    "points": 170
   },
   {
-   "pcs_id": "Abel_Balderstone",
-   "nom": "Abel Balderstone",
-   "equipe": "Caja Rural–Seguros RGA",
-   "points": 165,
-   "cat": "Rouleur"
+   "pcs_id": "Marc_Soler",
+   "nom": "Marc Soler",
+   "equipe": "UAE Team Emirates XRG",
+   "points": 166,
+   "cat": "Grimpeur"
   },
   {
    "pcs_id": "Domenico_Pozzovivo",
@@ -1807,11 +1860,11 @@
    "cat": "Grimpeur"
   },
   {
-   "pcs_id": "Gerben_Thijssen",
-   "nom": "Gerben Thijssen",
-   "equipe": "Alpecin–Premier Tech",
-   "points": 163,
-   "cat": "Sprint"
+   "pcs_id": "Matevž_Govekar",
+   "nom": "Matevž Govekar",
+   "equipe": "Team Bahrain Victorious",
+   "points": 165,
+   "cat": "Polyvalent"
   },
   {
    "pcs_id": "Mads_Pedersen_(cyclist)",
@@ -1835,6 +1888,19 @@
    "cat": "Rouleur"
   },
   {
+   "pcs_id": "José_Félix_Parra",
+   "nom": "José Félix Parra",
+   "equipe": "Caja Rural–Seguros RGA",
+   "points": 161,
+   "cat": "Grimpeur"
+  },
+  {
+   "pcs_id": "Axel_Mariault",
+   "nom": "Axel Mariault",
+   "equipe": "CIC Pro Cycling Academy",
+   "points": 154
+  },
+  {
    "pcs_id": "Ben_O'Connor_(cyclist)",
    "nom": "Ben O'Connor",
    "equipe": "Team Jayco–AlUla",
@@ -1848,11 +1914,18 @@
    "points": 153
   },
   {
-   "pcs_id": "Marc_Soler",
-   "nom": "Marc Soler",
-   "equipe": "UAE Team Emirates XRG",
+   "pcs_id": "Tom_Crabbe",
+   "nom": "Tom Crabbe",
+   "equipe": "Team Flanders–Baloise",
    "points": 152,
-   "cat": "Grimpeur"
+   "cat": "Sprint"
+  },
+  {
+   "pcs_id": "Dylan_Teuns",
+   "nom": "Dylan Teuns",
+   "equipe": "Cofidis",
+   "points": 150,
+   "cat": "Puncheur"
   },
   {
    "pcs_id": "Javier_Romo",
@@ -1861,18 +1934,24 @@
    "points": 150
   },
   {
-   "pcs_id": "Thomas_Pesenti",
-   "nom": "Thomas Pesenti",
-   "equipe": "Team Polti VisitMalta",
-   "points": 150,
-   "cat": "Grimpeur"
-  },
-  {
    "pcs_id": "Wout_Poels",
    "nom": "Wout Poels",
    "equipe": "Unibet Rose Rockets",
    "points": 150,
    "cat": "Grimpeur"
+  },
+  {
+   "pcs_id": "Alessio_Magagnotti",
+   "nom": "Alessio Magagnotti",
+   "equipe": "Red Bull-Bora-Hansgrohe Rookies",
+   "points": 149,
+   "cat": "Sprint"
+  },
+  {
+   "pcs_id": "Carlos_Canal",
+   "nom": "Carlos Canal",
+   "equipe": "Movistar Team",
+   "points": 149
   },
   {
    "pcs_id": "Pablo_Castrillo",
@@ -1888,29 +1967,34 @@
    "points": 147
   },
   {
+   "pcs_id": "",
+   "nom": "Killian Théot",
+   "equipe": "Van Rysel–Roubaix",
+   "points": 147
+  },
+  {
    "pcs_id": "César_Macías",
    "nom": "César Macías",
    "equipe": "Burgos Burpellet BH",
    "points": 145
   },
   {
+   "pcs_id": "Jamie_Meehan",
+   "nom": "Jamie Meehan",
+   "equipe": "Cofidis",
+   "points": 145
+  },
+  {
+   "pcs_id": "Luca_Covili",
+   "nom": "Luca Covili",
+   "equipe": "Bardiani–CSF 7 Saber",
+   "points": 143
+  },
+  {
    "pcs_id": "Nicolas_Vinokurov",
    "nom": "Nicolas Vinokurov",
    "equipe": "XDS Astana Team",
    "points": 141
-  },
-  {
-   "pcs_id": "",
-   "nom": "Killian Théot",
-   "equipe": "Van Rysel–Roubaix",
-   "points": 140
-  },
-  {
-   "pcs_id": "Matys_Grisel",
-   "nom": "Matys Grisel",
-   "equipe": "Lotto–Intermarché",
-   "points": 140,
-   "cat": "Puncheur"
   },
   {
    "pcs_id": "Enrico_Zanoncello",
@@ -1932,26 +2016,6 @@
    "cat": "Grimpeur"
   },
   {
-   "pcs_id": "Tom_Crabbe",
-   "nom": "Tom Crabbe",
-   "equipe": "Team Flanders–Baloise",
-   "points": 138,
-   "cat": "Sprint"
-  },
-  {
-   "pcs_id": "Alessio_Magagnotti",
-   "nom": "Alessio Magagnotti",
-   "equipe": "Red Bull–Bora–Hansgrohe",
-   "points": 135,
-   "cat": "Sprint"
-  },
-  {
-   "pcs_id": "Carlos_Canal",
-   "nom": "Carlos Canal",
-   "equipe": "Movistar Team",
-   "points": 135
-  },
-  {
    "pcs_id": "Eduard_Prades",
    "nom": "Eduard Prades",
    "equipe": "Caja Rural–Seguros RGA",
@@ -1964,12 +2028,6 @@
    "equipe": "Netcompany INEOS",
    "points": 135,
    "cat": "Rouleur"
-  },
-  {
-   "pcs_id": "Axel_Mariault",
-   "nom": "Axel Mariault",
-   "equipe": "CIC Pro Cycling Academy",
-   "points": 134
   },
   {
    "pcs_id": "Andrea_Bagioli",
@@ -2017,13 +2075,6 @@
    "cat": "Grimpeur"
   },
   {
-   "pcs_id": "Matevž_Govekar",
-   "nom": "Matevž Govekar",
-   "equipe": "Team Bahrain Victorious",
-   "points": 130,
-   "cat": "Polyvalent"
-  },
-  {
    "pcs_id": "Mirco_Maestri",
    "nom": "Mirco Maestri",
    "equipe": "Team Polti VisitMalta",
@@ -2034,6 +2085,12 @@
    "nom": "Walter Calzoni",
    "equipe": "Pinarello–Q36.5 Pro Cycling Team",
    "points": 130
+  },
+  {
+   "pcs_id": "Lorenzo_Quartucci",
+   "nom": "Lorenzo Quartucci",
+   "equipe": "Burgos Burpellet BH",
+   "points": 128
   },
   {
    "pcs_id": "Marijn_van_den_Berg",
@@ -2095,13 +2152,6 @@
    "cat": "Grimpeur"
   },
   {
-   "pcs_id": "José_Félix_Parra",
-   "nom": "José Félix Parra",
-   "equipe": "Caja Rural–Seguros RGA",
-   "points": 121,
-   "cat": "Grimpeur"
-  },
-  {
    "pcs_id": "Alexey_Lutsenko",
    "nom": "Alexey Lutsenko",
    "equipe": "NSN Cycling Team",
@@ -2134,11 +2184,23 @@
    "points": 115
   },
   {
+   "pcs_id": "Florian_Dauphin",
+   "nom": "Florian Dauphin",
+   "equipe": "Team TotalEnergies",
+   "points": 115
+  },
+  {
    "pcs_id": "Jan_Hirt",
    "nom": "Jan Hirt",
    "equipe": "NSN Cycling Team",
    "points": 115,
    "cat": "Grimpeur"
+  },
+  {
+   "pcs_id": "Maxime_Decomble",
+   "nom": "Maxime Decomble",
+   "equipe": "Groupama–FDJ United",
+   "points": 115
   },
   {
    "pcs_id": "Žak_Eržen",
@@ -2147,18 +2209,17 @@
    "points": 115
   },
   {
-   "pcs_id": "Dylan_Teuns",
-   "nom": "Dylan Teuns",
-   "equipe": "Cofidis",
-   "points": 110,
-   "cat": "Puncheur"
-  },
-  {
    "pcs_id": "Eric_Antonio_Fagúndez",
    "nom": "Eric Antonio Fagúndez",
    "equipe": "Burgos Burpellet BH",
    "points": 110,
    "cat": "Rouleur"
+  },
+  {
+   "pcs_id": "Jordi_López_(cyclist)",
+   "nom": "Jordi López",
+   "equipe": "Euskaltel–Euskadi",
+   "points": 110
   },
   {
    "pcs_id": "Nicolò_Garibbo",
@@ -2213,6 +2274,12 @@
    "points": 108
   },
   {
+   "pcs_id": "Matthew_Fox_(cyclist)",
+   "nom": "Matthew Fox",
+   "equipe": "Lotto–Intermarché",
+   "points": 107
+  },
+  {
    "pcs_id": "Riley_Pickrell",
    "nom": "Riley Pickrell",
    "equipe": "Modern Adventure Pro Cycling",
@@ -2224,6 +2291,12 @@
    "nom": "Nicola Conci",
    "equipe": "XDS Astana Team",
    "points": 106
+  },
+  {
+   "pcs_id": "Marcin_Budziński_(cyclist)",
+   "nom": "Marcin Budziński",
+   "equipe": "MBH Bank CSB Telecom Fort",
+   "points": 105
   },
   {
    "pcs_id": "Marco_Haller_(cyclist)",
@@ -2246,12 +2319,6 @@
    "cat": "Grimpeur"
   },
   {
-   "pcs_id": "Lorenzo_Quartucci",
-   "nom": "Lorenzo Quartucci",
-   "equipe": "Burgos Burpellet BH",
-   "points": 103
-  },
-  {
    "pcs_id": "Oded_Kogut",
    "nom": "Oded Kogut",
    "equipe": "NSN Cycling Team",
@@ -2270,13 +2337,6 @@
    "nom": "Gabriele Bessega",
    "equipe": "Team Polti VisitMalta",
    "points": 100
-  },
-  {
-   "pcs_id": "",
-   "nom": "Joren Bloem",
-   "equipe": "Unibet Rose Rockets",
-   "points": 100,
-   "cat": "Sprint"
   },
   {
    "pcs_id": "Julien_Bernard",
@@ -2303,6 +2363,20 @@
    "points": 98
   },
   {
+   "pcs_id": "Gleb_Syritsa",
+   "nom": "Gleb Syritsa",
+   "equipe": "XDS Astana Team",
+   "points": 97,
+   "cat": "Sprint"
+  },
+  {
+   "pcs_id": "Henok_Mulueberhan",
+   "nom": "Henok Mulueberhan",
+   "equipe": "XDS Astana Team",
+   "points": 95,
+   "cat": "Puncheur"
+  },
+  {
    "pcs_id": "Jordan_Labrosse",
    "nom": "Jordan Labrosse",
    "equipe": "Decathlon CMA CGM",
@@ -2316,9 +2390,15 @@
    "cat": "Polyvalent"
   },
   {
-   "pcs_id": "Luca_Covili",
-   "nom": "Luca Covili",
-   "equipe": "Bardiani–CSF 7 Saber",
+   "pcs_id": "Xabier_Azparren",
+   "nom": "Xabier Azparren",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team",
+   "points": 95
+  },
+  {
+   "pcs_id": "",
+   "nom": "Tommaso Bessega",
+   "equipe": "Team Polti VisitMalta",
    "points": 93
   },
   {
@@ -2348,10 +2428,17 @@
    "cat": "Grimpeur"
   },
   {
-   "pcs_id": "",
-   "nom": "Tommaso Bessega",
-   "equipe": "Team Polti VisitMalta",
-   "points": 90
+   "pcs_id": "Ibon_Ruiz",
+   "nom": "Ibon Ruiz",
+   "equipe": "Kern Pharma",
+   "points": 90,
+   "cat": "Grimpeur"
+  },
+  {
+   "pcs_id": "Alan_Hatherly",
+   "nom": "Alan Hatherly",
+   "equipe": "Team Jayco–AlUla",
+   "points": 88
   },
   {
    "pcs_id": "Paul_Double",
@@ -2359,6 +2446,12 @@
    "equipe": "Team Jayco–AlUla",
    "points": 88,
    "cat": "Grimpeur"
+  },
+  {
+   "pcs_id": "Clément_Izquierdo",
+   "nom": "Clément Izquierdo",
+   "equipe": "Cofidis",
+   "points": 86
   },
   {
    "pcs_id": "Davide_Donati_(cyclist)",
@@ -2393,9 +2486,15 @@
    "cat": "Grimpeur"
   },
   {
-   "pcs_id": "Tibor_Del_Grosso",
-   "nom": "Tibor Del Grosso",
-   "equipe": "Alpecin–Premier Tech",
+   "pcs_id": "",
+   "nom": "Jens Verbrugghe",
+   "equipe": "NSN Development Team",
+   "points": 85
+  },
+  {
+   "pcs_id": "Nil_Gimeno",
+   "nom": "Nil Gimeno",
+   "equipe": "Equipo Kern Pharma",
    "points": 85
   },
   {
@@ -2417,6 +2516,12 @@
    "points": 84
   },
   {
+   "pcs_id": "Artem_Nych",
+   "nom": "Artem Nych",
+   "equipe": "Anicolor / Campicarn",
+   "points": 83
+  },
+  {
    "pcs_id": "Axel_van_der_Tuuk",
    "nom": "Axel van der Tuuk",
    "equipe": "Euskaltel–Euskadi",
@@ -2436,10 +2541,11 @@
    "points": 80
   },
   {
-   "pcs_id": "Ewen_Costiou",
-   "nom": "Ewen Costiou",
-   "equipe": "Groupama–FDJ United",
-   "points": 80
+   "pcs_id": "Matteo_Fabbro",
+   "nom": "Matteo Fabbro",
+   "equipe": "Solution Tech NIPPO Rali",
+   "points": 80,
+   "cat": "Grimpeur"
   },
   {
    "pcs_id": "Mattia_Bais",
@@ -2460,13 +2566,6 @@
    "points": 79
   },
   {
-   "pcs_id": "Gleb_Syritsa",
-   "nom": "Gleb Syritsa",
-   "equipe": "XDS Astana Team",
-   "points": 78,
-   "cat": "Sprint"
-  },
-  {
    "pcs_id": "Gregor_Mühlberger",
    "nom": "Gregor Mühlberger",
    "equipe": "Decathlon CMA CGM",
@@ -2481,15 +2580,29 @@
    "cat": "Polyvalent"
   },
   {
-   "pcs_id": "Joris_Delbove",
-   "nom": "Joris Delbove",
-   "equipe": "Team TotalEnergies",
+   "pcs_id": "Rafael_Reis",
+   "nom": "Rafael Reis",
+   "equipe": "Anicolor / Campicarn",
+   "points": 78,
+   "cat": "Rouleur"
+  },
+  {
+   "pcs_id": "Alexandre_Balmer",
+   "nom": "Alexandre Balmer",
+   "equipe": "Solution Tech NIPPO Rali",
    "points": 75
   },
   {
-   "pcs_id": "Josh_Burnett",
-   "nom": "Josh Burnett",
-   "equipe": "Burgos Burpellet BH",
+   "pcs_id": "Henrique_Bravo",
+   "nom": "Henrique Bravo",
+   "equipe": "Soudal–Quick-Step",
+   "points": 75,
+   "cat": "Grimpeur"
+  },
+  {
+   "pcs_id": "Joris_Delbove",
+   "nom": "Joris Delbove",
+   "equipe": "Team TotalEnergies",
    "points": 75
   },
   {
@@ -2498,6 +2611,12 @@
    "equipe": "UAE Team Emirates XRG",
    "points": 75,
    "cat": "Rouleur"
+  },
+  {
+   "pcs_id": "Niklas_Larsen",
+   "nom": "Niklas Larsen",
+   "equipe": "Unibet Rose Rockets",
+   "points": 75
   },
   {
    "pcs_id": "Sean_Quinn_(cyclist)",
@@ -2512,13 +2631,6 @@
    "points": 73
   },
   {
-   "pcs_id": "Rafael_Reis",
-   "nom": "Rafael Reis",
-   "equipe": "Anicolor / Campicarn",
-   "points": 73,
-   "cat": "Rouleur"
-  },
-  {
    "pcs_id": "",
    "nom": "Samuel Fernández",
    "equipe": "Caja Rural–Seguros RGA",
@@ -2529,6 +2641,12 @@
    "nom": "Thomas Bonnet",
    "equipe": "Team TotalEnergies",
    "points": 73
+  },
+  {
+   "pcs_id": "Casper_Pedersen",
+   "nom": "Casper Pedersen",
+   "equipe": "Soudal–Quick-Step",
+   "points": 70
   },
   {
    "pcs_id": "Dries_De_Bondt",
@@ -2564,21 +2682,16 @@
    "points": 70
   },
   {
-   "pcs_id": "Florian_Dauphin",
-   "nom": "Florian Dauphin",
-   "equipe": "Team TotalEnergies",
-   "points": 70
+   "pcs_id": "Florian_Sénéchal",
+   "nom": "Florian Sénéchal",
+   "equipe": "Alpecin–Premier Tech",
+   "points": 70,
+   "cat": "Puncheur"
   },
   {
    "pcs_id": "Francisco_Joel_Peñuela",
    "nom": "Francisco Joel Peñuela",
    "equipe": "Caja Rural–Seguros RGA",
-   "points": 70
-  },
-  {
-   "pcs_id": "Jamie_Meehan",
-   "nom": "Jamie Meehan",
-   "equipe": "Cofidis",
    "points": 70
   },
   {
@@ -2604,7 +2717,7 @@
   {
    "pcs_id": "Max_Bock_(cyclist)",
    "nom": "Max Bock",
-   "equipe": "Red Bull–Bora–Hansgrohe Rookies",
+   "equipe": "Red Bull-Bora-Hansgrohe Rookies",
    "points": 70,
    "cat": "Grimpeur"
   },
@@ -2627,22 +2740,29 @@
    "points": 70
   },
   {
+   "pcs_id": "Txomin_Juaristi",
+   "nom": "Txomin Juaristi",
+   "equipe": "Euskaltel–Euskadi",
+   "points": 70
+  },
+  {
    "pcs_id": "Václav_Ježek_(cyclist)",
    "nom": "Václav Ježek",
    "equipe": "Kasper Crypto4me",
    "points": 70
   },
   {
-   "pcs_id": "Xabier_Azparren",
-   "nom": "Xabier Azparren",
-   "equipe": "Pinarello–Q36.5 Pro Cycling Team",
-   "points": 70
-  },
-  {
    "pcs_id": "",
    "nom": "Alessio Delle Vedove",
    "equipe": "XDS Astana Team",
-   "points": 68
+   "points": 69
+  },
+  {
+   "pcs_id": "Eric_Fagúndez",
+   "nom": "Eric Fagúndez",
+   "equipe": "Burgos Burpellet BH",
+   "points": 69,
+   "cat": "Rouleur"
   },
   {
    "pcs_id": "Arnaud_De_Lie",
@@ -2671,6 +2791,12 @@
    "points": 65
   },
   {
+   "pcs_id": "Giovanni_Aleotti",
+   "nom": "Giovanni Aleotti",
+   "equipe": "Red Bull–Bora–Hansgrohe",
+   "points": 65
+  },
+  {
    "pcs_id": "Joel_Nicolau",
    "nom": "Joel Nicolau",
    "equipe": "Caja Rural–Seguros RGA",
@@ -2678,16 +2804,16 @@
    "cat": "Grimpeur"
   },
   {
+   "pcs_id": "",
+   "nom": "Matteo Vanhuffel",
+   "equipe": "Team Picnic–PostNL",
+   "points": 65
+  },
+  {
    "pcs_id": "Simone_Velasco",
    "nom": "Simone Velasco",
    "equipe": "XDS Astana Team",
    "points": 65
-  },
-  {
-   "pcs_id": "Artem_Nych",
-   "nom": "Artem Nych",
-   "equipe": "Anicolor / Campicarn",
-   "points": 63
   },
   {
    "pcs_id": "Cameron_Scott_(cyclist)",
@@ -2715,16 +2841,15 @@
    "points": 60
   },
   {
-   "pcs_id": "Henrique_Bravo",
-   "nom": "Henrique Bravo",
-   "equipe": "Soudal–Quick-Step",
-   "points": 60,
-   "cat": "Grimpeur"
-  },
-  {
    "pcs_id": "Jefferson_Alveiro_Cepeda",
    "nom": "Jefferson Alveiro Cepeda",
    "equipe": "Movistar Team",
+   "points": 60
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jochem Kerckhaert",
+   "equipe": "BEAT CC p/b Saxo",
    "points": 60
   },
   {
@@ -2760,10 +2885,22 @@
    "cat": "Grimpeur"
   },
   {
+   "pcs_id": "",
+   "nom": "Unai Iribar",
+   "equipe": "Kern Pharma",
+   "points": 60
+  },
+  {
    "pcs_id": "Valentin_Ferron",
    "nom": "Valentin Ferron",
    "equipe": "Cofidis",
    "points": 60
+  },
+  {
+   "pcs_id": "Mathieu_Kockelmann",
+   "nom": "Mathieu Kockelmann",
+   "equipe": "Lotto–Intermarché",
+   "points": 59
   },
   {
    "pcs_id": "Toms_Skujiņš",
@@ -2780,9 +2917,9 @@
    "cat": "Sprint"
   },
   {
-   "pcs_id": "Marcin_Budziński_(cyclist)",
-   "nom": "Marcin Budziński",
-   "equipe": "MBH Bank CSB Telecom Fort",
+   "pcs_id": "",
+   "nom": "Lorenzo Finn",
+   "equipe": "Red Bull-Bora-Hansgrohe Rookies",
    "points": 55
   },
   {
@@ -2793,15 +2930,29 @@
    "cat": "Polyvalent"
   },
   {
+   "pcs_id": "Paul_Hennequin",
+   "nom": "Paul Hennequin",
+   "equipe": "Euskaltel–Euskadi",
+   "points": 55,
+   "cat": "Sprint"
+  },
+  {
+   "pcs_id": "Santiago_Umba",
+   "nom": "Santiago Umba",
+   "equipe": "Solution Tech NIPPO Rali",
+   "points": 55,
+   "cat": "Grimpeur"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Barnabás Vas",
+   "equipe": "Team United Shipping",
+   "points": 54
+  },
+  {
    "pcs_id": "Casper_van_Uden",
    "nom": "Casper van Uden",
    "equipe": "Team Picnic–PostNL",
-   "points": 53
-  },
-  {
-   "pcs_id": "Clément_Izquierdo",
-   "nom": "Clément Izquierdo",
-   "equipe": "Cofidis",
    "points": 53
   },
   {
@@ -2848,11 +2999,24 @@
    "points": 50
   },
   {
+   "pcs_id": "Anton_Schiffer",
+   "nom": "Anton Schiffer",
+   "equipe": "Visma–Lease a Bike",
+   "points": 50,
+   "cat": "Grimpeur"
+  },
+  {
    "pcs_id": "Diego_Pescador",
    "nom": "Diego Pescador",
    "equipe": "Movistar Team",
    "points": 50,
    "cat": "Grimpeur"
+  },
+  {
+   "pcs_id": "Dylan_Hopkins_(cyclist)",
+   "nom": "Dylan Hopkins",
+   "equipe": "Roojai Insurance Winspace",
+   "points": 50
   },
   {
    "pcs_id": "Emanuel_Buchmann",
@@ -2919,9 +3083,21 @@
    "cat": "Grimpeur"
   },
   {
+   "pcs_id": "Senna_Remijn",
+   "nom": "Senna Remijn",
+   "equipe": "Alpecin–Premier Tech",
+   "points": 50
+  },
+  {
    "pcs_id": "Sente_Sentjens",
    "nom": "Sente Sentjens",
    "equipe": "Alpecin–Premier Tech",
+   "points": 50
+  },
+  {
+   "pcs_id": "Yuma_Koishi",
+   "nom": "Yuma Koishi",
+   "equipe": "Kinan Racing Team",
    "points": 50
   },
   {
@@ -2945,16 +3121,15 @@
    "cat": "Grimpeur"
   },
   {
-   "pcs_id": "Paul_Hennequin",
-   "nom": "Paul Hennequin",
-   "equipe": "Euskaltel–Euskadi",
-   "points": 45,
-   "cat": "Sprint"
-  },
-  {
    "pcs_id": "Robin_Froidevaux",
    "nom": "Robin Froidevaux",
    "equipe": "Tudor Pro Cycling Team",
+   "points": 45
+  },
+  {
+   "pcs_id": "",
+   "nom": "Victor Van de Putte",
+   "equipe": "Lotto–Intermarché",
    "points": 45
   },
   {
@@ -2974,6 +3149,18 @@
    "nom": "Carl-Frederik Bévort",
    "equipe": "Uno-X Mobility",
    "points": 41
+  },
+  {
+   "pcs_id": "",
+   "nom": "Niels Driesen",
+   "equipe": "Lotto-Groupe Wanty",
+   "points": 41
+  },
+  {
+   "pcs_id": "",
+   "nom": "Aldo Taillieu",
+   "equipe": "Team Visma | Lease a Bike Development",
+   "points": 40
   },
   {
    "pcs_id": "Arthur_Kluckers",
@@ -3007,18 +3194,10 @@
    "points": 40
   },
   {
-   "pcs_id": "Florian_Sénéchal",
-   "nom": "Florian Sénéchal",
-   "equipe": "Alpecin–Premier Tech",
-   "points": 40,
-   "cat": "Puncheur"
-  },
-  {
-   "pcs_id": "Ibon_Ruiz",
-   "nom": "Ibon Ruiz",
-   "equipe": "Equipo Kern Pharma",
-   "points": 40,
-   "cat": "Grimpeur"
+   "pcs_id": "",
+   "nom": "Guillaume Martin-Guyonnet",
+   "equipe": "Groupama–FDJ United",
+   "points": 40
   },
   {
    "pcs_id": "Johan_Price-Pejtersen",
@@ -3040,25 +3219,6 @@
    "equipe": "Tarteletto–Isorex",
    "points": 40,
    "cat": "Puncheur"
-  },
-  {
-   "pcs_id": "Matteo_Fabbro",
-   "nom": "Matteo Fabbro",
-   "equipe": "Solution Tech NIPPO Rali",
-   "points": 40,
-   "cat": "Grimpeur"
-  },
-  {
-   "pcs_id": "",
-   "nom": "Matteo Vanhuffel",
-   "equipe": "Team Picnic–PostNL",
-   "points": 40
-  },
-  {
-   "pcs_id": "Maxime_Decomble",
-   "nom": "Maxime Decomble",
-   "equipe": "Groupama–FDJ United",
-   "points": 40
   },
   {
    "pcs_id": "Robbe_Ghys",
@@ -3088,8 +3248,8 @@
   },
   {
    "pcs_id": "",
-   "nom": "Victor Van de Putte",
-   "equipe": "Lotto–Intermarché",
+   "nom": "Victor Loulergue",
+   "equipe": "Groupama–FDJ United",
    "points": 40
   },
   {
@@ -3112,6 +3272,12 @@
    "points": 38
   },
   {
+   "pcs_id": "",
+   "nom": "Alex Molenaar",
+   "equipe": "Caja Rural–Seguros RGA",
+   "points": 35
+  },
+  {
    "pcs_id": "Chris_Hamilton_(cyclist)",
    "nom": "Chris Hamilton",
    "equipe": "Team Picnic–PostNL",
@@ -3126,12 +3292,6 @@
    "cat": "GC"
   },
   {
-   "pcs_id": "Giovanni_Aleotti",
-   "nom": "Giovanni Aleotti",
-   "equipe": "Red Bull–Bora–Hansgrohe",
-   "points": 35
-  },
-  {
    "pcs_id": "Haimar_Etxeberria",
    "nom": "Haimar Etxeberria",
    "equipe": "Red Bull–Bora–Hansgrohe",
@@ -3140,6 +3300,18 @@
   {
    "pcs_id": "Martin_Svrček",
    "nom": "Martin Svrček",
+   "equipe": "Soudal–Quick-Step",
+   "points": 35
+  },
+  {
+   "pcs_id": "",
+   "nom": "Nicolò Buratti",
+   "equipe": "MBH Bank CSB Telecom Fort",
+   "points": 35
+  },
+  {
+   "pcs_id": "Pascal_Eenkhoorn",
+   "nom": "Pascal Eenkhoorn",
    "equipe": "Soudal–Quick-Step",
    "points": 35
   },
@@ -3167,6 +3339,13 @@
    "nom": "Frank van den Broek",
    "equipe": "Team Picnic–PostNL",
    "points": 30
+  },
+  {
+   "pcs_id": "George_Bennett_(cyclist)",
+   "nom": "George Bennett",
+   "equipe": "NSN Cycling Team",
+   "points": 30,
+   "cat": "Grimpeur"
   },
   {
    "pcs_id": "Lewis_Bower",
@@ -3228,11 +3407,24 @@
    "cat": "Puncheur"
   },
   {
+   "pcs_id": "Jardi_Christiaan_van_der_Lee",
+   "nom": "Jardi Christiaan van der Lee",
+   "equipe": "EF Education–EasyPost",
+   "points": 25,
+   "cat": "Grimpeur"
+  },
+  {
    "pcs_id": "Pablo_Torres_(cyclist,_born_2005)",
    "nom": "Pablo Torres",
    "equipe": "UAE Team Emirates XRG",
    "points": 25,
    "cat": "Grimpeur"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Roy Hoogendoorn",
+   "equipe": "Team Picnic–PostNL",
+   "points": 25
   },
   {
    "pcs_id": "Baptiste_Veistroffer",
@@ -3245,6 +3437,13 @@
    "nom": "Alberto Bruttomesso",
    "equipe": "Team Bahrain Victorious",
    "points": 20
+  },
+  {
+   "pcs_id": "",
+   "nom": "Emīls Liepiņš",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team",
+   "points": 20,
+   "cat": "Sprint"
   },
   {
    "pcs_id": "Finlay_Pickering",
@@ -3267,12 +3466,6 @@
    "cat": "Grimpeur"
   },
   {
-   "pcs_id": "Senna_Remijn",
-   "nom": "Senna Remijn",
-   "equipe": "Alpecin–Premier Tech",
-   "points": 20
-  },
-  {
    "pcs_id": "Storm_Ingebrigtsen",
    "nom": "Storm Ingebrigtsen",
    "equipe": "Uno-X Mobility",
@@ -3286,9 +3479,9 @@
    "cat": "Sprint"
   },
   {
-   "pcs_id": "Alan_Hatherly",
-   "nom": "Alan Hatherly",
-   "equipe": "Team Jayco–AlUla",
+   "pcs_id": "",
+   "nom": "Byron Munton",
+   "equipe": "Modern Adventure Pro Cycling",
    "points": 15
   },
   {
@@ -3344,6 +3537,12 @@
    "cat": "Puncheur"
   },
   {
+   "pcs_id": "Yevgeniy_Fedorov",
+   "nom": "Yevgeniy Fedorov",
+   "equipe": "XDS Astana Team",
+   "points": 14
+  },
+  {
    "pcs_id": "Davide_Toneatti",
    "nom": "Davide Toneatti",
    "equipe": "XDS Astana Team",
@@ -3375,12 +3574,6 @@
    "equipe": "Alpecin–Premier Tech",
    "points": 10,
    "cat": "Grimpeur"
-  },
-  {
-   "pcs_id": "Mathieu_Kockelmann",
-   "nom": "Mathieu Kockelmann",
-   "equipe": "Lotto–Intermarché",
-   "points": 10
   },
   {
    "pcs_id": "Mattia_Gaffuri",
@@ -3424,12 +3617,6 @@
    "pcs_id": "Loe_van_Belle",
    "nom": "Loe van Belle",
    "equipe": "Visma–Lease a Bike",
-   "points": 8
-  },
-  {
-   "pcs_id": "Matthew_Fox_(cyclist)",
-   "nom": "Matthew Fox",
-   "equipe": "Lotto–Intermarché",
    "points": 8
   },
   {
@@ -3546,6 +3733,13 @@
    "cat": "Puncheur"
   },
   {
+   "pcs_id": "Nelson_Oliveira_(cyclist)",
+   "nom": "Nelson Oliveira",
+   "equipe": "Movistar Team",
+   "points": 3,
+   "cat": "Rouleur"
+  },
+  {
    "pcs_id": "Patrick_Konrad",
    "nom": "Patrick Konrad",
    "equipe": "Lidl–Trek",
@@ -3605,13 +3799,6 @@
    "nom": "Anton Kuzmin",
    "equipe": "XDS Astana Team",
    "points": 0
-  },
-  {
-   "pcs_id": "Anton_Schiffer",
-   "nom": "Anton Schiffer",
-   "equipe": "Visma–Lease a Bike",
-   "points": 0,
-   "cat": "Grimpeur"
   },
   {
    "pcs_id": "Archie_Ryan_(cyclist)",
@@ -3693,12 +3880,6 @@
    "pcs_id": "Callum_Scotson",
    "nom": "Callum Scotson",
    "equipe": "Decathlon CMA CGM",
-   "points": 0
-  },
-  {
-   "pcs_id": "Casper_Pedersen",
-   "nom": "Casper Pedersen",
-   "equipe": "Soudal–Quick-Step",
    "points": 0
   },
   {
@@ -3840,13 +4021,6 @@
    "points": 0
   },
   {
-   "pcs_id": "George_Bennett_(cyclist)",
-   "nom": "George Bennett",
-   "equipe": "NSN Cycling Team",
-   "points": 0,
-   "cat": "Grimpeur"
-  },
-  {
    "pcs_id": "Gianni_Moscon",
    "nom": "Gianni Moscon",
    "equipe": "Red Bull–Bora–Hansgrohe",
@@ -3932,13 +4106,6 @@
    "equipe": "Red Bull–Bora–Hansgrohe",
    "points": 0,
    "cat": "Rouleur"
-  },
-  {
-   "pcs_id": "Jardi_Christiaan_van_der_Lee",
-   "nom": "Jardi Christiaan van der Lee",
-   "equipe": "EF Education–EasyPost",
-   "points": 0,
-   "cat": "Grimpeur"
   },
   {
    "pcs_id": "Jarrad_Drizners",
@@ -4225,13 +4392,6 @@
    "points": 0
   },
   {
-   "pcs_id": "Nelson_Oliveira_(cyclist)",
-   "nom": "Nelson Oliveira",
-   "equipe": "Movistar Team",
-   "points": 0,
-   "cat": "Rouleur"
-  },
-  {
    "pcs_id": "Nick_Schultz_(cyclist)",
    "nom": "Nick Schultz",
    "equipe": "NSN Cycling Team",
@@ -4322,12 +4482,6 @@
    "points": 0
   },
   {
-   "pcs_id": "Pascal_Eenkhoorn",
-   "nom": "Pascal Eenkhoorn",
-   "equipe": "Soudal–Quick-Step",
-   "points": 0
-  },
-  {
    "pcs_id": "Patrick_Gamper",
    "nom": "Patrick Gamper",
    "equipe": "Team Jayco–AlUla",
@@ -4394,12 +4548,6 @@
    "pcs_id": "Rotem_Tene",
    "nom": "Rotem Tene",
    "equipe": "NSN Cycling Team",
-   "points": 0
-  },
-  {
-   "pcs_id": "",
-   "nom": "Roy Hoogendoorn",
-   "equipe": "Team Picnic–PostNL",
    "points": 0
   },
   {
@@ -4591,12 +4739,6 @@
    "points": 0
   },
   {
-   "pcs_id": "Yevgeniy_Fedorov",
-   "nom": "Yevgeniy Fedorov",
-   "equipe": "XDS Astana Team",
-   "points": 0
-  },
-  {
    "pcs_id": "Yves_Lampaert",
    "nom": "Yves Lampaert",
    "equipe": "Soudal–Quick-Step",
@@ -4636,6 +4778,7 @@
   "Alberto_Bettiol",
   "Alberto_Bruttomesso",
   "Alberto_Dainese",
+  "Aldo_Taillieu",
   "Alec_Segaert",
   "Aleksandr_Vlasov_(cyclist)",
   "Alessandro_Borgo",
@@ -4648,11 +4791,13 @@
   "Alessio_Magagnotti",
   "Alex_Aranburu",
   "Alex_Baudin",
+  "Alex_Molenaar",
   "Alex_Tolio",
   "Alexander_Hajek",
   "Alexander_Kamp",
   "Alexander_Konijn",
   "Alexander_Salby",
+  "Alexandre_Balmer",
   "Alexandre_Delettre",
   "Alexey_Lutsenko",
   "Alexis_Renard",
@@ -4695,6 +4840,7 @@
   "Ayco_Bastiaens",
   "Baptiste_Vadic",
   "Baptiste_Veistroffer",
+  "Barnabás_Vas",
   "Bart_Lemmen",
   "Bastien_Tronchon",
   "Bauke_Mollema",
@@ -4720,6 +4866,7 @@
   "Brieuc_Rolland",
   "Bruno_Armirail",
   "Bryan_Coquard",
+  "Byron_Munton",
   "Callum_Scotson",
   "Callum_Thornley",
   "Cameron_Scott_(cyclist)",
@@ -4782,6 +4929,7 @@
   "Dries_Van_Gestel",
   "Dušan_Rajović",
   "Dylan_Groenewegen",
+  "Dylan_Hopkins_(cyclist)",
   "Dylan_Teuns",
   "Dylan_van_Baarle",
   "Eddie_Dunbar",
@@ -4800,10 +4948,12 @@
   "Emiel_Verstrynge",
   "Emil_Herzog",
   "Emilien_Jeannière",
+  "Emīls_Liepiņš",
   "Enric_Mas",
   "Enrico_Zanoncello",
   "Enzo_Paleni",
   "Eric_Antonio_Fagúndez",
+  "Eric_Fagúndez",
   "Erik_Nordsæter_Resell",
   "Erlend_Blikra",
   "Ethan_Hayter",
@@ -4871,6 +5021,7 @@
   "Gregor_Mühlberger",
   "Guillaume_Boivin",
   "Guillaume_Martin",
+  "Guillaume_Martin-Guyonnet",
   "Guillermo_Thomas_Silva",
   "Haimar_Etxeberria",
   "Hamish_McKenzie_(cyclist)",
@@ -4878,6 +5029,7 @@
   "Harold_Tejada",
   "Harry_Sweeny",
   "Henok_Mulubrhan",
+  "Henok_Mulueberhan",
   "Henri-François_Renard-Haquin",
   "Henri_Uhlig",
   "Henrik_Pedersen_(cyclist)",
@@ -4927,9 +5079,11 @@
   "Jefferson_Alveiro_Cepeda",
   "Jelte_Krijnsen",
   "Jenno_Berckmoes",
+  "Jens_Verbrugghe",
   "Jensen_Plowright",
   "Jenthe_Biermans",
   "Jhonatan_Narváez",
+  "Jochem_Kerckhaert",
   "Joel_Nicolau",
   "Johan_Jacobs",
   "Johan_Price-Pejtersen",
@@ -4948,6 +5102,7 @@
   "Jonathan_Vervenne",
   "Jordan_Jegat",
   "Jordan_Labrosse",
+  "Jordi_López_(cyclist)",
   "Jordi_Meeus",
   "Joren_Bloem",
   "Jorge_Arcas",
@@ -5002,6 +5157,7 @@
   "Lindsay_De_Vylder",
   "Lionel_Taminiaux",
   "Loe_van_Belle",
+  "Lorenzo_Finn",
   "Lorenzo_Fortunato",
   "Lorenzo_Germani",
   "Lorenzo_Milesi",
@@ -5126,11 +5282,15 @@
   "Nicolas_Breuillard",
   "Nicolas_Prodhomme",
   "Nicolas_Vinokurov",
+  "Nicolò_Buratti",
   "Nicolò_Garibbo",
+  "Niels_Driesen",
   "Nikias_Arndt",
   "Nikiforos_Arvanitou",
   "Niklas_Behrens",
+  "Niklas_Larsen",
   "Niklas_Märkl",
+  "Nil_Gimeno",
   "Nils_Eekhoff",
   "Nils_Politt",
   "Noa_Isidore",
@@ -5222,6 +5382,7 @@
   "Sander_De_Pestel",
   "Sandy_Dujardin",
   "Santiago_Buitrago",
+  "Santiago_Umba",
   "Sean_Flynn_(cyclist)",
   "Sean_Quinn_(cyclist)",
   "Sebastian_Berwick",
@@ -5298,6 +5459,8 @@
   "Toralf_Rydningen_Martinsen",
   "Tord_Gudmestad",
   "Torstein_Træen",
+  "Txomin_Juaristi",
+  "Unai_Iribar",
   "Urko_Berrade",
   "Valentin_Ferron",
   "Valentin_Madouas",
@@ -5305,6 +5468,7 @@
   "Vegard_Stake_Laengen",
   "Victor_Campenaerts",
   "Victor_Langellotti",
+  "Victor_Loulergue",
   "Victor_Van_de_Putte",
   "Vincenzo_Albanese",
   "Vito_Braet",
@@ -5323,6 +5487,7 @@
   "Xandro_Meurisse",
   "Yannis_Voisard",
   "Yevgeniy_Fedorov",
+  "Yuma_Koishi",
   "Yves_Lampaert",
   "Ådne_Holter",
   "Émilien_Jacquelin",

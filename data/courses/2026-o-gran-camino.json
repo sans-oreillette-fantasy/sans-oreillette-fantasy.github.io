@@ -1,0 +1,1617 @@
+{
+ "id": "2026-o-gran-camino",
+ "nom": "O Gran Camiño 2026",
+ "stages": {
+  "1": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Julius_Johansen",
+     "nom": "Julius Johansen",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Rafael_Reis",
+     "nom": "Rafael Reis",
+     "equipe": "Anicolor / Campicarn"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Nelson_Oliveira_(cyclist)",
+     "nom": "Nelson Oliveira",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Jørgen_Nordhagen",
+     "nom": "Jørgen Nordhagen",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Jakub_Otruba",
+     "nom": "Jakub Otruba",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Adam_Yates",
+     "nom": "Adam Yates",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Patryk_Goszczurny",
+     "nom": "Patryk Goszczurny",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Alessandro_Pinarello",
+     "nom": "Alessandro Pinarello",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Carlos_Miguel_Salgueiro",
+     "nom": "Carlos Miguel Salgueiro",
+     "equipe": "Team Tavira / Crédito Agrícola"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Enzo_Leijnse",
+     "nom": "Enzo Leijnse",
+     "equipe": "Anicolor / Campicarn"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Julius_Johansen",
+     "nom": "Julius Johansen",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Rafael_Reis",
+     "nom": "Rafael Reis",
+     "equipe": "Anicolor / Campicarn"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Nelson_Oliveira_(cyclist)",
+     "nom": "Nelson Oliveira",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Jørgen_Nordhagen",
+     "nom": "Jørgen Nordhagen",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Jakub_Otruba",
+     "nom": "Jakub Otruba",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Adam_Yates",
+     "nom": "Adam Yates",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Patryk_Goszczurny",
+     "nom": "Patryk Goszczurny",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Alessandro_Pinarello",
+     "nom": "Alessandro Pinarello",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Carlos_Miguel_Salgueiro",
+     "nom": "Carlos Miguel Salgueiro",
+     "equipe": "Team Tavira / Crédito Agrícola"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Enzo_Leijnse",
+     "nom": "Enzo Leijnse",
+     "equipe": "Anicolor / Campicarn"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Julius_Johansen",
+     "nom": "Julius Johansen"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "William_Smith_(cyclist,_born_2004)",
+     "nom": "William Smith"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Julius_Johansen",
+     "nom": "Julius Johansen"
+    }
+   }
+  },
+  "2": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Carlos_Canal",
+     "nom": "Carlos Canal",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Mats_Wenzel",
+     "nom": "Mats Wenzel",
+     "equipe": "Equipo Kern Pharma"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Eric_Fagúndez",
+     "nom": "Eric Fagúndez",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Patryk_Goszczurny",
+     "nom": "Patryk Goszczurny",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Anton_Schiffer",
+     "nom": "Anton Schiffer",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Alessandro_Pinarello",
+     "nom": "Alessandro Pinarello",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "",
+     "nom": "Sven Mernik",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Abel_Balderstone",
+     "nom": "Abel Balderstone",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Kevin_Vermaerke",
+     "nom": "Kevin Vermaerke",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Jesús_David_Peña",
+     "nom": "Jesús David Peña",
+     "equipe": "Efapel Cycling"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Rafael_Reis",
+     "nom": "Rafael Reis",
+     "equipe": "Anicolor / Campicarn"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Nelson_Oliveira_(cyclist)",
+     "nom": "Nelson Oliveira",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Jørgen_Nordhagen",
+     "nom": "Jørgen Nordhagen",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Jakub_Otruba",
+     "nom": "Jakub Otruba",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Adam_Yates",
+     "nom": "Adam Yates",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Patryk_Goszczurny",
+     "nom": "Patryk Goszczurny",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Alessandro_Pinarello",
+     "nom": "Alessandro Pinarello",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Kevin_Vermaerke",
+     "nom": "Kevin Vermaerke",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Abel_Balderstone",
+     "nom": "Abel Balderstone",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Julius_Johansen",
+     "nom": "Julius Johansen",
+     "equipe": "UAE Team Emirates XRG"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Patryk_Goszczurny",
+     "nom": "Patryk Goszczurny"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Tomas_Contte",
+     "nom": "Tomas Contte"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Jørgen_Nordhagen",
+     "nom": "Jørgen Nordhagen"
+    }
+   }
+  },
+  "3": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Iván_Romeo",
+     "nom": "Iván Romeo",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Alessandro_Pinarello",
+     "nom": "Alessandro Pinarello",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Abel_Balderstone",
+     "nom": "Abel Balderstone",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "George_Bennett_(cyclist)",
+     "nom": "George Bennett",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Adam_Yates",
+     "nom": "Adam Yates",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Jørgen_Nordhagen",
+     "nom": "Jørgen Nordhagen",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Patryk_Goszczurny",
+     "nom": "Patryk Goszczurny",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "David Domínguez",
+     "equipe": "Feira dos Sofás–Boavista"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Mats_Wenzel",
+     "nom": "Mats Wenzel",
+     "equipe": "Equipo Kern Pharma"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Nelson_Oliveira_(cyclist)",
+     "nom": "Nelson Oliveira",
+     "equipe": "Movistar Team"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Alessandro_Pinarello",
+     "nom": "Alessandro Pinarello",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 1,
+     "pcs_id": "Iván_Romeo",
+     "nom": "Iván Romeo",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Jørgen_Nordhagen",
+     "nom": "Jørgen Nordhagen",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Nelson_Oliveira_(cyclist)",
+     "nom": "Nelson Oliveira",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "George_Bennett_(cyclist)",
+     "nom": "George Bennett",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Adam_Yates",
+     "nom": "Adam Yates",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Patryk_Goszczurny",
+     "nom": "Patryk Goszczurny",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Kevin_Vermaerke",
+     "nom": "Kevin Vermaerke",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Abel_Balderstone",
+     "nom": "Abel Balderstone",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Diego_Uriarte",
+     "nom": "Diego Uriarte",
+     "equipe": "Equipo Kern Pharma"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Alessandro_Pinarello",
+     "nom": "Alessandro Pinarello"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Tomas_Contte",
+     "nom": "Tomas Contte"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Jørgen_Nordhagen",
+     "nom": "Jørgen Nordhagen"
+    }
+   }
+  },
+  "4": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Adam_Yates",
+     "nom": "Adam Yates",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Jørgen_Nordhagen",
+     "nom": "Jørgen Nordhagen",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Alessandro_Pinarello",
+     "nom": "Alessandro Pinarello",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "José_Félix_Parra",
+     "nom": "José Félix Parra",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Abel_Balderstone",
+     "nom": "Abel Balderstone",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Jesús_Herrada",
+     "nom": "Jesús Herrada",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Jan_Castellon",
+     "nom": "Jan Castellon",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Iván_Romeo",
+     "nom": "Iván Romeo",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Jesús_David_Peña",
+     "nom": "Jesús David Peña",
+     "equipe": "Efapel Cycling"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Jon_Agirre",
+     "nom": "Jon Agirre",
+     "equipe": "Equipo Kern Pharma"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Adam_Yates",
+     "nom": "Adam Yates",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Jørgen_Nordhagen",
+     "nom": "Jørgen Nordhagen",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Alessandro_Pinarello",
+     "nom": "Alessandro Pinarello",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Abel_Balderstone",
+     "nom": "Abel Balderstone",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Iván_Romeo",
+     "nom": "Iván Romeo",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "José_Félix_Parra",
+     "nom": "José Félix Parra",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Nelson_Oliveira_(cyclist)",
+     "nom": "Nelson Oliveira",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "George_Bennett_(cyclist)",
+     "nom": "George Bennett",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Txomin_Juaristi",
+     "nom": "Txomin Juaristi",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Kevin_Vermaerke",
+     "nom": "Kevin Vermaerke",
+     "equipe": "UAE Team Emirates XRG"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Alessandro_Pinarello",
+     "nom": "Alessandro Pinarello"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Adam_Yates",
+     "nom": "Adam Yates"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Jørgen_Nordhagen",
+     "nom": "Jørgen Nordhagen"
+    }
+   }
+  },
+  "5": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Alessandro_Pinarello",
+     "nom": "Alessandro Pinarello",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Jørgen_Nordhagen",
+     "nom": "Jørgen Nordhagen",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Adam_Yates",
+     "nom": "Adam Yates",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Iván_Romeo",
+     "nom": "Iván Romeo",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Txomin_Juaristi",
+     "nom": "Txomin Juaristi",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Abel_Balderstone",
+     "nom": "Abel Balderstone",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Jesús_Herrada",
+     "nom": "Jesús Herrada",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Jesús_David_Peña",
+     "nom": "Jesús David Peña",
+     "equipe": "Efapel Cycling"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "José_Félix_Parra",
+     "nom": "José Félix Parra",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Jesús_del_Pino",
+     "nom": "Jesús del Pino",
+     "equipe": "Aviludo–Louletano–Loulé"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Adam_Yates",
+     "nom": "Adam Yates",
+     "equipe": "UAE Team Emirates XRG"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Jørgen_Nordhagen",
+     "nom": "Jørgen Nordhagen",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Alessandro_Pinarello",
+     "nom": "Alessandro Pinarello",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Abel_Balderstone",
+     "nom": "Abel Balderstone",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Iván_Romeo",
+     "nom": "Iván Romeo",
+     "equipe": "Movistar Team"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "José_Félix_Parra",
+     "nom": "José Félix Parra",
+     "equipe": "Caja Rural–Seguros RGA"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Txomin_Juaristi",
+     "nom": "Txomin Juaristi",
+     "equipe": "Euskaltel–Euskadi"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "George_Bennett_(cyclist)",
+     "nom": "George Bennett",
+     "equipe": "NSN Cycling Team"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Jesús_Herrada",
+     "nom": "Jesús Herrada",
+     "equipe": "Burgos Burpellet BH"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Artem_Nych",
+     "nom": "Artem Nych",
+     "equipe": "Anicolor / Campicarn"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Alessandro_Pinarello",
+     "nom": "Alessandro Pinarello"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Alessandro_Pinarello",
+     "nom": "Alessandro Pinarello"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Jørgen_Nordhagen",
+     "nom": "Jørgen Nordhagen"
+    }
+   }
+  }
+ },
+ "finals": {
+  "cg": [
+   {
+    "rank": 1,
+    "pcs_id": "Adam_Yates",
+    "nom": "Adam Yates",
+    "equipe": "UAE Team Emirates XRG"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Jørgen_Nordhagen",
+    "nom": "Jørgen Nordhagen",
+    "equipe": "Visma–Lease a Bike"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Alessandro_Pinarello",
+    "nom": "Alessandro Pinarello",
+    "equipe": "NSN Cycling Team"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Abel_Balderstone",
+    "nom": "Abel Balderstone",
+    "equipe": "Caja Rural–Seguros RGA"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Iván_Romeo",
+    "nom": "Iván Romeo",
+    "equipe": "Movistar Team"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "José_Félix_Parra",
+    "nom": "José Félix Parra",
+    "equipe": "Caja Rural–Seguros RGA"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Txomin_Juaristi",
+    "nom": "Txomin Juaristi",
+    "equipe": "Euskaltel–Euskadi"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "George_Bennett_(cyclist)",
+    "nom": "George Bennett",
+    "equipe": "NSN Cycling Team"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Jesús_Herrada",
+    "nom": "Jesús Herrada",
+    "equipe": "Burgos Burpellet BH"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Artem_Nych",
+    "nom": "Artem Nych",
+    "equipe": "Anicolor / Campicarn"
+   }
+  ],
+  "pts": [
+   {
+    "rank": 1,
+    "pcs_id": "Alessandro_Pinarello",
+    "nom": "Alessandro Pinarello",
+    "equipe": "NSN Cycling Team"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Jørgen_Nordhagen",
+    "nom": "Jørgen Nordhagen",
+    "equipe": "Visma–Lease a Bike"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Adam_Yates",
+    "nom": "Adam Yates",
+    "equipe": "UAE Team Emirates XRG"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Abel_Balderstone",
+    "nom": "Abel Balderstone",
+    "equipe": "Caja Rural–Seguros RGA"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Iván_Romeo",
+    "nom": "Iván Romeo",
+    "equipe": "Movistar Team"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Patryk_Goszczurny",
+    "nom": "Patryk Goszczurny",
+    "equipe": "Visma–Lease a Bike"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "George_Bennett_(cyclist)",
+    "nom": "George Bennett",
+    "equipe": "NSN Cycling Team"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Mats_Wenzel",
+    "nom": "Mats Wenzel",
+    "equipe": "Equipo Kern Pharma"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Carlos_Canal",
+    "nom": "Carlos Canal",
+    "equipe": "Movistar Team"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Julius_Johansen",
+    "nom": "Julius Johansen",
+    "equipe": "UAE Team Emirates XRG"
+   }
+  ],
+  "mont": [
+   {
+    "rank": 1,
+    "pcs_id": "Alessandro_Pinarello",
+    "nom": "Alessandro Pinarello",
+    "equipe": "NSN Cycling Team"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "George_Bennett_(cyclist)",
+    "nom": "George Bennett",
+    "equipe": "NSN Cycling Team"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Adam_Yates",
+    "nom": "Adam Yates",
+    "equipe": "UAE Team Emirates XRG"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "",
+    "nom": "Samuel Fernández",
+    "equipe": "Caja Rural–Seguros RGA"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Jørgen_Nordhagen",
+    "nom": "Jørgen Nordhagen",
+    "equipe": "Visma–Lease a Bike"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Sinuhé_Fernández",
+    "nom": "Sinuhé Fernández",
+    "equipe": "Burgos Burpellet BH"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "",
+    "nom": "Martín Rey",
+    "equipe": "Burgos Burpellet BH"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "",
+    "nom": "Lucas Lopes",
+    "equipe": "Efapel Cycling"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Anton_Schiffer",
+    "nom": "Anton Schiffer",
+    "equipe": "Visma–Lease a Bike"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Jan_Castellon",
+    "nom": "Jan Castellon",
+    "equipe": "Caja Rural–Seguros RGA"
+   }
+  ],
+  "jeunes": [
+   {
+    "rank": 1,
+    "pcs_id": "Jørgen_Nordhagen",
+    "nom": "Jørgen Nordhagen",
+    "equipe": "Visma–Lease a Bike"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Patryk_Goszczurny",
+    "nom": "Patryk Goszczurny",
+    "equipe": "Visma–Lease a Bike"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "",
+    "nom": "Duarte Domingues",
+    "equipe": "Credibom / LA Alumínios / Marcos Car"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "",
+    "nom": "Rafael Durães",
+    "equipe": "Efapel Cycling"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "",
+    "nom": "Sven Mernik",
+    "equipe": "Visma–Lease a Bike"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "",
+    "nom": "Patrick Casey",
+    "equipe": "NSN Cycling Team"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "",
+    "nom": "Guilherme Mestre",
+    "equipe": "Team Tavira / Crédito Agrícola"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "",
+    "nom": "Jacob Roy",
+    "equipe": "Meridian Racing p/b de la Uz"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "",
+    "nom": "Tomás Pombo",
+    "equipe": "Movistar Team"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "",
+    "nom": "Rafael Barbas",
+    "equipe": "Tavfer–Ovos Matinados–Mortágua"
+   }
+  ]
+ },
+ "result": [],
+ "startlist": [
+  {
+   "pcs_id": "Julius_Johansen",
+   "nom": "Julius Johansen",
+   "equipe": "UAE Team Emirates XRG"
+  },
+  {
+   "pcs_id": "Vegard_Stake_Laengen",
+   "nom": "Vegard Stake Laengen",
+   "equipe": "UAE Team Emirates XRG"
+  },
+  {
+   "pcs_id": "Kevin_Vermaerke",
+   "nom": "Kevin Vermaerke",
+   "equipe": "UAE Team Emirates XRG"
+  },
+  {
+   "pcs_id": "Adam_Yates",
+   "nom": "Adam Yates",
+   "equipe": "UAE Team Emirates XRG"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mohammad Al Mutaiwei",
+   "equipe": "UAE Team Emirates XRG",
+   "out": 5
+  },
+  {
+   "pcs_id": "",
+   "nom": "Abdulla Jasim Al-Ali",
+   "equipe": "UAE Team Emirates XRG"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Manuele Mori",
+   "equipe": "UAE Team Emirates XRG"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sven Aleksander Mernik",
+   "equipe": "Visma–Lease a Bike"
+  },
+  {
+   "pcs_id": "Tijmen_Graat",
+   "nom": "Tijmen Graat",
+   "equipe": "Visma–Lease a Bike"
+  },
+  {
+   "pcs_id": "Anton_Schiffer",
+   "nom": "Anton Schiffer",
+   "equipe": "Visma–Lease a Bike"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Patryk Goszczurny",
+   "equipe": "Visma–Lease a Bike"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Will Smith",
+   "equipe": "Visma–Lease a Bike",
+   "out": 4
+  },
+  {
+   "pcs_id": "Jørgen_Nordhagen",
+   "nom": "Jørgen Nordhagen",
+   "equipe": "Visma–Lease a Bike"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Jesper Mørkøv",
+   "equipe": "Visma–Lease a Bike"
+  },
+  {
+   "pcs_id": "George_Bennett_(cyclist)",
+   "nom": "George Bennett",
+   "equipe": "NSN Cycling Team"
+  },
+  {
+   "pcs_id": "Alessandro_Pinarello",
+   "nom": "Alessandro Pinarello",
+   "equipe": "NSN Cycling Team"
+  },
+  {
+   "pcs_id": "Nadav_Raisberg",
+   "nom": "Nadav Raisberg",
+   "equipe": "NSN Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Patrick Casey",
+   "equipe": "NSN Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alvaro Garcia Gimenez",
+   "equipe": "NSN Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Zac Marriage",
+   "equipe": "NSN Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Finlay Tarling",
+   "equipe": "NSN Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Rubén Plaza",
+   "equipe": "NSN Cycling Team"
+  },
+  {
+   "pcs_id": "Jorge_Arcas",
+   "nom": "Jorge Arcas",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "Carlos_Canal",
+   "nom": "Carlos Canal",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Tomás Pombo",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "Davide_Formolo",
+   "nom": "Davide Formolo",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "Iván_Romeo",
+   "nom": "Iván Romeo",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "Nelson_Oliveira_(cyclist)",
+   "nom": "Nelson Oliveira",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Filip Novák",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : José Vicente García Acosta",
+   "equipe": "Movistar Team"
+  },
+  {
+   "pcs_id": "Abel_Balderstone",
+   "nom": "Abel Balderstone",
+   "equipe": "Caja Rural–Seguros RGA"
+  },
+  {
+   "pcs_id": "José_Félix_Parra",
+   "nom": "José Félix Parra",
+   "equipe": "Caja Rural–Seguros RGA"
+  },
+  {
+   "pcs_id": "Gorka_Sorarrain",
+   "nom": "Gorka Sorarrain",
+   "equipe": "Caja Rural–Seguros RGA"
+  },
+  {
+   "pcs_id": "Jan_Castellon",
+   "nom": "Jan Castellon",
+   "equipe": "Caja Rural–Seguros RGA"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Samuel Fernández",
+   "equipe": "Caja Rural–Seguros RGA"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jakub Otruba",
+   "equipe": "Caja Rural–Seguros RGA",
+   "out": 4
+  },
+  {
+   "pcs_id": "",
+   "nom": "Pablo Lospitao",
+   "equipe": "Caja Rural–Seguros RGA",
+   "out": 6
+  },
+  {
+   "pcs_id": "Eric_Antonio_Fagúndez",
+   "nom": "Eric Antonio Fagúndez",
+   "equipe": "Caja Rural–Seguros RGA"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Carlos García Pierna",
+   "equipe": "Caja Rural–Seguros RGA"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sergio Chumil",
+   "equipe": "Caja Rural–Seguros RGA"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mario Aparicio",
+   "equipe": "Caja Rural–Seguros RGA"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jesús Herrada",
+   "equipe": "Caja Rural–Seguros RGA"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Martín Rey",
+   "equipe": "Caja Rural–Seguros RGA"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Samuel Fernández",
+   "equipe": "Caja Rural–Seguros RGA"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Damien Garcia",
+   "equipe": "Caja Rural–Seguros RGA"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Diego Uriarte",
+   "equipe": "Equipo Kern Pharma"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mats Wenzel",
+   "equipe": "Equipo Kern Pharma"
+  },
+  {
+   "pcs_id": "Iván_Sosa",
+   "nom": "Iván Sosa",
+   "equipe": "Equipo Kern Pharma",
+   "out": 3
+  },
+  {
+   "pcs_id": "",
+   "nom": "Pablo Carrascosa",
+   "equipe": "Equipo Kern Pharma",
+   "out": 4
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ibai Azanza",
+   "equipe": "Equipo Kern Pharma",
+   "out": 5
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mikel Retegi",
+   "equipe": "Equipo Kern Pharma"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Antonio Jesús Soto",
+   "equipe": "Equipo Kern Pharma"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Mikel Ezkieta",
+   "equipe": "Equipo Kern Pharma"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Txomin Juaristi",
+   "equipe": "Caja Rural–Seguros RGA"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Louis Sutton",
+   "equipe": "Caja Rural–Seguros RGA",
+   "out": 5
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jon Agirre",
+   "equipe": "Caja Rural–Seguros RGA"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Unai Aznar",
+   "equipe": "Caja Rural–Seguros RGA"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Samuel Fernández",
+   "equipe": "Caja Rural–Seguros RGA"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Xabier Isasa",
+   "equipe": "Caja Rural–Seguros RGA"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Danny van der Tuuk",
+   "equipe": "Caja Rural–Seguros RGA"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Pablo Urtasun",
+   "equipe": "Caja Rural–Seguros RGA"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Artem Nytch",
+   "equipe": "Anicolor / Campicarn"
+  },
+  {
+   "pcs_id": "Rafael_Reis",
+   "nom": "Rafael Reis",
+   "equipe": "Anicolor / Campicarn"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alexis Guérin",
+   "equipe": "Anicolor / Campicarn"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Andoni López de Abetxuko",
+   "equipe": "Anicolor / Campicarn"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Santiago Mesa",
+   "equipe": "Anicolor / Campicarn",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Rubén Fernández",
+   "equipe": "Anicolor / Campicarn"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Enzo Leijnse",
+   "equipe": "Anicolor / Campicarn"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Rúben Pereira, José Azevedo",
+   "equipe": "Anicolor / Campicarn"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Noah Campos",
+   "equipe": "Team Tavira-Crédito Agrícola"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Guilherme Mestre",
+   "equipe": "Team Tavira-Crédito Agrícola"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Miguel Salgueiro",
+   "equipe": "Team Tavira-Crédito Agrícola"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jose Bicho",
+   "equipe": "Team Tavira-Crédito Agrícola"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ailetz Lasa",
+   "equipe": "Team Tavira-Crédito Agrícola"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Rodrigo Alves",
+   "equipe": "Team Tavira-Crédito Agrícola"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Gabriel Costa",
+   "equipe": "Team Tavira-Crédito Agrícola"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Vidal Fitas",
+   "equipe": "Team Tavira-Crédito Agrícola"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jesús David Peña",
+   "equipe": "Efapel Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Rafael Durães",
+   "equipe": "Efapel Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Aleksandr Grigorev",
+   "equipe": "Efapel Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lucas Lopes",
+   "equipe": "Efapel Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Pedro Pinto",
+   "equipe": "Efapel Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Joaquim Silva",
+   "equipe": "Efapel Cycling",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Keegan Swirbul",
+   "equipe": "Efapel Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Feira dos Sofás-Boavista",
+   "equipe": "Efapel Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Pedro Silva",
+   "equipe": "Feira dos Sofás-Boavista"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Fábio Costa",
+   "equipe": "Feira dos Sofás-Boavista",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "David Domínguez",
+   "equipe": "Feira dos Sofás-Boavista"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Afonso Lopes",
+   "equipe": "Feira dos Sofás-Boavista"
+  },
+  {
+   "pcs_id": "",
+   "nom": "João Silva",
+   "equipe": "Feira dos Sofás-Boavista"
+  },
+  {
+   "pcs_id": "",
+   "nom": "João Anunciação",
+   "equipe": "Feira dos Sofás-Boavista",
+   "out": 4
+  },
+  {
+   "pcs_id": "",
+   "nom": "Rúben Rodrigues",
+   "equipe": "Feira dos Sofás-Boavista"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : André Cardoso",
+   "equipe": "Feira dos Sofás-Boavista"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jesús del Pino",
+   "equipe": "Aviludo-Louletano-Loulé"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Tomás Contte",
+   "equipe": "Aviludo-Louletano-Loulé",
+   "out": 5
+  },
+  {
+   "pcs_id": "",
+   "nom": "Filipe Francisco",
+   "equipe": "Aviludo-Louletano-Loulé"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Daniel Viegas",
+   "equipe": "Aviludo-Louletano-Loulé"
+  },
+  {
+   "pcs_id": "",
+   "nom": "João António",
+   "equipe": "Aviludo-Louletano-Loulé"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Cláudio Leal",
+   "equipe": "Aviludo-Louletano-Loulé",
+   "out": 5
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jorge Gálvez",
+   "equipe": "Aviludo-Louletano-Loulé"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Américo Neves",
+   "equipe": "Aviludo-Louletano-Loulé"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ángel Sánchez",
+   "equipe": "Tavfer-Ovos Matinados-Mortágua"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lois Dejesus",
+   "equipe": "Tavfer-Ovos Matinados-Mortágua",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Diego López",
+   "equipe": "Tavfer-Ovos Matinados-Mortágua",
+   "out": 5
+  },
+  {
+   "pcs_id": "",
+   "nom": "João Matias",
+   "equipe": "Tavfer-Ovos Matinados-Mortágua"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Gonçalo Carvalho",
+   "equipe": "Tavfer-Ovos Matinados-Mortágua"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Rafael Barbas",
+   "equipe": "Tavfer-Ovos Matinados-Mortágua"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Simão Lucas",
+   "equipe": "Tavfer-Ovos Matinados-Mortágua"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Gustavo César Veloso",
+   "equipe": "Tavfer-Ovos Matinados-Mortágua"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Emanuel Duarte",
+   "equipe": "Credibom-LA Alumínios-Marcos Car"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Gonçalo Leaça",
+   "equipe": "Credibom-LA Alumínios-Marcos Car",
+   "out": 5
+  },
+  {
+   "pcs_id": "",
+   "nom": "Diogo Pinto",
+   "equipe": "Credibom-LA Alumínios-Marcos Car"
+  },
+  {
+   "pcs_id": "",
+   "nom": "João Oliveira",
+   "equipe": "Credibom-LA Alumínios-Marcos Car"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Duarte Domingues",
+   "equipe": "Credibom-LA Alumínios-Marcos Car"
+  },
+  {
+   "pcs_id": "",
+   "nom": "João Medeiros",
+   "equipe": "Credibom-LA Alumínios-Marcos Car"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Hugo Nunes",
+   "equipe": "Credibom-LA Alumínios-Marcos Car"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Directeur sportif : Hernâni Brôco",
+   "equipe": "Credibom-LA Alumínios-Marcos Car"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jacob Roy",
+   "equipe": "Meridian Racing"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Pelayo Merino",
+   "equipe": "Meridian Racing",
+   "out": 3
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ben Juracich",
+   "equipe": "Meridian Racing"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jade Rohde",
+   "equipe": "Meridian Racing"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Joshua Lebo",
+   "equipe": "Meridian Racing"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Finnegan Murphy",
+   "equipe": "Meridian Racing"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Hubert Lamothe",
+   "equipe": "Meridian Racing"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Notes et références",
+   "equipe": "Meridian Racing"
+  }
+ ]
+}

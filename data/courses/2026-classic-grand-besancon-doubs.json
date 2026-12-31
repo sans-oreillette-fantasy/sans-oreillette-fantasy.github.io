@@ -1,0 +1,715 @@
+{
+ "id": "2026-classic-grand-besancon-doubs",
+ "nom": "Classic Grand Besançon Doubs 2026",
+ "stages": {},
+ "finals": {},
+ "result": [
+  {
+   "rank": 1,
+   "nom": "Jordan Jegat",
+   "equipe": "Team TotalEnergies",
+   "pcs_id": "Jordan_Jegat"
+  },
+  {
+   "rank": 2,
+   "nom": "Matthew Riccitello",
+   "equipe": "Decathlon CMA CGM Team",
+   "pcs_id": "Matthew_Riccitello"
+  },
+  {
+   "rank": 3,
+   "nom": "Léo Bisiaux",
+   "equipe": "Decathlon CMA CGM Team",
+   "pcs_id": "Léo_Bisiaux"
+  },
+  {
+   "rank": 4,
+   "nom": "Byron Munton",
+   "equipe": "Modern Adventure Pro Cycling",
+   "pcs_id": ""
+  },
+  {
+   "rank": 5,
+   "nom": "Jamie Meehan",
+   "equipe": "Cofidis",
+   "pcs_id": "Jamie_Meehan"
+  },
+  {
+   "rank": 6,
+   "nom": "Unai Iribar",
+   "equipe": "Kern Pharma",
+   "pcs_id": ""
+  },
+  {
+   "rank": 7,
+   "nom": "Clément Braz Afonso",
+   "equipe": "Groupama-FDJ United",
+   "pcs_id": "Clément_Braz_Afonso"
+  },
+  {
+   "rank": 8,
+   "nom": "Clément Berthet",
+   "equipe": "Groupama-FDJ United",
+   "pcs_id": "Clément_Berthet"
+  },
+  {
+   "rank": 9,
+   "nom": "Thomas Champion",
+   "equipe": "St. Michel-Preference Home-Auber 93",
+   "pcs_id": ""
+  },
+  {
+   "rank": 10,
+   "nom": "Axel Mariault",
+   "equipe": "CIC Pro Cycling Academy",
+   "pcs_id": "Axel_Mariault"
+  }
+ ],
+ "startlist": [
+  {
+   "pcs_id": "Guillaume_Martin",
+   "nom": "Guillaume Martin",
+   "equipe": "Groupama–FDJ United"
+  },
+  {
+   "pcs_id": "Clément_Berthet",
+   "nom": "Clément Berthet",
+   "equipe": "Groupama–FDJ United"
+  },
+  {
+   "pcs_id": "Clément_Braz_Afonso",
+   "nom": "Clément Braz Afonso",
+   "equipe": "Groupama–FDJ United"
+  },
+  {
+   "pcs_id": "Tom_Donnenwirth",
+   "nom": "Tom Donnenwirth",
+   "equipe": "Groupama–FDJ United"
+  },
+  {
+   "pcs_id": "Rémy_Rochas",
+   "nom": "Rémy Rochas",
+   "equipe": "Groupama–FDJ United"
+  },
+  {
+   "pcs_id": "Matthew_Riccitello",
+   "nom": "Matthew Riccitello",
+   "equipe": "Decathlon CMA CGM"
+  },
+  {
+   "pcs_id": "Léo_Bisiaux",
+   "nom": "Léo Bisiaux",
+   "equipe": "Decathlon CMA CGM"
+  },
+  {
+   "pcs_id": "Nicolas_Prodhomme",
+   "nom": "Nicolas Prodhomme",
+   "equipe": "Decathlon CMA CGM"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Rémi Arsac",
+   "equipe": "Decathlon CMA CGM"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Nate Pringle",
+   "equipe": "Decathlon CMA CGM"
+  },
+  {
+   "pcs_id": "Aubin_Sparfel",
+   "nom": "Aubin Sparfel",
+   "equipe": "Decathlon CMA CGM"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Cofidis",
+   "equipe": "Decathlon CMA CGM"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sylvain Moniquet",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Edoardo Zamperini",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sergio Samitier",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "Jamie_Meehan",
+   "nom": "Jamie Meehan",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Louis Rouland",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Kern Pharma",
+   "equipe": "Cofidis"
+  },
+  {
+   "pcs_id": "Iván_Cobo",
+   "nom": "Iván Cobo",
+   "equipe": "Equipo Kern Pharma"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Hugo Aznar",
+   "equipe": "Equipo Kern Pharma"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Iker Gómez",
+   "equipe": "Equipo Kern Pharma"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Unai Iribar",
+   "equipe": "Equipo Kern Pharma"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Unai Ramos",
+   "equipe": "Equipo Kern Pharma"
+  },
+  {
+   "pcs_id": "Ibon_Ruiz",
+   "nom": "Ibon Ruiz",
+   "equipe": "Equipo Kern Pharma"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Unibet Rose Rockets",
+   "equipe": "Equipo Kern Pharma"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Eivind Broholt Fougner",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Adrien Maire",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jannis Peter",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Odd Christian Eiking",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Owen Geleijn",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Colin Savioz",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Modern Adventure Pro Cycling",
+   "equipe": "Unibet Rose Rockets"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ezra Caudell",
+   "equipe": "Modern Adventure Pro Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Byron Munton",
+   "equipe": "Modern Adventure Pro Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Scott McGill",
+   "equipe": "Modern Adventure Pro Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Hugo Scala Jr.",
+   "equipe": "Modern Adventure Pro Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lucas Towers",
+   "equipe": "Modern Adventure Pro Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Paul Wright",
+   "equipe": "Modern Adventure Pro Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Team Polti VisitMalta",
+   "equipe": "Modern Adventure Pro Cycling"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Adrián Benito",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "Gabriele_Bessega",
+   "nom": "Gabriele Bessega",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Aidan Buttigieg",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "Ludovico_Crescioli",
+   "nom": "Ludovico Crescioli",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "Fernando_Tercero",
+   "nom": "Fernando Tercero",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Team TotalEnergies",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Geoffrey Bouchard",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "pcs_id": "Nicolas_Breuillard",
+   "nom": "Nicolas Breuillard",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Fabien Doubey",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Thibault Guernalec",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "pcs_id": "Jordan_Jegat",
+   "nom": "Jordan Jegat",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "pcs_id": "Mattéo_Vercher",
+   "nom": "Mattéo Vercher",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Van Rysel-Roubaix",
+   "equipe": "Team TotalEnergies"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Kévin Avoine",
+   "equipe": "Van Rysel-Roubaix"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Rémi Capron",
+   "equipe": "Van Rysel-Roubaix"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Maxime Jarnet",
+   "equipe": "Van Rysel-Roubaix"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Kenny Molly",
+   "equipe": "Van Rysel-Roubaix"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Antoine Raugel",
+   "equipe": "Van Rysel-Roubaix"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Arnaud Tendon",
+   "equipe": "Van Rysel-Roubaix"
+  },
+  {
+   "pcs_id": "",
+   "nom": "St. Michel-Preference Home-Auber 93",
+   "equipe": "Van Rysel-Roubaix"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lucas Bénéteau",
+   "equipe": "St. Michel-Preference Home-Auber 93"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Antoine Berger",
+   "equipe": "St. Michel-Preference Home-Auber 93"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Thomas Champion",
+   "equipe": "St. Michel-Preference Home-Auber 93"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Théo Delacroix",
+   "equipe": "St. Michel-Preference Home-Auber 93"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Simon Guglielmi",
+   "equipe": "St. Michel-Preference Home-Auber 93"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Yohann Simon",
+   "equipe": "St. Michel-Preference Home-Auber 93"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Nice Métropole Côte d'Azur",
+   "equipe": "St. Michel-Preference Home-Auber 93"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Laurens Huys",
+   "equipe": "Nice Métropole Côte d'Azur"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jaakko Hänninen",
+   "equipe": "Nice Métropole Côte d'Azur"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Carter Guichard",
+   "equipe": "Nice Métropole Côte d'Azur"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jahkim Carty",
+   "equipe": "Nice Métropole Côte d'Azur"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Dylan Massa",
+   "equipe": "Nice Métropole Côte d'Azur"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Joris Chaussinand",
+   "equipe": "CIC Pro Cycling Academy"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jean-Loup Fayolle",
+   "equipe": "CIC Pro Cycling Academy"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Victor Guernalec",
+   "equipe": "CIC Pro Cycling Academy"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lenaïc Langella",
+   "equipe": "CIC Pro Cycling Academy"
+  },
+  {
+   "pcs_id": "Axel_Mariault",
+   "nom": "Axel Mariault",
+   "equipe": "CIC Pro Cycling Academy"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Maxime Vezie",
+   "equipe": "CIC Pro Cycling Academy"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Bike Aid",
+   "equipe": "CIC Pro Cycling Academy"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Oliver Mattheis",
+   "equipe": "Bike Aid"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Yoel Habteab",
+   "equipe": "Bike Aid"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Máté Balázs",
+   "equipe": "Bike Aid"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Even Yemane",
+   "equipe": "Bike Aid"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Victor Vidal",
+   "equipe": "Bike Aid"
+  },
+  {
+   "pcs_id": "",
+   "nom": "NU Colombia",
+   "equipe": "Bike Aid"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Rodrigo Contreras",
+   "equipe": "NU Colombia"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sergio Henao",
+   "equipe": "NU Colombia"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Cristian Muñoz",
+   "equipe": "NU Colombia"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Javier Jamaica",
+   "equipe": "NU Colombia"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Carlos Alberto Gutiérrez",
+   "equipe": "NU Colombia"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Juan Diego Alba",
+   "equipe": "NU Colombia"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jack Clark",
+   "equipe": "Atom 6 Bikes-Cycleur de Luxe-Auto Stroo Continental Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Magnus Lorents Nielsen",
+   "equipe": "Atom 6 Bikes-Cycleur de Luxe-Auto Stroo Continental Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "George Radcliffe",
+   "equipe": "Atom 6 Bikes-Cycleur de Luxe-Auto Stroo Continental Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Leighton Cook",
+   "equipe": "Atom 6 Bikes-Cycleur de Luxe-Auto Stroo Continental Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Zach Webster",
+   "equipe": "Atom 6 Bikes-Cycleur de Luxe-Auto Stroo Continental Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Kaden Hopkins",
+   "equipe": "Atom 6 Bikes-Cycleur de Luxe-Auto Stroo Continental Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Loris Rouiller",
+   "equipe": "Elite Fondations Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Guillaume Bagou",
+   "equipe": "Elite Fondations Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Nils Aebersold",
+   "equipe": "Elite Fondations Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Elia Blum",
+   "equipe": "Elite Fondations Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Victor Jean",
+   "equipe": "Elite Fondations Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lucky Sport Cycling Team",
+   "equipe": "Elite Fondations Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Hugo Lennartsson",
+   "equipe": "Lucky Sport Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Max Nielsen",
+   "equipe": "Lucky Sport Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Peder Dahl Strand",
+   "equipe": "Lucky Sport Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Gustav Thompson",
+   "equipe": "Lucky Sport Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Simen Evertsen-Hegreberg",
+   "equipe": "Lucky Sport Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Hjalmar Klyver",
+   "equipe": "Lucky Sport Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "SCO Dijon Team Matériel-Velo.com",
+   "equipe": "Lucky Sport Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Quentin Bezza",
+   "equipe": "SCO Dijon Team Matériel-Velo.com"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lilian Bruyere",
+   "equipe": "SCO Dijon Team Matériel-Velo.com"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Gabin Cler",
+   "equipe": "SCO Dijon Team Matériel-Velo.com"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Angus Stoneham",
+   "equipe": "SCO Dijon Team Matériel-Velo.com"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lorris Gery",
+   "equipe": "SCO Dijon Team Matériel-Velo.com"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Eliott Levon",
+   "equipe": "SCO Dijon Team Matériel-Velo.com"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Baptiste Berger",
+   "equipe": "VC Villefranche Beaujolais"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Aubin Vasseur",
+   "equipe": "VC Villefranche Beaujolais"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Maximilien Juillard",
+   "equipe": "VC Villefranche Beaujolais"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mattéo Moncoutié",
+   "equipe": "VC Villefranche Beaujolais"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Théo Laurans",
+   "equipe": "VC Villefranche Beaujolais"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Simon Baran",
+   "equipe": "VC Villefranche Beaujolais"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Bourg-en-Bresse Ain Cyclisme",
+   "equipe": "VC Villefranche Beaujolais"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jules Drouet",
+   "equipe": "Bourg-en-Bresse Ain Cyclisme"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Antoine Basset",
+   "equipe": "Bourg-en-Bresse Ain Cyclisme"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Charles Paige",
+   "equipe": "Bourg-en-Bresse Ain Cyclisme"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Antoine Roussel",
+   "equipe": "Bourg-en-Bresse Ain Cyclisme"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Timéo Gantois",
+   "equipe": "Bourg-en-Bresse Ain Cyclisme"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Arthur Meyer",
+   "equipe": "Bourg-en-Bresse Ain Cyclisme"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Notes et références",
+   "equipe": "Bourg-en-Bresse Ain Cyclisme"
+  }
+ ]
+}

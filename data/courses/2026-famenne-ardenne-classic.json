@@ -1,0 +1,69 @@
+{
+ "id": "2026-famenne-ardenne-classic",
+ "nom": "Famenne Ardenne Classic 2026",
+ "stages": {},
+ "finals": {},
+ "result": [
+  {
+   "rank": 1,
+   "nom": "Arnaud De Lie",
+   "equipe": "Lotto-Intermarché",
+   "pcs_id": "Arnaud_De_Lie"
+  },
+  {
+   "rank": 2,
+   "nom": "Jens Verbrugghe",
+   "equipe": "NSN Development Team",
+   "pcs_id": ""
+  },
+  {
+   "rank": 3,
+   "nom": "Matteo Moschetti",
+   "equipe": "Pinarello-Q36.5 Pro Cycling Team",
+   "pcs_id": "Matteo_Moschetti"
+  },
+  {
+   "rank": 4,
+   "nom": "Tibor Del Grosso",
+   "equipe": "Alpecin-Premier Tech",
+   "pcs_id": "Tibor_Del_Grosso"
+  },
+  {
+   "rank": 5,
+   "nom": "Milan Menten",
+   "equipe": "Lotto-Intermarché",
+   "pcs_id": "Milan_Menten"
+  },
+  {
+   "rank": 6,
+   "nom": "Joren Bloem",
+   "equipe": "Unibet Rose Rockets",
+   "pcs_id": ""
+  },
+  {
+   "rank": 7,
+   "nom": "Gerben Thijssen",
+   "equipe": "Alpecin-Premier Tech",
+   "pcs_id": "Gerben_Thijssen"
+  },
+  {
+   "rank": 8,
+   "nom": "Nicolò Arrighetti",
+   "equipe": "General Store-Essegibi-F.lli Curia",
+   "pcs_id": ""
+  },
+  {
+   "rank": 9,
+   "nom": "Alfie George",
+   "equipe": "Elite Fondations Cycling Team",
+   "pcs_id": ""
+  },
+  {
+   "rank": 10,
+   "nom": "Florian Dauphin",
+   "equipe": "Team TotalEnergies",
+   "pcs_id": "Florian_Dauphin"
+  }
+ ],
+ "startlist": []
+}

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T18:11:38Z",
+ "generated_at": "2026-12-31T21:55:39Z",
  "source": "Wikipédia (CC BY-SA)",
  "courses": [
   {
@@ -493,12 +493,14 @@
    "zone": "Europe",
    "fr": "Grand Prix La Marseillaise 2026",
    "cherche": "2026-12-31",
+   "checked": "2026-12-31",
+   "v": 3,
    "gt": false,
    "oneday": true,
-   "partants": 0,
+   "partants": 136,
    "etapes": 0,
-   "termine": false,
-   "etat": "calendrier"
+   "termine": true,
+   "etat": "complet"
   },
   {
    "nom": "Pionera Race 2026 (femmes)",
@@ -565,12 +567,14 @@
    "id": "2026-etoile-de-besseges",
    "sexe": "H",
    "zone": "Europe",
+   "checked": "2026-12-31",
+   "v": 3,
    "gt": false,
    "oneday": false,
-   "partants": 0,
-   "etapes": 0,
-   "termine": false,
-   "etat": "calendrier"
+   "partants": 121,
+   "etapes": 5,
+   "termine": true,
+   "etat": "complet"
   },
   {
    "id": "2026-uae-tour-women",
@@ -714,12 +718,14 @@
    "id": "2026-vuelta-a-murcia",
    "sexe": "H",
    "zone": "Europe",
+   "checked": "2026-12-31",
+   "v": 3,
    "gt": false,
    "oneday": false,
-   "partants": 0,
-   "etapes": 0,
+   "partants": 133,
+   "etapes": 1,
    "termine": false,
-   "etat": "calendrier"
+   "etat": "partiel"
   },
   {
    "nom": "Figueira Champions Classic 2026",
@@ -848,6 +854,8 @@
    "zone": "Europe",
    "fr": "Classic Var 2026",
    "cherche": "2026-12-31",
+   "checked": "2026-12-31",
+   "v": 3,
    "gt": false,
    "oneday": true,
    "partants": 0,
@@ -902,6 +910,8 @@
    "zone": "Europe",
    "fr": "Tour des Alpes-Maritimes 2026",
    "cherche": "2026-12-31",
+   "checked": "2026-12-31",
+   "v": 3,
    "gt": false,
    "oneday": true,
    "partants": 0,
@@ -1122,12 +1132,14 @@
    "fr": "Le Samyn des Dames 2026",
    "id": "2026-le-samyn-des-dames",
    "sexe": "F",
+   "checked": "2026-12-31",
+   "v": 3,
    "gt": false,
    "oneday": true,
    "partants": 0,
    "etapes": 0,
-   "termine": false,
-   "etat": "calendrier"
+   "termine": true,
+   "etat": "complet"
   },
   {
    "nom": "Le Samyn 2026",
@@ -1140,12 +1152,14 @@
    "id": "2026-le-samyn",
    "sexe": "H",
    "zone": "Europe",
+   "checked": "2026-12-31",
+   "v": 3,
    "gt": false,
    "oneday": true,
    "partants": 0,
    "etapes": 0,
-   "termine": false,
-   "etat": "calendrier"
+   "termine": true,
+   "etat": "complet"
   },
   {
    "nom": "Tour du Viêt Nam 2026 (femmes)",
@@ -1585,12 +1599,14 @@
    "id": "2026-tour-de-taiwan",
    "sexe": "H",
    "zone": "Asia",
+   "checked": "2026-12-31",
+   "v": 3,
    "gt": false,
    "oneday": false,
    "partants": 0,
-   "etapes": 0,
-   "termine": false,
-   "etat": "calendrier"
+   "etapes": 5,
+   "termine": true,
+   "etat": "complet"
   },
   {
    "id": "2026-trofeo-alfredo-binda-comune-di-cittiglio",
@@ -1914,12 +1930,14 @@
    "zone": "Europe",
    "page": "2026 Settimana Internazionale di Coppi e Bartali",
    "cherche": "2026-12-31",
+   "checked": "2026-12-31",
+   "v": 3,
    "gt": false,
    "oneday": false,
-   "partants": 0,
-   "etapes": 0,
-   "termine": false,
-   "etat": "calendrier"
+   "partants": 140,
+   "etapes": 5,
+   "termine": true,
+   "etat": "complet"
   },
   {
    "nom": "Tour of Thailand 2026",
@@ -2294,12 +2312,14 @@
    "zone": "Europe",
    "fr": "NXT Classic 2026",
    "cherche": "2026-12-31",
+   "checked": "2026-12-31",
+   "v": 3,
    "gt": false,
    "oneday": true,
    "partants": 0,
    "etapes": 0,
-   "termine": false,
-   "etat": "calendrier"
+   "termine": true,
+   "etat": "complet"
   },
   {
    "nom": "Volta NXT Classic féminine 2026",
@@ -2418,12 +2438,14 @@
    "fr": "Ronde de Mouscron 2026",
    "id": "2026-ronde-de-mouscron-femmes",
    "sexe": "F",
+   "checked": "2026-12-31",
+   "v": 3,
    "gt": false,
    "oneday": true,
    "partants": 0,
    "etapes": 0,
-   "termine": false,
-   "etat": "calendrier"
+   "termine": true,
+   "etat": "complet"
   },
   {
    "id": "2026-tour-of-the-basque-country",
@@ -2528,12 +2550,14 @@
    "fr": "Région Pays de la Loire Tour féminin 2026",
    "id": "2026-region-pays-de-la-loire-tour-feminin",
    "sexe": "F",
+   "checked": "2026-12-31",
+   "v": 3,
    "gt": false,
    "oneday": true,
    "partants": 0,
    "etapes": 0,
-   "termine": false,
-   "etat": "calendrier"
+   "termine": true,
+   "etat": "complet"
   },
   {
    "nom": "Scheldeprijs 2026 (femmes)",
@@ -2689,12 +2713,14 @@
    "id": "2026-o-gran-camino",
    "sexe": "H",
    "zone": "Europe",
+   "checked": "2026-12-31",
+   "v": 3,
    "gt": false,
    "oneday": false,
-   "partants": 0,
-   "etapes": 0,
-   "termine": false,
-   "etat": "calendrier"
+   "partants": 125,
+   "etapes": 5,
+   "termine": true,
+   "etat": "complet"
   },
   {
    "nom": "Ronde van Limburg 2026",
@@ -2781,12 +2807,14 @@
    "zone": "Europe",
    "fr": "Classic Grand Besançon Doubs 2026",
    "cherche": "2026-12-31",
+   "checked": "2026-12-31",
+   "v": 3,
    "gt": false,
    "oneday": true,
-   "partants": 0,
+   "partants": 129,
    "etapes": 0,
-   "termine": false,
-   "etat": "calendrier"
+   "termine": true,
+   "etat": "complet"
   },
   {
    "nom": "Flèche brabançonne 2026",
@@ -2873,12 +2901,14 @@
    "zone": "Europe",
    "fr": "Tour du Jura 2026",
    "cherche": "2026-12-31",
+   "checked": "2026-12-31",
+   "v": 3,
    "gt": false,
    "oneday": true,
-   "partants": 0,
+   "partants": 132,
    "etapes": 0,
-   "termine": false,
-   "etat": "calendrier"
+   "termine": true,
+   "etat": "complet"
   },
   {
    "id": "2026-amstel-gold-race",
@@ -3158,12 +3188,14 @@
    "zone": "Europe",
    "fr": "Tour de Bretagne 2026",
    "cherche": "2026-12-31",
+   "checked": "2026-12-31",
+   "v": 3,
    "gt": false,
    "oneday": false,
-   "partants": 0,
-   "etapes": 0,
-   "termine": false,
-   "etat": "calendrier"
+   "partants": 157,
+   "etapes": 7,
+   "termine": true,
+   "etat": "complet"
   },
   {
    "nom": "Giro dell'Appennino 2026",
@@ -3569,12 +3601,14 @@
    "zone": "Europe",
    "fr": "Famenne Ardenne Classic 2026",
    "cherche": "2026-12-31",
+   "checked": "2026-12-31",
+   "v": 3,
    "gt": false,
    "oneday": true,
    "partants": 0,
    "etapes": 0,
-   "termine": false,
-   "etat": "calendrier"
+   "termine": true,
+   "etat": "complet"
   },
   {
    "nom": "Festival Elsy Jacobs à Luxembourg 2026 (femmes)",
@@ -3892,12 +3926,14 @@
    "id": "2026-baku-khankendi-azerbaijan-cycling-race",
    "sexe": "H",
    "zone": "Europe",
+   "checked": "2026-12-31",
+   "v": 3,
    "gt": false,
    "oneday": false,
    "partants": 0,
-   "etapes": 0,
-   "termine": false,
-   "etat": "calendrier"
+   "etapes": 5,
+   "termine": true,
+   "etat": "complet"
   },
   {
    "nom": "Desafio das Américas de Ciclismo 2026",
@@ -4093,12 +4129,14 @@
    "zone": "Europe",
    "fr": "Circuit de Wallonie 2026",
    "cherche": "2026-12-31",
+   "checked": "2026-12-31",
+   "v": 3,
    "gt": false,
    "oneday": true,
    "partants": 0,
    "etapes": 0,
-   "termine": false,
-   "etat": "calendrier"
+   "termine": true,
+   "etat": "partiel"
   },
   {
    "nom": "Tour de Feminin 2026",
@@ -6498,12 +6536,14 @@
    "zone": "Europe",
    "fr": "Tour de l'Avenir 2026",
    "cherche": "2026-12-31",
+   "checked": "2026-12-31",
+   "v": 3,
    "gt": false,
    "oneday": false,
-   "partants": 0,
-   "etapes": 0,
-   "termine": false,
-   "etat": "calendrier"
+   "partants": 172,
+   "etapes": 7,
+   "termine": true,
+   "etat": "complet"
   },
   {
    "nom": "West Bohemia Tour 2026",
@@ -7252,12 +7292,14 @@
    "id": "2026-tour-of-romania",
    "sexe": "H",
    "zone": "Europe",
+   "checked": "2026-12-31",
+   "v": 3,
    "gt": false,
    "oneday": false,
    "partants": 0,
-   "etapes": 0,
-   "termine": false,
-   "etat": "calendrier"
+   "etapes": 5,
+   "termine": true,
+   "etat": "complet"
   },
   {
    "nom": "Coppa Sabatini 2026",

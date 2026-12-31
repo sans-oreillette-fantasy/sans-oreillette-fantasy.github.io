@@ -1,0 +1,1704 @@
+{
+ "id": "2026-settimana-internazionale-di-coppi-e-bartali",
+ "nom": "Settimana Internazionale di Coppi e Bartali 2026",
+ "stages": {
+  "1": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Axel_Laurance",
+     "nom": "Axel Laurance",
+     "equipe": "INEOS Grenadiers"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Mauro_Schmid",
+     "nom": "Mauro Schmid",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Diego_Ulissi",
+     "nom": "Diego Ulissi",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Adrien_Boichis",
+     "nom": "Adrien Boichis",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Nicolò_Garibbo",
+     "nom": "Nicolò Garibbo",
+     "equipe": "Team UKYO"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "",
+     "nom": "Federico Iacomoni",
+     "equipe": "Team UKYO"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Milan_Vader",
+     "nom": "Milan Vader",
+     "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Tommaso Bambagioni",
+     "equipe": "Team Technipes #inEmiliaRomagna Caffè Borbone"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Alessandro_Fancellu",
+     "nom": "Alessandro Fancellu",
+     "equipe": "MBH Bank CSB Telecom Fort"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Filippo_Turconi",
+     "nom": "Filippo Turconi",
+     "equipe": "Bardiani–CSF 7 Saber"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Axel_Laurance",
+     "nom": "Axel Laurance",
+     "equipe": "INEOS Grenadiers"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Mauro_Schmid",
+     "nom": "Mauro Schmid",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Diego_Ulissi",
+     "nom": "Diego Ulissi",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Adrien_Boichis",
+     "nom": "Adrien Boichis",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Nicolò_Garibbo",
+     "nom": "Nicolò Garibbo",
+     "equipe": "Team UKYO"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "",
+     "nom": "Federico Iacomoni",
+     "equipe": "Team UKYO"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Milan_Vader",
+     "nom": "Milan Vader",
+     "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Tommaso Bambagioni",
+     "equipe": "Team Technipes #inEmiliaRomagna Caffè Borbone"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Alessandro_Fancellu",
+     "nom": "Alessandro Fancellu",
+     "equipe": "MBH Bank CSB Telecom Fort"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Filippo_Turconi",
+     "nom": "Filippo Turconi",
+     "equipe": "Bardiani–CSF 7 Saber"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Axel_Laurance",
+     "nom": "Axel Laurance"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "Patryk_Goszczurny",
+     "nom": "Patryk Goszczurny"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Adrien_Boichis",
+     "nom": "Adrien Boichis"
+    }
+   }
+  },
+  "2": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Filippo_D'Aiuto",
+     "nom": "Filippo D'Aiuto",
+     "equipe": "General Store–Essegibi–Fratelli Curia"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Matteo_Moschetti",
+     "nom": "Matteo Moschetti",
+     "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "",
+     "nom": "Tommaso Bessega",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Alessio_Magagnotti",
+     "nom": "Alessio Magagnotti",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "",
+     "nom": "Alessio Menghini",
+     "equipe": "Team Technipes #inEmiliaRomagna Caffè Borbone"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Martin_Svrček",
+     "nom": "Martin Svrček",
+     "equipe": "Soudal–Quick-Step"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Axel_Laurance",
+     "nom": "Axel Laurance",
+     "equipe": "INEOS Grenadiers"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Adrien_Boichis",
+     "nom": "Adrien Boichis",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Thomas_Pesenti",
+     "nom": "Thomas Pesenti",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Nicolò_Arrighetti",
+     "nom": "Nicolò Arrighetti",
+     "equipe": "General Store–Essegibi–Fratelli Curia"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Filippo_D'Aiuto",
+     "nom": "Filippo D'Aiuto",
+     "equipe": "General Store–Essegibi–Fratelli Curia"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Axel_Laurance",
+     "nom": "Axel Laurance",
+     "equipe": "INEOS Grenadiers"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Mauro_Schmid",
+     "nom": "Mauro Schmid",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Diego_Ulissi",
+     "nom": "Diego Ulissi",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Adrien_Boichis",
+     "nom": "Adrien Boichis",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Thomas_Pesenti",
+     "nom": "Thomas Pesenti",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Samuele_Battistella",
+     "nom": "Samuele Battistella",
+     "equipe": "EF Education–EasyPost"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Tommaso Bambagioni",
+     "equipe": "Team Technipes #inEmiliaRomagna Caffè Borbone"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "",
+     "nom": "Federico Iacomoni",
+     "equipe": "Team UKYO"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Santiago_Umba",
+     "nom": "Santiago Umba",
+     "equipe": "Solution Tech NIPPO Rali"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Axel_Laurance",
+     "nom": "Axel Laurance"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Kevin Pezzo Rosola"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Adrien_Boichis",
+     "nom": "Adrien Boichis"
+    }
+   }
+  },
+  "3": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Tommaso_Dati",
+     "nom": "Tommaso Dati",
+     "equipe": "Team UKYO"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Mauro_Schmid",
+     "nom": "Mauro Schmid",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Diego_Ulissi",
+     "nom": "Diego Ulissi",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "",
+     "nom": "Federico Iacomoni",
+     "equipe": "Team UKYO"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Samuele_Battistella",
+     "nom": "Samuele Battistella",
+     "equipe": "EF Education–EasyPost"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Adrien_Boichis",
+     "nom": "Adrien Boichis",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Filippo_Turconi",
+     "nom": "Filippo Turconi",
+     "equipe": "Bardiani–CSF 7 Saber"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Thomas_Pesenti",
+     "nom": "Thomas Pesenti",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "",
+     "nom": "Eliot Rowe",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Matteo_Fabbro",
+     "nom": "Matteo Fabbro",
+     "equipe": "Solution Tech NIPPO Rali"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Mauro_Schmid",
+     "nom": "Mauro Schmid",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Tommaso_Dati",
+     "nom": "Tommaso Dati",
+     "equipe": "Team UKYO"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Axel_Laurance",
+     "nom": "Axel Laurance",
+     "equipe": "INEOS Grenadiers"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Diego_Ulissi",
+     "nom": "Diego Ulissi",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Adrien_Boichis",
+     "nom": "Adrien Boichis",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Thomas_Pesenti",
+     "nom": "Thomas Pesenti",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Samuele_Battistella",
+     "nom": "Samuele Battistella",
+     "equipe": "EF Education–EasyPost"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Federico Iacomoni",
+     "equipe": "Team UKYO"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Filippo_Turconi",
+     "nom": "Filippo Turconi",
+     "equipe": "Bardiani–CSF 7 Saber"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Mark_Donovan_(cyclist)",
+     "nom": "Mark Donovan",
+     "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Mauro_Schmid",
+     "nom": "Mauro Schmid"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Kevin Pezzo Rosola"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Adrien_Boichis",
+     "nom": "Adrien Boichis"
+    }
+   }
+  },
+  "4": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Axel_Laurance",
+     "nom": "Axel Laurance",
+     "equipe": "INEOS Grenadiers"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Mauro_Schmid",
+     "nom": "Mauro Schmid",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Riccardo_Lorello",
+     "nom": "Riccardo Lorello",
+     "equipe": "S.C. Padovani Polo Cherry Bank"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Nicolò_Arrighetti",
+     "nom": "Nicolò Arrighetti",
+     "equipe": "General Store–Essegibi–Fratelli Curia"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "",
+     "nom": "Giovanni Bortoluzzi",
+     "equipe": "General Store–Essegibi–Fratelli Curia"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Diego_Ulissi",
+     "nom": "Diego Ulissi",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Tommaso_Dati",
+     "nom": "Tommaso Dati",
+     "equipe": "Team UKYO"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "",
+     "nom": "Alessio Menghini",
+     "equipe": "Team Technipes #inEmiliaRomagna Caffè Borbone"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Filippo_Turconi",
+     "nom": "Filippo Turconi",
+     "equipe": "Bardiani–CSF 7 Saber"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "",
+     "nom": "Federico Iacomoni",
+     "equipe": "Team UKYO"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Axel_Laurance",
+     "nom": "Axel Laurance",
+     "equipe": "INEOS Grenadiers"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Mauro_Schmid",
+     "nom": "Mauro Schmid",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Tommaso_Dati",
+     "nom": "Tommaso Dati",
+     "equipe": "Team UKYO"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Diego_Ulissi",
+     "nom": "Diego Ulissi",
+     "equipe": "XDS Astana Team"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Adrien_Boichis",
+     "nom": "Adrien Boichis",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "",
+     "nom": "Federico Iacomoni",
+     "equipe": "Team UKYO"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Thomas_Pesenti",
+     "nom": "Thomas Pesenti",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Samuele_Battistella",
+     "nom": "Samuele Battistella",
+     "equipe": "EF Education–EasyPost"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Filippo_Turconi",
+     "nom": "Filippo Turconi",
+     "equipe": "Bardiani–CSF 7 Saber"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Mark_Donovan_(cyclist)",
+     "nom": "Mark Donovan",
+     "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Mauro_Schmid",
+     "nom": "Mauro Schmid"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Kevin Pezzo Rosola"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "Adrien_Boichis",
+     "nom": "Adrien Boichis"
+    }
+   }
+  },
+  "5": {
+   "res": [
+    {
+     "rank": 1,
+     "pcs_id": "Mauro_Schmid",
+     "nom": "Mauro Schmid",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Axel_Laurance",
+     "nom": "Axel Laurance",
+     "equipe": "INEOS Grenadiers"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Alan_Hatherly",
+     "nom": "Alan Hatherly",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Giovanni_Aleotti",
+     "nom": "Giovanni Aleotti",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Matteo_Fabbro",
+     "nom": "Matteo Fabbro",
+     "equipe": "Solution Tech NIPPO Rali"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Thomas_Pesenti",
+     "nom": "Thomas Pesenti",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "Alessandro_Fancellu",
+     "nom": "Alessandro Fancellu",
+     "equipe": "MBH Bank CSB Telecom Fort"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Kamiel_Bonneu",
+     "nom": "Kamiel Bonneu",
+     "equipe": "Solution Tech NIPPO Rali"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Anton_Schiffer",
+     "nom": "Anton Schiffer",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "AJ_August",
+     "nom": "Andrew August",
+     "equipe": "INEOS Grenadiers"
+    }
+   ],
+   "cg": [
+    {
+     "rank": 1,
+     "pcs_id": "Mauro_Schmid",
+     "nom": "Mauro Schmid",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 2,
+     "pcs_id": "Axel_Laurance",
+     "nom": "Axel Laurance",
+     "equipe": "INEOS Grenadiers"
+    },
+    {
+     "rank": 3,
+     "pcs_id": "Alan_Hatherly",
+     "nom": "Alan Hatherly",
+     "equipe": "Team Jayco–AlUla"
+    },
+    {
+     "rank": 4,
+     "pcs_id": "Thomas_Pesenti",
+     "nom": "Thomas Pesenti",
+     "equipe": "Team Polti VisitMalta"
+    },
+    {
+     "rank": 5,
+     "pcs_id": "Anton_Schiffer",
+     "nom": "Anton Schiffer",
+     "equipe": "Visma–Lease a Bike"
+    },
+    {
+     "rank": 6,
+     "pcs_id": "Matteo_Fabbro",
+     "nom": "Matteo Fabbro",
+     "equipe": "Solution Tech NIPPO Rali"
+    },
+    {
+     "rank": 7,
+     "pcs_id": "AJ_August",
+     "nom": "Andrew August",
+     "equipe": "INEOS Grenadiers"
+    },
+    {
+     "rank": 8,
+     "pcs_id": "Giovanni_Aleotti",
+     "nom": "Giovanni Aleotti",
+     "equipe": "Red Bull–Bora–Hansgrohe"
+    },
+    {
+     "rank": 9,
+     "pcs_id": "Jardi_Christiaan_van_der_Lee",
+     "nom": "Jardi Christiaan van der Lee",
+     "equipe": "EF Education–EasyPost"
+    },
+    {
+     "rank": 10,
+     "pcs_id": "Diego_Ulissi",
+     "nom": "Diego Ulissi",
+     "equipe": "XDS Astana Team"
+    }
+   ],
+   "maillots": {
+    "pts": {
+     "rank": 1,
+     "pcs_id": "Mauro_Schmid",
+     "nom": "Mauro Schmid"
+    },
+    "mont": {
+     "rank": 1,
+     "pcs_id": "",
+     "nom": "Kevin Pezzo Rosola"
+    },
+    "jeunes": {
+     "rank": 1,
+     "pcs_id": "AJ_August",
+     "nom": "Andrew August"
+    }
+   }
+  }
+ },
+ "finals": {
+  "cg": [
+   {
+    "rank": 1,
+    "pcs_id": "Mauro_Schmid",
+    "nom": "Mauro Schmid",
+    "equipe": "Team Jayco–AlUla"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Axel_Laurance",
+    "nom": "Axel Laurance",
+    "equipe": "INEOS Grenadiers"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Alan_Hatherly",
+    "nom": "Alan Hatherly",
+    "equipe": "Team Jayco–AlUla"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Thomas_Pesenti",
+    "nom": "Thomas Pesenti",
+    "equipe": "Team Polti VisitMalta"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Anton_Schiffer",
+    "nom": "Anton Schiffer",
+    "equipe": "Visma–Lease a Bike"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Matteo_Fabbro",
+    "nom": "Matteo Fabbro",
+    "equipe": "Solution Tech NIPPO Rali"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "AJ_August",
+    "nom": "Andrew August",
+    "equipe": "INEOS Grenadiers"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Giovanni_Aleotti",
+    "nom": "Giovanni Aleotti",
+    "equipe": "Red Bull–Bora–Hansgrohe"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Jardi_Christiaan_van_der_Lee",
+    "nom": "Jardi Christiaan van der Lee",
+    "equipe": "EF Education–EasyPost"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Diego_Ulissi",
+    "nom": "Diego Ulissi",
+    "equipe": "XDS Astana Team"
+   }
+  ],
+  "pts": [
+   {
+    "rank": 1,
+    "pcs_id": "Mauro_Schmid",
+    "nom": "Mauro Schmid",
+    "equipe": "Team Jayco–AlUla"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Axel_Laurance",
+    "nom": "Axel Laurance",
+    "equipe": "INEOS Grenadiers"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Diego_Ulissi",
+    "nom": "Diego Ulissi",
+    "equipe": "XDS Astana Team"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Tommaso_Dati",
+    "nom": "Tommaso Dati",
+    "equipe": "Team UKYO"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Adrien_Boichis",
+    "nom": "Adrien Boichis",
+    "equipe": "Red Bull–Bora–Hansgrohe"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "",
+    "nom": "Federico Iacomoni",
+    "equipe": "Team UKYO"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Alan_Hatherly",
+    "nom": "Alan Hatherly",
+    "equipe": "Team Jayco–AlUla"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Riccardo_Lorello",
+    "nom": "Riccardo Lorello",
+    "equipe": "S.C. Padovani Polo Cherry Bank"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "",
+    "nom": "Tommaso Bessega",
+    "equipe": "Team Polti VisitMalta"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Giovanni_Aleotti",
+    "nom": "Giovanni Aleotti",
+    "equipe": "Red Bull–Bora–Hansgrohe"
+   }
+  ],
+  "mont": [
+   {
+    "rank": 1,
+    "pcs_id": "",
+    "nom": "Kevin Pezzo Rosola",
+    "equipe": "General Store–Essegibi–Fratelli Curia"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "",
+    "nom": "Emanuele Ansaloni",
+    "equipe": "Team Technipes #inEmiliaRomagna Caffè Borbone"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Patryk_Goszczurny",
+    "nom": "Patryk Goszczurny",
+    "equipe": "Visma–Lease a Bike"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Alan_Hatherly",
+    "nom": "Alan Hatherly",
+    "equipe": "Team Jayco–AlUla"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "Alessandro_Verre",
+    "nom": "Alessandro Verre",
+    "equipe": "MBH Bank CSB Telecom Fort"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Andrea_Pietrobon",
+    "nom": "Andrea Pietrobon",
+    "equipe": "Team Polti VisitMalta"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "",
+    "nom": "Andrea Cantoni",
+    "equipe": "MG.K Vis Costruzioni e Ambiente"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Peter_Øxenberg",
+    "nom": "Peter Øxenberg",
+    "equipe": "INEOS Grenadiers"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "Adrien_Boichis",
+    "nom": "Adrien Boichis",
+    "equipe": "Red Bull–Bora–Hansgrohe"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Mauro_Schmid",
+    "nom": "Mauro Schmid",
+    "equipe": "Team Jayco–AlUla"
+   }
+  ],
+  "jeunes": [
+   {
+    "rank": 1,
+    "pcs_id": "AJ_August",
+    "nom": "Andrew August",
+    "equipe": "INEOS Grenadiers"
+   },
+   {
+    "rank": 2,
+    "pcs_id": "Luca_Paletti",
+    "nom": "Luca Paletti",
+    "equipe": "Bardiani–CSF 7 Saber"
+   },
+   {
+    "rank": 3,
+    "pcs_id": "Emil_Herzog",
+    "nom": "Emil Herzog",
+    "equipe": "Red Bull–Bora–Hansgrohe"
+   },
+   {
+    "rank": 4,
+    "pcs_id": "Robin_Donzé",
+    "nom": "Robin Donzé",
+    "equipe": "Tudor Pro Cycling Team U23"
+   },
+   {
+    "rank": 5,
+    "pcs_id": "",
+    "nom": "Juan Diego Quintero",
+    "equipe": "Petrolike"
+   },
+   {
+    "rank": 6,
+    "pcs_id": "Lorenzo_Finn",
+    "nom": "Lorenzo Finn",
+    "equipe": "Red Bull–Bora–Hansgrohe"
+   },
+   {
+    "rank": 7,
+    "pcs_id": "Viktor_Soenens",
+    "nom": "Viktor Soenens",
+    "equipe": "Soudal–Quick-Step"
+   },
+   {
+    "rank": 8,
+    "pcs_id": "Filippo_Turconi",
+    "nom": "Filippo Turconi",
+    "equipe": "Bardiani–CSF 7 Saber"
+   },
+   {
+    "rank": 9,
+    "pcs_id": "",
+    "nom": "Michele Bicelli",
+    "equipe": "Biesse–Carrera–Premac"
+   },
+   {
+    "rank": 10,
+    "pcs_id": "Matteo_Scalco",
+    "nom": "Matteo Scalco",
+    "equipe": "XDS Astana Team"
+   }
+  ]
+ },
+ "result": [],
+ "startlist": [
+  {
+   "pcs_id": "",
+   "nom": "Patryk Goszczurny",
+   "equipe": "Visma–Lease a Bike"
+  },
+  {
+   "pcs_id": "Tijmen_Graat",
+   "nom": "Tijmen Graat",
+   "equipe": "Visma–Lease a Bike",
+   "out": 2
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sven Aleksander Mernik",
+   "equipe": "Visma–Lease a Bike"
+  },
+  {
+   "pcs_id": "Elliot_Rowe",
+   "nom": "Elliot Rowe",
+   "equipe": "Visma–Lease a Bike"
+  },
+  {
+   "pcs_id": "Anton_Schiffer",
+   "nom": "Anton Schiffer",
+   "equipe": "Visma–Lease a Bike"
+  },
+  {
+   "pcs_id": "",
+   "nom": "William Smith",
+   "equipe": "Visma–Lease a Bike",
+   "out": 4
+  },
+  {
+   "pcs_id": "",
+   "nom": "Luca Colnaghi",
+   "equipe": "Bardiani–CSF 7 Saber"
+  },
+  {
+   "pcs_id": "Luca_Covili",
+   "nom": "Luca Covili",
+   "equipe": "Bardiani–CSF 7 Saber"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Martín Herreño",
+   "equipe": "Bardiani–CSF 7 Saber"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Luca Paletti",
+   "equipe": "Bardiani–CSF 7 Saber"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Vicente Rojas",
+   "equipe": "Bardiani–CSF 7 Saber"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Manuele Tarozzi",
+   "equipe": "Bardiani–CSF 7 Saber"
+  },
+  {
+   "pcs_id": "Filippo_Turconi",
+   "nom": "Filippo Turconi",
+   "equipe": "Bardiani–CSF 7 Saber"
+  },
+  {
+   "pcs_id": "Filippo_Agostinacchio",
+   "nom": "Filippo Agostinacchio",
+   "equipe": "EF Education–EasyPost",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Michele Bicelli",
+   "equipe": "EF Education–EasyPost"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Renato Favero",
+   "equipe": "EF Education–EasyPost"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Cristian Sanfilippo",
+   "equipe": "EF Education–EasyPost"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Nicholas Travella",
+   "equipe": "EF Education–EasyPost"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Leonardo Vesco",
+   "equipe": "EF Education–EasyPost"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Nicola Zumsteg",
+   "equipe": "EF Education–EasyPost"
+  },
+  {
+   "pcs_id": "Samuele_Battistella",
+   "nom": "Samuele Battistella",
+   "equipe": "EF Education–EasyPost"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Roberto Capelllo",
+   "equipe": "EF Education–EasyPost"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Gavin Hlady",
+   "equipe": "EF Education–EasyPost"
+  },
+  {
+   "pcs_id": "Alastair_Mackellar",
+   "nom": "Alastair Mackellar",
+   "equipe": "EF Education–EasyPost"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Tomos Pattinson",
+   "equipe": "EF Education–EasyPost",
+   "out": 5
+  },
+  {
+   "pcs_id": "Juan_Felipe_Rodríguez",
+   "nom": "Juan Felipe Rodríguez",
+   "equipe": "EF Education–EasyPost"
+  },
+  {
+   "pcs_id": "Jardi_Christiaan_van_der_Lee",
+   "nom": "Jardi Christiaan van der Lee",
+   "equipe": "EF Education–EasyPost"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Nicolò Arrighetti",
+   "equipe": "General Store-Essegibi-F.lli Curia"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Kevin Biehl",
+   "equipe": "General Store-Essegibi-F.lli Curia"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Giovanni Bortoluzzi",
+   "equipe": "General Store-Essegibi-F.lli Curia"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alfred Grenaae",
+   "equipe": "General Store-Essegibi-F.lli Curia"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Davide De Cassan",
+   "equipe": "General Store-Essegibi-F.lli Curia"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Kevin Pezzo Rosola",
+   "equipe": "General Store-Essegibi-F.lli Curia"
+  },
+  {
+   "pcs_id": "AJ_August",
+   "nom": "Andrew August",
+   "equipe": "Netcompany INEOS"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Davide Frigo",
+   "equipe": "Netcompany INEOS",
+   "out": 3
+  },
+  {
+   "pcs_id": "Peter_Øxenberg",
+   "nom": "Peter Øxenberg",
+   "equipe": "Netcompany INEOS"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Max Hinds",
+   "equipe": "Netcompany INEOS"
+  },
+  {
+   "pcs_id": "Axel_Laurance",
+   "nom": "Axel Laurance",
+   "equipe": "Netcompany INEOS"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Milkias Maekele",
+   "equipe": "Netcompany INEOS"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Dylan Sage",
+   "equipe": "Netcompany INEOS",
+   "out": 4
+  },
+  {
+   "pcs_id": "",
+   "nom": "Diego Bracalente",
+   "equipe": "MBH Bank CSB Telecom Fort"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Márton Dina",
+   "equipe": "MBH Bank CSB Telecom Fort"
+  },
+  {
+   "pcs_id": "Alessandro_Fancellu",
+   "nom": "Alessandro Fancellu",
+   "equipe": "MBH Bank CSB Telecom Fort"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lorenzo Masciarelli",
+   "equipe": "MBH Bank CSB Telecom Fort"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Fausto Masnada",
+   "equipe": "MBH Bank CSB Telecom Fort"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lorenzo Nespoli",
+   "equipe": "MBH Bank CSB Telecom Fort",
+   "out": 5
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alessandro Verre",
+   "equipe": "MBH Bank CSB Telecom Fort"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Andrea Cantoni",
+   "equipe": "MG.K Vis Costruzioni e Ambiente"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Giuseppe Alessandro Carmeni",
+   "equipe": "MG.K Vis Costruzioni e Ambiente",
+   "out": 3
+  },
+  {
+   "pcs_id": "",
+   "nom": "Will Harding",
+   "equipe": "MG.K Vis Costruzioni e Ambiente"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Luca Laudi",
+   "equipe": "MG.K Vis Costruzioni e Ambiente",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Francesco Parravano",
+   "equipe": "MG.K Vis Costruzioni e Ambiente"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Matteo Spreafico",
+   "equipe": "MG.K Vis Costruzioni e Ambiente"
+  },
+  {
+   "pcs_id": "",
+   "nom": "George Wood",
+   "equipe": "MG.K Vis Costruzioni e Ambiente",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Edinson Callejas",
+   "equipe": "Petrolike"
+  },
+  {
+   "pcs_id": "",
+   "nom": "César Leonel Cisneros",
+   "equipe": "Petrolike"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Giosuè Epis",
+   "equipe": "Petrolike"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Andrii Ponomar",
+   "equipe": "Petrolike"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Juan Diego Quintero",
+   "equipe": "Petrolike"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Giacomo Villa",
+   "equipe": "Petrolike"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Michael Zarate",
+   "equipe": "Petrolike",
+   "out": 2
+  },
+  {
+   "pcs_id": "",
+   "nom": "Matteo Badilatti",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team",
+   "out": 6
+  },
+  {
+   "pcs_id": "Walter_Calzoni",
+   "nom": "Walter Calzoni",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+  },
+  {
+   "pcs_id": "Mark_Donovan_(cyclist)",
+   "nom": "Mark Donovan",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+  },
+  {
+   "pcs_id": "Matteo_Moschetti",
+   "nom": "Matteo Moschetti",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Joseph Pidcock",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Milan Vader",
+   "equipe": "Pinarello–Q36.5 Pro Cycling Team"
+  },
+  {
+   "pcs_id": "Giovanni_Aleotti",
+   "nom": "Giovanni Aleotti",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "pcs_id": "Adrien_Boichis",
+   "nom": "Adrien Boichis",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lorenzo Finn",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "pcs_id": "Emil_Herzog",
+   "nom": "Emil Herzog",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "pcs_id": "Alessio_Magagnotti",
+   "nom": "Alessio Magagnotti",
+   "equipe": "Red Bull–Bora–Hansgrohe",
+   "out": 6
+  },
+  {
+   "pcs_id": "Danny_van_Poppel",
+   "nom": "Danny van Poppel",
+   "equipe": "Red Bull–Bora–Hansgrohe",
+   "out": 3
+  },
+  {
+   "pcs_id": "Ben_Zwiehoff",
+   "nom": "Ben Zwiehoff",
+   "equipe": "Red Bull–Bora–Hansgrohe"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Marco Palomba",
+   "equipe": "S.C. Padovani Polo Cherry Bank",
+   "out": 2
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mirko Bozzola",
+   "equipe": "S.C. Padovani Polo Cherry Bank",
+   "out": 5
+  },
+  {
+   "pcs_id": "",
+   "nom": "Riccardo Lorello",
+   "equipe": "S.C. Padovani Polo Cherry Bank"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Stefano Masciarelli",
+   "equipe": "S.C. Padovani Polo Cherry Bank"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jacopo Pignatti",
+   "equipe": "S.C. Padovani Polo Cherry Bank"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Tommaso Quaglia",
+   "equipe": "S.C. Padovani Polo Cherry Bank"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Matteo Scofet",
+   "equipe": "S.C. Padovani Polo Cherry Bank"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alexandre Balmer",
+   "equipe": "Solution Tech NIPPO Rali",
+   "out": 5
+  },
+  {
+   "pcs_id": "Kamiel_Bonneu",
+   "nom": "Kamiel Bonneu",
+   "equipe": "Solution Tech NIPPO Rali"
+  },
+  {
+   "pcs_id": "Matteo_Fabbro",
+   "nom": "Matteo Fabbro",
+   "equipe": "Solution Tech NIPPO Rali"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Koki Kamada",
+   "equipe": "Solution Tech NIPPO Rali"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Ben Granger",
+   "equipe": "Solution Tech NIPPO Rali"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Andrea Piras",
+   "equipe": "Solution Tech NIPPO Rali"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Santiago Umba",
+   "equipe": "Solution Tech NIPPO Rali"
+  },
+  {
+   "pcs_id": "Gil_Gelders",
+   "nom": "Gil Gelders",
+   "equipe": "Soudal–Quick-Step",
+   "out": 3
+  },
+  {
+   "pcs_id": "",
+   "nom": "Federico Savino",
+   "equipe": "Soudal–Quick-Step"
+  },
+  {
+   "pcs_id": "Maximilian_Schachmann",
+   "nom": "Maximilian Schachmann",
+   "equipe": "Soudal–Quick-Step"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jasper Schoofs",
+   "equipe": "Soudal–Quick-Step"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Viktor Soenens",
+   "equipe": "Soudal–Quick-Step"
+  },
+  {
+   "pcs_id": "Martin_Svrček",
+   "nom": "Martin Svrček",
+   "equipe": "Soudal–Quick-Step"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Erazem Valjavec",
+   "equipe": "Soudal–Quick-Step"
+  },
+  {
+   "pcs_id": "Filippo_Conca",
+   "nom": "Filippo Conca",
+   "equipe": "Team Jayco–AlUla"
+  },
+  {
+   "pcs_id": "Alessandro_Covi",
+   "nom": "Alessandro Covi",
+   "equipe": "Team Jayco–AlUla",
+   "out": 6
+  },
+  {
+   "pcs_id": "Davide_De_Pretto",
+   "nom": "Davide De Pretto",
+   "equipe": "Team Jayco–AlUla"
+  },
+  {
+   "pcs_id": "Alan_Hatherly",
+   "nom": "Alan Hatherly",
+   "equipe": "Team Jayco–AlUla"
+  },
+  {
+   "pcs_id": "Hamish_McKenzie_(cyclist)",
+   "nom": "Hamish McKenzie",
+   "equipe": "Team Jayco–AlUla"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Adam Rafferty",
+   "equipe": "Team Jayco–AlUla"
+  },
+  {
+   "pcs_id": "Mauro_Schmid",
+   "nom": "Mauro Schmid",
+   "equipe": "Team Jayco–AlUla"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Tommaso Bessega",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Fabrizio Crozzolo",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Pablo García Francés",
+   "equipe": "Team Polti VisitMalta",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Dario Giuliano",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "Thomas_Pesenti",
+   "nom": "Thomas Pesenti",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Andrea Pietrobon",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Gabriele Raccagni",
+   "equipe": "Team Polti VisitMalta"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Emanuele Ansaloni",
+   "equipe": "Team Technipes #inEmiliaRomagna"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Riccardo Archetti",
+   "equipe": "Team Technipes #inEmiliaRomagna",
+   "out": 4
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mattia Ballerini",
+   "equipe": "Team Technipes #inEmiliaRomagna"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Tommaso Bambagioni",
+   "equipe": "Team Technipes #inEmiliaRomagna"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alessandro Cattani",
+   "equipe": "Team Technipes #inEmiliaRomagna"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Marco Martini",
+   "equipe": "Team Technipes #inEmiliaRomagna"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Alessio Menghini",
+   "equipe": "Team Technipes #inEmiliaRomagna"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Nahom Zeray",
+   "equipe": "Team UKYO",
+   "out": 6
+  },
+  {
+   "pcs_id": "Tommaso_Dati",
+   "nom": "Tommaso Dati",
+   "equipe": "Team UKYO"
+  },
+  {
+   "pcs_id": "Nicolò_Garibbo",
+   "nom": "Nicolò Garibbo",
+   "equipe": "Team UKYO"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Federico Iacomoni",
+   "equipe": "Team UKYO"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Manabu Ishibashi",
+   "equipe": "Team UKYO",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jin Soneda",
+   "equipe": "Team UKYO",
+   "out": 4
+  },
+  {
+   "pcs_id": "",
+   "nom": "Yoshiki Terada",
+   "equipe": "Team UKYO",
+   "out": 6
+  },
+  {
+   "pcs_id": "",
+   "nom": "Robin Donzé",
+   "equipe": "Tudor Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jan Huber",
+   "equipe": "Tudor Pro Cycling Team",
+   "out": 2
+  },
+  {
+   "pcs_id": "Lennart_Jasch",
+   "nom": "Lennart Jasch",
+   "equipe": "Tudor Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Baptiste Lecoq",
+   "equipe": "Tudor Pro Cycling Team",
+   "out": 2
+  },
+  {
+   "pcs_id": "",
+   "nom": "Arthur Progin",
+   "equipe": "Tudor Pro Cycling Team",
+   "out": 4
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jesper Stiansen",
+   "equipe": "Tudor Pro Cycling Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Tom Stirnimann",
+   "equipe": "Tudor Pro Cycling Team",
+   "out": 3
+  },
+  {
+   "pcs_id": "",
+   "nom": "Pierre-Henry Basset",
+   "equipe": "XDS Astana Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Artem Fofonov",
+   "equipe": "XDS Astana Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Mattia Negrente",
+   "equipe": "XDS Astana Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Matteo Scalco",
+   "equipe": "XDS Astana Team"
+  },
+  {
+   "pcs_id": "Marco_Schrettl",
+   "nom": "Marco Schrettl",
+   "equipe": "XDS Astana Team"
+  },
+  {
+   "pcs_id": "Diego_Ulissi",
+   "nom": "Diego Ulissi",
+   "equipe": "XDS Astana Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Por etapa",
+   "equipe": "XDS Astana Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Líder",
+   "equipe": "XDS Astana Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Clasificación",
+   "equipe": "XDS Astana Team"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Referencias",
+   "equipe": "XDS Astana Team"
+  }
+ ]
+}

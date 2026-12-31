@@ -1,0 +1,69 @@
+{
+ "id": "2026-le-samyn-des-dames",
+ "nom": "Le Samyn des Dames 2026",
+ "stages": {},
+ "finals": {},
+ "result": [
+  {
+   "rank": 1,
+   "nom": "Lara Gillespie",
+   "equipe": "UAE Team ADQ",
+   "pcs_id": "Lara_Gillespie"
+  },
+  {
+   "rank": 2,
+   "nom": "Marthe Goossens",
+   "equipe": "AG Insurance-Soudal Team",
+   "pcs_id": ""
+  },
+  {
+   "rank": 3,
+   "nom": "Marthe Truyen",
+   "equipe": "Fenix-Premier Tech",
+   "pcs_id": ""
+  },
+  {
+   "rank": 4,
+   "nom": "Caroline Andersson",
+   "equipe": "Liv AlUla Jayco",
+   "pcs_id": ""
+  },
+  {
+   "rank": 5,
+   "nom": "Quinty Ton",
+   "equipe": "Liv AlUla Jayco",
+   "pcs_id": ""
+  },
+  {
+   "rank": 6,
+   "nom": "Kamilla Aasebø",
+   "equipe": "Uno-X Mobility",
+   "pcs_id": ""
+  },
+  {
+   "rank": 7,
+   "nom": "Marta Jaskulska",
+   "equipe": "Human Powered Health",
+   "pcs_id": ""
+  },
+  {
+   "rank": 8,
+   "nom": "Alessia Vigilia",
+   "equipe": "Uno-X Mobility",
+   "pcs_id": ""
+  },
+  {
+   "rank": 9,
+   "nom": "Elynor Bäckstedt",
+   "equipe": "UAE Team ADQ",
+   "pcs_id": ""
+  },
+  {
+   "rank": 10,
+   "nom": "Amber van der Hulst",
+   "equipe": "VolkerWessels Cycling Team",
+   "pcs_id": ""
+  }
+ ],
+ "startlist": []
+}

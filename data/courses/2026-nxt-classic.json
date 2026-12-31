@@ -1,0 +1,69 @@
+{
+ "id": "2026-nxt-classic",
+ "nom": "NXT Classic 2026",
+ "stages": {},
+ "finals": {},
+ "result": [
+  {
+   "rank": 1,
+   "nom": "Tibor Del Grosso",
+   "equipe": "Alpecin-Premier Tech",
+   "pcs_id": "Tibor_Del_Grosso"
+  },
+  {
+   "rank": 2,
+   "nom": "Mauro Schmid",
+   "equipe": "Team Jayco AlUla",
+   "pcs_id": "Mauro_Schmid"
+  },
+  {
+   "rank": 3,
+   "nom": "Casper Pedersen",
+   "equipe": "Soudal Quick-Step",
+   "pcs_id": "Casper_Pedersen"
+  },
+  {
+   "rank": 4,
+   "nom": "Anders Foldager",
+   "equipe": "Team Jayco AlUla",
+   "pcs_id": "Anders_Foldager"
+  },
+  {
+   "rank": 5,
+   "nom": "Huub Artz",
+   "equipe": "Lotto-Intermarché",
+   "pcs_id": "Huub_Artz"
+  },
+  {
+   "rank": 6,
+   "nom": "Aldo Taillieu",
+   "equipe": "Team Visma | Lease a Bike Development",
+   "pcs_id": ""
+  },
+  {
+   "rank": 7,
+   "nom": "Pascal Eenkhoorn",
+   "equipe": "Soudal Quick-Step",
+   "pcs_id": "Pascal_Eenkhoorn"
+  },
+  {
+   "rank": 8,
+   "nom": "Senna Remijn",
+   "equipe": "Alpecin-Premier Tech",
+   "pcs_id": "Senna_Remijn"
+  },
+  {
+   "rank": 9,
+   "nom": "Roy Hoogendoorn",
+   "equipe": "Metec-Solarwatt p/b Mantel",
+   "pcs_id": ""
+  },
+  {
+   "rank": 10,
+   "nom": "Marcin Budziński",
+   "equipe": "MBH Bank CSB Telecom Fort",
+   "pcs_id": "Marcin_Budziński_(cyclist)"
+  }
+ ],
+ "startlist": []
+}
