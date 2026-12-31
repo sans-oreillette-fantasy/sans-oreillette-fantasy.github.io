@@ -1,0 +1,4 @@
+# Bibliothèque de lecture de ProCyclingStats : elle n'est pas sur PyPI, on l'installe depuis GitHub.
+# La version est figée (commit testé) pour que la mise à jour ne casse pas du jour au lendemain.
+selectolax<1.0
+procyclingstats @ git+https://github.com/themm1/procyclingstats.git@9771a62cc28ce01f89e8adf8d3cd86f714e0be29

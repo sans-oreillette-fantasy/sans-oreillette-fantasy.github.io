@@ -13,7 +13,8 @@ Il est lancé automatiquement par GitHub Actions (voir .github/workflows/update-
 Respect de la source :
   * une pause entre deux requêtes ;
   * une étape déjà récupérée n'est jamais redemandée ;
-  * on s'arrête à la première étape sans résultat (les suivantes n'en ont pas non plus).
+  * on s'arrête à la première étape sans résultat (les suivantes n'en ont pas non plus) ;
+  * le classement général est lu sur la page de la dernière étape (aucune requête en plus).
 PCS interdit l'usage d'outils automatiques dans ses conditions d'utilisation : garde un usage
 personnel et occasionnel, et ne multiplie pas les courses suivies.
 
@@ -138,8 +139,12 @@ def fetch_startlist(RaceStartlist, race):
     return clean_startlist(RaceStartlist(race.strip("/") + "/startlist").startlist())
 
 
-def fetch_stage(Stage, path):
-    return clean_results(Stage(path).results())
+def fetch_stage(Stage, path, with_gc=False):
+    """Résultats de l'étape, et (si demandé) le classement général lu sur la même page."""
+    st = Stage(path)
+    res = clean_results(st.results())
+    gc = clean_results(st.gc()) if with_gc else []
+    return res, gc
 
 
 # ---------------------------------------------------------------- programme principal
@@ -203,26 +208,33 @@ def main():
                 errors += 1
 
         # Résultats : dans l'ordre, on s'arrête à la première étape sans résultat.
-        last_stage_id = [s for s in stages if s["id"] != "gc"][-1]["id"] if stages else None
-        for s in stages:
+        # Le classement général (gc.json) est lu sur la page de la dernière étape.
+        real = [x for x in stages if x["id"] != "gc"]
+        want_gc = any(x["id"] == "gc" for x in stages)
+        gc_path = os.path.join(cdir, "gc.json")
+        for s in real:
             path = os.path.join(cdir, s["id"] + ".json")
-            if os.path.exists(path) and not args.force:
-                continue
-            if s["id"] == "gc" and not os.path.exists(os.path.join(cdir, last_stage_id + ".json")):
-                log("  %s : attendu après la dernière étape" % s["nom"])
+            is_last = s is real[-1]
+            need_gc = want_gc and is_last and not os.path.exists(gc_path)
+            if os.path.exists(path) and not args.force and not need_gc:
                 continue
             pause()
             try:
-                res = fetch_stage(Stage, s["path"])
+                res, gc = fetch_stage(Stage, s["path"], want_gc and is_last)
             except Exception as e:  # noqa: BLE001
                 log("  %s : pas de résultat (%s)" % (s["nom"], str(e)[:80]))
-                res = []
+                res, gc = [], []
             if not res:
                 log("  %s : pas encore de résultat, on s'arrête là." % s["nom"])
                 break
-            write_json(path, res)
-            log("  %s : %d classés" % (s["nom"], len(res)))
-            ok += 1
+            if args.force or not os.path.exists(path):
+                write_json(path, res)
+                log("  %s : %d classés" % (s["nom"], len(res)))
+                ok += 1
+            if gc:
+                write_json(gc_path, gc)
+                log("  Classement général : %d classés" % len(gc))
+                ok += 1
 
     # index.json : réécrit seulement si le contenu a changé (évite un commit à chaque exécution).
     new_courses = build_index(courses)
