@@ -123,6 +123,60 @@
      "pcs_id": "Juan_Ayuso",
      "nom": "Juan Ayuso"
     }
+   },
+   "annexes": {
+    "jeunes": [
+     {
+      "rank": 1,
+      "nom": "Juan Ayuso",
+      "pcs_id": "Juan_Ayuso"
+     },
+     {
+      "rank": 2,
+      "nom": "Isaac del Toro",
+      "pcs_id": "Isaac_del_Toro"
+     },
+     {
+      "rank": 3,
+      "nom": "Davide Piganzoli",
+      "pcs_id": "Davide_Piganzoli"
+     },
+     {
+      "rank": 4,
+      "nom": "Paul Seixas",
+      "pcs_id": "Paul_Seixas"
+     },
+     {
+      "rank": 5,
+      "nom": "Romain Grégoire",
+      "pcs_id": "Romain_Grégoire"
+     },
+     {
+      "rank": 6,
+      "nom": "Antonio Tiberi",
+      "pcs_id": "Antonio_Tiberi"
+     },
+     {
+      "rank": 7,
+      "nom": "Matthew Riccitello",
+      "pcs_id": "Matthew_Riccitello"
+     },
+     {
+      "rank": 8,
+      "nom": "Lenny Martinez",
+      "pcs_id": "Lenny_Martinez_(cyclist)"
+     },
+     {
+      "rank": 9,
+      "nom": "Alex Baudin",
+      "pcs_id": "Alex_Baudin"
+     },
+     {
+      "rank": 10,
+      "nom": "Mathias Vacek",
+      "pcs_id": "Mathias_Vacek"
+     }
+    ]
    }
   },
   "2": {
@@ -370,6 +424,58 @@
       "rank": 9,
       "nom": "Joshua Tarling",
       "pcs_id": "Joshua_Tarling"
+     }
+    ],
+    "jeunes": [
+     {
+      "rank": 1,
+      "nom": "Isaac del Toro",
+      "pcs_id": "Isaac_del_Toro"
+     },
+     {
+      "rank": 2,
+      "nom": "Juan Ayuso",
+      "pcs_id": "Juan_Ayuso"
+     },
+     {
+      "rank": 3,
+      "nom": "Paul Seixas",
+      "pcs_id": "Paul_Seixas"
+     },
+     {
+      "rank": 4,
+      "nom": "Romain Grégoire",
+      "pcs_id": "Romain_Grégoire"
+     },
+     {
+      "rank": 5,
+      "nom": "Lenny Martinez",
+      "pcs_id": "Lenny_Martinez_(cyclist)"
+     },
+     {
+      "rank": 6,
+      "nom": "Alex Baudin",
+      "pcs_id": "Alex_Baudin"
+     },
+     {
+      "rank": 7,
+      "nom": "Davide Piganzoli",
+      "pcs_id": "Davide_Piganzoli"
+     },
+     {
+      "rank": 8,
+      "nom": "Lennert Van Eetvelt",
+      "pcs_id": "Lennert_Van_Eetvelt"
+     },
+     {
+      "rank": 9,
+      "nom": "Cian Uijtdebroeks",
+      "pcs_id": "Cian_Uijtdebroeks"
+     },
+     {
+      "rank": 10,
+      "nom": "Mathias Vacek",
+      "pcs_id": "Mathias_Vacek"
      }
     ]
    }
@@ -624,6 +730,58 @@
       "rank": 10,
       "nom": "Valentin Paret-Peintre",
       "pcs_id": "Valentin_Paret-Peintre"
+     }
+    ],
+    "jeunes": [
+     {
+      "rank": 1,
+      "nom": "Isaac del Toro",
+      "pcs_id": "Isaac_del_Toro"
+     },
+     {
+      "rank": 2,
+      "nom": "Juan Ayuso",
+      "pcs_id": "Juan_Ayuso"
+     },
+     {
+      "rank": 3,
+      "nom": "Paul Seixas",
+      "pcs_id": "Paul_Seixas"
+     },
+     {
+      "rank": 4,
+      "nom": "Lenny Martinez",
+      "pcs_id": "Lenny_Martinez_(cyclist)"
+     },
+     {
+      "rank": 5,
+      "nom": "Lennert Van Eetvelt",
+      "pcs_id": "Lennert_Van_Eetvelt"
+     },
+     {
+      "rank": 6,
+      "nom": "Davide Piganzoli",
+      "pcs_id": "Davide_Piganzoli"
+     },
+     {
+      "rank": 7,
+      "nom": "Cian Uijtdebroeks",
+      "pcs_id": "Cian_Uijtdebroeks"
+     },
+     {
+      "rank": 8,
+      "nom": "Alex Baudin",
+      "pcs_id": "Alex_Baudin"
+     },
+     {
+      "rank": 9,
+      "nom": "Antonio Tiberi",
+      "pcs_id": "Antonio_Tiberi"
+     },
+     {
+      "rank": 10,
+      "nom": "Mathias Vacek",
+      "pcs_id": "Mathias_Vacek"
      }
     ]
    }
@@ -909,6 +1067,58 @@
       "nom": "Mathias Vacek",
       "pcs_id": "Mathias_Vacek"
      }
+    ],
+    "jeunes": [
+     {
+      "rank": 1,
+      "nom": "Mathias Vacek",
+      "pcs_id": "Mathias_Vacek"
+     },
+     {
+      "rank": 2,
+      "nom": "Ramses Debruyne",
+      "pcs_id": "Ramses_Debruyne"
+     },
+     {
+      "rank": 3,
+      "nom": "Isaac del Toro",
+      "pcs_id": "Isaac_del_Toro"
+     },
+     {
+      "rank": 4,
+      "nom": "Juan Ayuso",
+      "pcs_id": "Juan_Ayuso"
+     },
+     {
+      "rank": 5,
+      "nom": "Paul Seixas",
+      "pcs_id": "Paul_Seixas"
+     },
+     {
+      "rank": 6,
+      "nom": "Lenny Martinez",
+      "pcs_id": "Lenny_Martinez_(cyclist)"
+     },
+     {
+      "rank": 7,
+      "nom": "Lennert Van Eetvelt",
+      "pcs_id": "Lennert_Van_Eetvelt"
+     },
+     {
+      "rank": 8,
+      "nom": "Davide Piganzoli",
+      "pcs_id": "Davide_Piganzoli"
+     },
+     {
+      "rank": 9,
+      "nom": "Cian Uijtdebroeks",
+      "pcs_id": "Cian_Uijtdebroeks"
+     },
+     {
+      "rank": 10,
+      "nom": "Pablo Castrillo",
+      "pcs_id": "Pablo_Castrillo"
+     }
     ]
    }
   },
@@ -1192,6 +1402,58 @@
       "rank": 10,
       "nom": "Mathias Vacek",
       "pcs_id": "Mathias_Vacek"
+     }
+    ],
+    "jeunes": [
+     {
+      "rank": 1,
+      "nom": "Mathias Vacek",
+      "pcs_id": "Mathias_Vacek"
+     },
+     {
+      "rank": 2,
+      "nom": "Ramses Debruyne",
+      "pcs_id": "Ramses_Debruyne"
+     },
+     {
+      "rank": 3,
+      "nom": "Isaac del Toro",
+      "pcs_id": "Isaac_del_Toro"
+     },
+     {
+      "rank": 4,
+      "nom": "Juan Ayuso",
+      "pcs_id": "Juan_Ayuso"
+     },
+     {
+      "rank": 5,
+      "nom": "Paul Seixas",
+      "pcs_id": "Paul_Seixas"
+     },
+     {
+      "rank": 6,
+      "nom": "Lenny Martinez",
+      "pcs_id": "Lenny_Martinez_(cyclist)"
+     },
+     {
+      "rank": 7,
+      "nom": "Davide Piganzoli",
+      "pcs_id": "Davide_Piganzoli"
+     },
+     {
+      "rank": 8,
+      "nom": "Lennert Van Eetvelt",
+      "pcs_id": "Lennert_Van_Eetvelt"
+     },
+     {
+      "rank": 9,
+      "nom": "Cian Uijtdebroeks",
+      "pcs_id": "Cian_Uijtdebroeks"
+     },
+     {
+      "rank": 10,
+      "nom": "Raúl García Pierna",
+      "pcs_id": "Raúl_García_Pierna"
      }
     ]
    }
@@ -1477,6 +1739,58 @@
       "nom": "Raúl García Pierna",
       "pcs_id": "Raúl_García_Pierna"
      }
+    ],
+    "jeunes": [
+     {
+      "rank": 1,
+      "nom": "Isaac del Toro",
+      "pcs_id": "Isaac_del_Toro"
+     },
+     {
+      "rank": 2,
+      "nom": "Juan Ayuso",
+      "pcs_id": "Juan_Ayuso"
+     },
+     {
+      "rank": 3,
+      "nom": "Paul Seixas",
+      "pcs_id": "Paul_Seixas"
+     },
+     {
+      "rank": 4,
+      "nom": "Lenny Martinez",
+      "pcs_id": "Lenny_Martinez_(cyclist)"
+     },
+     {
+      "rank": 5,
+      "nom": "Mathias Vacek",
+      "pcs_id": "Mathias_Vacek"
+     },
+     {
+      "rank": 6,
+      "nom": "Davide Piganzoli",
+      "pcs_id": "Davide_Piganzoli"
+     },
+     {
+      "rank": 7,
+      "nom": "Lennert Van Eetvelt",
+      "pcs_id": "Lennert_Van_Eetvelt"
+     },
+     {
+      "rank": 8,
+      "nom": "Ramses Debruyne",
+      "pcs_id": "Ramses_Debruyne"
+     },
+     {
+      "rank": 9,
+      "nom": "Pablo Castrillo",
+      "pcs_id": "Pablo_Castrillo"
+     },
+     {
+      "rank": 10,
+      "nom": "Antonio Tiberi",
+      "pcs_id": "Antonio_Tiberi"
+     }
     ]
    }
   },
@@ -1760,6 +2074,58 @@
       "rank": 10,
       "nom": "Raúl García Pierna",
       "pcs_id": "Raúl_García_Pierna"
+     }
+    ],
+    "jeunes": [
+     {
+      "rank": 1,
+      "nom": "Isaac del Toro",
+      "pcs_id": "Isaac_del_Toro"
+     },
+     {
+      "rank": 2,
+      "nom": "Juan Ayuso",
+      "pcs_id": "Juan_Ayuso"
+     },
+     {
+      "rank": 3,
+      "nom": "Paul Seixas",
+      "pcs_id": "Paul_Seixas"
+     },
+     {
+      "rank": 4,
+      "nom": "Lenny Martinez",
+      "pcs_id": "Lenny_Martinez_(cyclist)"
+     },
+     {
+      "rank": 5,
+      "nom": "Mathias Vacek",
+      "pcs_id": "Mathias_Vacek"
+     },
+     {
+      "rank": 6,
+      "nom": "Davide Piganzoli",
+      "pcs_id": "Davide_Piganzoli"
+     },
+     {
+      "rank": 7,
+      "nom": "Lennert Van Eetvelt",
+      "pcs_id": "Lennert_Van_Eetvelt"
+     },
+     {
+      "rank": 8,
+      "nom": "Ramses Debruyne",
+      "pcs_id": "Ramses_Debruyne"
+     },
+     {
+      "rank": 9,
+      "nom": "Pablo Castrillo",
+      "pcs_id": "Pablo_Castrillo"
+     },
+     {
+      "rank": 10,
+      "nom": "Antonio Tiberi",
+      "pcs_id": "Antonio_Tiberi"
      }
     ]
    }
@@ -2045,6 +2411,58 @@
       "nom": "Raúl García Pierna",
       "pcs_id": "Raúl_García_Pierna"
      }
+    ],
+    "jeunes": [
+     {
+      "rank": 1,
+      "nom": "Isaac del Toro",
+      "pcs_id": "Isaac_del_Toro"
+     },
+     {
+      "rank": 2,
+      "nom": "Juan Ayuso",
+      "pcs_id": "Juan_Ayuso"
+     },
+     {
+      "rank": 3,
+      "nom": "Paul Seixas",
+      "pcs_id": "Paul_Seixas"
+     },
+     {
+      "rank": 4,
+      "nom": "Lenny Martinez",
+      "pcs_id": "Lenny_Martinez_(cyclist)"
+     },
+     {
+      "rank": 5,
+      "nom": "Mathias Vacek",
+      "pcs_id": "Mathias_Vacek"
+     },
+     {
+      "rank": 6,
+      "nom": "Davide Piganzoli",
+      "pcs_id": "Davide_Piganzoli"
+     },
+     {
+      "rank": 7,
+      "nom": "Lennert Van Eetvelt",
+      "pcs_id": "Lennert_Van_Eetvelt"
+     },
+     {
+      "rank": 8,
+      "nom": "Ramses Debruyne",
+      "pcs_id": "Ramses_Debruyne"
+     },
+     {
+      "rank": 9,
+      "nom": "Pablo Castrillo",
+      "pcs_id": "Pablo_Castrillo"
+     },
+     {
+      "rank": 10,
+      "nom": "Antonio Tiberi",
+      "pcs_id": "Antonio_Tiberi"
+     }
     ]
    }
   },
@@ -2298,6 +2716,58 @@
       "rank": 10,
       "nom": "Tom Pidcock",
       "pcs_id": "Tom_Pidcock"
+     }
+    ],
+    "jeunes": [
+     {
+      "rank": 1,
+      "nom": "Isaac del Toro",
+      "pcs_id": "Isaac_del_Toro"
+     },
+     {
+      "rank": 2,
+      "nom": "Juan Ayuso",
+      "pcs_id": "Juan_Ayuso"
+     },
+     {
+      "rank": 3,
+      "nom": "Paul Seixas",
+      "pcs_id": "Paul_Seixas"
+     },
+     {
+      "rank": 4,
+      "nom": "Lenny Martinez",
+      "pcs_id": "Lenny_Martinez_(cyclist)"
+     },
+     {
+      "rank": 5,
+      "nom": "Davide Piganzoli",
+      "pcs_id": "Davide_Piganzoli"
+     },
+     {
+      "rank": 6,
+      "nom": "Lennert Van Eetvelt",
+      "pcs_id": "Lennert_Van_Eetvelt"
+     },
+     {
+      "rank": 7,
+      "nom": "Ramses Debruyne",
+      "pcs_id": "Ramses_Debruyne"
+     },
+     {
+      "rank": 8,
+      "nom": "Pablo Castrillo",
+      "pcs_id": "Pablo_Castrillo"
+     },
+     {
+      "rank": 9,
+      "nom": "Mathias Vacek",
+      "pcs_id": "Mathias_Vacek"
+     },
+     {
+      "rank": 10,
+      "nom": "Kévin Vauquelin",
+      "pcs_id": "Kévin_Vauquelin"
      }
     ]
    }
@@ -2583,6 +3053,58 @@
       "nom": "Florian Lipowitz",
       "pcs_id": "Florian_Lipowitz"
      }
+    ],
+    "jeunes": [
+     {
+      "rank": 1,
+      "nom": "Juan Ayuso",
+      "pcs_id": "Juan_Ayuso"
+     },
+     {
+      "rank": 2,
+      "nom": "Paul Seixas",
+      "pcs_id": "Paul_Seixas"
+     },
+     {
+      "rank": 3,
+      "nom": "Isaac del Toro",
+      "pcs_id": "Isaac_del_Toro"
+     },
+     {
+      "rank": 4,
+      "nom": "Lenny Martinez",
+      "pcs_id": "Lenny_Martinez_(cyclist)"
+     },
+     {
+      "rank": 5,
+      "nom": "Davide Piganzoli",
+      "pcs_id": "Davide_Piganzoli"
+     },
+     {
+      "rank": 6,
+      "nom": "Ramses Debruyne",
+      "pcs_id": "Ramses_Debruyne"
+     },
+     {
+      "rank": 7,
+      "nom": "Pablo Castrillo",
+      "pcs_id": "Pablo_Castrillo"
+     },
+     {
+      "rank": 8,
+      "nom": "Lennert Van Eetvelt",
+      "pcs_id": "Lennert_Van_Eetvelt"
+     },
+     {
+      "rank": 9,
+      "nom": "Mathias Vacek",
+      "pcs_id": "Mathias_Vacek"
+     },
+     {
+      "rank": 10,
+      "nom": "Alex Baudin",
+      "pcs_id": "Alex_Baudin"
+     }
     ]
    }
   },
@@ -2866,6 +3388,58 @@
       "rank": 10,
       "nom": "Florian Lipowitz",
       "pcs_id": "Florian_Lipowitz"
+     }
+    ],
+    "jeunes": [
+     {
+      "rank": 1,
+      "nom": "Juan Ayuso",
+      "pcs_id": "Juan_Ayuso"
+     },
+     {
+      "rank": 2,
+      "nom": "Paul Seixas",
+      "pcs_id": "Paul_Seixas"
+     },
+     {
+      "rank": 3,
+      "nom": "Isaac del Toro",
+      "pcs_id": "Isaac_del_Toro"
+     },
+     {
+      "rank": 4,
+      "nom": "Lenny Martinez",
+      "pcs_id": "Lenny_Martinez_(cyclist)"
+     },
+     {
+      "rank": 5,
+      "nom": "Davide Piganzoli",
+      "pcs_id": "Davide_Piganzoli"
+     },
+     {
+      "rank": 6,
+      "nom": "Ramses Debruyne",
+      "pcs_id": "Ramses_Debruyne"
+     },
+     {
+      "rank": 7,
+      "nom": "Pablo Castrillo",
+      "pcs_id": "Pablo_Castrillo"
+     },
+     {
+      "rank": 8,
+      "nom": "Lennert Van Eetvelt",
+      "pcs_id": "Lennert_Van_Eetvelt"
+     },
+     {
+      "rank": 9,
+      "nom": "Mathias Vacek",
+      "pcs_id": "Mathias_Vacek"
+     },
+     {
+      "rank": 10,
+      "nom": "Alex Baudin",
+      "pcs_id": "Alex_Baudin"
      }
     ]
    }
@@ -3151,6 +3725,58 @@
       "nom": "Florian Lipowitz",
       "pcs_id": "Florian_Lipowitz"
      }
+    ],
+    "jeunes": [
+     {
+      "rank": 1,
+      "nom": "Juan Ayuso",
+      "pcs_id": "Juan_Ayuso"
+     },
+     {
+      "rank": 2,
+      "nom": "Paul Seixas",
+      "pcs_id": "Paul_Seixas"
+     },
+     {
+      "rank": 3,
+      "nom": "Isaac del Toro",
+      "pcs_id": "Isaac_del_Toro"
+     },
+     {
+      "rank": 4,
+      "nom": "Lenny Martinez",
+      "pcs_id": "Lenny_Martinez_(cyclist)"
+     },
+     {
+      "rank": 5,
+      "nom": "Davide Piganzoli",
+      "pcs_id": "Davide_Piganzoli"
+     },
+     {
+      "rank": 6,
+      "nom": "Ramses Debruyne",
+      "pcs_id": "Ramses_Debruyne"
+     },
+     {
+      "rank": 7,
+      "nom": "Pablo Castrillo",
+      "pcs_id": "Pablo_Castrillo"
+     },
+     {
+      "rank": 8,
+      "nom": "Lennert Van Eetvelt",
+      "pcs_id": "Lennert_Van_Eetvelt"
+     },
+     {
+      "rank": 9,
+      "nom": "Mathias Vacek",
+      "pcs_id": "Mathias_Vacek"
+     },
+     {
+      "rank": 10,
+      "nom": "Alex Baudin",
+      "pcs_id": "Alex_Baudin"
+     }
     ]
    }
   },
@@ -3435,6 +4061,58 @@
       "nom": "Isaac del Toro",
       "pcs_id": "Isaac_del_Toro"
      }
+    ],
+    "jeunes": [
+     {
+      "rank": 1,
+      "nom": "Juan Ayuso",
+      "pcs_id": "Juan_Ayuso"
+     },
+     {
+      "rank": 2,
+      "nom": "Paul Seixas",
+      "pcs_id": "Paul_Seixas"
+     },
+     {
+      "rank": 3,
+      "nom": "Isaac del Toro",
+      "pcs_id": "Isaac_del_Toro"
+     },
+     {
+      "rank": 4,
+      "nom": "Lenny Martinez",
+      "pcs_id": "Lenny_Martinez_(cyclist)"
+     },
+     {
+      "rank": 5,
+      "nom": "Davide Piganzoli",
+      "pcs_id": "Davide_Piganzoli"
+     },
+     {
+      "rank": 6,
+      "nom": "Ramses Debruyne",
+      "pcs_id": "Ramses_Debruyne"
+     },
+     {
+      "rank": 7,
+      "nom": "Pablo Castrillo",
+      "pcs_id": "Pablo_Castrillo"
+     },
+     {
+      "rank": 8,
+      "nom": "Lennert Van Eetvelt",
+      "pcs_id": "Lennert_Van_Eetvelt"
+     },
+     {
+      "rank": 9,
+      "nom": "Kévin Vauquelin",
+      "pcs_id": "Kévin_Vauquelin"
+     },
+     {
+      "rank": 10,
+      "nom": "Quinn Simmons",
+      "pcs_id": "Quinn_Simmons"
+     }
     ]
    }
   },
@@ -3688,6 +4366,58 @@
       "rank": 10,
       "nom": "Lenny Martinez",
       "pcs_id": "Lenny_Martinez_(cyclist)"
+     }
+    ],
+    "jeunes": [
+     {
+      "rank": 1,
+      "nom": "Paul Seixas",
+      "pcs_id": "Paul_Seixas"
+     },
+     {
+      "rank": 2,
+      "nom": "Juan Ayuso",
+      "pcs_id": "Juan_Ayuso"
+     },
+     {
+      "rank": 3,
+      "nom": "Isaac del Toro",
+      "pcs_id": "Isaac_del_Toro"
+     },
+     {
+      "rank": 4,
+      "nom": "Lenny Martinez",
+      "pcs_id": "Lenny_Martinez_(cyclist)"
+     },
+     {
+      "rank": 5,
+      "nom": "Davide Piganzoli",
+      "pcs_id": "Davide_Piganzoli"
+     },
+     {
+      "rank": 6,
+      "nom": "Lennert Van Eetvelt",
+      "pcs_id": "Lennert_Van_Eetvelt"
+     },
+     {
+      "rank": 7,
+      "nom": "Quinn Simmons",
+      "pcs_id": "Quinn_Simmons"
+     },
+     {
+      "rank": 8,
+      "nom": "Kévin Vauquelin",
+      "pcs_id": "Kévin_Vauquelin"
+     },
+     {
+      "rank": 9,
+      "nom": "Valentin Paret-Peintre",
+      "pcs_id": "Valentin_Paret-Peintre"
+     },
+     {
+      "rank": 10,
+      "nom": "Raúl García Pierna",
+      "pcs_id": "Raúl_García_Pierna"
      }
     ]
    }
@@ -3973,6 +4703,58 @@
       "nom": "Nicolas Prodhomme",
       "pcs_id": "Nicolas_Prodhomme"
      }
+    ],
+    "jeunes": [
+     {
+      "rank": 1,
+      "nom": "Isaac del Toro",
+      "pcs_id": "Isaac_del_Toro"
+     },
+     {
+      "rank": 2,
+      "nom": "Paul Seixas",
+      "pcs_id": "Paul_Seixas"
+     },
+     {
+      "rank": 3,
+      "nom": "Juan Ayuso",
+      "pcs_id": "Juan_Ayuso"
+     },
+     {
+      "rank": 4,
+      "nom": "Lenny Martinez",
+      "pcs_id": "Lenny_Martinez_(cyclist)"
+     },
+     {
+      "rank": 5,
+      "nom": "Davide Piganzoli",
+      "pcs_id": "Davide_Piganzoli"
+     },
+     {
+      "rank": 6,
+      "nom": "Quinn Simmons",
+      "pcs_id": "Quinn_Simmons"
+     },
+     {
+      "rank": 7,
+      "nom": "Lennert Van Eetvelt",
+      "pcs_id": "Lennert_Van_Eetvelt"
+     },
+     {
+      "rank": 8,
+      "nom": "Pablo Castrillo",
+      "pcs_id": "Pablo_Castrillo"
+     },
+     {
+      "rank": 9,
+      "nom": "Kévin Vauquelin",
+      "pcs_id": "Kévin_Vauquelin"
+     },
+     {
+      "rank": 10,
+      "nom": "Antonio Tiberi",
+      "pcs_id": "Antonio_Tiberi"
+     }
     ]
    }
   },
@@ -4221,6 +5003,58 @@
       "rank": 10,
       "nom": "Alex Baudin",
       "pcs_id": "Alex_Baudin"
+     }
+    ],
+    "jeunes": [
+     {
+      "rank": 1,
+      "nom": "Isaac del Toro",
+      "pcs_id": "Isaac_del_Toro"
+     },
+     {
+      "rank": 2,
+      "nom": "Paul Seixas",
+      "pcs_id": "Paul_Seixas"
+     },
+     {
+      "rank": 3,
+      "nom": "Juan Ayuso",
+      "pcs_id": "Juan_Ayuso"
+     },
+     {
+      "rank": 4,
+      "nom": "Lenny Martinez",
+      "pcs_id": "Lenny_Martinez_(cyclist)"
+     },
+     {
+      "rank": 5,
+      "nom": "Davide Piganzoli",
+      "pcs_id": "Davide_Piganzoli"
+     },
+     {
+      "rank": 6,
+      "nom": "Quinn Simmons",
+      "pcs_id": "Quinn_Simmons"
+     },
+     {
+      "rank": 7,
+      "nom": "Pablo Castrillo",
+      "pcs_id": "Pablo_Castrillo"
+     },
+     {
+      "rank": 8,
+      "nom": "Lennert Van Eetvelt",
+      "pcs_id": "Lennert_Van_Eetvelt"
+     },
+     {
+      "rank": 9,
+      "nom": "Kévin Vauquelin",
+      "pcs_id": "Kévin_Vauquelin"
+     },
+     {
+      "rank": 10,
+      "nom": "Antonio Tiberi",
+      "pcs_id": "Antonio_Tiberi"
      }
     ]
    }
@@ -4506,6 +5340,58 @@
       "nom": "Alex Baudin",
       "pcs_id": "Alex_Baudin"
      }
+    ],
+    "jeunes": [
+     {
+      "rank": 1,
+      "nom": "Isaac del Toro",
+      "pcs_id": "Isaac_del_Toro"
+     },
+     {
+      "rank": 2,
+      "nom": "Paul Seixas",
+      "pcs_id": "Paul_Seixas"
+     },
+     {
+      "rank": 3,
+      "nom": "Juan Ayuso",
+      "pcs_id": "Juan_Ayuso"
+     },
+     {
+      "rank": 4,
+      "nom": "Lenny Martinez",
+      "pcs_id": "Lenny_Martinez_(cyclist)"
+     },
+     {
+      "rank": 5,
+      "nom": "Davide Piganzoli",
+      "pcs_id": "Davide_Piganzoli"
+     },
+     {
+      "rank": 6,
+      "nom": "Quinn Simmons",
+      "pcs_id": "Quinn_Simmons"
+     },
+     {
+      "rank": 7,
+      "nom": "Pablo Castrillo",
+      "pcs_id": "Pablo_Castrillo"
+     },
+     {
+      "rank": 8,
+      "nom": "Lennert Van Eetvelt",
+      "pcs_id": "Lennert_Van_Eetvelt"
+     },
+     {
+      "rank": 9,
+      "nom": "Kévin Vauquelin",
+      "pcs_id": "Kévin_Vauquelin"
+     },
+     {
+      "rank": 10,
+      "nom": "Raúl García Pierna",
+      "pcs_id": "Raúl_García_Pierna"
+     }
     ]
    }
   },
@@ -4760,6 +5646,58 @@
       "nom": "Tobias Johannessen",
       "pcs_id": ""
      }
+    ],
+    "jeunes": [
+     {
+      "rank": 1,
+      "nom": "Isaac del Toro",
+      "pcs_id": "Isaac_del_Toro"
+     },
+     {
+      "rank": 2,
+      "nom": "Paul Seixas",
+      "pcs_id": "Paul_Seixas"
+     },
+     {
+      "rank": 3,
+      "nom": "Juan Ayuso",
+      "pcs_id": "Juan_Ayuso"
+     },
+     {
+      "rank": 4,
+      "nom": "Lenny Martinez",
+      "pcs_id": "Lenny_Martinez_(cyclist)"
+     },
+     {
+      "rank": 5,
+      "nom": "Davide Piganzoli",
+      "pcs_id": "Davide_Piganzoli"
+     },
+     {
+      "rank": 6,
+      "nom": "Quinn Simmons",
+      "pcs_id": "Quinn_Simmons"
+     },
+     {
+      "rank": 7,
+      "nom": "Pablo Castrillo",
+      "pcs_id": "Pablo_Castrillo"
+     },
+     {
+      "rank": 8,
+      "nom": "Raúl García Pierna",
+      "pcs_id": "Raúl_García_Pierna"
+     },
+     {
+      "rank": 9,
+      "nom": "Kévin Vauquelin",
+      "pcs_id": "Kévin_Vauquelin"
+     },
+     {
+      "rank": 10,
+      "nom": "Matthew Riccitello",
+      "pcs_id": "Matthew_Riccitello"
+     }
     ]
    }
   },
@@ -5013,6 +5951,58 @@
       "rank": 10,
       "nom": "Tom Pidcock",
       "pcs_id": "Tom_Pidcock"
+     }
+    ],
+    "jeunes": [
+     {
+      "rank": 1,
+      "nom": "Isaac del Toro",
+      "pcs_id": "Isaac_del_Toro"
+     },
+     {
+      "rank": 2,
+      "nom": "Paul Seixas",
+      "pcs_id": "Paul_Seixas"
+     },
+     {
+      "rank": 3,
+      "nom": "Lenny Martinez",
+      "pcs_id": "Lenny_Martinez_(cyclist)"
+     },
+     {
+      "rank": 4,
+      "nom": "Juan Ayuso",
+      "pcs_id": "Juan_Ayuso"
+     },
+     {
+      "rank": 5,
+      "nom": "Davide Piganzoli",
+      "pcs_id": "Davide_Piganzoli"
+     },
+     {
+      "rank": 6,
+      "nom": "Quinn Simmons",
+      "pcs_id": "Quinn_Simmons"
+     },
+     {
+      "rank": 7,
+      "nom": "Pablo Castrillo",
+      "pcs_id": "Pablo_Castrillo"
+     },
+     {
+      "rank": 8,
+      "nom": "Matthew Riccitello",
+      "pcs_id": "Matthew_Riccitello"
+     },
+     {
+      "rank": 9,
+      "nom": "Raúl García Pierna",
+      "pcs_id": "Raúl_García_Pierna"
+     },
+     {
+      "rank": 10,
+      "nom": "Kévin Vauquelin",
+      "pcs_id": "Kévin_Vauquelin"
      }
     ]
    }
@@ -5298,6 +6288,58 @@
       "nom": "Jai Hindley",
       "pcs_id": "Jai_Hindley"
      }
+    ],
+    "jeunes": [
+     {
+      "rank": 1,
+      "nom": "Isaac del Toro",
+      "pcs_id": "Isaac_del_Toro"
+     },
+     {
+      "rank": 2,
+      "nom": "Paul Seixas",
+      "pcs_id": "Paul_Seixas"
+     },
+     {
+      "rank": 3,
+      "nom": "Lenny Martinez",
+      "pcs_id": "Lenny_Martinez_(cyclist)"
+     },
+     {
+      "rank": 4,
+      "nom": "Juan Ayuso",
+      "pcs_id": "Juan_Ayuso"
+     },
+     {
+      "rank": 5,
+      "nom": "Davide Piganzoli",
+      "pcs_id": "Davide_Piganzoli"
+     },
+     {
+      "rank": 6,
+      "nom": "Quinn Simmons",
+      "pcs_id": "Quinn_Simmons"
+     },
+     {
+      "rank": 7,
+      "nom": "Matthew Riccitello",
+      "pcs_id": "Matthew_Riccitello"
+     },
+     {
+      "rank": 8,
+      "nom": "Pablo Castrillo",
+      "pcs_id": "Pablo_Castrillo"
+     },
+     {
+      "rank": 9,
+      "nom": "Raúl García Pierna",
+      "pcs_id": "Raúl_García_Pierna"
+     },
+     {
+      "rank": 10,
+      "nom": "Kévin Vauquelin",
+      "pcs_id": "Kévin_Vauquelin"
+     }
     ]
    }
   },
@@ -5576,6 +6618,58 @@
       "rank": 10,
       "nom": "Jai Hindley",
       "pcs_id": "Jai_Hindley"
+     }
+    ],
+    "jeunes": [
+     {
+      "rank": 1,
+      "nom": "Isaac del Toro",
+      "pcs_id": "Isaac_del_Toro"
+     },
+     {
+      "rank": 2,
+      "nom": "Paul Seixas",
+      "pcs_id": "Paul_Seixas"
+     },
+     {
+      "rank": 3,
+      "nom": "Lenny Martinez",
+      "pcs_id": "Lenny_Martinez_(cyclist)"
+     },
+     {
+      "rank": 4,
+      "nom": "Juan Ayuso",
+      "pcs_id": "Juan_Ayuso"
+     },
+     {
+      "rank": 5,
+      "nom": "Davide Piganzoli",
+      "pcs_id": "Davide_Piganzoli"
+     },
+     {
+      "rank": 6,
+      "nom": "Quinn Simmons",
+      "pcs_id": "Quinn_Simmons"
+     },
+     {
+      "rank": 7,
+      "nom": "Matthew Riccitello",
+      "pcs_id": "Matthew_Riccitello"
+     },
+     {
+      "rank": 8,
+      "nom": "Pablo Castrillo",
+      "pcs_id": "Pablo_Castrillo"
+     },
+     {
+      "rank": 9,
+      "nom": "Raúl García Pierna",
+      "pcs_id": "Raúl_García_Pierna"
+     },
+     {
+      "rank": 10,
+      "nom": "Kévin Vauquelin",
+      "pcs_id": "Kévin_Vauquelin"
      }
     ]
    }

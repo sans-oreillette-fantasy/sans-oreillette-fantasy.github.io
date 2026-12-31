@@ -2003,7 +2003,7 @@
    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
   },
   {
-   "pcs_id": "David_de_la_Cruz",
+   "pcs_id": "",
    "nom": "David de la Cruz",
    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
   },
@@ -2013,7 +2013,7 @@
    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Abel_Balderstone",
    "nom": "Abel Balderstone",
    "equipe": "Caja Rural–Seguros RGA"
   },
@@ -2023,7 +2023,7 @@
    "equipe": "Caja Rural–Seguros RGA"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Sebastian_Berwick",
    "nom": "Sebastian Berwick",
    "equipe": "Caja Rural–Seguros RGA"
   },
@@ -2063,7 +2063,7 @@
    "equipe": "Equipo Kern Pharma"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Jorge_Gutiérrez_(cyclist)",
    "nom": "Jorge Gutiérrez",
    "equipe": "Equipo Kern Pharma"
   },
@@ -2095,84 +2095,84 @@
   {
    "pcs_id": "",
    "nom": "Jon Agirre",
-   "equipe": "Euskaltel-Euskadi"
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Mikel_Bizkarra",
    "nom": "Mikel Bizkarra",
-   "equipe": "Euskaltel-Euskadi"
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
    "pcs_id": "",
    "nom": "Yago Aguirre",
-   "equipe": "Euskaltel-Euskadi"
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
    "pcs_id": "",
    "nom": "Jokin Murguialday",
-   "equipe": "Euskaltel-Euskadi"
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
    "pcs_id": "",
-   "nom": "Samuel Fernández Heres",
-   "equipe": "Euskaltel-Euskadi"
+   "nom": "Samuel Fernández",
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
    "pcs_id": "",
    "nom": "Danny van der Tuuk",
-   "equipe": "Euskaltel-Euskadi",
+   "equipe": "Caja Rural–Seguros RGA",
    "out": 3
   },
   {
    "pcs_id": "",
    "nom": "Unai Aznar",
-   "equipe": "Euskaltel-Euskadi",
+   "equipe": "Caja Rural–Seguros RGA",
    "out": 8
   },
   {
    "pcs_id": "",
    "nom": "Sergio Chumil",
-   "equipe": "Burgos-Burpellet-BH",
+   "equipe": "Burgos Burpellet BH",
    "out": 7
   },
   {
-   "pcs_id": "",
+   "pcs_id": "José_Manuel_Díaz_(cyclist)",
    "nom": "José Manuel Díaz",
-   "equipe": "Burgos-Burpellet-BH"
+   "equipe": "Burgos Burpellet BH"
   },
   {
    "pcs_id": "",
    "nom": "Merhawi Kudus",
-   "equipe": "Burgos-Burpellet-BH"
+   "equipe": "Burgos Burpellet BH"
   },
   {
    "pcs_id": "",
    "nom": "Jesús Herrada",
-   "equipe": "Burgos-Burpellet-BH"
+   "equipe": "Burgos Burpellet BH"
   },
   {
    "pcs_id": "",
    "nom": "José Luis Faura",
-   "equipe": "Burgos-Burpellet-BH"
+   "equipe": "Burgos Burpellet BH"
   },
   {
    "pcs_id": "",
    "nom": "Mario Aparicio",
-   "equipe": "Burgos-Burpellet-BH"
+   "equipe": "Burgos Burpellet BH"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Josh_Burnett",
    "nom": "Josh Burnett",
-   "equipe": "Burgos-Burpellet-BH"
+   "equipe": "Burgos Burpellet BH"
   },
   {
    "pcs_id": "",
    "nom": "Directeur sportif : Jesús Ezquerra, Damien Garcia",
-   "equipe": "Burgos-Burpellet-BH"
+   "equipe": "Burgos Burpellet BH"
   },
   {
-   "pcs_id": "",
-   "nom": "Stefan de Bod",
+   "pcs_id": "Stefan_De_Bod",
+   "nom": "Stefan De Bod",
    "equipe": "Modern Adventure Pro Cycling"
   },
   {
@@ -2187,7 +2187,7 @@
    "out": 3
   },
   {
-   "pcs_id": "Mark_Stewart_(cyclist)",
+   "pcs_id": "",
    "nom": "Mark Stewart",
    "equipe": "Modern Adventure Pro Cycling"
   },

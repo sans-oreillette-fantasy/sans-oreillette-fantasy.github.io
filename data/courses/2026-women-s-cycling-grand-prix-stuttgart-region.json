@@ -6,61 +6,61 @@
  "result": [
   {
    "rank": 1,
-   "nom": "1",
+   "nom": "Dominika Włodarczyk",
    "equipe": "UAE Team L'IMAD",
-   "pcs_id": ""
+   "pcs_id": "Dominika_Włodarczyk"
   },
   {
    "rank": 2,
-   "nom": "2",
+   "nom": "Elisa Balsamo",
    "equipe": "Lidl-Trek",
    "pcs_id": ""
   },
   {
    "rank": 3,
-   "nom": "3",
+   "nom": "Sandrine Tas",
    "equipe": "Lotto-Intermarché Ladies",
    "pcs_id": ""
   },
   {
    "rank": 4,
-   "nom": "4",
+   "nom": "Franziska Koch",
    "equipe": "FDJ United-Suez",
-   "pcs_id": ""
+   "pcs_id": "Franziska_Koch_(cyclist)"
   },
   {
    "rank": 5,
-   "nom": "5",
+   "nom": "Eleonora Gasparrini",
    "equipe": "UAE Team L'IMAD",
    "pcs_id": ""
   },
   {
    "rank": 6,
-   "nom": "6",
+   "nom": "Caroline Andersson",
    "equipe": "Liv AlUla Jayco",
    "pcs_id": ""
   },
   {
    "rank": 7,
-   "nom": "7",
+   "nom": "Chiara Consonni",
    "equipe": "Canyon//SRAM",
    "pcs_id": ""
   },
   {
    "rank": 8,
-   "nom": "8",
+   "nom": "Karlijn Swinkels",
    "equipe": "UAE Team L'IMAD",
-   "pcs_id": ""
+   "pcs_id": "Karlijn_Swinkels"
   },
   {
    "rank": 9,
-   "nom": "9",
+   "nom": "Flora Perkins",
    "equipe": "Fenix-Premier Tech",
    "pcs_id": ""
   },
   {
    "rank": 10,
-   "nom": "10",
+   "nom": "Liane Lippert",
    "equipe": "Movistar Team",
    "pcs_id": ""
   }
@@ -69,67 +69,67 @@
   {
    "pcs_id": "",
    "nom": "Eleonora Gasparrini",
-   "equipe": "UAE Team L'IMAD"
+   "equipe": "UAE Team"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Karlijn_Swinkels",
    "nom": "Karlijn Swinkels",
-   "equipe": "UAE Team L'IMAD"
+   "equipe": "UAE Team"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Dominika_Włodarczyk",
    "nom": "Dominika Włodarczyk",
-   "equipe": "UAE Team L'IMAD"
+   "equipe": "UAE Team"
   },
   {
    "pcs_id": "",
    "nom": "Alena Amialiusik",
-   "equipe": "UAE Team L'IMAD"
+   "equipe": "UAE Team"
   },
   {
    "pcs_id": "",
    "nom": "Greta Marturano",
-   "equipe": "UAE Team L'IMAD"
+   "equipe": "UAE Team"
   },
   {
    "pcs_id": "",
    "nom": "FDJ United-Suez",
-   "equipe": "UAE Team L'IMAD"
+   "equipe": "UAE Team"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Franziska_Koch_(cyclist)",
    "nom": "Franziska Koch",
-   "equipe": "FDJ United-Suez"
+   "equipe": "FDJ United–Suez"
   },
   {
    "pcs_id": "",
    "nom": "Sofia Bertizzolo",
-   "equipe": "FDJ United-Suez"
+   "equipe": "FDJ United–Suez"
   },
   {
    "pcs_id": "",
    "nom": "Vittoria Guazzini",
-   "equipe": "FDJ United-Suez"
+   "equipe": "FDJ United–Suez"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Amber_Kraak",
    "nom": "Amber Kraak",
-   "equipe": "FDJ United-Suez"
+   "equipe": "FDJ United–Suez"
   },
   {
    "pcs_id": "",
    "nom": "Marie Le Net",
-   "equipe": "FDJ United-Suez"
+   "equipe": "FDJ United–Suez"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Ally_Wollaston",
    "nom": "Ally Wollaston",
-   "equipe": "FDJ United-Suez"
+   "equipe": "FDJ United–Suez"
   },
   {
    "pcs_id": "",
    "nom": "Lidl-Trek",
-   "equipe": "FDJ United-Suez"
+   "equipe": "FDJ United–Suez"
   },
   {
    "pcs_id": "",
@@ -189,37 +189,37 @@
   {
    "pcs_id": "",
    "nom": "Anastasiya Kolesava",
-   "equipe": "Canyon//SRAM"
+   "equipe": "Canyon//SRAM zondacrypto"
   },
   {
    "pcs_id": "",
    "nom": "Cecilie Uttrup Ludwig",
-   "equipe": "Canyon//SRAM"
+   "equipe": "Canyon//SRAM zondacrypto"
   },
   {
    "pcs_id": "",
    "nom": "Soraya Paladin",
-   "equipe": "Canyon//SRAM"
+   "equipe": "Canyon//SRAM zondacrypto"
   },
   {
    "pcs_id": "",
    "nom": "Chiara Consonni",
-   "equipe": "Canyon//SRAM"
+   "equipe": "Canyon//SRAM zondacrypto"
   },
   {
    "pcs_id": "",
-   "nom": "Agnieszka Skalniak-Sójka",
-   "equipe": "Canyon//SRAM"
+   "nom": "Agnieszka Skalniak",
+   "equipe": "Canyon//SRAM zondacrypto"
   },
   {
    "pcs_id": "",
    "nom": "Justyna Czapla",
-   "equipe": "Canyon//SRAM"
+   "equipe": "Canyon//SRAM zondacrypto"
   },
   {
    "pcs_id": "",
    "nom": "Movistar Team",
-   "equipe": "Canyon//SRAM"
+   "equipe": "Canyon//SRAM zondacrypto"
   },
   {
    "pcs_id": "",
@@ -227,7 +227,7 @@
    "equipe": "Movistar Team"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Carys_Lloyd",
    "nom": "Carys Lloyd",
    "equipe": "Movistar Team"
   },
@@ -248,7 +248,7 @@
   },
   {
    "pcs_id": "",
-   "nom": "Lucía Ruiz Pérez",
+   "nom": "Laura Ruiz Pérez",
    "equipe": "Movistar Team"
   },
   {
@@ -378,7 +378,7 @@
   },
   {
    "pcs_id": "",
-   "nom": "VIF Cycling Team",
+   "nom": "VolkerWessels Cycling Team",
    "equipe": "Nexetis"
   },
   {
@@ -418,7 +418,7 @@
   },
   {
    "pcs_id": "",
-   "nom": "Maira Jasch",
+   "nom": "Maira Susann Jasch",
    "equipe": "REMBE® rad-net women"
   },
   {

@@ -1089,7 +1089,7 @@
    "equipe": "NSN Cycling Team"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Abel_Balderstone",
    "nom": "Abel Balderstone",
    "equipe": "Caja Rural–Seguros RGA"
   },
@@ -1104,7 +1104,7 @@
    "equipe": "Caja Rural–Seguros RGA"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Iúri_Leitão",
    "nom": "Iúri Leitão",
    "equipe": "Caja Rural–Seguros RGA",
    "out": 2
@@ -1125,7 +1125,7 @@
    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
   },
   {
-   "pcs_id": "Emmanuel_Houcou",
+   "pcs_id": "",
    "nom": "Emmanuel Houcou",
    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
   },
@@ -1135,7 +1135,7 @@
    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
   },
   {
-   "pcs_id": "Nicolò_Parisini",
+   "pcs_id": "",
    "nom": "Nicolò Parisini",
    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
   },
@@ -1191,12 +1191,12 @@
    "equipe": "MBH Bank CSB Telecom Fort"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Alessandro_Fancellu",
    "nom": "Alessandro Fancellu",
    "equipe": "MBH Bank CSB Telecom Fort"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Christian_Bagatin",
    "nom": "Christian Bagatin",
    "equipe": "MBH Bank CSB Telecom Fort",
    "out": 3
@@ -1237,7 +1237,7 @@
    "equipe": "Team Flanders-Baloise"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Jamie_Meehan",
    "nom": "Jamie Meehan",
    "equipe": "Cofidis"
   },
@@ -1257,7 +1257,7 @@
    "equipe": "Cofidis"
   },
   {
-   "pcs_id": "Sergio_Samitier",
+   "pcs_id": "",
    "nom": "Sergio Samitier",
    "equipe": "Cofidis"
   },
@@ -1277,8 +1277,8 @@
    "equipe": "Modern Adventure Pro Cycling"
   },
   {
-   "pcs_id": "",
-   "nom": "Stefan de Bod",
+   "pcs_id": "Stefan_De_Bod",
+   "nom": "Stefan De Bod",
    "equipe": "Modern Adventure Pro Cycling"
   },
   {
@@ -1288,7 +1288,7 @@
    "out": 4
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Ben_Oliver_(cyclist)",
    "nom": "Ben Oliver",
    "equipe": "Modern Adventure Pro Cycling"
   },

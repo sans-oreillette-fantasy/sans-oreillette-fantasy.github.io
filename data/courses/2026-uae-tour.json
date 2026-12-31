@@ -1521,8 +1521,8 @@
    "equipe": "Lotto–Intermarché"
   },
   {
-   "pcs_id": "",
-   "nom": "Stefan de Bod",
+   "pcs_id": "Stefan_De_Bod",
+   "nom": "Stefan De Bod",
    "equipe": "Modern Adventure Pro Cycling"
   },
   {
@@ -1551,7 +1551,7 @@
    "equipe": "Modern Adventure Pro Cycling"
   },
   {
-   "pcs_id": "Mark_Stewart_(cyclist)",
+   "pcs_id": "",
    "nom": "Mark Stewart",
    "equipe": "Modern Adventure Pro Cycling"
   },
@@ -1648,7 +1648,7 @@
    "out": 7
   },
   {
-   "pcs_id": "Emmanuel_Houcou",
+   "pcs_id": "",
    "nom": "Emmanuel Houcou",
    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
   },
@@ -1658,7 +1658,7 @@
    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
   },
   {
-   "pcs_id": "Nicolò_Parisini",
+   "pcs_id": "",
    "nom": "Nicolò Parisini",
    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
   },
@@ -1849,7 +1849,7 @@
    "equipe": "Tudor Pro Cycling Team"
   },
   {
-   "pcs_id": "Sebastian_Kolze_Changizi",
+   "pcs_id": "",
    "nom": "Sebastian Kolze Changizi",
    "equipe": "Tudor Pro Cycling Team"
   },
@@ -1884,8 +1884,8 @@
    "equipe": "UAE Team Emirates XRG"
   },
   {
-   "pcs_id": "Sebastián_Molano",
-   "nom": "Sebastián Molano",
+   "pcs_id": "Juan_Sebastián_Molano",
+   "nom": "Juan Sebastián Molano",
    "equipe": "UAE Team Emirates XRG"
   },
   {

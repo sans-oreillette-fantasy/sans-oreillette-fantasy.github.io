@@ -148,6 +148,60 @@
      "pcs_id": "Alex_Baudin",
      "nom": "Alex Baudin"
     }
+   },
+   "annexes": {
+    "jeunes": [
+     {
+      "rank": 1,
+      "nom": "Juan Ayuso",
+      "pcs_id": "Juan_Ayuso"
+     },
+     {
+      "rank": 2,
+      "nom": "Isaac del Toro",
+      "pcs_id": "Isaac_del_Toro"
+     },
+     {
+      "rank": 3,
+      "nom": "Davide Piganzoli",
+      "pcs_id": "Davide_Piganzoli"
+     },
+     {
+      "rank": 4,
+      "nom": "Paul Seixas",
+      "pcs_id": "Paul_Seixas"
+     },
+     {
+      "rank": 5,
+      "nom": "Romain Grégoire",
+      "pcs_id": "Romain_Grégoire"
+     },
+     {
+      "rank": 6,
+      "nom": "Antonio Tiberi",
+      "pcs_id": "Antonio_Tiberi"
+     },
+     {
+      "rank": 7,
+      "nom": "Matthew Riccitello",
+      "pcs_id": "Matthew_Riccitello"
+     },
+     {
+      "rank": 8,
+      "nom": "Lenny Martinez",
+      "pcs_id": "Lenny_Martinez_(cyclist)"
+     },
+     {
+      "rank": 9,
+      "nom": "Alex Baudin",
+      "pcs_id": "Alex_Baudin"
+     },
+     {
+      "rank": 10,
+      "nom": "Mathias Vacek",
+      "pcs_id": "Mathias_Vacek"
+     }
+    ]
    }
   },
   "2": {
@@ -1948,7 +2002,7 @@
    "equipe": "Team TotalEnergies"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Mathis_Le_Berre",
    "nom": "Mathis Le Berre",
    "equipe": "Team TotalEnergies"
   },
@@ -1994,7 +2048,7 @@
    "equipe": "Caja Rural–Seguros RGA"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Gorka_Sorarrain",
    "nom": "Gorka Sorarrain",
    "equipe": "Caja Rural–Seguros RGA",
    "out": 3
@@ -2089,19 +2143,19 @@
    "equipe": "Cofidis"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Emanuel_Buchmann",
    "nom": "Emanuel Buchmann",
    "equipe": "Cofidis",
    "out": 7
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Valentin_Ferron",
    "nom": "Valentin Ferron",
    "equipe": "Cofidis",
    "out": 9
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Sam_Maisonobe",
    "nom": "Sam Maisonobe",
    "equipe": "Cofidis"
   },
@@ -2112,7 +2166,7 @@
    "out": 7
   },
   {
-   "pcs_id": "Sergio_Samitier",
+   "pcs_id": "",
    "nom": "Sergio Samitier",
    "equipe": "Cofidis"
   },

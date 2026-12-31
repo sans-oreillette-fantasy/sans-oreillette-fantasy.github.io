@@ -571,61 +571,61 @@
   "pts": [
    {
     "rank": 1,
-    "nom": "1",
+    "nom": "Ally Wollaston",
     "equipe": "FDJ United-Suez",
-    "pcs_id": ""
+    "pcs_id": "Ally_Wollaston"
    },
    {
     "rank": 2,
-    "nom": "2",
+    "nom": "Noemi Rüegg",
     "equipe": "EF Education-Oatly",
-    "pcs_id": ""
+    "pcs_id": "Noemi_Rüegg"
    },
    {
     "rank": 3,
-    "nom": "3",
+    "nom": "Josie Nelson",
     "equipe": "Team Picnic PostNL",
-    "pcs_id": ""
+    "pcs_id": "Josie_Nelson"
    },
    {
     "rank": 4,
-    "nom": "4",
+    "nom": "Dominika Włodarczyk",
     "equipe": "UAE Team ADQ",
-    "pcs_id": ""
+    "pcs_id": "Dominika_Włodarczyk"
    },
    {
     "rank": 5,
-    "nom": "5",
+    "nom": "Mavi García",
     "equipe": "UAE Team ADQ",
     "pcs_id": ""
    },
    {
     "rank": 6,
-    "nom": "6",
+    "nom": "Paula Blasi",
     "equipe": "UAE Team ADQ",
     "pcs_id": ""
    },
    {
     "rank": 7,
-    "nom": "7",
+    "nom": "Sarah Van Dam",
     "equipe": "Team Visma | Lease a Bike",
-    "pcs_id": ""
+    "pcs_id": "Sarah_Van_Dam"
    },
    {
     "rank": 8,
-    "nom": "8",
+    "nom": "Nina Buysman",
     "equipe": "Human Powered Health",
     "pcs_id": ""
    },
    {
     "rank": 9,
-    "nom": "9",
+    "nom": "Femke Gerritse",
     "equipe": "Team SD Worx-Protime",
     "pcs_id": ""
    },
    {
     "rank": 10,
-    "nom": "10",
+    "nom": "Fien Van Eynde",
     "equipe": "Fenix-Premier Tech",
     "pcs_id": ""
    }

@@ -1460,12 +1460,12 @@
    "equipe": "Burgos Burpellet BH"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Abel_Balderstone",
    "nom": "Abel Balderstone",
    "equipe": "Caja Rural–Seguros RGA"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Sebastian_Berwick",
    "nom": "Sebastian Berwick",
    "equipe": "Caja Rural–Seguros RGA"
   },
@@ -1485,7 +1485,7 @@
    "equipe": "Caja Rural–Seguros RGA"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Gorka_Sorarrain",
    "nom": "Gorka Sorarrain",
    "equipe": "Caja Rural–Seguros RGA"
   },
@@ -1500,7 +1500,7 @@
    "equipe": "Caja Rural–Seguros RGA"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Ibon_Ruiz",
    "nom": "Ibon Ruiz",
    "equipe": "Equipo Kern Pharma"
   },
@@ -1536,85 +1536,85 @@
    "equipe": "Equipo Kern Pharma"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Paul_Hennequin",
    "nom": "Paul Hennequin",
-   "equipe": "Euskaltel-Euskadi"
+   "equipe": "Euskaltel–Euskadi"
   },
   {
    "pcs_id": "",
    "nom": "Xabier Isasa",
-   "equipe": "Euskaltel-Euskadi"
+   "equipe": "Euskaltel–Euskadi"
   },
   {
    "pcs_id": "",
    "nom": "Jokin Murguialday",
-   "equipe": "Euskaltel-Euskadi"
+   "equipe": "Euskaltel–Euskadi"
   },
   {
    "pcs_id": "",
    "nom": "Jon Agirre",
-   "equipe": "Euskaltel-Euskadi"
+   "equipe": "Euskaltel–Euskadi"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Mikel_Bizkarra",
    "nom": "Mikel Bizkarra",
-   "equipe": "Euskaltel-Euskadi"
+   "equipe": "Euskaltel–Euskadi"
   },
   {
    "pcs_id": "",
    "nom": "Iker Mintegi",
-   "equipe": "Euskaltel-Euskadi"
+   "equipe": "Euskaltel–Euskadi"
   },
   {
    "pcs_id": "",
    "nom": "Yago Aguirre",
-   "equipe": "Euskaltel-Euskadi"
+   "equipe": "Euskaltel–Euskadi"
   },
   {
    "pcs_id": "",
    "nom": "Team Flanders-Baloise",
-   "equipe": "Euskaltel-Euskadi"
+   "equipe": "Euskaltel–Euskadi"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Tom_Crabbe",
    "nom": "Tom Crabbe",
-   "equipe": "Team Flanders-Baloise"
+   "equipe": "Team Flanders–Baloise"
   },
   {
    "pcs_id": "",
    "nom": "Brem Deman",
-   "equipe": "Team Flanders-Baloise",
+   "equipe": "Team Flanders–Baloise",
    "out": 6
   },
   {
    "pcs_id": "",
    "nom": "Ferre Geeraerts",
-   "equipe": "Team Flanders-Baloise"
+   "equipe": "Team Flanders–Baloise"
   },
   {
    "pcs_id": "",
    "nom": "Jules Hesters",
-   "equipe": "Team Flanders-Baloise"
+   "equipe": "Team Flanders–Baloise"
   },
   {
    "pcs_id": "",
    "nom": "Senne Thonnon",
-   "equipe": "Team Flanders-Baloise"
+   "equipe": "Team Flanders–Baloise"
   },
   {
    "pcs_id": "",
    "nom": "Artuur Torney",
-   "equipe": "Team Flanders-Baloise"
+   "equipe": "Team Flanders–Baloise"
   },
   {
    "pcs_id": "",
    "nom": "Leander Van Hautegem",
-   "equipe": "Team Flanders-Baloise"
+   "equipe": "Team Flanders–Baloise"
   },
   {
    "pcs_id": "",
    "nom": "Team Novo Nordisk",
-   "equipe": "Team Flanders-Baloise"
+   "equipe": "Team Flanders–Baloise"
   },
   {
    "pcs_id": "",
@@ -1670,12 +1670,12 @@
    "equipe": "Team Polti VisitMalta"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Manuel_Peñalver",
    "nom": "Manuel Peñalver",
    "equipe": "Team Polti VisitMalta"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Fernando_Tercero",
    "nom": "Fernando Tercero",
    "equipe": "Team Polti VisitMalta",
    "out": 9
@@ -1702,7 +1702,7 @@
    "equipe": "Team Polti VisitMalta"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Kamiel_Bonneu",
    "nom": "Kamiel Bonneu",
    "equipe": "Solution Tech NIPPO Rali"
   },
@@ -1789,7 +1789,7 @@
   },
   {
    "pcs_id": "",
-   "nom": "Eivind Fougner",
+   "nom": "Eivind Broholt Fougner",
    "equipe": "Unibet Rose Rockets"
   },
   {
@@ -1869,7 +1869,7 @@
    "equipe": "Cofidis"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Emanuel_Buchmann",
    "nom": "Emanuel Buchmann",
    "equipe": "Cofidis"
   },
@@ -1879,7 +1879,7 @@
    "equipe": "Cofidis"
   },
   {
-   "pcs_id": "Sergio_Samitier",
+   "pcs_id": "",
    "nom": "Sergio Samitier",
    "equipe": "Cofidis"
   },
@@ -1890,7 +1890,7 @@
    "out": 9
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Christian_Bagatin",
    "nom": "Christian Bagatin",
    "equipe": "MBH Bank CSB Telecom Fort"
   },
@@ -1900,12 +1900,12 @@
    "equipe": "MBH Bank CSB Telecom Fort"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Alessandro_Fancellu",
    "nom": "Alessandro Fancellu",
    "equipe": "MBH Bank CSB Telecom Fort"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Marcin_Budziński_(cyclist)",
    "nom": "Marcin Budziński",
    "equipe": "MBH Bank CSB Telecom Fort"
   },
@@ -1951,7 +1951,7 @@
    "equipe": "Modern Adventure Pro Cycling"
   },
   {
-   "pcs_id": "Mark_Stewart_(cyclist)",
+   "pcs_id": "",
    "nom": "Mark Stewart",
    "equipe": "Modern Adventure Pro Cycling"
   },
@@ -2131,82 +2131,82 @@
   {
    "pcs_id": "",
    "nom": "Norbert Banaszek",
-   "equipe": "Poland"
+   "equipe": "ATT Investments"
   },
   {
    "pcs_id": "",
    "nom": "Piotr Pękala",
-   "equipe": "Poland"
+   "equipe": "ATT Investments"
   },
   {
-   "pcs_id": "Marceli_Bogusławski",
+   "pcs_id": "",
    "nom": "Marceli Bogusławski",
-   "equipe": "Poland"
+   "equipe": "ATT Investments"
   },
   {
    "pcs_id": "",
    "nom": "Tobiasz Pawlak",
-   "equipe": "Poland"
+   "equipe": "ATT Investments"
   },
   {
    "pcs_id": "",
    "nom": "Šimon Vaníček",
-   "equipe": "Poland"
+   "equipe": "ATT Investments"
   },
   {
    "pcs_id": "",
    "nom": "Dominik Neuman",
-   "equipe": "Poland"
+   "equipe": "ATT Investments"
   },
   {
    "pcs_id": "",
    "nom": "Michał Pomorski",
-   "equipe": "Poland"
+   "equipe": "ATT Investments"
   },
   {
    "pcs_id": "",
    "nom": "Tarteletto-Isorex",
-   "equipe": "Poland"
+   "equipe": "ATT Investments"
   },
   {
    "pcs_id": "",
    "nom": "Timothy Dupont",
-   "equipe": "Tarteletto-Isorex"
+   "equipe": "Tarteletto–Isorex"
   },
   {
    "pcs_id": "",
    "nom": "Gianni Marchand",
-   "equipe": "Tarteletto-Isorex"
+   "equipe": "Tarteletto–Isorex"
   },
   {
    "pcs_id": "",
    "nom": "Jonah Killy",
-   "equipe": "Tarteletto-Isorex"
+   "equipe": "Tarteletto–Isorex"
   },
   {
    "pcs_id": "",
    "nom": "Jelle Vermoote",
-   "equipe": "Tarteletto-Isorex"
+   "equipe": "Tarteletto–Isorex"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Lennert_Teugels",
    "nom": "Lennert Teugels",
-   "equipe": "Tarteletto-Isorex"
+   "equipe": "Tarteletto–Isorex"
   },
   {
    "pcs_id": "",
    "nom": "Zeno Moonen",
-   "equipe": "Tarteletto-Isorex"
+   "equipe": "Tarteletto–Isorex"
   },
   {
    "pcs_id": "",
    "nom": "Axandre Van Petegem",
-   "equipe": "Tarteletto-Isorex"
+   "equipe": "Tarteletto–Isorex"
   },
   {
    "pcs_id": "",
    "nom": "Notes et références",
-   "equipe": "Tarteletto-Isorex"
+   "equipe": "Tarteletto–Isorex"
   }
  ]
 }

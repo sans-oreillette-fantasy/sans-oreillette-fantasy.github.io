@@ -87,8 +87,8 @@
    "equipe": "Lidl–Trek"
   },
   {
-   "pcs_id": "Albert_Philipsen",
-   "nom": "Albert Philipsen",
+   "pcs_id": "Albert_Withen_Philipsen",
+   "nom": "Albert Withen Philipsen",
    "equipe": "Lidl–Trek"
   },
   {
@@ -342,8 +342,8 @@
    "equipe": "EF Education–EasyPost"
   },
   {
-   "pcs_id": "Mikkel_Frølich_Honoré",
-   "nom": "Mikkel Frølich Honoré",
+   "pcs_id": "Mikkel_Honoré",
+   "nom": "Mikkel Honoré",
    "equipe": "EF Education–EasyPost"
   },
   {
@@ -782,7 +782,7 @@
    "equipe": "Cofidis"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Sam_Maisonobe",
    "nom": "Sam Maisonobe",
    "equipe": "Cofidis"
   },
@@ -792,7 +792,7 @@
    "equipe": "Cofidis"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Dylan_Teuns",
    "nom": "Dylan Teuns",
    "equipe": "Cofidis"
   },
@@ -832,7 +832,7 @@
    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
   },
   {
-   "pcs_id": "Nicolò_Parisini",
+   "pcs_id": "",
    "nom": "Nicolò Parisini",
    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
   },
@@ -877,44 +877,44 @@
    "equipe": "Tudor Pro Cycling Team"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Fernando_Barceló",
    "nom": "Fernando Barceló",
-   "equipe": "Caja Rural-Seguros"
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
    "pcs_id": "",
    "nom": "Joan Bou",
-   "equipe": "Caja Rural-Seguros"
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
    "pcs_id": "",
    "nom": "Joseba López",
-   "equipe": "Caja Rural-Seguros"
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
    "pcs_id": "",
    "nom": "Alex Molenaar",
-   "equipe": "Caja Rural-Seguros"
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Joel_Nicolau",
    "nom": "Joel Nicolau",
-   "equipe": "Caja Rural-Seguros"
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
    "pcs_id": "",
    "nom": "Stefano Oldani",
-   "equipe": "Caja Rural-Seguros"
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Eduard_Prades",
    "nom": "Eduard Prades",
-   "equipe": "Caja Rural-Seguros"
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
    "pcs_id": "",
    "nom": "Directeur sportif : Rubén Martínez",
-   "equipe": "Caja Rural-Seguros"
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
    "pcs_id": "",
@@ -962,12 +962,12 @@
    "equipe": "Team TotalEnergies"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Thomas_Bonnet",
    "nom": "Thomas Bonnet",
    "equipe": "Team TotalEnergies"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Joris_Delbove",
    "nom": "Joris Delbove",
    "equipe": "Team TotalEnergies"
   },
@@ -982,7 +982,7 @@
    "equipe": "Team TotalEnergies"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Mathis_Le_Berre",
    "nom": "Mathis Le Berre",
    "equipe": "Team TotalEnergies"
   },
@@ -992,7 +992,7 @@
    "equipe": "Team TotalEnergies"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Cedrik_Bakke_Christophersen",
    "nom": "Cedrik Bakke Christophersen",
    "equipe": "Unibet Rose Rockets"
   },
@@ -1002,7 +1002,7 @@
    "equipe": "Unibet Rose Rockets"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Lander_Loockx",
    "nom": "Lander Loockx",
    "equipe": "Unibet Rose Rockets"
   },
@@ -1022,7 +1022,7 @@
    "equipe": "Unibet Rose Rockets"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Clément_Venturini",
    "nom": "Clément Venturini",
    "equipe": "Unibet Rose Rockets"
   }

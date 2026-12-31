@@ -197,12 +197,12 @@
    "equipe": "Bardiani–CSF 7 Saber"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Alex_Tolio",
    "nom": "Alex Tolio",
    "equipe": "Bardiani–CSF 7 Saber"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Filippo_Turconi",
    "nom": "Filippo Turconi",
    "equipe": "Bardiani–CSF 7 Saber"
   },
@@ -227,7 +227,7 @@
    "equipe": "Cofidis"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Sam_Maisonobe",
    "nom": "Sam Maisonobe",
    "equipe": "Cofidis"
   },
@@ -242,12 +242,12 @@
    "equipe": "Cofidis"
   },
   {
-   "pcs_id": "Sergio_Samitier",
+   "pcs_id": "",
    "nom": "Sergio Samitier",
    "equipe": "Cofidis"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Dylan_Teuns",
    "nom": "Dylan Teuns",
    "equipe": "Cofidis"
   },
@@ -447,44 +447,44 @@
    "equipe": "Lotto–Intermarché"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Alessandro_Fancellu",
    "nom": "Alessandro Fancellu",
-   "equipe": "XDS Astana Team"
+   "equipe": "MBH Bank CSB Telecom Fort"
   },
   {
    "pcs_id": "",
    "nom": "Márton Dina",
-   "equipe": "XDS Astana Team"
+   "equipe": "MBH Bank CSB Telecom Fort"
   },
   {
    "pcs_id": "Florian_Samuel_Kajamini",
    "nom": "Florian Samuel Kajamini",
-   "equipe": "XDS Astana Team"
+   "equipe": "MBH Bank CSB Telecom Fort"
   },
   {
    "pcs_id": "",
    "nom": "Fausto Masnada",
-   "equipe": "XDS Astana Team"
+   "equipe": "MBH Bank CSB Telecom Fort"
   },
   {
    "pcs_id": "",
    "nom": "Luca Cretti",
-   "equipe": "XDS Astana Team"
+   "equipe": "MBH Bank CSB Telecom Fort"
   },
   {
    "pcs_id": "",
    "nom": "Márk Valent",
-   "equipe": "XDS Astana Team"
+   "equipe": "MBH Bank CSB Telecom Fort"
   },
   {
    "pcs_id": "",
    "nom": "Alessandro Verre",
-   "equipe": "XDS Astana Team"
+   "equipe": "MBH Bank CSB Telecom Fort"
   },
   {
    "pcs_id": "",
    "nom": "Directeur sportif : Gianluca Valoti",
-   "equipe": "XDS Astana Team"
+   "equipe": "MBH Bank CSB Telecom Fort"
   },
   {
    "pcs_id": "Enric_Mas",
@@ -807,12 +807,12 @@
    "equipe": "Team Polti VisitMalta"
   },
   {
-   "pcs_id": "",
-   "nom": "Francisco Muñoz Llana",
+   "pcs_id": "Francisco_Muñoz_(cyclist)",
+   "nom": "Francisco Muñoz",
    "equipe": "Team Polti VisitMalta"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Thomas_Pesenti",
    "nom": "Thomas Pesenti",
    "equipe": "Team Polti VisitMalta"
   },
@@ -902,7 +902,7 @@
    "equipe": "Unibet Rose Rockets"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Cedrik_Bakke_Christophersen",
    "nom": "Cedrik Bakke Christophersen",
    "equipe": "Unibet Rose Rockets"
   },

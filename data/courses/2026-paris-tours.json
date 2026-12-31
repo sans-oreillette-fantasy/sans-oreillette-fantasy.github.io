@@ -72,7 +72,7 @@
    "equipe": "Tudor Pro Cycling Team"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Marco_Haller_(cyclist)",
    "nom": "Marco Haller",
    "equipe": "Tudor Pro Cycling Team"
   },
@@ -132,7 +132,7 @@
    "equipe": "Visma–Lease a Bike"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Elliot_Rowe",
    "nom": "Elliot Rowe",
    "equipe": "Visma–Lease a Bike"
   },
@@ -587,7 +587,7 @@
    "equipe": "Caja Rural–Seguros RGA"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Gorka_Sorarrain",
    "nom": "Gorka Sorarrain",
    "equipe": "Caja Rural–Seguros RGA"
   },
@@ -612,12 +612,12 @@
    "equipe": "Team TotalEnergies"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Florian_Dauphin",
    "nom": "Florian Dauphin",
    "equipe": "Team TotalEnergies"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Thomas_Gachignard",
    "nom": "Thomas Gachignard",
    "equipe": "Team TotalEnergies"
   },
@@ -642,7 +642,7 @@
    "equipe": "Team TotalEnergies"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Jenthe_Biermans",
    "nom": "Jenthe Biermans",
    "equipe": "Cofidis"
   },
@@ -657,7 +657,7 @@
    "equipe": "Cofidis"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Clément_Izquierdo",
    "nom": "Clément Izquierdo",
    "equipe": "Cofidis"
   },
@@ -682,7 +682,7 @@
    "equipe": "Cofidis"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Fred_Wright_(cyclist)",
    "nom": "Fred Wright",
    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
   },
@@ -707,7 +707,7 @@
    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
   },
   {
-   "pcs_id": "Emmanuel_Houcou",
+   "pcs_id": "",
    "nom": "Emmanuel Houcou",
    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
   },
@@ -732,12 +732,12 @@
    "equipe": "Unibet Rose Rockets"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Matyáš_Kopecký",
    "nom": "Matyáš Kopecký",
    "equipe": "Unibet Rose Rockets"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Lander_Loockx",
    "nom": "Lander Loockx",
    "equipe": "Unibet Rose Rockets"
   },
@@ -752,7 +752,7 @@
    "equipe": "Unibet Rose Rockets"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Ben_Oliver_(cyclist)",
    "nom": "Ben Oliver",
    "equipe": "Modern Adventure Pro Cycling"
   },
@@ -857,7 +857,7 @@
    "equipe": "CIC Pro Cycling Academy"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Axel_Mariault",
    "nom": "Axel Mariault",
    "equipe": "CIC Pro Cycling Academy"
   },
@@ -914,42 +914,42 @@
   {
    "pcs_id": "",
    "nom": "Maxime Jarnet",
-   "equipe": "Van Rysel-Roubaix"
+   "equipe": "Van Rysel–Roubaix"
   },
   {
    "pcs_id": "",
    "nom": "Daniel Årnes",
-   "equipe": "Van Rysel-Roubaix"
+   "equipe": "Van Rysel–Roubaix"
   },
   {
    "pcs_id": "",
    "nom": "Louis Hardouin",
-   "equipe": "Van Rysel-Roubaix"
+   "equipe": "Van Rysel–Roubaix"
   },
   {
    "pcs_id": "",
    "nom": "Joppe Heremans",
-   "equipe": "Van Rysel-Roubaix"
+   "equipe": "Van Rysel–Roubaix"
   },
   {
    "pcs_id": "",
    "nom": "Antoine Raugel",
-   "equipe": "Van Rysel-Roubaix"
+   "equipe": "Van Rysel–Roubaix"
   },
   {
    "pcs_id": "",
    "nom": "Arnaud Tendon",
-   "equipe": "Van Rysel-Roubaix"
+   "equipe": "Van Rysel–Roubaix"
   },
   {
    "pcs_id": "",
    "nom": "Killian Théot",
-   "equipe": "Van Rysel-Roubaix"
+   "equipe": "Van Rysel–Roubaix"
   },
   {
    "pcs_id": "",
    "nom": "Directeur sportif : Arnaud Molmy",
-   "equipe": "Van Rysel-Roubaix"
+   "equipe": "Van Rysel–Roubaix"
   },
   {
    "pcs_id": "",

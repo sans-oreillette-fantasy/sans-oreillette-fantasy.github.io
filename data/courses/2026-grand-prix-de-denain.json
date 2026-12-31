@@ -117,8 +117,8 @@
    "equipe": "UAE Team Emirates XRG"
   },
   {
-   "pcs_id": "Sebastián_Molano",
-   "nom": "Sebastián Molano",
+   "pcs_id": "Juan_Sebastián_Molano",
+   "nom": "Juan Sebastián Molano",
    "equipe": "UAE Team Emirates XRG"
   },
   {
@@ -302,8 +302,8 @@
    "equipe": "Groupama–FDJ United"
   },
   {
-   "pcs_id": "Albert_Philipsen",
-   "nom": "Albert Philipsen",
+   "pcs_id": "Albert_Withen_Philipsen",
+   "nom": "Albert Withen Philipsen",
    "equipe": "Lidl–Trek"
   },
   {
@@ -327,8 +327,8 @@
    "equipe": "Lidl–Trek"
   },
   {
-   "pcs_id": "",
-   "nom": "Héctor Álvarez Martínez",
+   "pcs_id": "Héctor_Álvarez_(cyclist)",
+   "nom": "Héctor Álvarez",
    "equipe": "Lidl–Trek"
   },
   {
@@ -377,7 +377,7 @@
    "equipe": "Lotto–Intermarché"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Davide_Donati_(cyclist)",
    "nom": "Davide Donati",
    "equipe": "Red Bull–Bora–Hansgrohe"
   },
@@ -452,7 +452,7 @@
    "equipe": "Caja Rural–Seguros RGA"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Iúri_Leitão",
    "nom": "Iúri Leitão",
    "equipe": "Caja Rural–Seguros RGA"
   },
@@ -472,7 +472,7 @@
    "equipe": "Caja Rural–Seguros RGA"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Gorka_Sorarrain",
    "nom": "Gorka Sorarrain",
    "equipe": "Caja Rural–Seguros RGA"
   },
@@ -487,7 +487,7 @@
    "equipe": "Caja Rural–Seguros RGA"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Jenthe_Biermans",
    "nom": "Jenthe Biermans",
    "equipe": "Cofidis"
   },
@@ -547,7 +547,7 @@
    "equipe": "Modern Adventure Pro Cycling"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Ben_Oliver_(cyclist)",
    "nom": "Ben Oliver",
    "equipe": "Modern Adventure Pro Cycling"
   },
@@ -557,7 +557,7 @@
    "equipe": "Modern Adventure Pro Cycling"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Fred_Wright_(cyclist)",
    "nom": "Fred Wright",
    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
   },
@@ -577,17 +577,17 @@
    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
   },
   {
-   "pcs_id": "Emmanuel_Houcou",
+   "pcs_id": "",
    "nom": "Emmanuel Houcou",
    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
   },
   {
-   "pcs_id": "Nicolò_Parisini",
+   "pcs_id": "",
    "nom": "Nicolò Parisini",
    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Brent_Van_Moer",
    "nom": "Brent Van Moer",
    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
   },
@@ -647,7 +647,7 @@
    "equipe": "Team TotalEnergies"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Thomas_Gachignard",
    "nom": "Thomas Gachignard",
    "equipe": "Team TotalEnergies"
   },
@@ -682,7 +682,7 @@
    "equipe": "Unibet Rose Rockets"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Matyáš_Kopecký",
    "nom": "Matyáš Kopecký",
    "equipe": "Unibet Rose Rockets"
   },
@@ -692,7 +692,7 @@
    "equipe": "Unibet Rose Rockets"
   },
   {
-   "pcs_id": "Niklas_Larsen",
+   "pcs_id": "",
    "nom": "Niklas Larsen",
    "equipe": "Unibet Rose Rockets"
   },
@@ -702,7 +702,7 @@
    "equipe": "Unibet Rose Rockets"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Tomáš_Kopecký_(cyclist)",
    "nom": "Tomáš Kopecký",
    "equipe": "Unibet Rose Rockets"
   },
@@ -829,37 +829,37 @@
   {
    "pcs_id": "",
    "nom": "Daniel Årnes",
-   "equipe": "Van Rysel-Roubaix"
+   "equipe": "Van Rysel–Roubaix"
   },
   {
    "pcs_id": "",
    "nom": "Kévin Avoine",
-   "equipe": "Van Rysel-Roubaix"
+   "equipe": "Van Rysel–Roubaix"
   },
   {
    "pcs_id": "",
    "nom": "Joppe Heremans",
-   "equipe": "Van Rysel-Roubaix"
+   "equipe": "Van Rysel–Roubaix"
   },
   {
    "pcs_id": "",
    "nom": "Maxime Jarnet",
-   "equipe": "Van Rysel-Roubaix"
+   "equipe": "Van Rysel–Roubaix"
   },
   {
    "pcs_id": "",
    "nom": "Joes Oosterlinck",
-   "equipe": "Van Rysel-Roubaix"
+   "equipe": "Van Rysel–Roubaix"
   },
   {
    "pcs_id": "",
    "nom": "Antoine Raugel",
-   "equipe": "Van Rysel-Roubaix"
+   "equipe": "Van Rysel–Roubaix"
   },
   {
    "pcs_id": "",
    "nom": "Killian Théot",
-   "equipe": "Van Rysel-Roubaix"
+   "equipe": "Van Rysel–Roubaix"
   }
  ]
 }

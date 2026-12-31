@@ -277,8 +277,8 @@
    "equipe": "EF Education–EasyPost"
   },
   {
-   "pcs_id": "Mikkel_Frølich_Honoré",
-   "nom": "Mikkel Frølich Honoré",
+   "pcs_id": "Mikkel_Honoré",
+   "nom": "Mikkel Honoré",
    "equipe": "EF Education–EasyPost"
   },
   {
@@ -652,8 +652,8 @@
    "equipe": "UAE Team Emirates XRG"
   },
   {
-   "pcs_id": "Sebastián_Molano",
-   "nom": "Sebastián Molano",
+   "pcs_id": "Juan_Sebastián_Molano",
+   "nom": "Juan Sebastián Molano",
    "equipe": "UAE Team Emirates XRG"
   },
   {
@@ -782,7 +782,7 @@
    "equipe": "Cofidis"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Dylan_Teuns",
    "nom": "Dylan Teuns",
    "equipe": "Cofidis"
   },
@@ -802,17 +802,17 @@
    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
   },
   {
-   "pcs_id": "Nicolò_Parisini",
+   "pcs_id": "",
    "nom": "Nicolò Parisini",
    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Brent_Van_Moer",
    "nom": "Brent Van Moer",
    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Fred_Wright_(cyclist)",
    "nom": "Fred Wright",
    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
   },
@@ -837,7 +837,7 @@
    "equipe": "Tudor Pro Cycling Team"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Marco_Haller_(cyclist)",
    "nom": "Marco Haller",
    "equipe": "Tudor Pro Cycling Team"
   },
@@ -847,7 +847,7 @@
    "equipe": "Tudor Pro Cycling Team"
   },
   {
-   "pcs_id": "Sebastian_Kolze_Changizi",
+   "pcs_id": "",
    "nom": "Sebastian Kolze Changizi",
    "equipe": "Tudor Pro Cycling Team"
   },
@@ -872,12 +872,12 @@
    "equipe": "Tudor Pro Cycling Team"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Clément_Alleno",
    "nom": "Clément Alleno",
    "equipe": "Burgos Burpellet BH"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Daniel_Cavia",
    "nom": "Daniel Cavia",
    "equipe": "Burgos Burpellet BH"
   },
@@ -887,8 +887,8 @@
    "equipe": "Burgos Burpellet BH"
   },
   {
-   "pcs_id": "",
-   "nom": "Eric Fagúndez",
+   "pcs_id": "Eric_Antonio_Fagúndez",
+   "nom": "Eric Antonio Fagúndez",
    "equipe": "Burgos Burpellet BH"
   },
   {
@@ -907,39 +907,39 @@
    "equipe": "Burgos Burpellet BH"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Tom_Crabbe",
    "nom": "Tom Crabbe",
-   "equipe": "Team Flanders-Baloise"
+   "equipe": "Team Flanders–Baloise"
   },
   {
    "pcs_id": "",
    "nom": "Brem Deman",
-   "equipe": "Team Flanders-Baloise"
+   "equipe": "Team Flanders–Baloise"
   },
   {
    "pcs_id": "",
    "nom": "Jules Hesters",
-   "equipe": "Team Flanders-Baloise"
+   "equipe": "Team Flanders–Baloise"
   },
   {
    "pcs_id": "",
    "nom": "Michiel Lambrecht",
-   "equipe": "Team Flanders-Baloise"
+   "equipe": "Team Flanders–Baloise"
   },
   {
    "pcs_id": "",
    "nom": "Ferre Geeraerts",
-   "equipe": "Team Flanders-Baloise"
+   "equipe": "Team Flanders–Baloise"
   },
   {
    "pcs_id": "",
    "nom": "Ward Vanhoof",
-   "equipe": "Team Flanders-Baloise"
+   "equipe": "Team Flanders–Baloise"
   },
   {
    "pcs_id": "",
    "nom": "Victor Vercouillie",
-   "equipe": "Team Flanders-Baloise"
+   "equipe": "Team Flanders–Baloise"
   },
   {
    "pcs_id": "Anthony_Turgis",
@@ -952,7 +952,7 @@
    "equipe": "Team TotalEnergies"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Florian_Dauphin",
    "nom": "Florian Dauphin",
    "equipe": "Team TotalEnergies"
   },
@@ -962,7 +962,7 @@
    "equipe": "Team TotalEnergies"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Thomas_Gachignard",
    "nom": "Thomas Gachignard",
    "equipe": "Team TotalEnergies"
   },
@@ -972,8 +972,8 @@
    "equipe": "Team TotalEnergies"
   },
   {
-   "pcs_id": "",
-   "nom": "Émilien Jeannière",
+   "pcs_id": "Emilien_Jeannière",
+   "nom": "Emilien Jeannière",
    "equipe": "Team TotalEnergies"
   },
   {
@@ -992,17 +992,17 @@
    "equipe": "Unibet Rose Rockets"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Matyáš_Kopecký",
    "nom": "Matyáš Kopecký",
    "equipe": "Unibet Rose Rockets"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Tomáš_Kopecký_(cyclist)",
    "nom": "Tomáš Kopecký",
    "equipe": "Unibet Rose Rockets"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Wessel_Mouris",
    "nom": "Wessel Mouris",
    "equipe": "Unibet Rose Rockets"
   },

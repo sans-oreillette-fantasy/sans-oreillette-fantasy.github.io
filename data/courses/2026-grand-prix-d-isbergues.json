@@ -6,63 +6,63 @@
  "result": [
   {
    "rank": 1,
-   "nom": "1",
+   "nom": "Olav Kooij",
    "equipe": "Decathlon CMA CGM Team",
-   "pcs_id": ""
+   "pcs_id": "Olav_Kooij"
   },
   {
    "rank": 2,
-   "nom": "2",
+   "nom": "Matteo Moschetti",
    "equipe": "Pinarello-Q36.5 Pro Cycling Team",
-   "pcs_id": ""
+   "pcs_id": "Matteo_Moschetti"
   },
   {
    "rank": 3,
-   "nom": "3",
+   "nom": "Arvid de Kleijn",
    "equipe": "Tudor Pro Cycling Team",
-   "pcs_id": ""
+   "pcs_id": "Arvid_de_Kleijn"
   },
   {
    "rank": 4,
-   "nom": "4",
+   "nom": "Jason Tesson",
    "equipe": "Team TotalEnergies",
-   "pcs_id": ""
+   "pcs_id": "Jason_Tesson"
   },
   {
    "rank": 5,
-   "nom": "5",
+   "nom": "Joren Bloem",
    "equipe": "Unibet Rose Rockets",
    "pcs_id": ""
   },
   {
    "rank": 6,
-   "nom": "6",
+   "nom": "Clément Russo",
    "equipe": "Groupama-FDJ United",
-   "pcs_id": ""
+   "pcs_id": "Clément_Russo"
   },
   {
    "rank": 7,
-   "nom": "7",
+   "nom": "Piet Allegaert",
    "equipe": "Cofidis",
    "pcs_id": ""
   },
   {
    "rank": 8,
-   "nom": "8",
+   "nom": "Killian Théot",
    "equipe": "Van Rysel-Roubaix",
    "pcs_id": ""
   },
   {
    "rank": 9,
-   "nom": "9",
+   "nom": "Alexis Renard",
    "equipe": "Cofidis",
-   "pcs_id": ""
+   "pcs_id": "Alexis_Renard"
   },
   {
    "rank": 10,
-   "nom": "10",
+   "nom": "Joshua Giddings",
    "equipe": "Lotto-Intermarché",
-   "pcs_id": ""
+   "pcs_id": "Joshua_Giddings_(cyclist)"
   }
  ],
  "startlist": []

@@ -5,20 +5,21 @@
   {
    "pcs_id": "Demi_Vollering",
    "nom": "Demi Vollering",
-   "equipe": "FDJ United–Suez",
+   "equipe": "FDJ United-Suez",
    "points": 3835,
    "cat": "GC"
   },
   {
    "pcs_id": "Lorena_Wiebes",
    "nom": "Lorena Wiebes",
-   "equipe": "Team SD Worx–Protime",
-   "points": 3014
+   "equipe": "Team SD Worx-Protime",
+   "points": 3014,
+   "cat": "Sprint"
   },
   {
    "pcs_id": "Katarzyna_Niewiadoma-Phinney",
    "nom": "Katarzyna Niewiadoma-Phinney",
-   "equipe": "Canyon//SRAM Zondacrypto",
+   "equipe": "Canyon//SRAM zondacrypto",
    "points": 2573,
    "cat": "GC"
   },
@@ -32,25 +33,27 @@
    "pcs_id": "",
    "nom": "Elisa Longo Borghini",
    "equipe": "UAE Team",
-   "points": 1780
+   "points": 1780,
+   "cat": "Polyvalent"
+  },
+  {
+   "pcs_id": "Karlijn_Swinkels",
+   "nom": "Karlijn Swinkels",
+   "equipe": "UAE Team ADQ",
+   "points": 1675
   },
   {
    "pcs_id": "",
    "nom": "Anna van der Breggen",
    "equipe": "Team SD Worx-Protime",
-   "points": 1655
+   "points": 1655,
+   "cat": "Polyvalent"
   },
   {
    "pcs_id": "",
    "nom": "Puck Pieterse",
    "equipe": "Fenix-Premier Tech",
    "points": 1643
-  },
-  {
-   "pcs_id": "Karlijn_Swinkels",
-   "nom": "Karlijn Swinkels",
-   "equipe": "UAE Team ADQ",
-   "points": 1500
   },
   {
    "pcs_id": "",
@@ -61,14 +64,21 @@
   {
    "pcs_id": "Noemi_Rüegg",
    "nom": "Noemi Rüegg",
-   "equipe": "EF Education–Oatly",
+   "equipe": "EF Education-Oatly",
    "points": 1360
   },
   {
    "pcs_id": "Franziska_Koch_(cyclist)",
    "nom": "Franziska Koch",
-   "equipe": "FDJ United–Suez",
-   "points": 1204
+   "equipe": "FDJ United-Suez",
+   "points": 1304
+  },
+  {
+   "pcs_id": "Dominika_Włodarczyk",
+   "nom": "Dominika Włodarczyk",
+   "equipe": "UAE Team ADQ",
+   "points": 1217,
+   "cat": "GC"
   },
   {
    "pcs_id": "",
@@ -84,22 +94,16 @@
   },
   {
    "pcs_id": "",
-   "nom": "Pauline Ferrand-Prévot",
-   "equipe": "Team Visma | Lease a Bike",
-   "points": 1034
+   "nom": "Elisa Balsamo",
+   "equipe": "Lidl-Trek",
+   "points": 1115
   },
   {
    "pcs_id": "",
-   "nom": "1",
-   "equipe": "Movistar Team",
-   "points": 1017
-  },
-  {
-   "pcs_id": "Dominika_Włodarczyk",
-   "nom": "Dominika Włodarczyk",
-   "equipe": "UAE Team ADQ",
-   "points": 1017,
-   "cat": "GC"
+   "nom": "Pauline Ferrand-Prévot",
+   "equipe": "Team Visma | Lease a Bike",
+   "points": 1034,
+   "cat": "Polyvalent"
   },
   {
    "pcs_id": "Lara_Gillespie",
@@ -129,13 +133,8 @@
    "pcs_id": "",
    "nom": "Antonia Niedermaier",
    "equipe": "Canyon//SRAM zondacrypto",
-   "points": 913
-  },
-  {
-   "pcs_id": "",
-   "nom": "Elisa Balsamo",
-   "equipe": "Lidl-Trek",
-   "points": 880
+   "points": 913,
+   "cat": "Polyvalent"
   },
   {
    "pcs_id": "",
@@ -145,9 +144,22 @@
   },
   {
    "pcs_id": "",
+   "nom": "Chiara Consonni",
+   "equipe": "Canyon//SRAM zondacrypto",
+   "points": 816,
+   "cat": "Sprint"
+  },
+  {
+   "pcs_id": "",
    "nom": "Cédrine Kerbaol",
    "equipe": "EF Education-Oatly",
    "points": 803
+  },
+  {
+   "pcs_id": "",
+   "nom": "Usoa Ostolaza",
+   "equipe": "Laboral Kutxa-Fundación Euskadi",
+   "points": 789
   },
   {
    "pcs_id": "",
@@ -163,33 +175,34 @@
   },
   {
    "pcs_id": "",
-   "nom": "Chiara Consonni",
-   "equipe": "Canyon//SRAM zondacrypto",
-   "points": 756
+   "nom": "Liane Lippert",
+   "equipe": "Movistar Team",
+   "points": 741
   },
   {
    "pcs_id": "",
    "nom": "Elise Chabbey",
    "equipe": "FDJ United-Suez",
-   "points": 740
+   "points": 740,
+   "cat": "Polyvalent"
   },
   {
    "pcs_id": "",
-   "nom": "Usoa Ostolaza",
-   "equipe": "Laboral Kutxa-Fundación Euskadi",
-   "points": 739
-  },
-  {
-   "pcs_id": "",
-   "nom": "2",
-   "equipe": "AG Insurance-Soudal Team",
-   "points": 720
+   "nom": "Eleonora Gasparrini",
+   "equipe": "UAE Team",
+   "points": 696
   },
   {
    "pcs_id": "Ally_Wollaston",
    "nom": "Ally Wollaston",
-   "equipe": "FDJ United–Suez",
+   "equipe": "FDJ United-Suez",
    "points": 680
+  },
+  {
+   "pcs_id": "",
+   "nom": "Juliette Berthet",
+   "equipe": "FDJ United-Suez",
+   "points": 675
   },
   {
    "pcs_id": "",
@@ -201,7 +214,14 @@
    "pcs_id": "",
    "nom": "Marianne Vos",
    "equipe": "Team Visma | Lease a Bike",
-   "points": 650
+   "points": 650,
+   "cat": "Polyvalent"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Shari Bossuyt",
+   "equipe": "AG Insurance-Soudal Team",
+   "points": 640
   },
   {
    "pcs_id": "",
@@ -225,19 +245,8 @@
    "pcs_id": "Nienke_Veenhoven",
    "nom": "Nienke Veenhoven",
    "equipe": "Visma–Lease a Bike",
-   "points": 621
-  },
-  {
-   "pcs_id": "",
-   "nom": "Juliette Berthet",
-   "equipe": "FDJ United-Suez",
-   "points": 605
-  },
-  {
-   "pcs_id": "",
-   "nom": "3",
-   "equipe": "Movistar Team",
-   "points": 594
+   "points": 621,
+   "cat": "Sprint"
   },
   {
    "pcs_id": "",
@@ -248,7 +257,7 @@
   {
    "pcs_id": "Josie_Nelson",
    "nom": "Josie Nelson",
-   "equipe": "Team Picnic–PostNL",
+   "equipe": "Team Picnic PostNL",
    "points": 529
   },
   {
@@ -259,27 +268,22 @@
   },
   {
    "pcs_id": "",
-   "nom": "Shari Bossuyt",
-   "equipe": "AG Insurance-Soudal Team",
-   "points": 490
-  },
-  {
-   "pcs_id": "",
-   "nom": "4",
-   "equipe": "UAE Team ADQ",
-   "points": 480
-  },
-  {
-   "pcs_id": "",
-   "nom": "Eleonora Gasparrini",
-   "equipe": "UAE Team",
-   "points": 446
-  },
-  {
-   "pcs_id": "",
-   "nom": "Liane Lippert",
+   "nom": "Cat Ferguson",
    "equipe": "Movistar Team",
-   "points": 446
+   "points": 485
+  },
+  {
+   "pcs_id": "",
+   "nom": "Riejanne Markus",
+   "equipe": "Lidl-Trek",
+   "points": 477,
+   "cat": "Polyvalent"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lauren Dickson",
+   "equipe": "FDJ United-Suez",
+   "points": 458
   },
   {
    "pcs_id": "",
@@ -289,33 +293,22 @@
   },
   {
    "pcs_id": "",
-   "nom": "Riejanne Markus",
-   "equipe": "Lidl-Trek",
-   "points": 442
-  },
-  {
-   "pcs_id": "",
    "nom": "Magdeleine Vallieres",
    "equipe": "EF Education-Oatly",
    "points": 432
   },
   {
    "pcs_id": "",
-   "nom": "Lauren Dickson",
-   "equipe": "FDJ United-Suez",
-   "points": 413
-  },
-  {
-   "pcs_id": "",
-   "nom": "5",
-   "equipe": "Lidl-Trek",
-   "points": 405
+   "nom": "Letizia Borghesi",
+   "equipe": "AG Insurance-Soudal Team",
+   "points": 419
   },
   {
    "pcs_id": "Carys_Lloyd",
    "nom": "Carys Lloyd",
    "equipe": "Movistar Team",
-   "points": 404
+   "points": 404,
+   "cat": "Polyvalent"
   },
   {
    "pcs_id": "",
@@ -325,9 +318,9 @@
   },
   {
    "pcs_id": "",
-   "nom": "Cat Ferguson",
-   "equipe": "Movistar Team",
-   "points": 360
+   "nom": "Caroline Andersson",
+   "equipe": "Liv AlUla Jayco",
+   "points": 364
   },
   {
    "pcs_id": "",
@@ -340,12 +333,6 @@
    "nom": "Shirin van Anrooij",
    "equipe": "Lidl-Trek",
    "points": 336
-  },
-  {
-   "pcs_id": "",
-   "nom": "6",
-   "equipe": "Mayenne Monbana My Pie",
-   "points": 330
   },
   {
    "pcs_id": "",
@@ -378,22 +365,22 @@
    "points": 300
   },
   {
-   "pcs_id": "",
-   "nom": "Caroline Andersson",
-   "equipe": "Liv AlUla Jayco",
-   "points": 294
-  },
-  {
-   "pcs_id": "",
-   "nom": "7",
-   "equipe": "Human Powered Health",
-   "points": 285
-  },
-  {
    "pcs_id": "Kim_Le_Court",
    "nom": "Kim Le Court-Pienaar",
    "equipe": "AG Insurance–Soudal",
    "points": 285
+  },
+  {
+   "pcs_id": "",
+   "nom": "Célia Gery",
+   "equipe": "FDJ United-Suez",
+   "points": 281
+  },
+  {
+   "pcs_id": "",
+   "nom": "Femke Markus",
+   "equipe": "Team SD Worx-Protime",
+   "points": 280
   },
   {
    "pcs_id": "",
@@ -411,7 +398,8 @@
    "pcs_id": "",
    "nom": "Amanda Spratt",
    "equipe": "Lidl-Trek",
-   "points": 256
+   "points": 256,
+   "cat": "Polyvalent"
   },
   {
    "pcs_id": "",
@@ -421,15 +409,15 @@
   },
   {
    "pcs_id": "",
-   "nom": "8",
-   "equipe": "VolkerWessels Cycling Team",
-   "points": 240
-  },
-  {
-   "pcs_id": "",
    "nom": "Linda Zanetti",
    "equipe": "Uno-X Mobility",
    "points": 239
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sandrine Tas",
+   "equipe": "Lotto-Intermarché Ladies",
+   "points": 238
   },
   {
    "pcs_id": "",
@@ -450,18 +438,6 @@
    "points": 220
   },
   {
-   "pcs_id": "",
-   "nom": "Letizia Borghesi",
-   "equipe": "AG Insurance-Soudal Team",
-   "points": 219
-  },
-  {
-   "pcs_id": "",
-   "nom": "Célia Gery",
-   "equipe": "FDJ United-Suez",
-   "points": 211
-  },
-  {
    "pcs_id": "Ella_Wyllie",
    "nom": "Ella Wyllie",
    "equipe": "Liv AlUla Jayco",
@@ -475,9 +451,10 @@
   },
   {
    "pcs_id": "",
-   "nom": "9",
-   "equipe": "Human Powered Health",
-   "points": 195
+   "nom": "Femke Gerritse",
+   "equipe": "Team SD Worx-Protime",
+   "points": 185,
+   "cat": "Grimpeur"
   },
   {
    "pcs_id": "",
@@ -492,6 +469,33 @@
    "points": 180
   },
   {
+   "pcs_id": "",
+   "nom": "Marta Lach",
+   "equipe": "Team SD Worx-Protime",
+   "points": 180,
+   "cat": "Polyvalent"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lily Williams",
+   "equipe": "Human Powered Health",
+   "points": 179
+  },
+  {
+   "pcs_id": "",
+   "nom": "Amalie Dideriksen",
+   "equipe": "Cofidis",
+   "points": 170,
+   "cat": "Sprint"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Maëva Squiban",
+   "equipe": "UAE Team",
+   "points": 170,
+   "cat": "Polyvalent"
+  },
+  {
    "pcs_id": "Tang_Xin_(cyclist)",
    "nom": "Tang Xin",
    "equipe": "China",
@@ -501,13 +505,28 @@
    "pcs_id": "Nina_Buijsman",
    "nom": "Nina Buijsman",
    "equipe": "Human Powered Health",
-   "points": 169
+   "points": 169,
+   "cat": "Grimpeur"
   },
   {
    "pcs_id": "",
-   "nom": "10",
-   "equipe": "Lidl-Trek",
-   "points": 165
+   "nom": "Nadia Gontova",
+   "equipe": "Liv AlUla Jayco",
+   "points": 165,
+   "cat": "Grimpeur"
+  },
+  {
+   "pcs_id": "Millie_Couzens",
+   "nom": "Millie Couzens",
+   "equipe": "Fenix-Premier Tech",
+   "points": 163
+  },
+  {
+   "pcs_id": "",
+   "nom": "Jasmin Liechti",
+   "equipe": "Nexetis",
+   "points": 159,
+   "cat": "Rouleur"
   },
   {
    "pcs_id": "",
@@ -517,26 +536,21 @@
   },
   {
    "pcs_id": "",
-   "nom": "Amalie Dideriksen",
-   "equipe": "Cofidis",
-   "points": 145
-  },
-  {
-   "pcs_id": "Millie_Couzens",
-   "nom": "Millie Couzens",
-   "equipe": "Fenix–Premier Tech",
-   "points": 128
+   "nom": "Thalita de Jong",
+   "equipe": "Human Powered Health",
+   "points": 140
   },
   {
    "pcs_id": "",
    "nom": "Cecilie Uttrup Ludwig",
    "equipe": "Canyon//SRAM zondacrypto",
-   "points": 126
+   "points": 126,
+   "cat": "Polyvalent"
   },
   {
    "pcs_id": "Katrijn_De_Clercq",
    "nom": "Katrijn De Clercq",
-   "equipe": "Lotto–Intermarché Ladies",
+   "equipe": "Lotto-Intermarché Ladies",
    "points": 120
   },
   {
@@ -547,15 +561,23 @@
   },
   {
    "pcs_id": "",
+   "nom": "Lotte Claes",
+   "equipe": "Fenix-Premier Tech",
+   "points": 115
+  },
+  {
+   "pcs_id": "",
    "nom": "Lucinda Brand",
    "equipe": "Lidl-Trek",
-   "points": 108
+   "points": 108,
+   "cat": "Polyvalent"
   },
   {
    "pcs_id": "",
    "nom": "Arlenis Sierra",
    "equipe": "Movistar Team",
-   "points": 103
+   "points": 103,
+   "cat": "Polyvalent"
   },
   {
    "pcs_id": "Jarmila_Machacova",
@@ -566,20 +588,15 @@
   {
    "pcs_id": "Marjolein_van_'t_Geloof",
    "nom": "Marjolein van 't Geloof",
-   "equipe": "Laboral Kutxa–Fundación Euskadi",
-   "points": 100
+   "equipe": "Laboral Kutxa-Fundación Euskadi",
+   "points": 100,
+   "cat": "Puncheur"
   },
   {
    "pcs_id": "",
    "nom": "Valentina Cavallar",
    "equipe": "Team SD Worx-Protime",
    "points": 99
-  },
-  {
-   "pcs_id": "",
-   "nom": "Lily Williams",
-   "equipe": "Human Powered Health",
-   "points": 94
   },
   {
    "pcs_id": "",
@@ -595,15 +612,15 @@
   },
   {
    "pcs_id": "",
-   "nom": "Nienke Vinke",
-   "equipe": "Team SD Worx-Protime",
-   "points": 82
+   "nom": "Anna Henderson",
+   "equipe": "Lidl-Trek",
+   "points": 85
   },
   {
    "pcs_id": "",
-   "nom": "Femke Markus",
+   "nom": "Nienke Vinke",
    "equipe": "Team SD Worx-Protime",
-   "points": 80
+   "points": 82
   },
   {
    "pcs_id": "Henrietta_Colborne",
@@ -612,21 +629,9 @@
    "points": 80
   },
   {
-   "pcs_id": "",
-   "nom": "Lotte Claes",
-   "equipe": "Fenix-Premier Tech",
-   "points": 80
-  },
-  {
-   "pcs_id": "",
-   "nom": "Nadia Gontova",
-   "equipe": "Liv AlUla Jayco",
-   "points": 80
-  },
-  {
    "pcs_id": "Nina_Berton",
    "nom": "Nina Berton",
-   "equipe": "EF Education–Oatly",
+   "equipe": "EF Education-Oatly",
    "points": 80
   },
   {
@@ -637,15 +642,15 @@
   },
   {
    "pcs_id": "",
-   "nom": "Thalita de Jong",
-   "equipe": "Human Powered Health",
-   "points": 80
-  },
-  {
-   "pcs_id": "",
    "nom": "Ricarda Bauernfeind",
    "equipe": "Lidl-Trek",
    "points": 78
+  },
+  {
+   "pcs_id": "",
+   "nom": "Fien Van Eynde",
+   "equipe": "Fenix-Premier Tech",
+   "points": 76
   },
   {
    "pcs_id": "",
@@ -656,7 +661,7 @@
   {
    "pcs_id": "Alexandra_Volstad",
    "nom": "Alexandra Volstad",
-   "equipe": "EF Education–Oatly",
+   "equipe": "EF Education-Oatly",
    "points": 72
   },
   {
@@ -673,6 +678,18 @@
   },
   {
    "pcs_id": "",
+   "nom": "Marine Allione",
+   "equipe": "Mayenne Monbana My Pie",
+   "points": 70
+  },
+  {
+   "pcs_id": "",
+   "nom": "Nika Bobnar",
+   "equipe": "Nexetis",
+   "points": 70
+  },
+  {
+   "pcs_id": "",
    "nom": "Sigrid Ytterhus Haugset",
    "equipe": "Uno-X Mobility",
    "points": 70
@@ -680,7 +697,7 @@
   {
    "pcs_id": "Amber_Kraak",
    "nom": "Amber Kraak",
-   "equipe": "FDJ United–Suez",
+   "equipe": "FDJ United-Suez",
    "points": 68
   },
   {
@@ -691,15 +708,22 @@
   },
   {
    "pcs_id": "",
-   "nom": "Femke Gerritse",
-   "equipe": "Team SD Worx-Protime",
+   "nom": "Ema Comte",
+   "equipe": "Cofidis",
+   "points": 63
+  },
+  {
+   "pcs_id": "",
+   "nom": "Célia Le Mouel",
+   "equipe": "Ma Petite Entreprise",
    "points": 60
   },
   {
    "pcs_id": "",
    "nom": "Petra Stiasny",
    "equipe": "Human Powered Health",
-   "points": 60
+   "points": 60,
+   "cat": "Grimpeur"
   },
   {
    "pcs_id": "",
@@ -711,13 +735,15 @@
    "pcs_id": "",
    "nom": "Pfeiffer Georgi",
    "equipe": "Team Picnic PostNL",
-   "points": 55
+   "points": 55,
+   "cat": "Puncheur"
   },
   {
    "pcs_id": "",
    "nom": "Gladys Verhulst",
    "equipe": "AG Insurance-Soudal Team",
-   "points": 54
+   "points": 54,
+   "cat": "Puncheur"
   },
   {
    "pcs_id": "",
@@ -727,14 +753,56 @@
   },
   {
    "pcs_id": "",
-   "nom": "Maëva Squiban",
-   "equipe": "UAE Team",
-   "points": 45
+   "nom": "Alessia Vigilia",
+   "equipe": "Uno-X Mobility",
+   "points": 50
+  },
+  {
+   "pcs_id": "",
+   "nom": "Anne Knijnenburg",
+   "equipe": "VolkerWessels Cycling Team",
+   "points": 50
+  },
+  {
+   "pcs_id": "",
+   "nom": "Camilla Ranes Bye",
+   "equipe": "Minimax Cycling Team",
+   "points": 50
+  },
+  {
+   "pcs_id": "",
+   "nom": "Marion Borras",
+   "equipe": "Cofidis",
+   "points": 50
+  },
+  {
+   "pcs_id": "",
+   "nom": "Amandine Muller",
+   "equipe": "AG Insurance-Soudal Team",
+   "points": 40
   },
   {
    "pcs_id": "",
    "nom": "Babette van der Wolf",
    "equipe": "EF Education-Oatly",
+   "points": 40
+  },
+  {
+   "pcs_id": "",
+   "nom": "Clara Lundmark",
+   "equipe": "Minimax Cycling Team",
+   "points": 40
+  },
+  {
+   "pcs_id": "",
+   "nom": "Flora Perkins",
+   "equipe": "Fenix-Premier Tech",
+   "points": 40
+  },
+  {
+   "pcs_id": "",
+   "nom": "Marta Jaskulska",
+   "equipe": "Human Powered Health",
    "points": 40
   },
   {
@@ -745,9 +813,27 @@
   },
   {
    "pcs_id": "",
+   "nom": "Victoire Berteau",
+   "equipe": "Cofidis",
+   "points": 40
+  },
+  {
+   "pcs_id": "",
    "nom": "Ashleigh Moolman-Pasio",
    "equipe": "AG Insurance-Soudal Team",
    "points": 39
+  },
+  {
+   "pcs_id": "",
+   "nom": "Anne Dijkstra",
+   "equipe": "VolkerWessels Cycling Team",
+   "points": 35
+  },
+  {
+   "pcs_id": "",
+   "nom": "Lonneke Uneken",
+   "equipe": "VolkerWessels Cycling Team",
+   "points": 35
   },
   {
    "pcs_id": "Petra_Sevcikova",
@@ -763,8 +849,14 @@
   },
   {
    "pcs_id": "",
-   "nom": "Marta Lach",
-   "equipe": "Team SD Worx-Protime",
+   "nom": "Noémie Abgrall",
+   "equipe": "Ma Petite Entreprise",
+   "points": 30
+  },
+  {
+   "pcs_id": "",
+   "nom": "Sophie Marr",
+   "equipe": "Liv-AlUla-Jayco Women's Continental Team",
    "points": 30
   },
   {
@@ -782,7 +874,13 @@
   {
    "pcs_id": "Kate_Courtney_(cyclist)",
    "nom": "Kate Courtney",
-   "equipe": "FDJ United–Suez",
+   "equipe": "FDJ United-Suez",
+   "points": 25
+  },
+  {
+   "pcs_id": "",
+   "nom": "Laura Molenaar",
+   "equipe": "VolkerWessels Cycling Team",
    "points": 25
   },
   {
@@ -801,12 +899,13 @@
    "pcs_id": "",
    "nom": "Barbara Guarischi",
    "equipe": "Team SD Worx-Protime",
-   "points": 20
+   "points": 20,
+   "cat": "Sprint"
   },
   {
    "pcs_id": "",
-   "nom": "Jasmin Liechti",
-   "equipe": "Nexetis",
+   "nom": "Gwen Nothum",
+   "equipe": "Minimax Cycling Team",
    "points": 20
   },
   {
@@ -835,12 +934,6 @@
   },
   {
    "pcs_id": "",
-   "nom": "Fien Van Eynde",
-   "equipe": "Fenix-Premier Tech Development Team",
-   "points": 16
-  },
-  {
-   "pcs_id": "",
    "nom": "Silvia Zanardi",
    "equipe": "Human Powered Health",
    "points": 16
@@ -849,7 +942,8 @@
    "pcs_id": "",
    "nom": "Brodie Chapman",
    "equipe": "UAE Team",
-   "points": 15
+   "points": 15,
+   "cat": "Grimpeur"
   },
   {
    "pcs_id": "",
@@ -861,7 +955,8 @@
    "pcs_id": "",
    "nom": "Kristen Faulkner",
    "equipe": "EF Education-Oatly",
-   "points": 15
+   "points": 15,
+   "cat": "Rouleur"
   },
   {
    "pcs_id": "",
@@ -891,7 +986,8 @@
    "pcs_id": "",
    "nom": "Alexandra Manly",
    "equipe": "AG Insurance-Soudal Team",
-   "points": 10
+   "points": 10,
+   "cat": "Puncheur"
   },
   {
    "pcs_id": "",
@@ -903,7 +999,8 @@
    "pcs_id": "",
    "nom": "Lisa van Belle",
    "equipe": "Team SD Worx-Protime",
-   "points": 10
+   "points": 10,
+   "cat": "Sprint"
   },
   {
    "pcs_id": "",
@@ -939,7 +1036,8 @@
    "pcs_id": "",
    "nom": "Teuntje Beekhuis",
    "equipe": "Uno-X Mobility",
-   "points": 8
+   "points": 8,
+   "cat": "Polyvalent"
   },
   {
    "pcs_id": "",
@@ -951,13 +1049,15 @@
    "pcs_id": "",
    "nom": "Katrine Aalerud",
    "equipe": "Uno-X Mobility",
-   "points": 6
+   "points": 6,
+   "cat": "Grimpeur"
   },
   {
    "pcs_id": "",
    "nom": "Lauretta Hanson",
    "equipe": "Lidl-Trek",
-   "points": 6
+   "points": 6,
+   "cat": "Équipier"
   },
   {
    "pcs_id": "",
@@ -973,6 +1073,19 @@
   },
   {
    "pcs_id": "",
+   "nom": "Luca Vierstraete",
+   "equipe": "AG Insurance-Soudal Team",
+   "points": 5,
+   "cat": "Rouleur"
+  },
+  {
+   "pcs_id": "",
+   "nom": "Valentine Fortin",
+   "equipe": "Cofidis",
+   "points": 5
+  },
+  {
+   "pcs_id": "",
    "nom": "Juliana Londoño",
    "equipe": "Team Picnic PostNL",
    "points": 4
@@ -985,33 +1098,15 @@
   },
   {
    "pcs_id": "",
-   "nom": "11",
-   "equipe": "VolkerWessels Cycling Team",
-   "points": 0
+   "nom": "Hélène Hesters",
+   "equipe": "Liv-AlUla-Jayco Women's Continental Team",
+   "points": 3
   },
   {
    "pcs_id": "",
-   "nom": "12",
-   "equipe": "Laboral Kutxa-Fundación Euskadi",
-   "points": 0
-  },
-  {
-   "pcs_id": "",
-   "nom": "13",
-   "equipe": "Laboral Kutxa-Fundación Euskadi",
-   "points": 0
-  },
-  {
-   "pcs_id": "",
-   "nom": "14",
-   "equipe": "Human Powered Health",
-   "points": 0
-  },
-  {
-   "pcs_id": "",
-   "nom": "15",
-   "equipe": "Cofidis",
-   "points": 0
+   "nom": "Justine Gegu",
+   "equipe": "Mayenne Monbana My Pie",
+   "points": 3
   },
   {
    "pcs_id": "",
@@ -1028,7 +1123,7 @@
   {
    "pcs_id": "",
    "nom": "Agata Kowalska",
-   "equipe": "___",
+   "equipe": "—",
    "points": 0
   },
   {
@@ -1053,7 +1148,8 @@
    "pcs_id": "",
    "nom": "Alena Amialiusik",
    "equipe": "UAE Team",
-   "points": 0
+   "points": 0,
+   "cat": "Polyvalent"
   },
   {
    "pcs_id": "",
@@ -1069,12 +1165,6 @@
   },
   {
    "pcs_id": "",
-   "nom": "Alessia Vigilia",
-   "equipe": "Uno-X Mobility",
-   "points": 0
-  },
-  {
-   "pcs_id": "",
    "nom": "Alex Rawlinson",
    "equipe": "Meridian Bikebug",
    "points": 0
@@ -1083,12 +1173,13 @@
    "pcs_id": "",
    "nom": "Alexis Magner",
    "equipe": "EF Education-Oatly",
-   "points": 0
+   "points": 0,
+   "cat": "Polyvalent"
   },
   {
    "pcs_id": "",
    "nom": "Alice Brédard",
-   "equipe": "___",
+   "equipe": "—",
    "points": 0
   },
   {
@@ -1118,7 +1209,7 @@
   {
    "pcs_id": "",
    "nom": "Alizée Rigaux",
-   "equipe": "___",
+   "equipe": "—",
    "points": 0
   },
   {
@@ -1153,12 +1244,6 @@
   },
   {
    "pcs_id": "",
-   "nom": "Amandine Muller",
-   "equipe": "AG Insurance-Soudal Team",
-   "points": 0
-  },
-  {
-   "pcs_id": "",
    "nom": "Amber Pate",
    "equipe": "Liv AlUla Jayco",
    "points": 0
@@ -1166,7 +1251,7 @@
   {
    "pcs_id": "",
    "nom": "Ambre Jouault",
-   "equipe": "___",
+   "equipe": "—",
    "points": 0
   },
   {
@@ -1202,8 +1287,9 @@
   {
    "pcs_id": "",
    "nom": "Anaïs Morichon",
-   "equipe": "___",
-   "points": 0
+   "equipe": "—",
+   "points": 0,
+   "cat": "Puncheur"
   },
   {
    "pcs_id": "",
@@ -1232,13 +1318,7 @@
   {
    "pcs_id": "",
    "nom": "Anna Bruneel",
-   "equipe": "AG Insurance Soudal Devo Team",
-   "points": 0
-  },
-  {
-   "pcs_id": "",
-   "nom": "Anna Henderson",
-   "equipe": "Lidl-Trek",
+   "equipe": "AG Insurance-Soudal Team",
    "points": 0
   },
   {
@@ -1256,19 +1336,7 @@
   {
    "pcs_id": "",
    "nom": "Anne Blaak",
-   "equipe": "___",
-   "points": 0
-  },
-  {
-   "pcs_id": "",
-   "nom": "Anne Dijkstra",
-   "equipe": "VolkerWessels Cycling Team",
-   "points": 0
-  },
-  {
-   "pcs_id": "",
-   "nom": "Anne Knijnenburg",
-   "equipe": "VolkerWessels Cycling Team",
+   "equipe": "—",
    "points": 0
   },
   {
@@ -1298,7 +1366,7 @@
   {
    "pcs_id": "",
    "nom": "Antje Valkeneers",
-   "equipe": "___",
+   "equipe": "—",
    "points": 0
   },
   {
@@ -1317,7 +1385,8 @@
    "pcs_id": "",
    "nom": "Arabella Blackburn",
    "equipe": "Handsling Alba Development Road Team",
-   "points": 0
+   "points": 0,
+   "cat": "Rouleur"
   },
   {
    "pcs_id": "",
@@ -1352,13 +1421,13 @@
   {
    "pcs_id": "",
    "nom": "Aurélie De Guerdavid",
-   "equipe": "___",
+   "equipe": "—",
    "points": 0
   },
   {
    "pcs_id": "",
    "nom": "Ava Alleblas",
-   "equipe": "___",
+   "equipe": "—",
    "points": 0
   },
   {
@@ -1376,7 +1445,7 @@
   {
    "pcs_id": "",
    "nom": "Axelle Feyen",
-   "equipe": "___",
+   "equipe": "—",
    "points": 0
   },
   {
@@ -1406,7 +1475,7 @@
   {
    "pcs_id": "",
    "nom": "Billy Goossens",
-   "equipe": "AG Insurance Soudal Devo Team",
+   "equipe": "AG Insurance-Soudal Team",
    "points": 0
   },
   {
@@ -1424,7 +1493,7 @@
   {
    "pcs_id": "",
    "nom": "Britt Kooremans",
-   "equipe": "___",
+   "equipe": "—",
    "points": 0
   },
   {
@@ -1437,12 +1506,6 @@
    "pcs_id": "",
    "nom": "Camilla Bezzone",
    "equipe": "Team Mendelspeck E-Work",
-   "points": 0
-  },
-  {
-   "pcs_id": "",
-   "nom": "Camilla Ranes Bye",
-   "equipe": "Minimax Cycling Team",
    "points": 0
   },
   {
@@ -1539,18 +1602,13 @@
    "pcs_id": "",
    "nom": "Clara Emond",
    "equipe": "St Michel-Preference Home-Auber 93",
-   "points": 0
+   "points": 0,
+   "cat": "Grimpeur"
   },
   {
    "pcs_id": "",
    "nom": "Clara Jäger",
    "equipe": "LKT Team",
-   "points": 0
-  },
-  {
-   "pcs_id": "",
-   "nom": "Clara Lundmark",
-   "equipe": "Minimax Cycling Team",
    "points": 0
   },
   {
@@ -1586,7 +1644,7 @@
   {
    "pcs_id": "",
    "nom": "Clémentine Tessier",
-   "equipe": "___",
+   "equipe": "—",
    "points": 0
   },
   {
@@ -1605,12 +1663,6 @@
    "pcs_id": "",
    "nom": "Constance Valentin",
    "equipe": "Mayenne Monbana My Pie",
-   "points": 0
-  },
-  {
-   "pcs_id": "",
-   "nom": "Célia Le Mouel",
-   "equipe": "Ma Petite Entreprise",
    "points": 0
   },
   {
@@ -1652,7 +1704,7 @@
   {
    "pcs_id": "",
    "nom": "Dina Scavone",
-   "equipe": "___",
+   "equipe": "—",
    "points": 0
   },
   {
@@ -1671,7 +1723,8 @@
    "pcs_id": "",
    "nom": "Elena Cecchini",
    "equipe": "Team SD Worx-Protime",
-   "points": 0
+   "points": 0,
+   "cat": "Polyvalent"
   },
   {
    "pcs_id": "",
@@ -1683,7 +1736,8 @@
    "pcs_id": "",
    "nom": "Elena Pirrone",
    "equipe": "Team Mendelspeck E-Work",
-   "points": 0
+   "points": 0,
+   "cat": "Rouleur"
   },
   {
    "pcs_id": "",
@@ -1766,19 +1820,13 @@
   {
    "pcs_id": "",
    "nom": "Elynor Bäckstedt",
-   "equipe": "UAE Team L'IMAD",
-   "points": 0
-  },
-  {
-   "pcs_id": "",
-   "nom": "Ema Comte",
-   "equipe": "Cofidis",
+   "equipe": "UAE Team",
    "points": 0
   },
   {
    "pcs_id": "",
    "nom": "Emeline Detilleux",
-   "equipe": "___",
+   "equipe": "—",
    "points": 0
   },
   {
@@ -1796,26 +1844,28 @@
   {
    "pcs_id": "",
    "nom": "Emma Siegers",
-   "equipe": "AG Insurance Soudal Devo Team",
+   "equipe": "AG Insurance-Soudal Team",
    "points": 0
   },
   {
    "pcs_id": "",
    "nom": "Emma Theys",
-   "equipe": "___",
+   "equipe": "—",
    "points": 0
   },
   {
    "pcs_id": "",
    "nom": "Erica Magnaldi",
    "equipe": "UAE Team",
-   "points": 0
+   "points": 0,
+   "cat": "Grimpeur"
   },
   {
    "pcs_id": "",
    "nom": "Erin Boothman",
    "equipe": "Liv-AlUla-Jayco Women's Continental Team",
-   "points": 0
+   "points": 0,
+   "cat": "Rouleur"
   },
   {
    "pcs_id": "",
@@ -1839,7 +1889,8 @@
    "pcs_id": "",
    "nom": "Evy Kuijpers",
    "equipe": "Fenix-Premier Tech",
-   "points": 0
+   "points": 0,
+   "cat": "Polyvalent"
   },
   {
    "pcs_id": "",
@@ -1850,7 +1901,7 @@
   {
    "pcs_id": "",
    "nom": "FDJ United-Suez",
-   "equipe": "UAE Team L'IMAD",
+   "equipe": "UAE Team",
    "points": 0
   },
   {
@@ -1875,7 +1926,8 @@
    "pcs_id": "",
    "nom": "Febe Jooris",
    "equipe": "UAE Team",
-   "points": 0
+   "points": 0,
+   "cat": "Rouleur"
   },
   {
    "pcs_id": "",
@@ -1886,7 +1938,7 @@
   {
    "pcs_id": "",
    "nom": "Fee Knaven",
-   "equipe": "UAE Team L'IMAD",
+   "equipe": "UAE Team",
    "points": 0
   },
   {
@@ -1916,7 +1968,7 @@
   {
    "pcs_id": "",
    "nom": "Fenna Hoegee",
-   "equipe": "___",
+   "equipe": "—",
    "points": 0
   },
   {
@@ -1935,12 +1987,6 @@
    "pcs_id": "",
    "nom": "Floortje Mackaij",
    "equipe": "Movistar Team",
-   "points": 0
-  },
-  {
-   "pcs_id": "",
-   "nom": "Flora Perkins",
-   "equipe": "Fenix-Premier Tech",
    "points": 0
   },
   {
@@ -2036,7 +2082,7 @@
   {
    "pcs_id": "",
    "nom": "Glwadys Moal",
-   "equipe": "___",
+   "equipe": "—",
    "points": 0
   },
   {
@@ -2049,12 +2095,6 @@
    "pcs_id": "",
    "nom": "Greta Marturano",
    "equipe": "UAE Team",
-   "points": 0
-  },
-  {
-   "pcs_id": "",
-   "nom": "Gwen Nothum",
-   "equipe": "Minimax Cycling Team",
    "points": 0
   },
   {
@@ -2102,7 +2142,7 @@
   {
    "pcs_id": "",
    "nom": "Hayley Van Raemdonck",
-   "equipe": "___",
+   "equipe": "—",
    "points": 0
   },
   {
@@ -2132,7 +2172,7 @@
   {
    "pcs_id": "",
    "nom": "Heïdi Gaugain",
-   "equipe": "___",
+   "equipe": "—",
    "points": 0
   },
   {
@@ -2157,12 +2197,6 @@
    "pcs_id": "",
    "nom": "Hélène Clauzel",
    "equipe": "Fenix-Premier Tech Development Team",
-   "points": 0
-  },
-  {
-   "pcs_id": "",
-   "nom": "Hélène Hesters",
-   "equipe": "Liv-AlUla-Jayco Women's Continental Team",
    "points": 0
   },
   {
@@ -2211,13 +2245,15 @@
    "pcs_id": "",
    "nom": "Imogen Wolff",
    "equipe": "Team Visma | Lease a Bike",
-   "points": 0
+   "points": 0,
+   "cat": "Polyvalent"
   },
   {
    "pcs_id": "",
    "nom": "India Grangier",
    "equipe": "St Michel-Preference Home-Auber 93",
-   "points": 0
+   "points": 0,
+   "cat": "Grimpeur"
   },
   {
    "pcs_id": "",
@@ -2282,13 +2318,13 @@
   {
    "pcs_id": "",
    "nom": "Jana Van Compernolle",
-   "equipe": "___",
+   "equipe": "—",
    "points": 0
   },
   {
    "pcs_id": "",
    "nom": "Jasmine De Schepper",
-   "equipe": "___",
+   "equipe": "—",
    "points": 0
   },
   {
@@ -2330,7 +2366,7 @@
   {
    "pcs_id": "",
    "nom": "Joyce De Loof",
-   "equipe": "___",
+   "equipe": "—",
    "points": 0
   },
   {
@@ -2367,7 +2403,8 @@
    "pcs_id": "",
    "nom": "Julie De Wilde",
    "equipe": "Fenix-Premier Tech",
-   "points": 0
+   "points": 0,
+   "cat": "Sprint"
   },
   {
    "pcs_id": "",
@@ -2379,12 +2416,6 @@
    "pcs_id": "",
    "nom": "Julie Van de Velde",
    "equipe": "AG Insurance-Soudal Team",
-   "points": 0
-  },
-  {
-   "pcs_id": "",
-   "nom": "Justine Gegu",
-   "equipe": "Mayenne Monbana My Pie",
    "points": 0
   },
   {
@@ -2492,7 +2523,7 @@
   {
    "pcs_id": "",
    "nom": "Keukens Redant",
-   "equipe": "___",
+   "equipe": "—",
    "points": 0
   },
   {
@@ -2535,7 +2566,8 @@
    "pcs_id": "",
    "nom": "Lani Wittevrongel",
    "equipe": "Lotto-Intermarché Ladies",
-   "points": 0
+   "points": 0,
+   "cat": "Sprint"
   },
   {
    "pcs_id": "",
@@ -2553,12 +2585,6 @@
    "pcs_id": "",
    "nom": "Laura Auerbach-Lind",
    "equipe": "Dinamarca",
-   "points": 0
-  },
-  {
-   "pcs_id": "",
-   "nom": "Laura Molenaar",
-   "equipe": "VolkerWessels Cycling Team",
    "points": 0
   },
   {
@@ -2618,7 +2644,7 @@
   {
    "pcs_id": "",
    "nom": "Leeloo Saugrain",
-   "equipe": "___",
+   "equipe": "—",
    "points": 0
   },
   {
@@ -2630,7 +2656,7 @@
   {
    "pcs_id": "",
    "nom": "Leontine Farazijn",
-   "equipe": "___",
+   "equipe": "—",
    "points": 0
   },
   {
@@ -2654,7 +2680,7 @@
   {
    "pcs_id": "",
    "nom": "Lisa Van Oost",
-   "equipe": "___",
+   "equipe": "—",
    "points": 0
   },
   {
@@ -2683,14 +2709,8 @@
   },
   {
    "pcs_id": "",
-   "nom": "Lonneke Uneken",
-   "equipe": "VolkerWessels Cycling Team",
-   "points": 0
-  },
-  {
-   "pcs_id": "",
    "nom": "Lotte De Roover",
-   "equipe": "___",
+   "equipe": "—",
    "points": 0
   },
   {
@@ -2709,12 +2729,6 @@
    "pcs_id": "",
    "nom": "Lova Dierick",
    "equipe": "Citymesh-Customm Pro Cycling Team",
-   "points": 0
-  },
-  {
-   "pcs_id": "",
-   "nom": "Luca Vierstraete",
-   "equipe": "AG Insurance-Soudal Team",
    "points": 0
   },
   {
@@ -2774,7 +2788,7 @@
   {
    "pcs_id": "",
    "nom": "Léonie Mahieu",
-   "equipe": "___",
+   "equipe": "—",
    "points": 0
   },
   {
@@ -2882,7 +2896,7 @@
   {
    "pcs_id": "",
    "nom": "Marie-Morgane Le Deunff",
-   "equipe": "___",
+   "equipe": "—",
    "points": 0
   },
   {
@@ -2899,20 +2913,8 @@
   },
   {
    "pcs_id": "",
-   "nom": "Marine Allione",
-   "equipe": "Mayenne Monbana My Pie",
-   "points": 0
-  },
-  {
-   "pcs_id": "",
    "nom": "Marine Lenehan",
    "equipe": "Lidl-Trek",
-   "points": 0
-  },
-  {
-   "pcs_id": "",
-   "nom": "Marion Borras",
-   "equipe": "Cofidis",
    "points": 0
   },
   {
@@ -2924,12 +2926,6 @@
   {
    "pcs_id": "",
    "nom": "Marit Raaijmakers",
-   "equipe": "Human Powered Health",
-   "points": 0
-  },
-  {
-   "pcs_id": "",
-   "nom": "Marta Jaskulska",
    "equipe": "Human Powered Health",
    "points": 0
   },
@@ -2960,14 +2956,15 @@
   {
    "pcs_id": "",
    "nom": "Marthe Verhaeghe",
-   "equipe": "___",
+   "equipe": "—",
    "points": 0
   },
   {
    "pcs_id": "",
    "nom": "Martina Fidanza",
    "equipe": "Team Visma | Lease a Bike",
-   "points": 0
+   "points": 0,
+   "cat": "Sprint"
   },
   {
    "pcs_id": "",
@@ -3020,7 +3017,7 @@
   {
    "pcs_id": "",
    "nom": "Maylia Masset",
-   "equipe": "___",
+   "equipe": "—",
    "points": 0
   },
   {
@@ -3134,7 +3131,7 @@
   {
    "pcs_id": "",
    "nom": "Movistar Team",
-   "equipe": "Canyon//SRAM",
+   "equipe": "Canyon//SRAM zondacrypto",
    "points": 0
   },
   {
@@ -3187,12 +3184,6 @@
   },
   {
    "pcs_id": "",
-   "nom": "Nika Bobnar",
-   "equipe": "Nexetis",
-   "points": 0
-  },
-  {
-   "pcs_id": "",
    "nom": "Nikol Dollaku",
    "equipe": "Team Mendelspeck E-Work",
    "points": 0
@@ -3213,13 +3204,15 @@
    "pcs_id": "",
    "nom": "Nina Buysman",
    "equipe": "Human Powered Health",
-   "points": 0
+   "points": 0,
+   "cat": "Grimpeur"
   },
   {
    "pcs_id": "",
    "nom": "Nina Kessler",
    "equipe": "Nexetis",
-   "points": 0
+   "points": 0,
+   "cat": "Polyvalent"
   },
   {
    "pcs_id": "",
@@ -3230,7 +3223,7 @@
   {
    "pcs_id": "",
    "nom": "Noemie Daumas",
-   "equipe": "___",
+   "equipe": "—",
    "points": 0
   },
   {
@@ -3254,19 +3247,13 @@
   {
    "pcs_id": "",
    "nom": "Notes et références",
-   "equipe": "___",
-   "points": 0
-  },
-  {
-   "pcs_id": "",
-   "nom": "Noémie Abgrall",
-   "equipe": "Ma Petite Entreprise",
+   "equipe": "—",
    "points": 0
   },
   {
    "pcs_id": "",
    "nom": "Noémie Bucamp",
-   "equipe": "___",
+   "equipe": "—",
    "points": 0
   },
   {
@@ -3327,7 +3314,8 @@
    "pcs_id": "",
    "nom": "Paula Ostiz",
    "equipe": "Movistar Team",
-   "points": 0
+   "points": 0,
+   "cat": "Rouleur"
   },
   {
    "pcs_id": "",
@@ -3410,19 +3398,13 @@
   {
    "pcs_id": "",
    "nom": "Rose Kloese",
-   "equipe": "___",
+   "equipe": "—",
    "points": 0
   },
   {
    "pcs_id": "",
    "nom": "Sabrina Stultiens",
    "equipe": "VolkerWessels Cycling Team",
-   "points": 0
-  },
-  {
-   "pcs_id": "",
-   "nom": "Sandrine Tas",
-   "equipe": "Lotto-Intermarché Ladies",
    "points": 0
   },
   {
@@ -3447,7 +3429,8 @@
    "pcs_id": "",
    "nom": "Sara Martín",
    "equipe": "Movistar Team",
-   "points": 0
+   "points": 0,
+   "cat": "Polyvalent"
   },
   {
    "pcs_id": "",
@@ -3458,7 +3441,7 @@
   {
    "pcs_id": "",
    "nom": "Sara Sonnemans",
-   "equipe": "___",
+   "equipe": "—",
    "points": 0
   },
   {
@@ -3482,7 +3465,7 @@
   {
    "pcs_id": "",
    "nom": "Shania De Prijck",
-   "equipe": "___",
+   "equipe": "—",
    "points": 0
   },
   {
@@ -3566,7 +3549,7 @@
   {
    "pcs_id": "",
    "nom": "Sophia Zwaan",
-   "equipe": "___",
+   "equipe": "—",
    "points": 0
   },
   {
@@ -3578,13 +3561,7 @@
   {
    "pcs_id": "",
    "nom": "Sophie Loohuis",
-   "equipe": "___",
-   "points": 0
-  },
-  {
-   "pcs_id": "",
-   "nom": "Sophie Marr",
-   "equipe": "Liv-AlUla-Jayco Women's Continental Team",
+   "equipe": "—",
    "points": 0
   },
   {
@@ -3626,13 +3603,13 @@
   {
    "pcs_id": "",
    "nom": "Suzanne Malaquin",
-   "equipe": "___",
+   "equipe": "—",
    "points": 0
   },
   {
    "pcs_id": "",
    "nom": "Sylvia Le Gleut",
-   "equipe": "___",
+   "equipe": "—",
    "points": 0
   },
   {
@@ -3656,7 +3633,7 @@
   {
    "pcs_id": "",
    "nom": "Team Avesnois",
-   "equipe": "___",
+   "equipe": "—",
    "points": 0
   },
   {
@@ -3668,7 +3645,7 @@
   {
    "pcs_id": "",
    "nom": "The Lead Out Cycling Academy",
-   "equipe": "___",
+   "equipe": "—",
    "points": 0
   },
   {
@@ -3710,7 +3687,7 @@
   {
    "pcs_id": "",
    "nom": "Uno-X Mobility",
-   "equipe": "UAE Team L'IMAD",
+   "equipe": "UAE Team",
    "points": 0
   },
   {
@@ -3733,12 +3710,6 @@
   },
   {
    "pcs_id": "",
-   "nom": "Valentine Fortin",
-   "equipe": "Cofidis",
-   "points": 0
-  },
-  {
-   "pcs_id": "",
    "nom": "Valeria Curnis",
    "equipe": "Isolmant-Premac-Vittoria",
    "points": 0
@@ -3747,12 +3718,6 @@
    "pcs_id": "",
    "nom": "Veronika Jandová",
    "equipe": "VIF Cycling Team",
-   "points": 0
-  },
-  {
-   "pcs_id": "",
-   "nom": "Victoire Berteau",
-   "equipe": "Cofidis",
    "points": 0
   },
   {
@@ -3777,7 +3742,8 @@
    "pcs_id": "",
    "nom": "Viktória Chladoňová",
    "equipe": "Team Visma | Lease a Bike",
-   "points": 0
+   "points": 0,
+   "cat": "Rouleur"
   },
   {
    "pcs_id": "",
@@ -3812,7 +3778,7 @@
   {
    "pcs_id": "",
    "nom": "Voir aussi",
-   "equipe": "___",
+   "equipe": "—",
    "points": 0
   },
   {
@@ -3824,7 +3790,7 @@
   {
    "pcs_id": "",
    "nom": "WV Schijndel",
-   "equipe": "___",
+   "equipe": "—",
    "points": 0
   },
   {
@@ -3854,7 +3820,7 @@
   {
    "pcs_id": "",
    "nom": "Yléa Vernezoul",
-   "equipe": "___",
+   "equipe": "—",
    "points": 0
   },
   {
@@ -3878,7 +3844,7 @@
   {
    "pcs_id": "",
    "nom": "Zoë van Velzen",
-   "equipe": "___",
+   "equipe": "—",
    "points": 0
   },
   {
@@ -3900,40 +3866,642 @@
    "points": 0
   }
  ],
+ "fiches_v": 3,
  "fiches_le": "2026-12-31",
  "fiches": [
+  "AG_Insurance-Soudal_Team",
+  "Adèle_Normand",
+  "Agata_Kowalska",
+  "Agnieszka_Skalniak",
+  "Agua_Marina_Espínola",
+  "Alana_Castrique",
+  "Alberte_Greve",
+  "Alena_Amialiusik",
+  "Alena_Ivanchenko",
+  "Alessia_Missiaggia",
+  "Alessia_Vigilia",
+  "Alessia_Zambelli",
+  "Alex_Rawlinson",
+  "Alexandra_Manly",
   "Alexandra_Volstad",
+  "Alexis_Magner",
+  "Alice_Brédard",
+  "Alice_Coutinho",
+  "Alice_Maria_Arzuffi",
+  "Alice_Towers",
+  "Alicia_González",
+  "Alison_Avoine",
+  "Alison_Jackson",
+  "Alizée_Rigaux",
+  "Alli_Anderson",
+  "Allison_Mrugal",
   "Ally_Wollaston",
+  "Alma_Walther_Møller_Rasmussen",
+  "Amalie_Cooper",
+  "Amalie_Dideriksen",
+  "Amanda_Spratt",
+  "Amandine_Fouquenet",
+  "Amandine_Muller",
   "Amber_Kraak",
+  "Amber_Pate",
+  "Ambre_Jouault",
+  "Amelia_Tyler",
+  "Amelie_Sanders",
+  "Ana_Vitória_Magalhães",
+  "Anabelle_Thomas",
+  "Anastasiya_Kolesava",
+  "Anaïs_Morichon",
+  "Andrea_Casagranda",
+  "Aniek_van_Alphen",
+  "Anina_Hutter",
+  "Anita_Baima",
+  "Anna_Bruneel",
+  "Anna_Henderson",
+  "Anna_Vanderaerden",
+  "Anna_van_Wersch",
+  "Anna_van_der_Breggen",
+  "Anne_Blaak",
+  "Anne_Dijkstra",
+  "Anne_Knijnenburg",
+  "Annelies_Nijssen",
+  "Anniina_Ahtosalo",
+  "Annika_Liehner",
+  "Anouska_Helena_Koster",
+  "Antje_Valkeneers",
+  "Antonia_Niedermaier",
+  "Anya_Louw",
+  "April_Tacey",
+  "Arabella_Blackburn",
+  "Argyro_Milaki",
+  "Arianna_Fidanza",
+  "Arlenis_Sierra",
+  "Ashleigh_Moolman-Pasio",
+  "Aude_Biannic",
+  "Audrey_De_Keersmaeker",
+  "Auke_De_Buysser",
+  "Aurélie_De_Guerdavid",
+  "Ava_Alleblas",
+  "Ava_Holmgren",
+  "Ava_Maddison",
+  "Axelle_Dubau-Prévot",
+  "Axelle_Feyen",
+  "Babette_van_der_Wolf",
+  "Barbara_Guarischi",
+  "Barbara_Malcotti",
+  "Barbora_Němcová",
+  "Becky_Storrie",
+  "Belinda_Holzer",
+  "Beth_Morrow",
+  "Beáta_Hermanová",
+  "Billy_Goossens",
+  "Bodine_Vollering",
+  "Britt_Knaven",
+  "Britt_Kooremans",
+  "Britt_de_Grave",
+  "Brodie_Chapman",
+  "Camilla_Bezzone",
+  "Camilla_Ranes_Bye",
+  "Caoilinn_Littbarski-Gray",
+  "Caoimhe_O'Brien",
+  "Carbonbike_Giordana_Sofré_by_Gen_Z",
+  "Carina_Schrempf",
+  "Carlotta_Cipressi",
+  "Caroline_Andersson",
+  "Caroline_Wreszin",
   "Carys_Lloyd",
+  "Cat_Ferguson",
+  "Catalina_Soto",
+  "Cecilie_Uttrup_Ludwig",
+  "Centre_mondial_du_cyclisme",
+  "Ceylin_del_Carmen_Alvarado",
+  "Chantal_Pegolo",
+  "Charlotte_Kool",
+  "Chiara_Consonni",
+  "Chiara_Reghini",
+  "Christina_Bragh_Lorenzen",
+  "Christina_Schweinberger",
+  "Cindy_Pomares",
+  "Citymesh-Customm_Pro_Cycling_Team",
+  "Claire_Steels",
+  "Clara_Copponi",
+  "Clara_Emond",
+  "Clara_Jäger",
+  "Clara_Lundmark",
+  "Clasificación",
+  "Claudia_Comacchio",
+  "Cleo_Kiekens",
+  "Clémence_Chéreau",
+  "Clémence_Latimier",
+  "Clémentine_Tessier",
+  "Cofidis",
+  "Connie_Hayes",
+  "Constance_Valentin",
+  "Cristina_Tonetti",
+  "Cédrine_Kerbaol",
+  "Célia_Gery",
+  "Célia_Le_Mouel",
+  "Daniek_Hengeveld",
+  "Daniela_Hezinová",
+  "Debora_Silvestri",
+  "Delfina_Dibella",
   "Demi_Vollering",
+  "Dilyxine_Miermont",
+  "Dina_Boels",
+  "Dina_Scavone",
   "Dominika_Włodarczyk",
+  "Dukla_Women_Cycling",
+  "Eleanor_Wiseman",
+  "Elena_Cecchini",
+  "Elena_De_Laurentiis",
+  "Elena_Pirrone",
+  "Eleonora_Ciabocco",
+  "Eleonora_Deotto",
+  "Eleonora_Gasparrini",
+  "Eleonora_La_Bella",
+  "Eline_Jansen",
+  "Eline_Van_Rooijen",
+  "Elisa_Balsamo",
+  "Elisa_De_Vallier",
+  "Elisa_Longo_Borghini",
+  "Elisa_Valtulini",
+  "Elisabeth_Ebras",
+  "Elise_Chabbey",
+  "Elise_De_Bruyn",
+  "Eliška_Kvasničková",
+  "Ella_Heremans",
+  "Ella_Wahlström",
   "Ella_Wyllie",
+  "Ellen_Hjøllund_Klinge",
+  "Ellie_Parry",
+  "Elyne_Roussel",
+  "Elynor_Bäckstedt",
+  "Ema_Comte",
+  "Emeline_Detilleux",
+  "Emilie_Fortin",
+  "Emilie_Morier",
+  "Emma_Jeffers",
+  "Emma_Norsgaard_Bjerg",
+  "Emma_Siegers",
+  "Emma_Theys",
+  "Erica_Magnaldi",
+  "Erin_Boothman",
+  "Esmée_Peperkamp",
+  "Eva_Drhová",
+  "Eva_van_Agt",
+  "Evy_Kuijpers",
+  "Eyeru_Haftu",
+  "FDJ_United-Suez",
+  "Fanny_Bonini",
+  "Fariba_Hashimi",
+  "Fauve_Bastiaenssen",
+  "Febe_Jooris",
+  "Federica_Venturelli",
+  "Fee_Knaven",
+  "Felicity_Wilson-Haffenden",
+  "Femke_Gerritse",
+  "Femke_Markus",
+  "Femke_de_Vries",
+  "Femke_van_Goethem",
+  "Fenix-Premier_Tech_Development_Team",
+  "Fenja_Gerpott",
+  "Fenna_Hoegee",
+  "Fien_Van_Eynde",
+  "Fiona_Mangan",
+  "Fkadu_Brhan_Abrha",
+  "Fleur_Moors",
+  "Floortje_Mackaij",
+  "Flora_Perkins",
+  "Floraine_Bernard",
+  "Florencia_Monsalvez",
+  "Florien_Bolks",
+  "Francesca_Barale",
+  "Francesca_Hall",
+  "Francesca_Pellegrini",
+  "Franziska_Brauße",
   "Franziska_Koch_(cyclist)",
+  "Gabriela_Bártová",
+  "Gabriela_Guerra",
+  "Gaia_Masetti",
+  "Gaia_Realini",
+  "Gaia_Segato",
+  "Georgia_Baker",
+  "Georgia_Gardiner",
+  "Ginia-Lara_Caluori",
+  "Giorgia_Serena",
+  "Giulia_Bisso",
+  "Giulia_Giuliani",
+  "Gladys_Verhulst",
+  "Glwadys_Moal",
+  "Grace_Ward",
+  "Greta_Marturano",
+  "Gwen_Nothum",
+  "Hadush_Merhawit_Asgodom",
+  "Handsling_Alba_Development_Road_Team",
+  "Hanka_Viková",
+  "Hanna_Tseraj",
+  "Hannah_Gianatti",
+  "Hannah_Kunz",
+  "Hannah_Ludwig",
+  "Hayley_Van_Raemdonck",
+  "Heidi_Antikainen",
+  "Heidi_Franz",
+  "Helena_Jones",
+  "Henrietta_Christie",
   "Henrietta_Colborne",
+  "Heïdi_Gaugain",
+  "Hitec_Products-Fluid_Control",
+  "Holly_Ramsey",
+  "Human_Powered_Health",
+  "Hélène_Clauzel",
+  "Hélène_Hesters",
+  "Ida_Krickau_Ketelsen",
+  "Idoia_Eraso",
+  "Ilaria_Marinetto",
+  "Ilken_Seynave",
+  "Ilona_Rouat",
+  "Ilse_Grit",
+  "Ilse_Pluimers",
+  "Imogen_Wolff",
+  "India_Grangier",
+  "Inez_Cashman",
+  "Inge_van_der_Heijden",
+  "Ingvild_Gåskjenn",
+  "Irati_Aranguren",
+  "Irene_Affolati",
+  "Irene_Cagnazzo",
+  "Irma_Siri",
+  "Isabel_Sharp",
+  "Isabella_Holmgren",
+  "Jade_Wiel",
+  "Jana_Meus",
+  "Jana_Van_Compernolle",
   "Jarmila_Machacova",
+  "Jasmin_Liechti",
+  "Jasmine_De_Schepper",
+  "Jazilla_Mwamikazi",
+  "Jeanne_Korevaar",
+  "Jente_Koops",
+  "Jette_Jäger",
+  "Jette_Simon",
+  "Jony_van_den_Eijnden",
   "Josie_Nelson",
+  "Josie_Talbot",
+  "Joyce_De_Loof",
+  "Julia_Aubry",
+  "Julia_Borgström",
+  "Julia_Kopecky",
+  "Julia_Van_Bokhoven",
+  "Juliana_Londoño",
+  "Julie_Bego",
+  "Julie_De_Wilde",
+  "Julie_Stockman",
+  "Julie_Van_de_Velde",
+  "Juliette_Berthet",
+  "Justine_Gegu",
+  "Justine_Ghekiere",
+  "Justyna_Czapla",
+  "Kaia_Schmid",
+  "Kaja_Rysz",
+  "Kamma_Bergholt",
+  "Karin_Söderqvist",
+  "Karlijn_Koops",
   "Karlijn_Swinkels",
+  "Karolina_Kumięga",
+  "Karolina_Perekitko",
+  "Karolina_Špicarová",
+  "Karoline_Goldschmidt",
+  "Kata_Blanka_Vas",
   "Katarzyna_Niewiadoma-Phinney",
   "Kate_Courtney_(cyclist)",
+  "Kate_Richardson",
+  "Katelyn_Nicholson",
+  "Katharina_Fox",
+  "Katharina_Sadnik",
+  "Kathrin_Schweinberger",
+  "Katia_Ragusa",
+  "Katie_Scott",
+  "Kato_Van_Hoecke",
   "Katrijn_De_Clercq",
+  "Katrine_Aalerud",
+  "Keukens_Redant",
+  "Kiara_Lylyk",
   "Kim_Le_Court",
+  "Kimberley_Le_Court",
+  "Kirsty_Watts",
+  "Kristen_Faulkner",
+  "Kristýna_Burlová",
+  "LKT_Team",
+  "Laboral_Kutxa-Fundación_Euskadi",
+  "Lanester_Women_Morbihan",
+  "Lani_Wittevrongel",
+  "Lara_Crestanello",
   "Lara_Gillespie",
+  "Laura_Asencio",
+  "Laura_Auerbach-Lind",
+  "Laura_Molenaar",
+  "Laura_Poncet",
+  "Laura_Ruiz_Pérez",
+  "Laura_Süßemilch",
+  "Laura_Tomasi",
+  "Lauren_Bates",
+  "Lauren_Dickson",
+  "Lauretta_Hanson",
+  "Laury_Milette",
+  "Lea_Huber",
+  "Lea_Teutenberg",
+  "Lea_Waldhoff",
+  "Leeloo_Saugrain",
+  "Leni_Bauer",
+  "Leontine_Farazijn",
+  "Letizia_Borghesi",
   "Letizia_Paternoster",
+  "Liane_Lippert",
+  "Lidl-Trek",
+  "Lieke_Nooijen",
+  "Lily_Williams",
+  "Linda_Ferrari",
+  "Linda_Riedmann",
+  "Linda_Sanarini",
+  "Linda_Zanetti",
+  "Lisa_Van_Oost",
+  "Lisa_van_Belle",
+  "Lise_Ménage",
+  "Liv-AlUla-Jayco_Women's_Continental_Team",
+  "Liv_Wenzel",
+  "Loane_Menager",
+  "Loes_Adegeest",
+  "Lonneke_Uneken",
+  "Lore_De_Schepper",
   "Lorena_Wiebes",
+  "Lotte_Claes",
+  "Lotte_De_Roover",
+  "Lotte_Kopecky",
+  "Lotte_Van_Ombergen",
+  "Lotto-Intermarché_Ladies",
+  "Lova_Dierick",
+  "Luca_Vierstraete",
+  "Lucia_Brillante_Romeo",
+  "Lucie_Fityus",
+  "Lucie_de_Marigny-Lagesse",
+  "Lucinda_Brand",
+  "Lucy_Lee",
+  "Léa_Brette",
+  "Léa_Curinier",
+  "Léa_Pitard",
+  "Léa_Rondel",
+  "Léa_Stern",
+  "Léonie_Mahieu",
+  "Ma_Petite_Entreprise",
+  "Maaike_Brandwagt",
   "Mackenzie_Coupland",
+  "Maddie_Leech",
+  "Madeleine_Wasserbaech",
+  "Madeline_Cooper",
+  "Magdalene_Lind",
+  "Magdeleine_Vallieres",
+  "Maggie_Coles-Lyster",
+  "Maike_van_der_Duin",
+  "Maira_Susann_Jasch",
+  "Maite_Urteaga",
+  "Malou_Eisen",
+  "Malwina_Mul",
+  "Manon_De_Boer",
+  "Mara_Roldan",
+  "Mareille_Meijering",
+  "Margaux_Martinez",
+  "Margaux_Vigié",
+  "Margot_Marasco",
+  "Margot_Vanpachtenbeke",
+  "Mari_Porton",
+  "Maria_Martins",
+  "Marianne_Vos",
+  "Marie-Morgane_Le_Deunff",
+  "Marie_Le_Net",
+  "Marieke_Meert",
+  "Marina_Garau_Roca",
+  "Marine_Allione",
+  "Marine_Lenehan",
+  "Marion_Borras",
+  "Marion_Bunel",
+  "Marion_Norbert-Riberolle",
+  "Marit_Raaijmakers",
   "Marjolein_van_'t_Geloof",
+  "Marlen_Reusser",
+  "Marta_Jaskulska",
+  "Marta_Lach",
+  "Marta_Pavesi",
+  "Marte_Berg_Edseth",
+  "Marthe_Goossens",
+  "Marthe_Truyen",
+  "Marthe_Verhaeghe",
   "Martina_Alzini",
+  "Martina_Fidanza",
+  "Martina_Silvestri",
+  "Mary_Aleper",
+  "Mathilde_Cramer",
+  "Matilde_Vitillo",
+  "Maud_Oudeman",
+  "Maud_Rijnbeek",
+  "Maurène_Trégouët",
+  "Mavi_García",
+  "Maya_Kingma",
+  "Mayenne_Monbana_My_Pie",
+  "Maylia_Masset",
+  "Maëva_Squiban",
+  "Megan_Arens",
+  "Megan_Jastrab",
+  "Meike_Uiterwijk_Winkel",
+  "Meis_Poland",
+  "Meresiet_Ashebir_Gebrehiwet",
+  "Meridian_Bikebug",
+  "Mia_Griffin",
+  "Mia_Kronheim_Gjertsen",
+  "Mia_Williams",
+  "Mie_Bjørndal_Ottestad",
+  "Mieke_Docx",
+  "Mijntje_Geurts",
+  "Mikayla_Harvey",
   "Millie_Couzens",
+  "Minimax_Cycling_Team",
   "Mireia_Benito",
+  "Miriam_Gerwig",
+  "Mirre_Knaven",
+  "Mischa_Bredewold",
+  "Misia_Belotti",
+  "Mona_Mitterwallner",
+  "Monica_Castagna",
+  "Monica_Trinca_Colonel",
+  "Morgane_Coston",
+  "Morven_Yeoman",
+  "Movistar_Team",
+  "Mylène_de_Zoete",
+  "Nadia_Gontova",
+  "Nadia_Quagliotto",
+  "Naia_Amondarain",
+  "Natalie_Quinn",
+  "Natalie_Revelo",
+  "Neve_Bradbury",
+  "Nexetis",
+  "Niamh_Fisher-Black",
+  "Nicole_Steigenga",
   "Nienke_Veenhoven",
+  "Nienke_Vinke",
+  "Nika_Bobnar",
+  "Nikol_Dollaku",
+  "Nikola_Nosková",
+  "Nina_Andacká",
   "Nina_Berton",
   "Nina_Buijsman",
+  "Nina_Buysman",
+  "Nina_Kessler",
+  "Nina_Lavenu",
+  "Noa_Jansen",
   "Noemi_Rüegg",
+  "Noemie_Daumas",
+  "Noemie_Thomson",
+  "Nora_Jenčušová",
+  "Nora_Tveit",
+  "Notes_et_références",
+  "Noémie_Abgrall",
+  "Noémie_Bucamp",
+  "Noémie_Garnier",
+  "O'Shea_Red_Chilli_Bikes",
+  "Océane_Goergen",
+  "Océane_Mahé",
+  "Oda_Aune_Gissinger",
+  "Olivia_Baril",
+  "Olivia_Schoppe",
+  "Olivia_Vercruysse",
+  "Olympia_Bianca_Norrid-Mortensen",
+  "Paula_Blasi",
+  "Paula_Ostiz",
+  "Paula_Patiño",
+  "Pauliena_Rooijakkers",
+  "Pauline_Ferrand-Prévot",
   "Petra_Sevcikova",
+  "Petra_Stiasny",
+  "Petra_Zsanko",
+  "Pfeiffer_Georgi",
+  "Puck_Langenbarg",
+  "Puck_Pieterse",
+  "Quinty_Schoens",
+  "Quinty_Ton",
+  "Rachele_Barbieri",
+  "Ramona_Grießer",
+  "Rasa_Leleivytė",
+  "Referencias",
+  "Ricarda_Bauernfeind",
+  "Riejanne_Markus",
+  "Robyn_Clay",
+  "Romina_Costantini",
+  "Romina_Hinojosa",
+  "Roos_Müller",
+  "Rosa_Klöser",
+  "Rose_Kloese",
   "Rosita_Reijnhout",
+  "Ruby_Roseman-Gannon",
+  "Sabrina_Stultiens",
+  "Sandrine_Tas",
+  "Sara_Casasola",
+  "Sara_Fiorin",
+  "Sara_Luccon",
+  "Sara_Martín",
+  "Sara_Segala",
+  "Sara_Sonnemans",
   "Sarah_Van_Dam",
+  "Scarlett_Souren",
+  "Selma_Lantzsch",
+  "Senne_Knaven",
+  "Shania_De_Prijck",
+  "Shari_Bossuyt",
+  "Sharon_Spimi",
+  "Sheyla_Gutiérrez",
+  "Shirin_van_Anrooij",
+  "Sidney_Swierenga",
+  "Sigrid_Ytterhus_Haugset",
+  "Silje_Weitze_Antvorskov",
+  "Silke_Smulders",
+  "Silvia_Milesi",
+  "Silvia_Persico",
+  "Silvia_Zanardi",
+  "Sofia_Arici",
+  "Sofia_Bertizzolo",
+  "Sofie_van_Rooijen",
+  "Solbjørk_Minke_Anderson",
+  "Solène_Marnoni",
+  "Solène_Muller",
+  "Sonia_Rossetti",
+  "Sophia_Zwaan",
+  "Sophie_Almeida",
   "Sophie_Edwards",
-  "Tang_Xin_(cyclist)"
+  "Sophie_Loohuis",
+  "Sophie_Marr",
+  "Sophie_von_Berswordt",
+  "Soraya_Paladin",
+  "Steffi_Häberlin",
+  "Stephanie_Meder",
+  "Sterre_Vervloet",
+  "Stina_Kagevi",
+  "Stine_Marie_Snortheim",
+  "Susanne_Andersen",
+  "Suzanne_Malaquin",
+  "Sylvia_Le_Gleut",
+  "Tamsin_Miller",
+  "Tang_Xin_(cyclist)",
+  "Team_Abadie_Magnan",
+  "Team_Amani",
+  "Team_Avesnois",
+  "Tess_Moerman",
+  "Teuntje_Beekhuis",
+  "Thalita_de_Jong",
+  "The_Lead_Out_Cycling_Academy",
+  "Tiffany_Cromwell",
+  "Tiffany_Keep",
+  "Tiril_Jørgensen",
+  "Titia_Ryo",
+  "UAE_Team_ADQ",
+  "UAE_Team_L'IMAD",
+  "Uno-X_Mobility",
+  "Ursula_Lindén",
+  "Urška_Žigart",
+  "Usoa_Ostolaza",
+  "Valentina_Cavallar",
+  "Valentina_Venerucci",
+  "Valentina_Zanzi",
+  "Valentine_Fortin",
+  "Valeria_Curnis",
+  "Vendula_Strakatá",
+  "Veronika_Jandová",
+  "Victoire_Berteau",
+  "Victoire_Joncheray",
+  "Victorie_Guilman",
+  "Viivi_Turpeinen",
+  "Viktória_Chladoňová",
+  "Vini_Fantini-BePink",
+  "Virginia_Bortoli",
+  "Virginia_Iaccarino",
+  "Vittoria_Grassi",
+  "Vittoria_Guazzini",
+  "Vittoria_Ruffilli",
+  "Voir_aussi",
+  "VolkerWessels_Cycling_Team",
+  "WV_Schijndel",
+  "Wen_Yuandan",
+  "Wilma_Aintila",
+  "Xaverine_Nirere",
+  "Xaydée_Van_Sinaey",
+  "Yara_Kastelijn",
+  "Yilla_Threels",
+  "Yléa_Vernezoul",
+  "Yonna_Van_Dam",
+  "Yurani_Blanco",
+  "Yúliya_Biriukova",
+  "Zeng_Luyao",
+  "Zoe_Bäckstedt",
+  "Zoë_van_Velzen",
+  "Églantine_Rayer",
+  "Éloïse_Camiré",
+  "Évita_Muzic",
+  "Špela_Kern"
  ]
 }

@@ -664,45 +664,45 @@
   {
    "pcs_id": "",
    "nom": "Alessio Martinelli",
-   "equipe": "Bardiani CSF 7 Saber"
+   "equipe": "Bardiani–CSF 7 Saber"
   },
   {
    "pcs_id": "",
    "nom": "Luca Paletti",
-   "equipe": "Bardiani CSF 7 Saber"
+   "equipe": "Bardiani–CSF 7 Saber"
   },
   {
    "pcs_id": "",
    "nom": "Manuele Tarozzi",
-   "equipe": "Bardiani CSF 7 Saber"
+   "equipe": "Bardiani–CSF 7 Saber"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Filippo_Turconi",
    "nom": "Filippo Turconi",
-   "equipe": "Bardiani CSF 7 Saber"
+   "equipe": "Bardiani–CSF 7 Saber"
   },
   {
    "pcs_id": "",
    "nom": "Matteo Turconi",
-   "equipe": "Bardiani CSF 7 Saber"
+   "equipe": "Bardiani–CSF 7 Saber"
   },
   {
    "pcs_id": "",
    "nom": "Vicente Rojas",
-   "equipe": "Bardiani CSF 7 Saber"
+   "equipe": "Bardiani–CSF 7 Saber"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Alex_Tolio",
    "nom": "Alex Tolio",
-   "equipe": "Bardiani CSF 7 Saber"
+   "equipe": "Bardiani–CSF 7 Saber"
   },
   {
    "pcs_id": "",
    "nom": "Directeur sportif : Roberto Reverberi",
-   "equipe": "Bardiani CSF 7 Saber"
+   "equipe": "Bardiani–CSF 7 Saber"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Fernando_Barceló",
    "nom": "Fernando Barceló",
    "equipe": "Caja Rural–Seguros RGA"
   },
@@ -723,7 +723,7 @@
   },
   {
    "pcs_id": "",
-   "nom": "Samuel Fernández García",
+   "nom": "Samuel Fernández",
    "equipe": "Caja Rural–Seguros RGA"
   },
   {
@@ -857,12 +857,12 @@
    "equipe": "Team Polti VisitMalta"
   },
   {
-   "pcs_id": "Diego_Pablo_Sevilla",
+   "pcs_id": "",
    "nom": "Diego Pablo Sevilla",
    "equipe": "Team Polti VisitMalta"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Fernando_Tercero",
    "nom": "Fernando Tercero",
    "equipe": "Team Polti VisitMalta"
   },

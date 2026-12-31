@@ -652,7 +652,7 @@
    "equipe": "Cofidis"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Valentin_Ferron",
    "nom": "Valentin Ferron",
    "equipe": "Cofidis"
   },
@@ -667,12 +667,12 @@
    "equipe": "Cofidis"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Sam_Maisonobe",
    "nom": "Sam Maisonobe",
    "equipe": "Cofidis"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Jamie_Meehan",
    "nom": "Jamie Meehan",
    "equipe": "Cofidis"
   },
@@ -767,7 +767,7 @@
    "equipe": "Tudor Pro Cycling Team"
   },
   {
-   "pcs_id": "Sebastian_Kolze_Changizi",
+   "pcs_id": "",
    "nom": "Sebastian Kolze Changizi",
    "equipe": "Tudor Pro Cycling Team"
   },
@@ -792,8 +792,8 @@
    "equipe": "Tudor Pro Cycling Team"
   },
   {
-   "pcs_id": "",
-   "nom": "Émilien Jeannière",
+   "pcs_id": "Emilien_Jeannière",
+   "nom": "Emilien Jeannière",
    "equipe": "Team TotalEnergies"
   },
   {
@@ -802,7 +802,7 @@
    "equipe": "Team TotalEnergies"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Thomas_Gachignard",
    "nom": "Thomas Gachignard",
    "equipe": "Team TotalEnergies"
   },
@@ -842,12 +842,12 @@
    "equipe": "Unibet Rose Rockets"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Matyáš_Kopecký",
    "nom": "Matyáš Kopecký",
    "equipe": "Unibet Rose Rockets"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Lander_Loockx",
    "nom": "Lander Loockx",
    "equipe": "Unibet Rose Rockets"
   },
@@ -857,7 +857,7 @@
    "equipe": "Unibet Rose Rockets"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Tobias_Müller_(cyclist)",
    "nom": "Tobias Müller",
    "equipe": "Unibet Rose Rockets"
   }

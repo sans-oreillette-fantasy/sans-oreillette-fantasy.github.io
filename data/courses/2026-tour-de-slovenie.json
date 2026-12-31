@@ -991,7 +991,7 @@
    "equipe": "Red Bull–Bora–Hansgrohe"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Luca_Covili",
    "nom": "Luca Covili",
    "equipe": "Bardiani–CSF 7 Saber"
   },
@@ -1018,7 +1018,7 @@
    "equipe": "Bardiani–CSF 7 Saber"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Alex_Tolio",
    "nom": "Alex Tolio",
    "equipe": "Bardiani–CSF 7 Saber"
   },
@@ -1035,146 +1035,146 @@
   {
    "pcs_id": "",
    "nom": "Mario Aparicio",
-   "equipe": "Burgos-Burpellet-BH"
+   "equipe": "Burgos Burpellet BH"
   },
   {
    "pcs_id": "",
    "nom": "Geórgios Boúglas",
-   "equipe": "Burgos-Burpellet-BH"
+   "equipe": "Burgos Burpellet BH"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Josh_Burnett",
    "nom": "Josh Burnett",
-   "equipe": "Burgos-Burpellet-BH"
+   "equipe": "Burgos Burpellet BH"
   },
   {
    "pcs_id": "",
    "nom": "Hugo de la Calle",
-   "equipe": "Burgos-Burpellet-BH"
+   "equipe": "Burgos Burpellet BH"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "José_Manuel_Díaz_(cyclist)",
    "nom": "José Manuel Díaz",
-   "equipe": "Burgos-Burpellet-BH"
+   "equipe": "Burgos Burpellet BH"
   },
   {
    "pcs_id": "",
    "nom": "Carlos García Pierna",
-   "equipe": "Burgos-Burpellet-BH"
+   "equipe": "Burgos Burpellet BH"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Lorenzo_Quartucci",
    "nom": "Lorenzo Quartucci",
-   "equipe": "Burgos-Burpellet-BH",
+   "equipe": "Burgos Burpellet BH",
    "out": 4
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Sebastian_Berwick",
    "nom": "Sebastian Berwick",
-   "equipe": "Caja Rural-Seguros"
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
    "pcs_id": "",
-   "nom": "Samuel Fernández García",
-   "equipe": "Caja Rural-Seguros"
+   "nom": "Samuel Fernández",
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
    "pcs_id": "",
    "nom": "Gorka Corres",
-   "equipe": "Caja Rural-Seguros"
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Joel_Nicolau",
    "nom": "Joel Nicolau",
-   "equipe": "Caja Rural-Seguros"
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
    "pcs_id": "",
    "nom": "Stefano Oldani",
-   "equipe": "Caja Rural-Seguros"
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
    "pcs_id": "",
    "nom": "Joseba López",
-   "equipe": "Caja Rural-Seguros"
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Eduard_Prades",
    "nom": "Eduard Prades",
-   "equipe": "Caja Rural-Seguros",
+   "equipe": "Caja Rural–Seguros RGA",
    "out": 3
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Iván_Cobo",
    "nom": "Iván Cobo",
-   "equipe": "Kern Pharma"
+   "equipe": "Equipo Kern Pharma"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Jorge_Gutiérrez_(cyclist)",
    "nom": "Jorge Gutiérrez",
-   "equipe": "Kern Pharma"
+   "equipe": "Equipo Kern Pharma"
   },
   {
    "pcs_id": "",
    "nom": "Unai Iribar",
-   "equipe": "Kern Pharma"
+   "equipe": "Equipo Kern Pharma"
   },
   {
    "pcs_id": "",
    "nom": "Mats Wenzel",
-   "equipe": "Kern Pharma"
+   "equipe": "Equipo Kern Pharma"
   },
   {
    "pcs_id": "",
    "nom": "Antonio Jesús Soto",
-   "equipe": "Kern Pharma",
+   "equipe": "Equipo Kern Pharma",
    "out": 5
   },
   {
    "pcs_id": "",
    "nom": "Diego Uriarte",
-   "equipe": "Kern Pharma"
+   "equipe": "Equipo Kern Pharma"
   },
   {
    "pcs_id": "",
    "nom": "Euskaltel-Euskadi",
-   "equipe": "Kern Pharma"
+   "equipe": "Equipo Kern Pharma"
   },
   {
    "pcs_id": "",
    "nom": "Jon Agirre",
-   "equipe": "Groupama–FDJ United"
+   "equipe": "Euskaltel–Euskadi"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Xabier_Berasategi",
    "nom": "Xabier Berasategi",
-   "equipe": "Groupama–FDJ United"
+   "equipe": "Euskaltel–Euskadi"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Paul_Hennequin",
    "nom": "Paul Hennequin",
-   "equipe": "Groupama–FDJ United",
+   "equipe": "Euskaltel–Euskadi",
    "out": 5
   },
   {
    "pcs_id": "",
    "nom": "Jonathan Lastra",
-   "equipe": "Groupama–FDJ United"
+   "equipe": "Euskaltel–Euskadi"
   },
   {
    "pcs_id": "Guillaume_Martin",
    "nom": "Guillaume Martin",
-   "equipe": "Groupama–FDJ United"
+   "equipe": "Euskaltel–Euskadi"
   },
   {
    "pcs_id": "",
    "nom": "Louis Sutton",
-   "equipe": "Groupama–FDJ United"
+   "equipe": "Euskaltel–Euskadi"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Axel_van_der_Tuuk",
    "nom": "Axel van der Tuuk",
-   "equipe": "Groupama–FDJ United",
+   "equipe": "Euskaltel–Euskadi",
    "out": 5
   },
   {
@@ -1188,12 +1188,12 @@
    "equipe": "MBH Bank CSB Telecom Fort"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Marcin_Budziński_(cyclist)",
    "nom": "Marcin Budziński",
    "equipe": "MBH Bank CSB Telecom Fort"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Alessandro_Fancellu",
    "nom": "Alessandro Fancellu",
    "equipe": "MBH Bank CSB Telecom Fort"
   },
@@ -1229,7 +1229,7 @@
    "equipe": "Modern Adventure Pro Cycling"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Ben_Oliver_(cyclist)",
    "nom": "Ben Oliver",
    "equipe": "Modern Adventure Pro Cycling"
   },
@@ -1239,8 +1239,8 @@
    "equipe": "Modern Adventure Pro Cycling"
   },
   {
-   "pcs_id": "",
-   "nom": "Stefan de Bod",
+   "pcs_id": "Stefan_De_Bod",
+   "nom": "Stefan De Bod",
    "equipe": "Modern Adventure Pro Cycling"
   },
   {
@@ -1256,7 +1256,7 @@
    "out": 5
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Domenico_Pozzovivo",
    "nom": "Domenico Pozzovivo",
    "equipe": "Solution Tech NIPPO Rali"
   },
@@ -1266,7 +1266,7 @@
    "equipe": "Solution Tech NIPPO Rali"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Matteo_Fabbro",
    "nom": "Matteo Fabbro",
    "equipe": "Solution Tech NIPPO Rali",
    "out": 3
@@ -1278,7 +1278,7 @@
    "out": 5
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Alessandro_Iacchi",
    "nom": "Alessandro Iacchi",
    "equipe": "Solution Tech NIPPO Rali"
   },
@@ -1288,7 +1288,7 @@
    "equipe": "Solution Tech NIPPO Rali"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Dušan_Rajović",
    "nom": "Dušan Rajović",
    "equipe": "Solution Tech NIPPO Rali",
    "out": 5
@@ -1339,7 +1339,7 @@
    "equipe": "Team Polti VisitMalta"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Gabriele_Bessega",
    "nom": "Gabriele Bessega",
    "equipe": "Team Polti VisitMalta"
   },
@@ -1355,12 +1355,12 @@
    "out": 3
   },
   {
-   "pcs_id": "",
-   "nom": "Francisco Muñoz Llana",
+   "pcs_id": "Francisco_Muñoz_(cyclist)",
+   "nom": "Francisco Muñoz",
    "equipe": "Team Polti VisitMalta"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Thomas_Pesenti",
    "nom": "Thomas Pesenti",
    "equipe": "Team Polti VisitMalta"
   },

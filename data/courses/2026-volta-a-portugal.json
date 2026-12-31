@@ -20,7 +20,7 @@
      "rank": 3,
      "nom": "Rafael Reis",
      "equipe": "Anicolor/Campicarn",
-     "pcs_id": ""
+     "pcs_id": "Rafael_Reis"
     },
     {
      "rank": 4,
@@ -38,7 +38,7 @@
      "rank": 6,
      "nom": "Axel van der Tuuk",
      "equipe": "Euskaltel-Euskadi",
-     "pcs_id": ""
+     "pcs_id": "Axel_van_der_Tuuk"
     },
     {
      "rank": 7,
@@ -82,7 +82,7 @@
      "rank": 3,
      "nom": "Rafael Reis",
      "equipe": "Anicolor/Campicarn",
-     "pcs_id": ""
+     "pcs_id": "Rafael_Reis"
     },
     {
      "rank": 4,
@@ -100,7 +100,7 @@
      "rank": 6,
      "nom": "Axel van der Tuuk",
      "equipe": "Euskaltel-Euskadi",
-     "pcs_id": ""
+     "pcs_id": "Axel_van_der_Tuuk"
     },
     {
      "rank": 7,
@@ -126,7 +126,29 @@
      "equipe": "Aviludo-Louletano-Loulé",
      "pcs_id": ""
     }
-   ]
+   ],
+   "annexes": {
+    "jeunes": [
+     {
+      "rank": 1,
+      "nom": "Luca Giaimi",
+      "equipe": "UAE Emirates XRG",
+      "pcs_id": "Luca_Giaimi"
+     },
+     {
+      "rank": 2,
+      "nom": "(en)",
+      "equipe": "NSN Development",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "Adrià Pericas",
+      "equipe": "UAE Emirates XRG",
+      "pcs_id": "Adrià_Pericas"
+     }
+    ]
+   }
   },
   "1": {
    "res": [
@@ -265,7 +287,7 @@
       "rank": 2,
       "nom": "Daniel Cavia",
       "equipe": "Burgos Burpellet BH",
-      "pcs_id": ""
+      "pcs_id": "Daniel_Cavia"
      },
      {
       "rank": 3,
@@ -291,6 +313,26 @@
       "rank": 3,
       "nom": "Pedro Silva",
       "equipe": "Feira dos Sofás-Boavista",
+      "pcs_id": ""
+     }
+    ],
+    "jeunes": [
+     {
+      "rank": 1,
+      "nom": "Adrià Pericas",
+      "equipe": "UAE Emirates XRG",
+      "pcs_id": "Adrià_Pericas"
+     },
+     {
+      "rank": 2,
+      "nom": "Rúben Rodrigues",
+      "equipe": "Feira dos Sofás-Boavista",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "Hugo de la Calle",
+      "equipe": "Burgos Burpellet BH",
       "pcs_id": ""
      }
     ]
@@ -427,7 +469,7 @@
       "rank": 1,
       "nom": "Daniel Cavia",
       "equipe": "Burgos Burpellet BH",
-      "pcs_id": ""
+      "pcs_id": "Daniel_Cavia"
      },
      {
       "rank": 2,
@@ -459,6 +501,26 @@
       "rank": 3,
       "nom": "Pedro Silva",
       "equipe": "Feira dos Sofás-Boavista",
+      "pcs_id": ""
+     }
+    ],
+    "jeunes": [
+     {
+      "rank": 1,
+      "nom": "Adrià Pericas",
+      "equipe": "UAE Emirates XRG",
+      "pcs_id": "Adrià_Pericas"
+     },
+     {
+      "rank": 2,
+      "nom": "Rúben Rodrigues",
+      "equipe": "Feira dos Sofás-Boavista",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "Hugo de la Calle",
+      "equipe": "Burgos Burpellet BH",
       "pcs_id": ""
      }
     ]
@@ -595,7 +657,7 @@
       "rank": 1,
       "nom": "Daniel Cavia",
       "equipe": "Burgos Burpellet BH",
-      "pcs_id": ""
+      "pcs_id": "Daniel_Cavia"
      },
      {
       "rank": 2,
@@ -627,6 +689,26 @@
       "rank": 3,
       "nom": "Joshua Lebo",
       "equipe": "Meridian Racing",
+      "pcs_id": ""
+     }
+    ],
+    "jeunes": [
+     {
+      "rank": 1,
+      "nom": "Adrià Pericas",
+      "equipe": "UAE Emirates XRG",
+      "pcs_id": "Adrià_Pericas"
+     },
+     {
+      "rank": 2,
+      "nom": "Rúben Rodrigues",
+      "equipe": "Feira dos Sofás-Boavista",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "Hugo de la Calle",
+      "equipe": "Burgos Burpellet BH",
       "pcs_id": ""
      }
     ]
@@ -763,7 +845,7 @@
       "rank": 1,
       "nom": "Daniel Cavia",
       "equipe": "Burgos Burpellet BH",
-      "pcs_id": ""
+      "pcs_id": "Daniel_Cavia"
      },
      {
       "rank": 2,
@@ -795,6 +877,26 @@
       "rank": 3,
       "nom": "Artem Nytch",
       "equipe": "Anicolor/Campicarn",
+      "pcs_id": ""
+     }
+    ],
+    "jeunes": [
+     {
+      "rank": 1,
+      "nom": "Adrià Pericas",
+      "equipe": "UAE Emirates XRG",
+      "pcs_id": "Adrià_Pericas"
+     },
+     {
+      "rank": 2,
+      "nom": "Rafael Barbas",
+      "equipe": "Tavfer-Ovos Matinados-Mortágua",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "Emil Nymand Nielsen",
+      "equipe": "NSN Development",
       "pcs_id": ""
      }
     ]
@@ -931,7 +1033,7 @@
       "rank": 1,
       "nom": "Daniel Cavia",
       "equipe": "Burgos Burpellet BH",
-      "pcs_id": ""
+      "pcs_id": "Daniel_Cavia"
      },
      {
       "rank": 2,
@@ -963,6 +1065,26 @@
       "rank": 3,
       "nom": "Artem Nytch",
       "equipe": "Anicolor/Campicarn",
+      "pcs_id": ""
+     }
+    ],
+    "jeunes": [
+     {
+      "rank": 1,
+      "nom": "Adrià Pericas",
+      "equipe": "UAE Emirates XRG",
+      "pcs_id": "Adrià_Pericas"
+     },
+     {
+      "rank": 2,
+      "nom": "Rafael Barbas",
+      "equipe": "Tavfer-Ovos Matinados-Mortágua",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "Emil Nymand Nielsen",
+      "equipe": "NSN Development",
       "pcs_id": ""
      }
     ]
@@ -1105,7 +1227,7 @@
       "rank": 2,
       "nom": "Daniel Cavia",
       "equipe": "Burgos Burpellet BH",
-      "pcs_id": ""
+      "pcs_id": "Daniel_Cavia"
      },
      {
       "rank": 3,
@@ -1131,6 +1253,26 @@
       "rank": 3,
       "nom": "Artem Nytch",
       "equipe": "Anicolor/Campicarn",
+      "pcs_id": ""
+     }
+    ],
+    "jeunes": [
+     {
+      "rank": 1,
+      "nom": "Adrià Pericas",
+      "equipe": "UAE Emirates XRG",
+      "pcs_id": "Adrià_Pericas"
+     },
+     {
+      "rank": 2,
+      "nom": "Emil Nymand Nielsen",
+      "equipe": "NSN Development",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "Rafael Barbas",
+      "equipe": "Tavfer-Ovos Matinados-Mortágua",
       "pcs_id": ""
      }
     ]
@@ -1273,7 +1415,7 @@
       "rank": 2,
       "nom": "Daniel Cavia",
       "equipe": "Burgos Burpellet BH",
-      "pcs_id": ""
+      "pcs_id": "Daniel_Cavia"
      },
      {
       "rank": 3,
@@ -1299,6 +1441,26 @@
       "rank": 3,
       "nom": "Pedro Silva",
       "equipe": "Feira dos Sofás-Boavista",
+      "pcs_id": ""
+     }
+    ],
+    "jeunes": [
+     {
+      "rank": 1,
+      "nom": "Adrià Pericas",
+      "equipe": "UAE Emirates XRG",
+      "pcs_id": "Adrià_Pericas"
+     },
+     {
+      "rank": 2,
+      "nom": "Rafael Barbas",
+      "equipe": "Tavfer-Ovos Matinados-Mortágua",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "Emil Nymand Nielsen",
+      "equipe": "NSN Development",
       "pcs_id": ""
      }
     ]
@@ -1531,6 +1693,26 @@
       "rank": 3,
       "nom": "Artem Nytch",
       "equipe": "Anicolor/Campicarn",
+      "pcs_id": ""
+     }
+    ],
+    "jeunes": [
+     {
+      "rank": 1,
+      "nom": "Adrià Pericas",
+      "equipe": "UAE Emirates XRG",
+      "pcs_id": "Adrià_Pericas"
+     },
+     {
+      "rank": 2,
+      "nom": "Rafael Barbas",
+      "equipe": "Tavfer-Ovos Matinados-Mortágua",
+      "pcs_id": ""
+     },
+     {
+      "rank": 3,
+      "nom": "André Ribeiro",
+      "equipe": "GI Group Holding-Simoldes-UDO",
       "pcs_id": ""
      }
     ]

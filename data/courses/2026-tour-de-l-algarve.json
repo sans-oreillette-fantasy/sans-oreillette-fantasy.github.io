@@ -1017,8 +1017,8 @@
    "equipe": "Lidl–Trek"
   },
   {
-   "pcs_id": "",
-   "nom": "Héctor Álvarez Martínez",
+   "pcs_id": "Héctor_Álvarez_(cyclist)",
+   "nom": "Héctor Álvarez",
    "equipe": "Lidl–Trek"
   },
   {
@@ -1462,7 +1462,7 @@
    "equipe": "Tudor Pro Cycling Team"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Marco_Haller_(cyclist)",
    "nom": "Marco Haller",
    "equipe": "Tudor Pro Cycling Team"
   },
@@ -1492,44 +1492,44 @@
    "equipe": "Tudor Pro Cycling Team"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Iúri_Leitão",
    "nom": "Iúri Leitão",
-   "equipe": "Caja Rural-Seguros"
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
    "pcs_id": "",
    "nom": "Pablo Lospitao",
-   "equipe": "Caja Rural-Seguros"
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
    "pcs_id": "",
    "nom": "Jaume Guardeño",
-   "equipe": "Caja Rural-Seguros"
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Abel_Balderstone",
    "nom": "Abel Balderstone",
-   "equipe": "Caja Rural-Seguros"
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
    "pcs_id": "",
    "nom": "Alex Molenaar",
-   "equipe": "Caja Rural-Seguros"
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
    "pcs_id": "",
    "nom": "Jakub Otruba",
-   "equipe": "Caja Rural-Seguros"
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Gorka_Sorarrain",
    "nom": "Gorka Sorarrain",
-   "equipe": "Caja Rural-Seguros"
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
    "pcs_id": "",
    "nom": "Directeur sportif : Óscar Pelegrí",
-   "equipe": "Caja Rural-Seguros"
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
    "pcs_id": "Xabier_Azparren",
@@ -1542,7 +1542,7 @@
    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
   },
   {
-   "pcs_id": "David_de_la_Cruz",
+   "pcs_id": "",
    "nom": "David de la Cruz",
    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
   },
@@ -1614,44 +1614,44 @@
   {
    "pcs_id": "",
    "nom": "Artem Nytch",
-   "equipe": "Anicolor/Campicarn"
+   "equipe": "Anicolor / Campicarn"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Rafael_Reis",
    "nom": "Rafael Reis",
-   "equipe": "Anicolor/Campicarn",
+   "equipe": "Anicolor / Campicarn",
    "out": 6
   },
   {
    "pcs_id": "",
    "nom": "Alexis Guérin",
-   "equipe": "Anicolor/Campicarn"
+   "equipe": "Anicolor / Campicarn"
   },
   {
    "pcs_id": "",
    "nom": "Carson Miles",
-   "equipe": "Anicolor/Campicarn"
+   "equipe": "Anicolor / Campicarn"
   },
   {
    "pcs_id": "",
    "nom": "Enzo Leijnse",
-   "equipe": "Anicolor/Campicarn",
+   "equipe": "Anicolor / Campicarn",
    "out": 6
   },
   {
    "pcs_id": "",
    "nom": "Santiago Mesa",
-   "equipe": "Anicolor/Campicarn"
+   "equipe": "Anicolor / Campicarn"
   },
   {
    "pcs_id": "",
    "nom": "Rubén Fernández",
-   "equipe": "Anicolor/Campicarn"
+   "equipe": "Anicolor / Campicarn"
   },
   {
    "pcs_id": "",
    "nom": "Directeur sportif : Rúben Pereira",
-   "equipe": "Anicolor/Campicarn"
+   "equipe": "Anicolor / Campicarn"
   },
   {
    "pcs_id": "",

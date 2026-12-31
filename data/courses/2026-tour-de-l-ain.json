@@ -709,12 +709,12 @@
    "equipe": "Cofidis"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Jamie_Meehan",
    "nom": "Jamie Meehan",
    "equipe": "Cofidis"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Emanuel_Buchmann",
    "nom": "Emanuel Buchmann",
    "equipe": "Cofidis"
   },
@@ -750,7 +750,7 @@
    "equipe": "Team TotalEnergies"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Thomas_Gachignard",
    "nom": "Thomas Gachignard",
    "equipe": "Team TotalEnergies"
   },
@@ -771,7 +771,7 @@
    "equipe": "Team TotalEnergies"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Axel_Mariault",
    "nom": "Axel Mariault",
    "equipe": "CIC Pro Cycling Academy"
   },
@@ -811,7 +811,7 @@
    "equipe": "Unibet Rose Rockets"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Cedrik_Bakke_Christophersen",
    "nom": "Cedrik Bakke Christophersen",
    "equipe": "Unibet Rose Rockets"
   },
@@ -822,7 +822,7 @@
   },
   {
    "pcs_id": "",
-   "nom": "Eivind Fougner",
+   "nom": "Eivind Broholt Fougner",
    "equipe": "Unibet Rose Rockets"
   },
   {
@@ -1193,7 +1193,7 @@
    "equipe": "Lidl–Trek"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Henrique_Bravo",
    "nom": "Henrique Bravo",
    "equipe": "Soudal–Quick-Step"
   },

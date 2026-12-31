@@ -227,8 +227,8 @@
    "equipe": "Lidl–Trek"
   },
   {
-   "pcs_id": "",
-   "nom": "Héctor Álvarez Martínez",
+   "pcs_id": "Héctor_Álvarez_(cyclist)",
+   "nom": "Héctor Álvarez",
    "equipe": "Lidl–Trek"
   },
   {
@@ -307,7 +307,7 @@
    "equipe": "Red Bull–Bora–Hansgrohe"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Alessio_Magagnotti",
    "nom": "Alessio Magagnotti",
    "equipe": "Red Bull–Bora–Hansgrohe"
   },
@@ -432,7 +432,7 @@
    "equipe": "Burgos Burpellet BH"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Daniel_Cavia",
    "nom": "Daniel Cavia",
    "equipe": "Burgos Burpellet BH"
   },
@@ -477,7 +477,7 @@
    "equipe": "Cofidis"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Clément_Izquierdo",
    "nom": "Clément Izquierdo",
    "equipe": "Cofidis"
   },
@@ -512,7 +512,7 @@
    "equipe": "Modern Adventure Pro Cycling"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Ben_Oliver_(cyclist)",
    "nom": "Ben Oliver",
    "equipe": "Modern Adventure Pro Cycling"
   },
@@ -552,12 +552,12 @@
    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Brent_Van_Moer",
    "nom": "Brent Van Moer",
    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Fred_Wright_(cyclist)",
    "nom": "Fred Wright",
    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
   },
@@ -602,7 +602,7 @@
    "equipe": "Solution Tech NIPPO Rali"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Dušan_Rajović",
    "nom": "Dušan Rajović",
    "equipe": "Solution Tech NIPPO Rali"
   },
@@ -612,48 +612,48 @@
    "equipe": "Solution Tech NIPPO Rali"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Tom_Crabbe",
    "nom": "Tom Crabbe",
-   "equipe": "Team Flanders-Baloise"
+   "equipe": "Team Flanders–Baloise"
   },
   {
    "pcs_id": "",
    "nom": "Brem Deman",
-   "equipe": "Team Flanders-Baloise"
+   "equipe": "Team Flanders–Baloise"
   },
   {
    "pcs_id": "",
    "nom": "Ferre Geeraerts",
-   "equipe": "Team Flanders-Baloise"
+   "equipe": "Team Flanders–Baloise"
   },
   {
    "pcs_id": "",
    "nom": "Jules Hesters",
-   "equipe": "Team Flanders-Baloise"
+   "equipe": "Team Flanders–Baloise"
   },
   {
    "pcs_id": "",
    "nom": "Artuur Torney",
-   "equipe": "Team Flanders-Baloise"
+   "equipe": "Team Flanders–Baloise"
   },
   {
    "pcs_id": "",
    "nom": "Leander Van Hautegem",
-   "equipe": "Team Flanders-Baloise"
+   "equipe": "Team Flanders–Baloise"
   },
   {
    "pcs_id": "",
    "nom": "Noah Vandenbranden",
-   "equipe": "Team Flanders-Baloise"
+   "equipe": "Team Flanders–Baloise"
   },
   {
    "pcs_id": "",
    "nom": "Directeur sportif : Hans De Clercq",
-   "equipe": "Team Flanders-Baloise"
+   "equipe": "Team Flanders–Baloise"
   },
   {
-   "pcs_id": "",
-   "nom": "Émilien Jeannière",
+   "pcs_id": "Emilien_Jeannière",
+   "nom": "Emilien Jeannière",
    "equipe": "Team TotalEnergies"
   },
   {
@@ -662,7 +662,7 @@
    "equipe": "Team TotalEnergies"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Florian_Dauphin",
    "nom": "Florian Dauphin",
    "equipe": "Team TotalEnergies"
   },
@@ -697,7 +697,7 @@
    "equipe": "Tudor Pro Cycling Team"
   },
   {
-   "pcs_id": "Sebastian_Kolze_Changizi",
+   "pcs_id": "",
    "nom": "Sebastian Kolze Changizi",
    "equipe": "Tudor Pro Cycling Team"
   },
@@ -707,7 +707,7 @@
    "equipe": "Tudor Pro Cycling Team"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Marius_Mayrhofer",
    "nom": "Marius Mayrhofer",
    "equipe": "Tudor Pro Cycling Team"
   },
@@ -737,12 +737,12 @@
    "equipe": "Unibet Rose Rockets"
   },
   {
-   "pcs_id": "Niklas_Larsen",
+   "pcs_id": "",
    "nom": "Niklas Larsen",
    "equipe": "Unibet Rose Rockets"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Wessel_Mouris",
    "nom": "Wessel Mouris",
    "equipe": "Unibet Rose Rockets"
   },
@@ -772,7 +772,7 @@
    "equipe": "BEAT CC p/b Saxo"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "David_Dekker",
    "nom": "David Dekker",
    "equipe": "BEAT CC p/b Saxo"
   },

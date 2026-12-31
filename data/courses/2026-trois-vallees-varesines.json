@@ -222,8 +222,8 @@
    "equipe": "EF Education–EasyPost"
   },
   {
-   "pcs_id": "Mikkel_Frølich_Honoré",
-   "nom": "Mikkel Frølich Honoré",
+   "pcs_id": "Mikkel_Honoré",
+   "nom": "Mikkel Honoré",
    "equipe": "EF Education–EasyPost"
   },
   {
@@ -552,7 +552,7 @@
    "equipe": "Soudal–Quick-Step"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Henrique_Bravo",
    "nom": "Henrique Bravo",
    "equipe": "Soudal–Quick-Step"
   },
@@ -699,35 +699,35 @@
   {
    "pcs_id": "",
    "nom": "Vicente Rojas",
-   "equipe": "Bardiani CSF 7 Saber"
+   "equipe": "Bardiani–CSF 7 Saber"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Alex_Tolio",
    "nom": "Alex Tolio",
-   "equipe": "Bardiani CSF 7 Saber"
+   "equipe": "Bardiani–CSF 7 Saber"
   },
   {
    "pcs_id": "",
    "nom": "Matteo Turconi",
-   "equipe": "Bardiani CSF 7 Saber"
+   "equipe": "Bardiani–CSF 7 Saber"
   },
   {
    "pcs_id": "",
    "nom": "Alessio Martinelli",
-   "equipe": "Bardiani CSF 7 Saber"
+   "equipe": "Bardiani–CSF 7 Saber"
   },
   {
    "pcs_id": "",
    "nom": "Marco Manenti",
-   "equipe": "Bardiani CSF 7 Saber"
+   "equipe": "Bardiani–CSF 7 Saber"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Filippo_Turconi",
    "nom": "Filippo Turconi",
-   "equipe": "Bardiani CSF 7 Saber"
+   "equipe": "Bardiani–CSF 7 Saber"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Fernando_Barceló",
    "nom": "Fernando Barceló",
    "equipe": "Caja Rural–Seguros RGA"
   },
@@ -748,7 +748,7 @@
   },
   {
    "pcs_id": "",
-   "nom": "Samuel Fernández García",
+   "nom": "Samuel Fernández",
    "equipe": "Caja Rural–Seguros RGA"
   },
   {
@@ -762,7 +762,7 @@
    "equipe": "Caja Rural–Seguros RGA"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Dylan_Teuns",
    "nom": "Dylan Teuns",
    "equipe": "Cofidis"
   },
@@ -787,7 +787,7 @@
    "equipe": "Cofidis"
   },
   {
-   "pcs_id": "Sergio_Samitier",
+   "pcs_id": "",
    "nom": "Sergio Samitier",
    "equipe": "Cofidis"
   },
@@ -882,12 +882,12 @@
    "equipe": "Team Polti VisitMalta"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Thomas_Pesenti",
    "nom": "Thomas Pesenti",
    "equipe": "Team Polti VisitMalta"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Fernando_Tercero",
    "nom": "Fernando Tercero",
    "equipe": "Team Polti VisitMalta"
   },
@@ -932,7 +932,7 @@
    "equipe": "Tudor Pro Cycling Team"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Domenico_Pozzovivo",
    "nom": "Domenico Pozzovivo",
    "equipe": "Solution Tech NIPPO Rali"
   },

@@ -1128,7 +1128,7 @@
    "out": 5
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Davide_Donati_(cyclist)",
    "nom": "Davide Donati",
    "equipe": "Red Bull–Bora–Hansgrohe"
   },
@@ -1248,8 +1248,8 @@
    "equipe": "Lidl–Trek"
   },
   {
-   "pcs_id": "",
-   "nom": "Héctor Álvarez Martínez",
+   "pcs_id": "Héctor_Álvarez_(cyclist)",
+   "nom": "Héctor Álvarez",
    "equipe": "Lidl–Trek",
    "out": 2
   },
@@ -1530,81 +1530,81 @@
   {
    "pcs_id": "",
    "nom": "Jesús Herrada",
-   "equipe": "Burgos-Burpellet-BH"
+   "equipe": "Burgos Burpellet BH"
   },
   {
    "pcs_id": "",
    "nom": "Rodrigo Álvarez",
-   "equipe": "Burgos-Burpellet-BH"
+   "equipe": "Burgos Burpellet BH"
   },
   {
    "pcs_id": "",
    "nom": "Sergio Chumil",
-   "equipe": "Burgos-Burpellet-BH",
+   "equipe": "Burgos Burpellet BH",
    "out": 6
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Josh_Burnett",
    "nom": "Josh Burnett",
-   "equipe": "Burgos-Burpellet-BH",
+   "equipe": "Burgos Burpellet BH",
    "out": 6
   },
   {
-   "pcs_id": "",
-   "nom": "Eric Fagúndez",
-   "equipe": "Burgos-Burpellet-BH"
+   "pcs_id": "Eric_Antonio_Fagúndez",
+   "nom": "Eric Antonio Fagúndez",
+   "equipe": "Burgos Burpellet BH"
   },
   {
    "pcs_id": "",
    "nom": "Tomoya Koyama",
-   "equipe": "Burgos-Burpellet-BH",
+   "equipe": "Burgos Burpellet BH",
    "out": 4
   },
   {
    "pcs_id": "",
    "nom": "Mario Aparicio",
-   "equipe": "Burgos-Burpellet-BH"
+   "equipe": "Burgos Burpellet BH"
   },
   {
    "pcs_id": "",
    "nom": "Directeur sportif : Damien Garcia, Jesús Ezquerra",
-   "equipe": "Burgos-Burpellet-BH"
+   "equipe": "Burgos Burpellet BH"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Abel_Balderstone",
    "nom": "Abel Balderstone",
-   "equipe": "Caja Rural-Seguros"
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Iúri_Leitão",
    "nom": "Iúri Leitão",
-   "equipe": "Caja Rural-Seguros",
+   "equipe": "Caja Rural–Seguros RGA",
    "out": 6
   },
   {
    "pcs_id": "",
    "nom": "Javier Ibáñez",
-   "equipe": "Caja Rural-Seguros"
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
    "pcs_id": "",
    "nom": "Julen Arriolabengoa",
-   "equipe": "Caja Rural-Seguros"
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
    "pcs_id": "",
    "nom": "Gorka Corres",
-   "equipe": "Caja Rural-Seguros"
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Gorka_Sorarrain",
    "nom": "Gorka Sorarrain",
-   "equipe": "Caja Rural-Seguros"
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
    "pcs_id": "",
    "nom": "Nil Aguilera",
-   "equipe": "Caja Rural-Seguros"
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
    "pcs_id": "Mathys_Rondel",
@@ -1627,7 +1627,7 @@
    "equipe": "Tudor Pro Cycling Team"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Marius_Mayrhofer",
    "nom": "Marius Mayrhofer",
    "equipe": "Tudor Pro Cycling Team",
    "out": 6
@@ -1648,7 +1648,7 @@
    "equipe": "Tudor Pro Cycling Team"
   },
   {
-   "pcs_id": "David_de_la_Cruz",
+   "pcs_id": "",
    "nom": "David de la Cruz",
    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
   },
@@ -1698,7 +1698,7 @@
    "equipe": "Team TotalEnergies"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Florian_Dauphin",
    "nom": "Florian Dauphin",
    "equipe": "Team TotalEnergies",
    "out": 6
@@ -1709,8 +1709,8 @@
    "equipe": "Team TotalEnergies"
   },
   {
-   "pcs_id": "",
-   "nom": "Émilien Jeannière",
+   "pcs_id": "Emilien_Jeannière",
+   "nom": "Emilien Jeannière",
    "equipe": "Team TotalEnergies",
    "out": 6
   },
@@ -1720,7 +1720,7 @@
    "equipe": "Team TotalEnergies"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Baptiste_Vadic",
    "nom": "Baptiste Vadic",
    "equipe": "Team TotalEnergies"
   },
@@ -1735,12 +1735,12 @@
    "equipe": "Cofidis"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Valentin_Ferron",
    "nom": "Valentin Ferron",
    "equipe": "Cofidis"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Dylan_Teuns",
    "nom": "Dylan Teuns",
    "equipe": "Cofidis",
    "out": 6
@@ -1751,7 +1751,7 @@
    "equipe": "Cofidis"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Jamie_Meehan",
    "nom": "Jamie Meehan",
    "equipe": "Cofidis"
   },
@@ -1761,7 +1761,7 @@
    "equipe": "Cofidis"
   },
   {
-   "pcs_id": "Sergio_Samitier",
+   "pcs_id": "",
    "nom": "Sergio Samitier",
    "equipe": "Cofidis"
   },

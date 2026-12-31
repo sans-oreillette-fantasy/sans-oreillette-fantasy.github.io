@@ -1558,7 +1558,7 @@
    "equipe": "UAE Team"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Lara_Gillespie",
    "nom": "Lara Gillespie",
    "equipe": "UAE Team"
   },
@@ -1578,7 +1578,7 @@
    "equipe": "AG Insurance-Soudal Team"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Mireia_Benito",
    "nom": "Mireia Benito",
    "equipe": "AG Insurance-Soudal Team"
   },
@@ -1650,37 +1650,37 @@
   {
    "pcs_id": "",
    "nom": "Antonia Niedermaier",
-   "equipe": "Canyon//SRAM"
+   "equipe": "Canyon//SRAM zondacrypto"
   },
   {
    "pcs_id": "",
    "nom": "Chiara Consonni",
-   "equipe": "Canyon//SRAM"
+   "equipe": "Canyon//SRAM zondacrypto"
   },
   {
    "pcs_id": "",
    "nom": "Justyna Czapla",
-   "equipe": "Canyon//SRAM"
+   "equipe": "Canyon//SRAM zondacrypto"
   },
   {
    "pcs_id": "",
    "nom": "Anastasiya Kolesava",
-   "equipe": "Canyon//SRAM"
+   "equipe": "Canyon//SRAM zondacrypto"
   },
   {
    "pcs_id": "",
    "nom": "Cecilie Uttrup Ludwig",
-   "equipe": "Canyon//SRAM"
+   "equipe": "Canyon//SRAM zondacrypto"
   },
   {
    "pcs_id": "",
    "nom": "Soraya Paladin",
-   "equipe": "Canyon//SRAM"
+   "equipe": "Canyon//SRAM zondacrypto"
   },
   {
    "pcs_id": "",
    "nom": "Maike van der Duin",
-   "equipe": "Canyon//SRAM"
+   "equipe": "Canyon//SRAM zondacrypto"
   },
   {
    "pcs_id": "",
@@ -1688,7 +1688,7 @@
    "equipe": "EF Education-Oatly"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Nina_Berton",
    "nom": "Nina Berton",
    "equipe": "EF Education-Oatly"
   },
@@ -1714,12 +1714,12 @@
    "equipe": "EF Education-Oatly"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Alexandra_Volstad",
    "nom": "Alexandra Volstad",
    "equipe": "EF Education-Oatly"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Demi_Vollering",
    "nom": "Demi Vollering",
    "equipe": "FDJ United-Suez"
   },
@@ -1739,7 +1739,7 @@
    "equipe": "FDJ United-Suez"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Amber_Kraak",
    "nom": "Amber Kraak",
    "equipe": "FDJ United-Suez"
   },
@@ -1749,7 +1749,7 @@
    "equipe": "FDJ United-Suez"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Ally_Wollaston",
    "nom": "Ally Wollaston",
    "equipe": "FDJ United-Suez"
   },
@@ -1760,7 +1760,7 @@
    "out": 9
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Millie_Couzens",
    "nom": "Millie Couzens",
    "equipe": "Fenix-Premier Tech"
   },
@@ -1811,7 +1811,7 @@
   },
   {
    "pcs_id": "",
-   "nom": "Thalita De Jong",
+   "nom": "Thalita de Jong",
    "equipe": "Human Powered Health"
   },
   {
@@ -1896,7 +1896,7 @@
    "equipe": "Laboral Kutxa-Fundación Euskadi"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Marjolein_van_'t_Geloof",
    "nom": "Marjolein van 't Geloof",
    "equipe": "Laboral Kutxa-Fundación Euskadi"
   },
@@ -2105,7 +2105,7 @@
    "equipe": "Team Picnic PostNL"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Josie_Nelson",
    "nom": "Josie Nelson",
    "equipe": "Team Picnic PostNL"
   },
@@ -2152,7 +2152,7 @@
    "out": 4
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Lorena_Wiebes",
    "nom": "Lorena Wiebes",
    "equipe": "Team SD Worx-Protime",
    "out": 2
@@ -2178,12 +2178,12 @@
    "equipe": "Team Visma | Lease a Bike"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Rosita_Reijnhout",
    "nom": "Rosita Reijnhout",
    "equipe": "Team Visma | Lease a Bike"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Nienke_Veenhoven",
    "nom": "Nienke Veenhoven",
    "equipe": "Team Visma | Lease a Bike",
    "out": 9

@@ -6,125 +6,125 @@
    "res": [
     {
      "rank": 1,
-     "nom": "1",
+     "nom": "Dorian Godon",
      "equipe": "Ineos Grenadiers",
-     "pcs_id": ""
+     "pcs_id": "Dorian_Godon"
     },
     {
      "rank": 2,
-     "nom": "2",
+     "nom": "Jakob Söderqvist",
      "equipe": "Lidl-Trek",
-     "pcs_id": ""
+     "pcs_id": "Jakob_Söderqvist"
     },
     {
      "rank": 3,
-     "nom": "3",
+     "nom": "Ivo Oliveira",
      "equipe": "UAE Team Emirates XRG",
-     "pcs_id": ""
+     "pcs_id": "Ivo_Oliveira"
     },
     {
      "rank": 4,
-     "nom": "4",
+     "nom": "Mauro Schmid",
      "equipe": "Team Jayco AlUla",
-     "pcs_id": ""
+     "pcs_id": "Mauro_Schmid"
     },
     {
      "rank": 5,
-     "nom": "5",
+     "nom": "Axel Zingle",
      "equipe": "Team Visma | Lease a Bike",
-     "pcs_id": ""
+     "pcs_id": "Axel_Zingle"
     },
     {
      "rank": 6,
-     "nom": "6",
+     "nom": "Tadej Pogačar",
      "equipe": "UAE Team Emirates XRG",
-     "pcs_id": ""
+     "pcs_id": "Tadej_Pogačar"
     },
     {
      "rank": 7,
-     "nom": "7",
+     "nom": "Albert Philipsen",
      "equipe": "Lidl-Trek",
      "pcs_id": ""
     },
     {
      "rank": 8,
-     "nom": "8",
+     "nom": "Primož Roglič",
      "equipe": "Red Bull-Bora-Hansgrohe",
-     "pcs_id": ""
+     "pcs_id": "Primož_Roglič"
     },
     {
      "rank": 9,
-     "nom": "9",
+     "nom": "Finn Fisher-Black",
      "equipe": "Red Bull-Bora-Hansgrohe",
-     "pcs_id": ""
+     "pcs_id": "Finn_Fisher-Black"
     },
     {
      "rank": 10,
-     "nom": "10",
+     "nom": "Florian Lipowitz",
      "equipe": "Red Bull-Bora-Hansgrohe",
-     "pcs_id": ""
+     "pcs_id": "Florian_Lipowitz"
     }
    ],
    "cg": [
     {
      "rank": 1,
-     "nom": "1",
+     "nom": "Dorian Godon",
      "equipe": "Ineos Grenadiers",
-     "pcs_id": ""
+     "pcs_id": "Dorian_Godon"
     },
     {
      "rank": 2,
-     "nom": "2",
+     "nom": "Jakob Söderqvist",
      "equipe": "Lidl-Trek",
-     "pcs_id": ""
+     "pcs_id": "Jakob_Söderqvist"
     },
     {
      "rank": 3,
-     "nom": "3",
+     "nom": "Ivo Oliveira",
      "equipe": "UAE Team Emirates XRG",
-     "pcs_id": ""
+     "pcs_id": "Ivo_Oliveira"
     },
     {
      "rank": 4,
-     "nom": "4",
+     "nom": "Mauro Schmid",
      "equipe": "Team Jayco AlUla",
-     "pcs_id": ""
+     "pcs_id": "Mauro_Schmid"
     },
     {
      "rank": 5,
-     "nom": "5",
+     "nom": "Axel Zingle",
      "equipe": "Team Visma | Lease a Bike",
-     "pcs_id": ""
+     "pcs_id": "Axel_Zingle"
     },
     {
      "rank": 6,
-     "nom": "6",
+     "nom": "Tadej Pogačar",
      "equipe": "UAE Team Emirates XRG",
-     "pcs_id": ""
+     "pcs_id": "Tadej_Pogačar"
     },
     {
      "rank": 7,
-     "nom": "7",
+     "nom": "Albert Philipsen",
      "equipe": "Lidl-Trek",
      "pcs_id": ""
     },
     {
      "rank": 8,
-     "nom": "8",
+     "nom": "Primož Roglič",
      "equipe": "Red Bull-Bora-Hansgrohe",
-     "pcs_id": ""
+     "pcs_id": "Primož_Roglič"
     },
     {
      "rank": 9,
-     "nom": "9",
+     "nom": "Finn Fisher-Black",
      "equipe": "Red Bull-Bora-Hansgrohe",
-     "pcs_id": ""
+     "pcs_id": "Finn_Fisher-Black"
     },
     {
      "rank": 10,
-     "nom": "10",
+     "nom": "Florian Lipowitz",
      "equipe": "Red Bull-Bora-Hansgrohe",
-     "pcs_id": ""
+     "pcs_id": "Florian_Lipowitz"
     }
    ]
   },
@@ -1244,8 +1244,8 @@
    "equipe": "Lidl–Trek"
   },
   {
-   "pcs_id": "Albert_Philipsen",
-   "nom": "Albert Philipsen",
+   "pcs_id": "Albert_Withen_Philipsen",
+   "nom": "Albert Withen Philipsen",
    "equipe": "Lidl–Trek"
   },
   {
@@ -1585,7 +1585,7 @@
    "equipe": "Tudor Pro Cycling Team"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Marius_Mayrhofer",
    "nom": "Marius Mayrhofer",
    "equipe": "Tudor Pro Cycling Team"
   },

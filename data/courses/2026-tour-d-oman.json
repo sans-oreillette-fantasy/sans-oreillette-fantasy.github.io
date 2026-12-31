@@ -906,8 +906,8 @@
    "out": 3
   },
   {
-   "pcs_id": "Sebastián_Molano",
-   "nom": "Sebastián Molano",
+   "pcs_id": "Juan_Sebastián_Molano",
+   "nom": "Juan Sebastián Molano",
    "equipe": "UAE Team Emirates XRG"
   },
   {
@@ -983,7 +983,7 @@
    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
   },
   {
-   "pcs_id": "Emmanuel_Houcou",
+   "pcs_id": "",
    "nom": "Emmanuel Houcou",
    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
   },
@@ -1179,8 +1179,8 @@
    "equipe": "EF Education–EasyPost"
   },
   {
-   "pcs_id": "Mikkel_Frølich_Honoré",
-   "nom": "Mikkel Frølich Honoré",
+   "pcs_id": "Mikkel_Honoré",
+   "nom": "Mikkel Honoré",
    "equipe": "EF Education–EasyPost"
   },
   {
@@ -1239,12 +1239,12 @@
    "equipe": "Team TotalEnergies"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Thomas_Bonnet",
    "nom": "Thomas Bonnet",
    "equipe": "Team TotalEnergies"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Florian_Dauphin",
    "nom": "Florian Dauphin",
    "equipe": "Team TotalEnergies"
   },
@@ -1254,8 +1254,8 @@
    "equipe": "Team TotalEnergies"
   },
   {
-   "pcs_id": "",
-   "nom": "Émilien Jeannière",
+   "pcs_id": "Emilien_Jeannière",
+   "nom": "Emilien Jeannière",
    "equipe": "Team TotalEnergies"
   },
   {
@@ -1271,38 +1271,38 @@
   {
    "pcs_id": "",
    "nom": "Jesús Herrada",
-   "equipe": "Burgos-Burpellet-BH"
+   "equipe": "Burgos Burpellet BH"
   },
   {
    "pcs_id": "",
    "nom": "Rodrigo Álvarez",
-   "equipe": "Burgos-Burpellet-BH"
+   "equipe": "Burgos Burpellet BH"
   },
   {
    "pcs_id": "",
    "nom": "Mario Aparicio",
-   "equipe": "Burgos-Burpellet-BH"
+   "equipe": "Burgos Burpellet BH"
   },
   {
    "pcs_id": "",
    "nom": "Sergio Chumil",
-   "equipe": "Burgos-Burpellet-BH"
+   "equipe": "Burgos Burpellet BH"
   },
   {
    "pcs_id": "",
    "nom": "José Luis Faura",
-   "equipe": "Burgos-Burpellet-BH"
+   "equipe": "Burgos Burpellet BH"
   },
   {
    "pcs_id": "",
    "nom": "Merhawi Kudus",
-   "equipe": "Burgos-Burpellet-BH",
+   "equipe": "Burgos Burpellet BH",
    "out": 4
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Lorenzo_Quartucci",
    "nom": "Lorenzo Quartucci",
-   "equipe": "Burgos-Burpellet-BH"
+   "equipe": "Burgos Burpellet BH"
   },
   {
    "pcs_id": "",
@@ -1425,7 +1425,7 @@
    "equipe": "Cofidis"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Sam_Maisonobe",
    "nom": "Sam Maisonobe",
    "equipe": "Cofidis"
   },
@@ -1435,7 +1435,7 @@
    "equipe": "Cofidis"
   },
   {
-   "pcs_id": "Sergio_Samitier",
+   "pcs_id": "",
    "nom": "Sergio Samitier",
    "equipe": "Cofidis",
    "out": 4
@@ -1452,7 +1452,7 @@
    "equipe": "Caja Rural–Seguros RGA"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Sebastian_Berwick",
    "nom": "Sebastian Berwick",
    "equipe": "Caja Rural–Seguros RGA"
   },
@@ -1477,7 +1477,7 @@
    "equipe": "Caja Rural–Seguros RGA"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Eduard_Prades",
    "nom": "Eduard Prades",
    "equipe": "Caja Rural–Seguros RGA"
   },

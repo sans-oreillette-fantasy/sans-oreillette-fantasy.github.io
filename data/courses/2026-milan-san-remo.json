@@ -147,7 +147,7 @@
    "equipe": "Team Bahrain Victorious"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Filippo_Turconi",
    "nom": "Filippo Turconi",
    "equipe": "Bardiani–CSF 7 Saber"
   },
@@ -197,12 +197,12 @@
    "equipe": "Cofidis"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Valentin_Ferron",
    "nom": "Valentin Ferron",
    "equipe": "Cofidis"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Clément_Izquierdo",
    "nom": "Clément Izquierdo",
    "equipe": "Cofidis"
   },
@@ -277,8 +277,8 @@
    "equipe": "EF Education–EasyPost"
   },
   {
-   "pcs_id": "Mikkel_Frølich_Honoré",
-   "nom": "Mikkel Frølich Honoré",
+   "pcs_id": "Mikkel_Honoré",
+   "nom": "Mikkel Honoré",
    "equipe": "EF Education–EasyPost"
   },
   {
@@ -572,12 +572,12 @@
    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Brent_Van_Moer",
    "nom": "Brent Van Moer",
    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Fred_Wright_(cyclist)",
    "nom": "Fred Wright",
    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
   },
@@ -807,8 +807,8 @@
    "equipe": "Team Polti VisitMalta"
   },
   {
-   "pcs_id": "",
-   "nom": "Francisco Muñoz Llana",
+   "pcs_id": "Francisco_Muñoz_(cyclist)",
+   "nom": "Francisco Muñoz",
    "equipe": "Team Polti VisitMalta"
   },
   {
@@ -877,7 +877,7 @@
    "equipe": "Tudor Pro Cycling Team"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Marco_Haller_(cyclist)",
    "nom": "Marco Haller",
    "equipe": "Tudor Pro Cycling Team"
   },
@@ -967,7 +967,7 @@
    "equipe": "Unibet Rose Rockets"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Tomáš_Kopecký_(cyclist)",
    "nom": "Tomáš Kopecký",
    "equipe": "Unibet Rose Rockets"
   },
@@ -977,7 +977,7 @@
    "equipe": "Unibet Rose Rockets"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Clément_Venturini",
    "nom": "Clément Venturini",
    "equipe": "Unibet Rose Rockets"
   },

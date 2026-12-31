@@ -232,8 +232,8 @@
    "equipe": "EF Education–EasyPost"
   },
   {
-   "pcs_id": "Mikkel_Frølich_Honoré",
-   "nom": "Mikkel Frølich Honoré",
+   "pcs_id": "Mikkel_Honoré",
+   "nom": "Mikkel Honoré",
    "equipe": "EF Education–EasyPost"
   },
   {
@@ -342,8 +342,8 @@
    "equipe": "Lidl–Trek"
   },
   {
-   "pcs_id": "Albert_Philipsen",
-   "nom": "Albert Philipsen",
+   "pcs_id": "Albert_Withen_Philipsen",
+   "nom": "Albert Withen Philipsen",
    "equipe": "Lidl–Trek"
   },
   {
@@ -692,8 +692,8 @@
    "equipe": "UAE Team Emirates XRG"
   },
   {
-   "pcs_id": "Sebastián_Molano",
-   "nom": "Sebastián Molano",
+   "pcs_id": "Juan_Sebastián_Molano",
+   "nom": "Juan Sebastián Molano",
    "equipe": "UAE Team Emirates XRG"
   },
   {
@@ -762,7 +762,7 @@
    "equipe": "Cofidis"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Jenthe_Biermans",
    "nom": "Jenthe Biermans",
    "equipe": "Cofidis"
   },
@@ -782,7 +782,7 @@
    "equipe": "Cofidis"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Dylan_Teuns",
    "nom": "Dylan Teuns",
    "equipe": "Cofidis"
   },
@@ -817,12 +817,12 @@
    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Brent_Van_Moer",
    "nom": "Brent Van Moer",
    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Fred_Wright_(cyclist)",
    "nom": "Fred Wright",
    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
   },
@@ -832,7 +832,7 @@
    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Clément_Alleno",
    "nom": "Clément Alleno",
    "equipe": "Burgos Burpellet BH"
   },
@@ -842,12 +842,12 @@
    "equipe": "Burgos Burpellet BH"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Daniel_Cavia",
    "nom": "Daniel Cavia",
    "equipe": "Burgos Burpellet BH"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Josh_Burnett",
    "nom": "Josh Burnett",
    "equipe": "Burgos Burpellet BH"
   },
@@ -872,7 +872,7 @@
    "equipe": "Tudor Pro Cycling Team"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Marco_Haller_(cyclist)",
    "nom": "Marco Haller",
    "equipe": "Tudor Pro Cycling Team"
   },
@@ -957,7 +957,7 @@
    "equipe": "Team TotalEnergies"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Thomas_Gachignard",
    "nom": "Thomas Gachignard",
    "equipe": "Team TotalEnergies"
   },
@@ -967,7 +967,7 @@
    "equipe": "Team TotalEnergies"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Thomas_Bonnet",
    "nom": "Thomas Bonnet",
    "equipe": "Team TotalEnergies"
   },
@@ -977,7 +977,7 @@
    "equipe": "Team TotalEnergies"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Baptiste_Vadic",
    "nom": "Baptiste Vadic",
    "equipe": "Team TotalEnergies"
   },
@@ -997,12 +997,12 @@
    "equipe": "Unibet Rose Rockets"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Matyáš_Kopecký",
    "nom": "Matyáš Kopecký",
    "equipe": "Unibet Rose Rockets"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Tomáš_Kopecký_(cyclist)",
    "nom": "Tomáš Kopecký",
    "equipe": "Unibet Rose Rockets"
   },
@@ -1012,7 +1012,7 @@
    "equipe": "Unibet Rose Rockets"
   },
   {
-   "pcs_id": "Niklas_Larsen",
+   "pcs_id": "",
    "nom": "Niklas Larsen",
    "equipe": "Unibet Rose Rockets"
   },

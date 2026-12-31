@@ -112,8 +112,8 @@
    "equipe": "UAE Team Emirates XRG"
   },
   {
-   "pcs_id": "Sebastián_Molano",
-   "nom": "Sebastián Molano",
+   "pcs_id": "Juan_Sebastián_Molano",
+   "nom": "Juan Sebastián Molano",
    "equipe": "UAE Team Emirates XRG"
   },
   {
@@ -142,8 +142,8 @@
    "equipe": "UAE Team Emirates XRG"
   },
   {
-   "pcs_id": "Albert_Philipsen",
-   "nom": "Albert Philipsen",
+   "pcs_id": "Albert_Withen_Philipsen",
+   "nom": "Albert Withen Philipsen",
    "equipe": "Lidl–Trek"
   },
   {
@@ -257,7 +257,7 @@
    "equipe": "Soudal–Quick-Step"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Davide_Donati_(cyclist)",
    "nom": "Davide Donati",
    "equipe": "Red Bull–Bora–Hansgrohe"
   },
@@ -577,7 +577,7 @@
    "equipe": "Tudor Pro Cycling Team"
   },
   {
-   "pcs_id": "Sebastian_Kolze_Changizi",
+   "pcs_id": "",
    "nom": "Sebastian Kolze Changizi",
    "equipe": "Tudor Pro Cycling Team"
   },
@@ -647,7 +647,7 @@
    "equipe": "Cofidis"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Jenthe_Biermans",
    "nom": "Jenthe Biermans",
    "equipe": "Cofidis"
   },
@@ -672,8 +672,8 @@
    "equipe": "Team TotalEnergies"
   },
   {
-   "pcs_id": "",
-   "nom": "Émilien Jeannière",
+   "pcs_id": "Emilien_Jeannière",
+   "nom": "Emilien Jeannière",
    "equipe": "Team TotalEnergies"
   },
   {
@@ -697,7 +697,7 @@
    "equipe": "Team TotalEnergies"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Baptiste_Vadic",
    "nom": "Baptiste Vadic",
    "equipe": "Team TotalEnergies"
   },
@@ -727,12 +727,12 @@
    "equipe": "Caja Rural–Seguros RGA"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Iúri_Leitão",
    "nom": "Iúri Leitão",
    "equipe": "Caja Rural–Seguros RGA"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Gorka_Sorarrain",
    "nom": "Gorka Sorarrain",
    "equipe": "Caja Rural–Seguros RGA"
   },
@@ -757,7 +757,7 @@
    "equipe": "Unibet Rose Rockets"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Matyáš_Kopecký",
    "nom": "Matyáš Kopecký",
    "equipe": "Unibet Rose Rockets"
   },
@@ -782,44 +782,44 @@
    "equipe": "Unibet Rose Rockets"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Tom_Crabbe",
    "nom": "Tom Crabbe",
-   "equipe": "Team Flanders-Baloise"
+   "equipe": "Team Flanders–Baloise"
   },
   {
    "pcs_id": "",
    "nom": "Siebe Deweirdt",
-   "equipe": "Team Flanders-Baloise"
+   "equipe": "Team Flanders–Baloise"
   },
   {
    "pcs_id": "",
    "nom": "Michiel Lambrecht",
-   "equipe": "Team Flanders-Baloise"
+   "equipe": "Team Flanders–Baloise"
   },
   {
    "pcs_id": "",
    "nom": "Milan Lanhove",
-   "equipe": "Team Flanders-Baloise"
+   "equipe": "Team Flanders–Baloise"
   },
   {
    "pcs_id": "",
    "nom": "Elias Maris",
-   "equipe": "Team Flanders-Baloise"
+   "equipe": "Team Flanders–Baloise"
   },
   {
    "pcs_id": "",
    "nom": "Vincent Van Hemelen",
-   "equipe": "Team Flanders-Baloise"
+   "equipe": "Team Flanders–Baloise"
   },
   {
    "pcs_id": "",
    "nom": "Dylan Vandenstorme",
-   "equipe": "Team Flanders-Baloise"
+   "equipe": "Team Flanders–Baloise"
   },
   {
    "pcs_id": "",
    "nom": "Modern Adventure Pro Cycling",
-   "equipe": "Team Flanders-Baloise"
+   "equipe": "Team Flanders–Baloise"
   },
   {
    "pcs_id": "",
@@ -837,7 +837,7 @@
    "equipe": "Modern Adventure Pro Cycling"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Ben_Oliver_(cyclist)",
    "nom": "Ben Oliver",
    "equipe": "Modern Adventure Pro Cycling"
   },

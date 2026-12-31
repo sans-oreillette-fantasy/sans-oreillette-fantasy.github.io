@@ -187,8 +187,8 @@
    "equipe": "EF Education–EasyPost"
   },
   {
-   "pcs_id": "Mikkel_Frølich_Honoré",
-   "nom": "Mikkel Frølich Honoré",
+   "pcs_id": "Mikkel_Honoré",
+   "nom": "Mikkel Honoré",
    "equipe": "EF Education–EasyPost"
   },
   {
@@ -767,12 +767,12 @@
    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Brent_Van_Moer",
    "nom": "Brent Van Moer",
    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Fred_Wright_(cyclist)",
    "nom": "Fred Wright",
    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
   },
@@ -797,7 +797,7 @@
    "equipe": "Tudor Pro Cycling Team"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Marco_Haller_(cyclist)",
    "nom": "Marco Haller",
    "equipe": "Tudor Pro Cycling Team"
   },
@@ -827,39 +827,39 @@
    "equipe": "Tudor Pro Cycling Team"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Clément_Alleno",
    "nom": "Clément Alleno",
-   "equipe": "Burgos-Burpellet-BH"
+   "equipe": "Burgos Burpellet BH"
   },
   {
    "pcs_id": "",
    "nom": "Rodrigo Álvarez",
-   "equipe": "Burgos-Burpellet-BH"
+   "equipe": "Burgos Burpellet BH"
   },
   {
    "pcs_id": "",
    "nom": "Hugo de la Calle",
-   "equipe": "Burgos-Burpellet-BH"
+   "equipe": "Burgos Burpellet BH"
   },
   {
-   "pcs_id": "",
-   "nom": "Eric Fagúndez",
-   "equipe": "Burgos-Burpellet-BH"
+   "pcs_id": "Eric_Antonio_Fagúndez",
+   "nom": "Eric Antonio Fagúndez",
+   "equipe": "Burgos Burpellet BH"
   },
   {
    "pcs_id": "",
    "nom": "Vojtěch Kmínek",
-   "equipe": "Burgos-Burpellet-BH"
+   "equipe": "Burgos Burpellet BH"
   },
   {
    "pcs_id": "",
    "nom": "Alexandre Mayer",
-   "equipe": "Burgos-Burpellet-BH"
+   "equipe": "Burgos Burpellet BH"
   },
   {
    "pcs_id": "",
    "nom": "Geórgios Boúglas",
-   "equipe": "Burgos-Burpellet-BH"
+   "equipe": "Burgos Burpellet BH"
   },
   {
    "pcs_id": "",
@@ -922,12 +922,12 @@
    "equipe": "Team TotalEnergies"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Thomas_Gachignard",
    "nom": "Thomas Gachignard",
    "equipe": "Team TotalEnergies"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Baptiste_Vadic",
    "nom": "Baptiste Vadic",
    "equipe": "Team TotalEnergies"
   },
@@ -952,7 +952,7 @@
    "equipe": "Unibet Rose Rockets"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Lander_Loockx",
    "nom": "Lander Loockx",
    "equipe": "Unibet Rose Rockets"
   },

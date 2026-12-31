@@ -6,125 +6,125 @@
    "res": [
     {
      "rank": 1,
-     "nom": "1",
+     "nom": "Isaac del Toro",
      "equipe": "UAE Team Emirates XRG",
-     "pcs_id": ""
+     "pcs_id": "Isaac_del_Toro"
     },
     {
      "rank": 2,
-     "nom": "2",
+     "nom": "Paul Magnier",
      "equipe": "Soudal Quick-Step",
-     "pcs_id": ""
+     "pcs_id": "Paul_Magnier"
     },
     {
      "rank": 3,
-     "nom": "3",
+     "nom": "Laurenz Rex",
      "equipe": "Soudal Quick-Step",
-     "pcs_id": ""
+     "pcs_id": "Laurenz_Rex"
     },
     {
      "rank": 4,
-     "nom": "4",
+     "nom": "Marco Haller",
      "equipe": "Tudor Pro Cycling Team",
-     "pcs_id": ""
+     "pcs_id": "Marco_Haller_(cyclist)"
     },
     {
      "rank": 5,
-     "nom": "5",
+     "nom": "Andrea Raccagni Noviero",
      "equipe": "Soudal Quick-Step",
-     "pcs_id": ""
+     "pcs_id": "Andrea_Raccagni_Noviero"
     },
     {
      "rank": 6,
-     "nom": "6",
+     "nom": "Benjamin Thomas",
      "equipe": "Cofidis",
-     "pcs_id": ""
+     "pcs_id": "Benjamin_Thomas_(cyclist)"
     },
     {
      "rank": 7,
-     "nom": "7",
+     "nom": "António Morgado",
      "equipe": "UAE Team Emirates XRG",
-     "pcs_id": ""
+     "pcs_id": "António_Morgado"
     },
     {
      "rank": 8,
-     "nom": "8",
+     "nom": "Giulio Ciccone",
      "equipe": "Lidl-Trek",
-     "pcs_id": ""
+     "pcs_id": "Giulio_Ciccone"
     },
     {
      "rank": 9,
-     "nom": "9",
+     "nom": "Tibor Del Grosso",
      "equipe": "Alpecin-Premier Tech",
-     "pcs_id": ""
+     "pcs_id": "Tibor_Del_Grosso"
     },
     {
      "rank": 10,
-     "nom": "10",
+     "nom": "Tobias Müller",
      "equipe": "Unibet Rose Rockets",
-     "pcs_id": ""
+     "pcs_id": "Tobias_Müller_(cyclist)"
     }
    ],
    "cg": [
     {
      "rank": 1,
-     "nom": "1",
+     "nom": "Isaac del Toro",
      "equipe": "UAE Team Emirates XRG",
-     "pcs_id": ""
+     "pcs_id": "Isaac_del_Toro"
     },
     {
      "rank": 2,
-     "nom": "2",
+     "nom": "Paul Magnier",
      "equipe": "Soudal Quick-Step",
-     "pcs_id": ""
+     "pcs_id": "Paul_Magnier"
     },
     {
      "rank": 3,
-     "nom": "3",
+     "nom": "Laurenz Rex",
      "equipe": "Soudal Quick-Step",
-     "pcs_id": ""
+     "pcs_id": "Laurenz_Rex"
     },
     {
      "rank": 4,
-     "nom": "4",
+     "nom": "Marco Haller",
      "equipe": "Tudor Pro Cycling Team",
-     "pcs_id": ""
+     "pcs_id": "Marco_Haller_(cyclist)"
     },
     {
      "rank": 5,
-     "nom": "5",
+     "nom": "Andrea Raccagni Noviero",
      "equipe": "Soudal Quick-Step",
-     "pcs_id": ""
+     "pcs_id": "Andrea_Raccagni_Noviero"
     },
     {
      "rank": 6,
-     "nom": "6",
+     "nom": "Benjamin Thomas",
      "equipe": "Cofidis",
-     "pcs_id": ""
+     "pcs_id": "Benjamin_Thomas_(cyclist)"
     },
     {
      "rank": 7,
-     "nom": "7",
+     "nom": "António Morgado",
      "equipe": "UAE Team Emirates XRG",
-     "pcs_id": ""
+     "pcs_id": "António_Morgado"
     },
     {
      "rank": 8,
-     "nom": "8",
+     "nom": "Giulio Ciccone",
      "equipe": "Lidl-Trek",
-     "pcs_id": ""
+     "pcs_id": "Giulio_Ciccone"
     },
     {
      "rank": 9,
-     "nom": "9",
+     "nom": "Tibor Del Grosso",
      "equipe": "Alpecin-Premier Tech",
-     "pcs_id": ""
+     "pcs_id": "Tibor_Del_Grosso"
     },
     {
      "rank": 10,
-     "nom": "10",
+     "nom": "Tobias Müller",
      "equipe": "Unibet Rose Rockets",
-     "pcs_id": ""
+     "pcs_id": "Tobias_Müller_(cyclist)"
     }
    ]
   },
@@ -1112,7 +1112,7 @@
    "out": 4
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Alessio_Magagnotti",
    "nom": "Alessio Magagnotti",
    "equipe": "Red Bull–Bora–Hansgrohe"
   },
@@ -1267,7 +1267,7 @@
    "equipe": "Team Bahrain Victorious"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Jenthe_Biermans",
    "nom": "Jenthe Biermans",
    "equipe": "Cofidis",
    "out": 5
@@ -1288,7 +1288,7 @@
    "equipe": "Cofidis"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Dylan_Teuns",
    "nom": "Dylan Teuns",
    "equipe": "Cofidis"
   },
@@ -1313,7 +1313,7 @@
    "equipe": "Tudor Pro Cycling Team"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Marco_Haller_(cyclist)",
    "nom": "Marco Haller",
    "equipe": "Tudor Pro Cycling Team"
   },
@@ -1404,7 +1404,7 @@
    "equipe": "Team TotalEnergies"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Clément_Venturini",
    "nom": "Clément Venturini",
    "equipe": "Unibet Rose Rockets"
   },
@@ -1414,12 +1414,12 @@
    "equipe": "Unibet Rose Rockets"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Lander_Loockx",
    "nom": "Lander Loockx",
    "equipe": "Unibet Rose Rockets"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Tobias_Müller_(cyclist)",
    "nom": "Tobias Müller",
    "equipe": "Unibet Rose Rockets"
   },
@@ -1439,41 +1439,41 @@
    "equipe": "Unibet Rose Rockets"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Iúri_Leitão",
    "nom": "Iúri Leitão",
-   "equipe": "Caja Rural-Seguros",
+   "equipe": "Caja Rural–Seguros RGA",
    "out": 3
   },
   {
    "pcs_id": "",
    "nom": "Joan Bou",
-   "equipe": "Caja Rural-Seguros",
+   "equipe": "Caja Rural–Seguros RGA",
    "out": 3
   },
   {
    "pcs_id": "",
    "nom": "Gorka Corres",
-   "equipe": "Caja Rural-Seguros"
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
    "pcs_id": "",
    "nom": "Ellande Larronde",
-   "equipe": "Caja Rural-Seguros"
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
    "pcs_id": "",
    "nom": "Stefano Oldani",
-   "equipe": "Caja Rural-Seguros"
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Gorka_Sorarrain",
    "nom": "Gorka Sorarrain",
-   "equipe": "Caja Rural-Seguros"
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
    "pcs_id": "",
    "nom": "Directeur sportif : Rubén Martínez",
-   "equipe": "Caja Rural-Seguros"
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
    "pcs_id": "",

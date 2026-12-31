@@ -6,63 +6,63 @@
  "result": [
   {
    "rank": 1,
-   "nom": "1",
+   "nom": "Tom Pidcock",
    "equipe": "Pinarello-Q36.5 Pro Cycling Team",
-   "pcs_id": ""
+   "pcs_id": "Tom_Pidcock"
   },
   {
    "rank": 2,
-   "nom": "2",
+   "nom": "Carlos Verona",
    "equipe": "Lidl-Trek",
-   "pcs_id": ""
+   "pcs_id": "Carlos_Verona"
   },
   {
    "rank": 3,
-   "nom": "3",
+   "nom": "Sepp Kuss",
    "equipe": "Team Visma | Lease a Bike",
-   "pcs_id": ""
+   "pcs_id": "Sepp_Kuss"
   },
   {
    "rank": 4,
-   "nom": "4",
+   "nom": "Chris Harper",
    "equipe": "Pinarello-Q36.5 Pro Cycling Team",
-   "pcs_id": ""
+   "pcs_id": "Chris_Harper_(cyclist)"
   },
   {
    "rank": 5,
-   "nom": "5",
+   "nom": "Ben Tulett",
    "equipe": "Team Visma | Lease a Bike",
-   "pcs_id": ""
+   "pcs_id": "Ben_Tulett"
   },
   {
    "rank": 6,
-   "nom": "6",
+   "nom": "Simon Carr",
    "equipe": "Cofidis",
    "pcs_id": ""
   },
   {
    "rank": 7,
-   "nom": "7",
+   "nom": "Jokin Murguialday",
    "equipe": "Euskaltel-Euskadi",
    "pcs_id": ""
   },
   {
    "rank": 8,
-   "nom": "8",
+   "nom": "Julien Bernard",
    "equipe": "Lidl-Trek",
-   "pcs_id": ""
+   "pcs_id": "Julien_Bernard"
   },
   {
    "rank": 9,
-   "nom": "9",
+   "nom": "Ion Izagirre",
    "equipe": "Cofidis",
-   "pcs_id": ""
+   "pcs_id": "Ion_Izagirre"
   },
   {
    "rank": 10,
-   "nom": "10",
+   "nom": "Toms Skujiņš",
    "equipe": "Lidl-Trek",
-   "pcs_id": ""
+   "pcs_id": "Toms_Skujiņš"
   }
  ],
  "startlist": []

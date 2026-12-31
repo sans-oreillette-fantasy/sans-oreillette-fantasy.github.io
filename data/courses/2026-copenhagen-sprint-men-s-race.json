@@ -642,8 +642,8 @@
    "equipe": "Visma–Lease a Bike"
   },
   {
-   "pcs_id": "Sebastián_Molano",
-   "nom": "Sebastián Molano",
+   "pcs_id": "Juan_Sebastián_Molano",
+   "nom": "Juan Sebastián Molano",
    "equipe": "UAE Team Emirates XRG"
   },
   {
@@ -767,7 +767,7 @@
    "equipe": "Cofidis"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Jenthe_Biermans",
    "nom": "Jenthe Biermans",
    "equipe": "Cofidis"
   },
@@ -847,7 +847,7 @@
    "equipe": "Tudor Pro Cycling Team"
   },
   {
-   "pcs_id": "Sebastian_Kolze_Changizi",
+   "pcs_id": "",
    "nom": "Sebastian Kolze Changizi",
    "equipe": "Tudor Pro Cycling Team"
   },
@@ -877,7 +877,7 @@
    "equipe": "Team Polti VisitMalta"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Manuel_Peñalver",
    "nom": "Manuel Peñalver",
    "equipe": "Team Polti VisitMalta"
   },
@@ -912,17 +912,17 @@
    "equipe": "Team Polti VisitMalta"
   },
   {
-   "pcs_id": "",
-   "nom": "Émilien Jeannière",
+   "pcs_id": "Emilien_Jeannière",
+   "nom": "Emilien Jeannière",
    "equipe": "Team TotalEnergies"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Thomas_Bonnet",
    "nom": "Thomas Bonnet",
    "equipe": "Team TotalEnergies"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Florian_Dauphin",
    "nom": "Florian Dauphin",
    "equipe": "Team TotalEnergies"
   },
@@ -962,12 +962,12 @@
    "equipe": "Unibet Rose Rockets"
   },
   {
-   "pcs_id": "Niklas_Larsen",
+   "pcs_id": "",
    "nom": "Niklas Larsen",
    "equipe": "Unibet Rose Rockets"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Tomáš_Kopecký_(cyclist)",
    "nom": "Tomáš Kopecký",
    "equipe": "Unibet Rose Rockets"
   },
@@ -994,42 +994,42 @@
   {
    "pcs_id": "",
    "nom": "Mads Andersen",
-   "equipe": "Danemark"
+   "equipe": "Li-Ning Star"
   },
   {
    "pcs_id": "",
    "nom": "Tobias Aagaard Hansen",
-   "equipe": "Danemark"
+   "equipe": "Li-Ning Star"
   },
   {
    "pcs_id": "",
    "nom": "Conrad Haugsted",
-   "equipe": "Danemark"
+   "equipe": "Li-Ning Star"
   },
   {
    "pcs_id": "",
    "nom": "Frederik Rodenberg",
-   "equipe": "Danemark"
+   "equipe": "Li-Ning Star"
   },
   {
    "pcs_id": "",
    "nom": "Sebastian Nielsen",
-   "equipe": "Danemark"
+   "equipe": "Li-Ning Star"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Alexander_Salby",
    "nom": "Alexander Salby",
-   "equipe": "Danemark"
+   "equipe": "Li-Ning Star"
   },
   {
    "pcs_id": "",
    "nom": "Rasmus Bøgh Wallin",
-   "equipe": "Danemark"
+   "equipe": "Li-Ning Star"
   },
   {
    "pcs_id": "",
    "nom": "Directeur sportif : Michael Berling",
-   "equipe": "Danemark"
+   "equipe": "Li-Ning Star"
   }
  ]
 }

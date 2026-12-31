@@ -1228,7 +1228,7 @@
    "equipe": "Tudor Pro Cycling Team"
   },
   {
-   "pcs_id": "Sebastian_Kolze_Changizi",
+   "pcs_id": "",
    "nom": "Sebastian Kolze Changizi",
    "equipe": "Tudor Pro Cycling Team"
   },
@@ -1263,7 +1263,7 @@
    "equipe": "Cofidis"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Jamie_Meehan",
    "nom": "Jamie Meehan",
    "equipe": "Cofidis"
   },
@@ -1283,7 +1283,7 @@
    "equipe": "Cofidis"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Joris_Delbove",
    "nom": "Joris Delbove",
    "equipe": "Team TotalEnergies"
   },
@@ -1304,7 +1304,7 @@
    "out": 4
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Mathis_Le_Berre",
    "nom": "Mathis Le Berre",
    "equipe": "Team TotalEnergies"
   },
@@ -1335,7 +1335,7 @@
    "out": 6
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Sebastian_Berwick",
    "nom": "Sebastian Berwick",
    "equipe": "Caja Rural–Seguros RGA"
   },
@@ -1350,7 +1350,7 @@
    "equipe": "Caja Rural–Seguros RGA"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Gorka_Sorarrain",
    "nom": "Gorka Sorarrain",
    "equipe": "Caja Rural–Seguros RGA"
   },
@@ -1365,8 +1365,8 @@
    "equipe": "Caja Rural–Seguros RGA"
   },
   {
-   "pcs_id": "",
-   "nom": "Stefan de Bod",
+   "pcs_id": "Stefan_De_Bod",
+   "nom": "Stefan De Bod",
    "equipe": "Modern Adventure Pro Cycling"
   },
   {
@@ -1395,7 +1395,7 @@
    "equipe": "Modern Adventure Pro Cycling"
   },
   {
-   "pcs_id": "Mark_Stewart_(cyclist)",
+   "pcs_id": "",
    "nom": "Mark Stewart",
    "equipe": "Modern Adventure Pro Cycling"
   },
@@ -1407,46 +1407,46 @@
   {
    "pcs_id": "",
    "nom": "Nahom Zerai",
-   "equipe": "Team Ukyo"
+   "equipe": "Team UKYO"
   },
   {
    "pcs_id": "",
    "nom": "Andrea D'Amato",
-   "equipe": "Team Ukyo",
+   "equipe": "Team UKYO",
    "out": 3
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Tommaso_Dati",
    "nom": "Tommaso Dati",
-   "equipe": "Team Ukyo"
+   "equipe": "Team UKYO"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Nicolò_Garibbo",
    "nom": "Nicolò Garibbo",
-   "equipe": "Team Ukyo"
+   "equipe": "Team UKYO"
   },
   {
    "pcs_id": "",
    "nom": "Federico Iacomoni",
-   "equipe": "Team Ukyo"
+   "equipe": "Team UKYO"
   },
   {
    "pcs_id": "",
    "nom": "Yoshiki Terada",
-   "equipe": "Team Ukyo"
+   "equipe": "Team UKYO"
   },
   {
    "pcs_id": "",
    "nom": "Tetsuo Yamamoto",
-   "equipe": "Team Ukyo"
+   "equipe": "Team UKYO"
   },
   {
    "pcs_id": "",
    "nom": "Directeur sportif : Manuele Boaro",
-   "equipe": "Team Ukyo"
+   "equipe": "Team UKYO"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Mathias_Bregnhøj",
    "nom": "Mathias Bregnhøj",
    "equipe": "Terengganu Cycling Team"
   },

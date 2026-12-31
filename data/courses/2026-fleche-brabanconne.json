@@ -222,8 +222,8 @@
    "equipe": "EF Education–EasyPost"
   },
   {
-   "pcs_id": "Mikkel_Frølich_Honoré",
-   "nom": "Mikkel Frølich Honoré",
+   "pcs_id": "Mikkel_Honoré",
+   "nom": "Mikkel Honoré",
    "equipe": "EF Education–EasyPost"
   },
   {
@@ -487,7 +487,7 @@
    "equipe": "Caja Rural–Seguros RGA"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Fernando_Barceló",
    "nom": "Fernando Barceló",
    "equipe": "Caja Rural–Seguros RGA"
   },
@@ -512,12 +512,12 @@
    "equipe": "Caja Rural–Seguros RGA"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Eduard_Prades",
    "nom": "Eduard Prades",
    "equipe": "Caja Rural–Seguros RGA"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Dylan_Teuns",
    "nom": "Dylan Teuns",
    "equipe": "Cofidis"
   },
@@ -537,17 +537,17 @@
    "equipe": "Cofidis"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Valentin_Ferron",
    "nom": "Valentin Ferron",
    "equipe": "Cofidis"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Clément_Izquierdo",
    "nom": "Clément Izquierdo",
    "equipe": "Cofidis"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Sam_Maisonobe",
    "nom": "Sam Maisonobe",
    "equipe": "Cofidis"
   },
@@ -567,7 +567,7 @@
    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
   },
   {
-   "pcs_id": "Nicolò_Parisini",
+   "pcs_id": "",
    "nom": "Nicolò Parisini",
    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
   },
@@ -592,7 +592,7 @@
    "equipe": "Team TotalEnergies"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Thomas_Bonnet",
    "nom": "Thomas Bonnet",
    "equipe": "Team TotalEnergies"
   },
@@ -612,7 +612,7 @@
    "equipe": "Team TotalEnergies"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Joris_Delbove",
    "nom": "Joris Delbove",
    "equipe": "Team TotalEnergies"
   },
@@ -632,7 +632,7 @@
    "equipe": "Unibet Rose Rockets"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Cedrik_Bakke_Christophersen",
    "nom": "Cedrik Bakke Christophersen",
    "equipe": "Unibet Rose Rockets"
   },
@@ -642,7 +642,7 @@
    "equipe": "Unibet Rose Rockets"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Lander_Loockx",
    "nom": "Lander Loockx",
    "equipe": "Unibet Rose Rockets"
   },
@@ -652,39 +652,39 @@
    "equipe": "Unibet Rose Rockets"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Clément_Venturini",
    "nom": "Clément Venturini",
    "equipe": "Unibet Rose Rockets"
   },
   {
    "pcs_id": "",
    "nom": "Jonah Killy",
-   "equipe": "Tarteletto-Isorex"
+   "equipe": "Tarteletto–Isorex"
   },
   {
    "pcs_id": "",
    "nom": "Zeno Moonen",
-   "equipe": "Tarteletto-Isorex"
+   "equipe": "Tarteletto–Isorex"
   },
   {
    "pcs_id": "",
    "nom": "Gianni Marchand",
-   "equipe": "Tarteletto-Isorex"
+   "equipe": "Tarteletto–Isorex"
   },
   {
    "pcs_id": "",
    "nom": "Jelle Vermoote",
-   "equipe": "Tarteletto-Isorex"
+   "equipe": "Tarteletto–Isorex"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Lennert_Teugels",
    "nom": "Lennert Teugels",
-   "equipe": "Tarteletto-Isorex"
+   "equipe": "Tarteletto–Isorex"
   },
   {
    "pcs_id": "",
    "nom": "Axandre Van Petegem",
-   "equipe": "Tarteletto-Isorex"
+   "equipe": "Tarteletto–Isorex"
   },
   {
    "pcs_id": "",
@@ -697,7 +697,7 @@
    "equipe": "BEAT CC p/b Saxo"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "David_Dekker",
    "nom": "David Dekker",
    "equipe": "BEAT CC p/b Saxo"
   },

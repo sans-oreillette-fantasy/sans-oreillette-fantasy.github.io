@@ -6,61 +6,61 @@
  "result": [
   {
    "rank": 1,
-   "nom": "1",
+   "nom": "Alexis Renard",
    "equipe": "Cofidis",
-   "pcs_id": ""
+   "pcs_id": "Alexis_Renard"
   },
   {
    "rank": 2,
-   "nom": "2",
+   "nom": "Xabier Berasategi",
    "equipe": "Euskaltel-Euskadi",
-   "pcs_id": ""
+   "pcs_id": "Xabier_Berasategi"
   },
   {
    "rank": 3,
-   "nom": "3",
+   "nom": "Giovanni Lonardi",
    "equipe": "Team Polti VisitMalta",
-   "pcs_id": ""
+   "pcs_id": "Giovanni_Lonardi"
   },
   {
    "rank": 4,
-   "nom": "4",
+   "nom": "Rasmus Søjberg Pedersen",
    "equipe": "Decathlon CMA CGM Team",
-   "pcs_id": ""
+   "pcs_id": "Rasmus_Søjberg_Pedersen"
   },
   {
    "rank": 5,
-   "nom": "5",
+   "nom": "Joren Bloem",
    "equipe": "Unibet Rose Rockets",
    "pcs_id": ""
   },
   {
    "rank": 6,
-   "nom": "6",
+   "nom": "Killian Théot",
    "equipe": "Van Rysel-Roubaix",
    "pcs_id": ""
   },
   {
    "rank": 7,
-   "nom": "7",
+   "nom": "Bryan Coquard",
    "equipe": "Cofidis",
-   "pcs_id": ""
+   "pcs_id": "Bryan_Coquard"
   },
   {
    "rank": 8,
-   "nom": "8",
+   "nom": "Jason Tesson",
    "equipe": "Team TotalEnergies",
-   "pcs_id": ""
+   "pcs_id": "Jason_Tesson"
   },
   {
    "rank": 9,
-   "nom": "9",
+   "nom": "César Macías",
    "equipe": "Burgos-Burpellet-BH",
-   "pcs_id": ""
+   "pcs_id": "César_Macías"
   },
   {
    "rank": 10,
-   "nom": "10",
+   "nom": "Sergi Darder",
    "equipe": "Caja Rural-Seguros RGA",
    "pcs_id": ""
   }

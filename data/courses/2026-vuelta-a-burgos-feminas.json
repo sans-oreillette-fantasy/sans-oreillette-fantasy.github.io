@@ -829,11 +829,11 @@
  "startlist": [
   {
    "pcs_id": "",
-   "nom": "Lucía Ruiz Pérez",
+   "nom": "Laura Ruiz Pérez",
    "equipe": "Movistar Team"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Carys_Lloyd",
    "nom": "Carys Lloyd",
    "equipe": "Movistar Team",
    "out": 5
@@ -884,7 +884,7 @@
    "equipe": "Team SD Worx-Protime"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Lorena_Wiebes",
    "nom": "Lorena Wiebes",
    "equipe": "Team SD Worx-Protime"
   },
@@ -924,7 +924,7 @@
    "equipe": "FDJ United-Suez"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Amber_Kraak",
    "nom": "Amber Kraak",
    "equipe": "FDJ United-Suez"
   },
@@ -945,7 +945,7 @@
    "out": 5
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Ally_Wollaston",
    "nom": "Ally Wollaston",
    "equipe": "FDJ United-Suez"
   },
@@ -956,7 +956,7 @@
    "out": 4
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Dominika_Włodarczyk",
    "nom": "Dominika Włodarczyk",
    "equipe": "UAE Team",
    "out": 4
@@ -1013,7 +1013,7 @@
    "equipe": "Team Visma | Lease a Bike"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Rosita_Reijnhout",
    "nom": "Rosita Reijnhout",
    "equipe": "Team Visma | Lease a Bike"
   },
@@ -1028,7 +1028,7 @@
    "equipe": "Fenix-Premier Tech"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Millie_Couzens",
    "nom": "Millie Couzens",
    "equipe": "Fenix-Premier Tech"
   },
@@ -1069,7 +1069,7 @@
    "equipe": "AG Insurance-Soudal Team"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Mireia_Benito",
    "nom": "Mireia Benito",
    "equipe": "AG Insurance-Soudal Team"
   },
@@ -1101,7 +1101,7 @@
   },
   {
    "pcs_id": "",
-   "nom": "Yurani Blanco Calbet",
+   "nom": "Yurani Blanco",
    "equipe": "Human Powered Health"
   },
   {
@@ -1166,7 +1166,7 @@
    "equipe": "Liv AlUla Jayco"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Mackenzie_Coupland",
    "nom": "Mackenzie Coupland",
    "equipe": "Liv AlUla Jayco"
   },
@@ -1234,7 +1234,7 @@
    "equipe": "Laboral Kutxa-Fundación Euskadi"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Marjolein_van_'t_Geloof",
    "nom": "Marjolein van 't Geloof",
    "equipe": "Laboral Kutxa-Fundación Euskadi"
   },

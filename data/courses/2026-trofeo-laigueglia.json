@@ -342,8 +342,8 @@
    "equipe": "Groupama–FDJ United"
   },
   {
-   "pcs_id": "Mikkel_Frølich_Honoré",
-   "nom": "Mikkel Frølich Honoré",
+   "pcs_id": "Mikkel_Honoré",
+   "nom": "Mikkel Honoré",
    "equipe": "EF Education–EasyPost"
   },
   {
@@ -452,7 +452,7 @@
    "equipe": "Caja Rural–Seguros RGA"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Fernando_Barceló",
    "nom": "Fernando Barceló",
    "equipe": "Caja Rural–Seguros RGA"
   },
@@ -482,9 +482,9 @@
    "equipe": "Caja Rural–Seguros RGA"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Davide_Donati_(cyclist)",
    "nom": "Davide Donati",
-   "equipe": "Red Bull-Bora-Hansgrohe Rookies"
+   "equipe": "Red Bull–Bora–Hansgrohe"
   },
   {
    "pcs_id": "",
@@ -492,24 +492,24 @@
    "equipe": "___"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Max_Bock_(cyclist)",
    "nom": "Max Bock",
-   "equipe": "Red Bull-Bora-Hansgrohe Rookies"
+   "equipe": "Red Bull–Bora–Hansgrohe"
   },
   {
    "pcs_id": "",
    "nom": "Paul Fietzke",
-   "equipe": "Red Bull-Bora-Hansgrohe Rookies"
+   "equipe": "Red Bull–Bora–Hansgrohe"
   },
   {
    "pcs_id": "",
    "nom": "Sebastian Putz",
-   "equipe": "Red Bull-Bora-Hansgrohe Rookies"
+   "equipe": "Red Bull–Bora–Hansgrohe"
   },
   {
    "pcs_id": "",
    "nom": "Gijs Schoonvelde",
-   "equipe": "Red Bull-Bora-Hansgrohe Rookies"
+   "equipe": "Red Bull–Bora–Hansgrohe"
   },
   {
    "pcs_id": "",
@@ -522,7 +522,7 @@
    "equipe": "Team TotalEnergies"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Thomas_Bonnet",
    "nom": "Thomas Bonnet",
    "equipe": "Team TotalEnergies"
   },
@@ -532,7 +532,7 @@
    "equipe": "Team TotalEnergies"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Mathis_Le_Berre",
    "nom": "Mathis Le Berre",
    "equipe": "Team TotalEnergies"
   },
@@ -587,12 +587,12 @@
    "equipe": "Solution Tech NIPPO Rali"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Kamiel_Bonneu",
    "nom": "Kamiel Bonneu",
    "equipe": "Solution Tech NIPPO Rali"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Matteo_Fabbro",
    "nom": "Matteo Fabbro",
    "equipe": "Solution Tech NIPPO Rali"
   },
@@ -602,7 +602,7 @@
    "equipe": "Solution Tech NIPPO Rali"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Alessandro_Iacchi",
    "nom": "Alessandro Iacchi",
    "equipe": "Solution Tech NIPPO Rali"
   },
@@ -632,7 +632,7 @@
    "equipe": "MBH Bank CSB Telecom Fort"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Alessandro_Fancellu",
    "nom": "Alessandro Fancellu",
    "equipe": "MBH Bank CSB Telecom Fort"
   },
@@ -657,7 +657,7 @@
    "equipe": "Cofidis"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Sam_Maisonobe",
    "nom": "Sam Maisonobe",
    "equipe": "Cofidis"
   },
@@ -677,7 +677,7 @@
    "equipe": "Cofidis"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Jamie_Meehan",
    "nom": "Jamie Meehan",
    "equipe": "Cofidis"
   },
@@ -717,39 +717,39 @@
    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Luca_Covili",
    "nom": "Luca Covili",
-   "equipe": "Bardiani CSF 7 Saber"
+   "equipe": "Bardiani–CSF 7 Saber"
   },
   {
    "pcs_id": "",
    "nom": "Edward Cruz",
-   "equipe": "Bardiani CSF 7 Saber"
+   "equipe": "Bardiani–CSF 7 Saber"
   },
   {
    "pcs_id": "",
    "nom": "Martín Herreño",
-   "equipe": "Bardiani CSF 7 Saber"
+   "equipe": "Bardiani–CSF 7 Saber"
   },
   {
    "pcs_id": "",
    "nom": "Alessio Martinelli",
-   "equipe": "Bardiani CSF 7 Saber"
+   "equipe": "Bardiani–CSF 7 Saber"
   },
   {
    "pcs_id": "",
    "nom": "Luca Paletti",
-   "equipe": "Bardiani CSF 7 Saber"
+   "equipe": "Bardiani–CSF 7 Saber"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Alex_Tolio",
    "nom": "Alex Tolio",
-   "equipe": "Bardiani CSF 7 Saber"
+   "equipe": "Bardiani–CSF 7 Saber"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Filippo_Turconi",
    "nom": "Filippo Turconi",
-   "equipe": "Bardiani CSF 7 Saber"
+   "equipe": "Bardiani–CSF 7 Saber"
   },
   {
    "pcs_id": "",

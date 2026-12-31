@@ -87,8 +87,8 @@
    "equipe": "Lidl–Trek"
   },
   {
-   "pcs_id": "",
-   "nom": "Héctor Álvarez Martínez",
+   "pcs_id": "Héctor_Álvarez_(cyclist)",
+   "nom": "Héctor Álvarez",
    "equipe": "Lidl–Trek"
   },
   {
@@ -414,77 +414,77 @@
   {
    "pcs_id": "",
    "nom": "Ander Okamika",
-   "equipe": "Burgos-Burpellet-BH"
+   "equipe": "Burgos Burpellet BH"
   },
   {
    "pcs_id": "",
    "nom": "Carlos García Pierna",
-   "equipe": "Burgos-Burpellet-BH"
+   "equipe": "Burgos Burpellet BH"
   },
   {
    "pcs_id": "",
    "nom": "Jesús Herrada",
-   "equipe": "Burgos-Burpellet-BH"
+   "equipe": "Burgos Burpellet BH"
   },
   {
    "pcs_id": "",
    "nom": "Merhawi Kudus",
-   "equipe": "Burgos-Burpellet-BH"
+   "equipe": "Burgos Burpellet BH"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "José_Manuel_Díaz_(cyclist)",
    "nom": "José Manuel Díaz",
-   "equipe": "Burgos-Burpellet-BH"
+   "equipe": "Burgos Burpellet BH"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Lorenzo_Quartucci",
    "nom": "Lorenzo Quartucci",
-   "equipe": "Burgos-Burpellet-BH"
+   "equipe": "Burgos Burpellet BH"
   },
   {
    "pcs_id": "",
-   "nom": "Sinuhé Fernández",
-   "equipe": "Burgos-Burpellet-BH"
+   "nom": "Samuel Fernández",
+   "equipe": "Burgos Burpellet BH"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Fernando_Barceló",
    "nom": "Fernando Barceló",
-   "equipe": "Caja Rural-Seguros"
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
    "pcs_id": "",
    "nom": "Joan Bou",
-   "equipe": "Caja Rural-Seguros"
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
    "pcs_id": "",
-   "nom": "Samuel Fernández García",
-   "equipe": "Caja Rural-Seguros"
+   "nom": "Samuel Fernández",
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
    "pcs_id": "",
    "nom": "Alex Molenaar",
-   "equipe": "Caja Rural-Seguros"
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
    "pcs_id": "",
    "nom": "Julen Arriolabengoa",
-   "equipe": "Caja Rural-Seguros"
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
    "pcs_id": "",
    "nom": "Stefano Oldani",
-   "equipe": "Caja Rural-Seguros"
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
    "pcs_id": "",
    "nom": "Joseba López",
-   "equipe": "Caja Rural-Seguros"
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
    "pcs_id": "",
    "nom": "Directeur sportif : Aritz Bagües",
-   "equipe": "Caja Rural-Seguros"
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
    "pcs_id": "Alex_Aranburu",
@@ -497,12 +497,12 @@
    "equipe": "Cofidis"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Emanuel_Buchmann",
    "nom": "Emanuel Buchmann",
    "equipe": "Cofidis"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Jamie_Meehan",
    "nom": "Jamie Meehan",
    "equipe": "Cofidis"
   },
@@ -527,7 +527,7 @@
    "equipe": "Equipo Kern Pharma"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Iván_Cobo",
    "nom": "Iván Cobo",
    "equipe": "Equipo Kern Pharma"
   },
@@ -547,7 +547,7 @@
    "equipe": "Equipo Kern Pharma"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Ibon_Ruiz",
    "nom": "Ibon Ruiz",
    "equipe": "Equipo Kern Pharma"
   },
@@ -602,7 +602,7 @@
    "equipe": "Team TotalEnergies"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Joris_Delbove",
    "nom": "Joris Delbove",
    "equipe": "Team TotalEnergies"
   },

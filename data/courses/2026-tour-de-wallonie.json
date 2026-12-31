@@ -1265,7 +1265,7 @@
    "equipe": "Modern Adventure Pro Cycling"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Ben_Oliver_(cyclist)",
    "nom": "Ben Oliver",
    "equipe": "Modern Adventure Pro Cycling"
   },
@@ -1290,45 +1290,45 @@
    "equipe": "Modern Adventure Pro Cycling"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Tom_Crabbe",
    "nom": "Tom Crabbe",
-   "equipe": "Team Flanders-Baloise",
+   "equipe": "Team Flanders–Baloise",
    "out": 6
   },
   {
    "pcs_id": "",
    "nom": "Siebe Deweirdt",
-   "equipe": "Team Flanders-Baloise"
+   "equipe": "Team Flanders–Baloise"
   },
   {
    "pcs_id": "",
    "nom": "Michiel Lambrecht",
-   "equipe": "Team Flanders-Baloise"
+   "equipe": "Team Flanders–Baloise"
   },
   {
    "pcs_id": "",
    "nom": "Senne Thonnon",
-   "equipe": "Team Flanders-Baloise"
+   "equipe": "Team Flanders–Baloise"
   },
   {
    "pcs_id": "",
    "nom": "Henri Vandenabeele",
-   "equipe": "Team Flanders-Baloise"
+   "equipe": "Team Flanders–Baloise"
   },
   {
    "pcs_id": "",
    "nom": "Dylan Vandenstorme",
-   "equipe": "Team Flanders-Baloise"
+   "equipe": "Team Flanders–Baloise"
   },
   {
    "pcs_id": "",
    "nom": "Ward Vanhoof",
-   "equipe": "Team Flanders-Baloise"
+   "equipe": "Team Flanders–Baloise"
   },
   {
    "pcs_id": "",
    "nom": "Directeur sportif : Hans De Clercq",
-   "equipe": "Team Flanders-Baloise"
+   "equipe": "Team Flanders–Baloise"
   },
   {
    "pcs_id": "",
@@ -1534,41 +1534,41 @@
    "equipe": "MG.K Vis Costruzioni e Ambiente"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Lennert_Teugels",
    "nom": "Lennert Teugels",
-   "equipe": "Tarteletto-Isorex"
+   "equipe": "Tarteletto–Isorex"
   },
   {
    "pcs_id": "",
    "nom": "Gianni Marchand",
-   "equipe": "Tarteletto-Isorex"
+   "equipe": "Tarteletto–Isorex"
   },
   {
    "pcs_id": "",
    "nom": "Jonah Killy",
-   "equipe": "Tarteletto-Isorex"
+   "equipe": "Tarteletto–Isorex"
   },
   {
    "pcs_id": "",
    "nom": "Iben Rommelaere",
-   "equipe": "Tarteletto-Isorex",
+   "equipe": "Tarteletto–Isorex",
    "out": 6
   },
   {
    "pcs_id": "",
    "nom": "Jelle Harteel",
-   "equipe": "Tarteletto-Isorex",
+   "equipe": "Tarteletto–Isorex",
    "out": 3
   },
   {
    "pcs_id": "",
    "nom": "Yorben Lauryssen",
-   "equipe": "Tarteletto-Isorex"
+   "equipe": "Tarteletto–Isorex"
   },
   {
    "pcs_id": "",
    "nom": "Axandre Van Petegem",
-   "equipe": "Tarteletto-Isorex",
+   "equipe": "Tarteletto–Isorex",
    "out": 4
   },
   {
@@ -1617,43 +1617,43 @@
   {
    "pcs_id": "",
    "nom": "Kévin Avoine",
-   "equipe": "Van Rysel-Roubaix"
+   "equipe": "Van Rysel–Roubaix"
   },
   {
    "pcs_id": "",
    "nom": "Joppe Heremans",
-   "equipe": "Van Rysel-Roubaix"
+   "equipe": "Van Rysel–Roubaix"
   },
   {
    "pcs_id": "",
    "nom": "Maxime Jarnet",
-   "equipe": "Van Rysel-Roubaix"
+   "equipe": "Van Rysel–Roubaix"
   },
   {
    "pcs_id": "",
    "nom": "Kenny Molly",
-   "equipe": "Van Rysel-Roubaix"
+   "equipe": "Van Rysel–Roubaix"
   },
   {
    "pcs_id": "",
    "nom": "Joes Oosterlinck",
-   "equipe": "Van Rysel-Roubaix",
+   "equipe": "Van Rysel–Roubaix",
    "out": 6
   },
   {
    "pcs_id": "",
    "nom": "Antoine Raugel",
-   "equipe": "Van Rysel-Roubaix"
+   "equipe": "Van Rysel–Roubaix"
   },
   {
    "pcs_id": "",
    "nom": "Killian Théot",
-   "equipe": "Van Rysel-Roubaix"
+   "equipe": "Van Rysel–Roubaix"
   },
   {
    "pcs_id": "",
    "nom": "Directeur sportif : Arnaud Molmy",
-   "equipe": "Van Rysel-Roubaix"
+   "equipe": "Van Rysel–Roubaix"
   }
  ]
 }

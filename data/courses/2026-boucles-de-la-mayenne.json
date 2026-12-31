@@ -6,125 +6,125 @@
    "res": [
     {
      "rank": 1,
-     "nom": "1",
+     "nom": "Julius Johansen",
      "equipe": "UAE Team Emirates XRG",
-     "pcs_id": ""
+     "pcs_id": "Julius_Johansen"
     },
     {
      "rank": 2,
-     "nom": "2",
+     "nom": "Jakob Söderqvist",
      "equipe": "Lidl-Trek",
-     "pcs_id": ""
+     "pcs_id": "Jakob_Söderqvist"
     },
     {
      "rank": 3,
-     "nom": "3",
+     "nom": "Oscar Chamberlain",
      "equipe": "Decathlon CMA CGM Team",
-     "pcs_id": ""
+     "pcs_id": "Oscar_Chamberlain"
     },
     {
      "rank": 4,
-     "nom": "4",
+     "nom": "Benoît Cosnefroy",
      "equipe": "UAE Team Emirates XRG",
-     "pcs_id": ""
+     "pcs_id": "Benoît_Cosnefroy"
     },
     {
      "rank": 5,
-     "nom": "5",
+     "nom": "Thibaud Gruel",
      "equipe": "Groupama-FDJ United",
-     "pcs_id": ""
+     "pcs_id": "Thibaud_Gruel"
     },
     {
      "rank": 6,
-     "nom": "6",
+     "nom": "Ivo Oliveira",
      "equipe": "UAE Team Emirates XRG",
-     "pcs_id": ""
+     "pcs_id": "Ivo_Oliveira"
     },
     {
      "rank": 7,
-     "nom": "7",
+     "nom": "Søren Kragh Andersen",
      "equipe": "Lidl-Trek",
-     "pcs_id": ""
+     "pcs_id": "Søren_Kragh_Andersen"
     },
     {
      "rank": 8,
-     "nom": "8",
+     "nom": "Héctor Álvarez Martínez",
      "equipe": "Lidl-Trek Future Racing",
      "pcs_id": ""
     },
     {
      "rank": 9,
-     "nom": "9",
+     "nom": "Maxime Decomble",
      "equipe": "Groupama-FDJ United",
-     "pcs_id": ""
+     "pcs_id": "Maxime_Decomble"
     },
     {
      "rank": 10,
-     "nom": "10",
+     "nom": "Ethan Hayter",
      "equipe": "Soudal Quick-Step",
-     "pcs_id": ""
+     "pcs_id": "Ethan_Hayter"
     }
    ],
    "cg": [
     {
      "rank": 1,
-     "nom": "1",
+     "nom": "Julius Johansen",
      "equipe": "UAE Team Emirates XRG",
-     "pcs_id": ""
+     "pcs_id": "Julius_Johansen"
     },
     {
      "rank": 2,
-     "nom": "2",
+     "nom": "Jakob Söderqvist",
      "equipe": "Lidl-Trek",
-     "pcs_id": ""
+     "pcs_id": "Jakob_Söderqvist"
     },
     {
      "rank": 3,
-     "nom": "3",
+     "nom": "Oscar Chamberlain",
      "equipe": "Decathlon CMA CGM Team",
-     "pcs_id": ""
+     "pcs_id": "Oscar_Chamberlain"
     },
     {
      "rank": 4,
-     "nom": "4",
+     "nom": "Benoît Cosnefroy",
      "equipe": "UAE Team Emirates XRG",
-     "pcs_id": ""
+     "pcs_id": "Benoît_Cosnefroy"
     },
     {
      "rank": 5,
-     "nom": "5",
+     "nom": "Thibaud Gruel",
      "equipe": "Groupama-FDJ United",
-     "pcs_id": ""
+     "pcs_id": "Thibaud_Gruel"
     },
     {
      "rank": 6,
-     "nom": "6",
+     "nom": "Ivo Oliveira",
      "equipe": "UAE Team Emirates XRG",
-     "pcs_id": ""
+     "pcs_id": "Ivo_Oliveira"
     },
     {
      "rank": 7,
-     "nom": "7",
+     "nom": "Søren Kragh Andersen",
      "equipe": "Lidl-Trek",
-     "pcs_id": ""
+     "pcs_id": "Søren_Kragh_Andersen"
     },
     {
      "rank": 8,
-     "nom": "8",
+     "nom": "Héctor Álvarez Martínez",
      "equipe": "Lidl-Trek Future Racing",
      "pcs_id": ""
     },
     {
      "rank": 9,
-     "nom": "9",
+     "nom": "Maxime Decomble",
      "equipe": "Groupama-FDJ United",
-     "pcs_id": ""
+     "pcs_id": "Maxime_Decomble"
     },
     {
      "rank": 10,
-     "nom": "10",
+     "nom": "Ethan Hayter",
      "equipe": "Soudal Quick-Step",
-     "pcs_id": ""
+     "pcs_id": "Ethan_Hayter"
     }
    ]
   },
@@ -852,7 +852,7 @@
    "equipe": "Team TotalEnergies"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Joris_Delbove",
    "nom": "Joris Delbove",
    "equipe": "Team TotalEnergies"
   },
@@ -937,8 +937,8 @@
    "equipe": "UAE Team Emirates XRG"
   },
   {
-   "pcs_id": "Sebastián_Molano",
-   "nom": "Sebastián Molano",
+   "pcs_id": "Juan_Sebastián_Molano",
+   "nom": "Juan Sebastián Molano",
    "equipe": "UAE Team Emirates XRG"
   },
   {
@@ -1012,7 +1012,7 @@
    "equipe": "Decathlon CMA CGM"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Aubin_Sparfel",
    "nom": "Aubin Sparfel",
    "equipe": "Decathlon CMA CGM"
   },
@@ -1097,8 +1097,8 @@
    "equipe": "Lidl–Trek"
   },
   {
-   "pcs_id": "",
-   "nom": "Héctor Álvarez Martínez",
+   "pcs_id": "Héctor_Álvarez_(cyclist)",
+   "nom": "Héctor Álvarez",
    "equipe": "Lidl–Trek"
   },
   {
@@ -1281,7 +1281,7 @@
    "equipe": "Cofidis"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Clément_Izquierdo",
    "nom": "Clément Izquierdo",
    "equipe": "Cofidis"
   },
@@ -1301,7 +1301,7 @@
    "equipe": "Cofidis"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Clément_Venturini",
    "nom": "Clément Venturini",
    "equipe": "Unibet Rose Rockets"
   },
@@ -1336,7 +1336,7 @@
    "equipe": "Tudor Pro Cycling Team"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Marco_Haller_(cyclist)",
    "nom": "Marco Haller",
    "equipe": "Tudor Pro Cycling Team"
   },
@@ -1346,7 +1346,7 @@
    "equipe": "Tudor Pro Cycling Team"
   },
   {
-   "pcs_id": "Sebastian_Kolze_Changizi",
+   "pcs_id": "",
    "nom": "Sebastian Kolze Changizi",
    "equipe": "Tudor Pro Cycling Team"
   },
@@ -1381,12 +1381,12 @@
    "equipe": "Caja Rural–Seguros RGA"
   },
   {
-   "pcs_id": "",
-   "nom": "Francisco Peñuela",
+   "pcs_id": "Francisco_Joel_Peñuela",
+   "nom": "Francisco Joel Peñuela",
    "equipe": "Caja Rural–Seguros RGA"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Gorka_Sorarrain",
    "nom": "Gorka Sorarrain",
    "equipe": "Caja Rural–Seguros RGA"
   },
@@ -1427,7 +1427,7 @@
    "equipe": "CIC Pro Cycling Academy"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Axel_Mariault",
    "nom": "Axel Mariault",
    "equipe": "CIC Pro Cycling Academy"
   },
@@ -1472,39 +1472,39 @@
    "equipe": "Van Rysel-Roubaix"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Alessio_Magagnotti",
    "nom": "Alessio Magagnotti",
-   "equipe": "Red Bull-Bora-Hansgrohe Rookies"
+   "equipe": "Red Bull–Bora–Hansgrohe"
   },
   {
    "pcs_id": "",
    "nom": "Theodor Clemmensen",
-   "equipe": "Red Bull-Bora-Hansgrohe Rookies"
+   "equipe": "Red Bull–Bora–Hansgrohe"
   },
   {
    "pcs_id": "",
    "nom": "Anatol Friedl",
-   "equipe": "Red Bull-Bora-Hansgrohe Rookies"
+   "equipe": "Red Bull–Bora–Hansgrohe"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Michiel_Mouris",
    "nom": "Michiel Mouris",
-   "equipe": "Red Bull-Bora-Hansgrohe Rookies"
+   "equipe": "Red Bull–Bora–Hansgrohe"
   },
   {
    "pcs_id": "",
    "nom": "Romet Pajur",
-   "equipe": "Red Bull-Bora-Hansgrohe Rookies"
+   "equipe": "Red Bull–Bora–Hansgrohe"
   },
   {
    "pcs_id": "",
    "nom": "Sebastian Putz",
-   "equipe": "Red Bull-Bora-Hansgrohe Rookies"
+   "equipe": "Red Bull–Bora–Hansgrohe"
   },
   {
    "pcs_id": "",
    "nom": "St. Michel-Preference Home-Auber 93",
-   "equipe": "Red Bull-Bora-Hansgrohe Rookies"
+   "equipe": "Red Bull–Bora–Hansgrohe"
   },
   {
    "pcs_id": "",

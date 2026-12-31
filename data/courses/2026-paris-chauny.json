@@ -6,63 +6,63 @@
  "result": [
   {
    "rank": 1,
-   "nom": "1",
+   "nom": "Pavel Bittner",
    "equipe": "Team Picnic-PostNL",
-   "pcs_id": ""
+   "pcs_id": "Pavel_Bittner"
   },
   {
    "rank": 2,
-   "nom": "2",
+   "nom": "Lionel Taminiaux",
    "equipe": "Lotto-Intermarché",
-   "pcs_id": ""
+   "pcs_id": "Lionel_Taminiaux"
   },
   {
    "rank": 3,
-   "nom": "3",
+   "nom": "Tobias Müller",
    "equipe": "Unibet Rose Rockets",
-   "pcs_id": ""
+   "pcs_id": "Tobias_Müller_(cyclist)"
   },
   {
    "rank": 4,
-   "nom": "4",
+   "nom": "Emilien Jeannière",
    "equipe": "Team TotalEnergies",
-   "pcs_id": ""
+   "pcs_id": "Emilien_Jeannière"
   },
   {
    "rank": 5,
-   "nom": "5",
+   "nom": "Pierre Gautherat",
    "equipe": "Decathlon CMA CGM Team",
-   "pcs_id": ""
+   "pcs_id": "Pierre_Gautherat"
   },
   {
    "rank": 6,
-   "nom": "6",
+   "nom": "Alexis Renard",
    "equipe": "Cofidis",
-   "pcs_id": ""
+   "pcs_id": "Alexis_Renard"
   },
   {
    "rank": 7,
-   "nom": "7",
+   "nom": "Rick Pluimers",
    "equipe": "Tudor Pro Cycling Team",
-   "pcs_id": ""
+   "pcs_id": "Rick_Pluimers"
   },
   {
    "rank": 8,
-   "nom": "8",
+   "nom": "Edward Planckaert",
    "equipe": "Alpecin-Premier Tech",
-   "pcs_id": ""
+   "pcs_id": "Edward_Planckaert"
   },
   {
    "rank": 9,
-   "nom": "9",
+   "nom": "Tommaso Bessega",
    "equipe": "Team Polti VisitMalta",
    "pcs_id": ""
   },
   {
    "rank": 10,
-   "nom": "10",
+   "nom": "Clément Russo",
    "equipe": "Groupama-FDJ United",
-   "pcs_id": ""
+   "pcs_id": "Clément_Russo"
   }
  ],
  "startlist": []

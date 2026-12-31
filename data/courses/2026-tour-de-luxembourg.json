@@ -1084,8 +1084,8 @@
    "equipe": "EF Education–EasyPost"
   },
   {
-   "pcs_id": "Mikkel_Frølich_Honoré",
-   "nom": "Mikkel Frølich Honoré",
+   "pcs_id": "Mikkel_Honoré",
+   "nom": "Mikkel Honoré",
    "equipe": "EF Education–EasyPost"
   },
   {
@@ -1302,7 +1302,7 @@
    "out": 6
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Thomas_Gachignard",
    "nom": "Thomas Gachignard",
    "equipe": "Team TotalEnergies"
   },
@@ -1344,7 +1344,7 @@
    "out": 4
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Axel_Mariault",
    "nom": "Axel Mariault",
    "equipe": "CIC Pro Cycling Academy"
   },

@@ -1334,85 +1334,85 @@
    "equipe": "NSN Cycling Team"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Axel_van_der_Tuuk",
    "nom": "Axel van der Tuuk",
-   "equipe": "Euskaltel-Euskadi"
+   "equipe": "Euskaltel–Euskadi"
   },
   {
    "pcs_id": "",
    "nom": "Jon Agirre",
-   "equipe": "Euskaltel-Euskadi"
+   "equipe": "Euskaltel–Euskadi"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Mikel_Bizkarra",
    "nom": "Mikel Bizkarra",
-   "equipe": "Euskaltel-Euskadi"
+   "equipe": "Euskaltel–Euskadi"
   },
   {
    "pcs_id": "",
    "nom": "Jonathan Lastra",
-   "equipe": "Euskaltel-Euskadi"
+   "equipe": "Euskaltel–Euskadi"
   },
   {
    "pcs_id": "",
    "nom": "Xabier Isasa",
-   "equipe": "Euskaltel-Euskadi"
+   "equipe": "Euskaltel–Euskadi"
   },
   {
    "pcs_id": "",
    "nom": "Txomin Juaristi",
-   "equipe": "Euskaltel-Euskadi",
+   "equipe": "Euskaltel–Euskadi",
    "out": 2
   },
   {
    "pcs_id": "",
    "nom": "Danny van der Tuuk",
-   "equipe": "Euskaltel-Euskadi"
+   "equipe": "Euskaltel–Euskadi"
   },
   {
    "pcs_id": "",
    "nom": "Directeur sportif : Rubén Pérez",
-   "equipe": "Euskaltel-Euskadi"
+   "equipe": "Euskaltel–Euskadi"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Abel_Balderstone",
    "nom": "Abel Balderstone",
-   "equipe": "Caja Rural-Seguros"
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
    "pcs_id": "",
    "nom": "Joan Bou",
-   "equipe": "Caja Rural-Seguros"
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Joel_Nicolau",
    "nom": "Joel Nicolau",
-   "equipe": "Caja Rural-Seguros"
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
    "pcs_id": "",
    "nom": "Joseba López",
-   "equipe": "Caja Rural-Seguros"
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
-   "pcs_id": "",
-   "nom": "Francisco Peñuela",
-   "equipe": "Caja Rural-Seguros"
+   "pcs_id": "Francisco_Joel_Peñuela",
+   "nom": "Francisco Joel Peñuela",
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
    "pcs_id": "",
    "nom": "Jakub Otruba",
-   "equipe": "Caja Rural-Seguros"
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
    "pcs_id": "",
    "nom": "Iker Villar",
-   "equipe": "Caja Rural-Seguros"
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
    "pcs_id": "",
    "nom": "Directeur sportif : José Miguel Fernández Reviejo",
-   "equipe": "Caja Rural-Seguros"
+   "equipe": "Caja Rural–Seguros RGA"
   },
   {
    "pcs_id": "Mattia_Bais",
@@ -1420,13 +1420,13 @@
    "equipe": "Team Polti VisitMalta"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Fernando_Tercero",
    "nom": "Fernando Tercero",
    "equipe": "Team Polti VisitMalta",
    "out": 5
   },
   {
-   "pcs_id": "Diego_Pablo_Sevilla",
+   "pcs_id": "",
    "nom": "Diego Pablo Sevilla",
    "equipe": "Team Polti VisitMalta"
   },
@@ -1529,7 +1529,7 @@
    "out": 5
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Clément_Alleno",
    "nom": "Clément Alleno",
    "equipe": "Burgos Burpellet BH"
   },
@@ -1539,13 +1539,13 @@
    "equipe": "Burgos Burpellet BH"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "José_Manuel_Díaz_(cyclist)",
    "nom": "José Manuel Díaz",
    "equipe": "Burgos Burpellet BH"
   },
   {
    "pcs_id": "",
-   "nom": "Sinuhé Fernández",
+   "nom": "Samuel Fernández",
    "equipe": "Burgos Burpellet BH"
   },
   {
@@ -1569,7 +1569,7 @@
    "equipe": "Burgos Burpellet BH"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Kamiel_Bonneu",
    "nom": "Kamiel Bonneu",
    "equipe": "Solution Tech NIPPO Rali"
   },
@@ -1579,12 +1579,12 @@
    "equipe": "Solution Tech NIPPO Rali"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Matteo_Fabbro",
    "nom": "Matteo Fabbro",
    "equipe": "Solution Tech NIPPO Rali"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Alessandro_Iacchi",
    "nom": "Alessandro Iacchi",
    "equipe": "Solution Tech NIPPO Rali"
   },
@@ -1606,41 +1606,41 @@
    "out": 2
   },
   {
-   "pcs_id": "",
-   "nom": "Jonathan Caicedo",
-   "equipe": "Petrolike"
+   "pcs_id": "Jonathan_Klever_Caicedo",
+   "nom": "Jonathan Klever Caicedo",
+   "equipe": "Wheeltop Rotor Chengdu Team"
   },
   {
    "pcs_id": "",
    "nom": "Alejandro Callejas",
-   "equipe": "Petrolike",
+   "equipe": "Wheeltop Rotor Chengdu Team",
    "out": 4
   },
   {
    "pcs_id": "",
    "nom": "Andrii Ponomar",
-   "equipe": "Petrolike"
+   "equipe": "Wheeltop Rotor Chengdu Team"
   },
   {
    "pcs_id": "",
    "nom": "José Juan Prieto",
-   "equipe": "Petrolike",
+   "equipe": "Wheeltop Rotor Chengdu Team",
    "out": 2
   },
   {
    "pcs_id": "",
    "nom": "José Antonio Prieto",
-   "equipe": "Petrolike"
+   "equipe": "Wheeltop Rotor Chengdu Team"
   },
   {
    "pcs_id": "",
    "nom": "Giosuè Epis",
-   "equipe": "Petrolike"
+   "equipe": "Wheeltop Rotor Chengdu Team"
   },
   {
    "pcs_id": "",
    "nom": "Giacomo Villa",
-   "equipe": "Petrolike",
+   "equipe": "Wheeltop Rotor Chengdu Team",
    "out": 2
   },
   {

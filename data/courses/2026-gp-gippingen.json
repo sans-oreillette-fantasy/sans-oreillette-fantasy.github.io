@@ -6,63 +6,63 @@
  "result": [
   {
    "rank": 1,
-   "nom": "1",
+   "nom": "Liam Slock",
    "equipe": "Lotto-Intermarché",
-   "pcs_id": ""
+   "pcs_id": "Liam_Slock"
   },
   {
    "rank": 2,
-   "nom": "2",
+   "nom": "Aleksandr Vlasov",
    "equipe": "Red Bull-Bora-Hansgrohe",
-   "pcs_id": ""
+   "pcs_id": "Aleksandr_Vlasov_(cyclist)"
   },
   {
    "rank": 3,
-   "nom": "3",
+   "nom": "Richard Carapaz",
    "equipe": "EF Education-EasyPost",
-   "pcs_id": ""
+   "pcs_id": "Richard_Carapaz"
   },
   {
    "rank": 4,
-   "nom": "4",
+   "nom": "Thibau Nys",
    "equipe": "Lidl-Trek",
-   "pcs_id": ""
+   "pcs_id": "Thibau_Nys"
   },
   {
    "rank": 5,
-   "nom": "5",
+   "nom": "Julian Alaphilippe",
    "equipe": "Tudor Pro Cycling Team",
    "pcs_id": ""
   },
   {
    "rank": 6,
-   "nom": "6",
+   "nom": "Jarno Widar",
    "equipe": "Lotto-Intermarché",
-   "pcs_id": ""
+   "pcs_id": "Jarno_Widar"
   },
   {
    "rank": 7,
-   "nom": "7",
+   "nom": "Diego Ulissi",
    "equipe": "XDS Astana Team",
-   "pcs_id": ""
+   "pcs_id": "Diego_Ulissi"
   },
   {
    "rank": 8,
-   "nom": "8",
+   "nom": "Lukas Nerurkar",
    "equipe": "EF Education-EasyPost",
-   "pcs_id": ""
+   "pcs_id": "Lukas_Nerurkar"
   },
   {
    "rank": 9,
-   "nom": "9",
+   "nom": "Mauro Schmid",
    "equipe": "Team Jayco AlUla",
-   "pcs_id": ""
+   "pcs_id": "Mauro_Schmid"
   },
   {
    "rank": 10,
-   "nom": "10",
+   "nom": "Marcel Camprubí",
    "equipe": "Pinarello-Q36.5 Pro Cycling Team",
-   "pcs_id": ""
+   "pcs_id": "Marcel_Camprubí"
   }
  ],
  "startlist": []

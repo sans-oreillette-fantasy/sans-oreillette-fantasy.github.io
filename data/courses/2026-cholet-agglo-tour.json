@@ -6,63 +6,63 @@
  "result": [
   {
    "rank": 1,
-   "nom": "1",
+   "nom": "Jenthe Biermans",
    "equipe": "Cofidis",
-   "pcs_id": ""
+   "pcs_id": "Jenthe_Biermans"
   },
   {
    "rank": 2,
-   "nom": "2",
+   "nom": "Matyáš Kopecký",
    "equipe": "Unibet Rose Rockets",
-   "pcs_id": ""
+   "pcs_id": "Matyáš_Kopecký"
   },
   {
    "rank": 3,
-   "nom": "3",
+   "nom": "Axel Huens",
    "equipe": "Groupama-FDJ United",
-   "pcs_id": ""
+   "pcs_id": "Axel_Huens"
   },
   {
    "rank": 4,
-   "nom": "4",
+   "nom": "Bryan Coquard",
    "equipe": "Cofidis",
-   "pcs_id": ""
+   "pcs_id": "Bryan_Coquard"
   },
   {
    "rank": 5,
-   "nom": "5",
+   "nom": "Jason Tesson",
    "equipe": "Team TotalEnergies",
-   "pcs_id": ""
+   "pcs_id": "Jason_Tesson"
   },
   {
    "rank": 6,
-   "nom": "6",
+   "nom": "Lukáš Kubiš",
    "equipe": "Unibet Rose Rockets",
-   "pcs_id": ""
+   "pcs_id": "Lukáš_Kubiš"
   },
   {
    "rank": 7,
-   "nom": "7",
+   "nom": "Alexis Renard",
    "equipe": "Cofidis",
-   "pcs_id": ""
+   "pcs_id": "Alexis_Renard"
   },
   {
    "rank": 8,
-   "nom": "8",
+   "nom": "Emilien Jeannière",
    "equipe": "Team TotalEnergies",
-   "pcs_id": ""
+   "pcs_id": "Emilien_Jeannière"
   },
   {
    "rank": 9,
-   "nom": "9",
+   "nom": "César Macías",
    "equipe": "Burgos-Burpellet-BH",
-   "pcs_id": ""
+   "pcs_id": "César_Macías"
   },
   {
    "rank": 10,
-   "nom": "10",
+   "nom": "Thibaud Gruel",
    "equipe": "Groupama-FDJ United",
-   "pcs_id": ""
+   "pcs_id": "Thibaud_Gruel"
   }
  ],
  "startlist": []

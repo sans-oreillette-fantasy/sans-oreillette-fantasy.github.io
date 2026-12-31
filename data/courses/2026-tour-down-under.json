@@ -6,125 +6,125 @@
    "res": [
     {
      "rank": 1,
-     "nom": "1",
+     "nom": "Samuel Watson",
      "equipe": "Ineos Grenadiers",
-     "pcs_id": ""
+     "pcs_id": "Samuel_Watson_(cyclist)"
     },
     {
      "rank": 2,
-     "nom": "2",
+     "nom": "Ethan Vernon",
      "equipe": "NSN Cycling Team",
-     "pcs_id": ""
+     "pcs_id": "Ethan_Vernon"
     },
     {
      "rank": 3,
-     "nom": "3",
+     "nom": "Laurence Pithie",
      "equipe": "Red Bull-Bora-Hansgrohe",
-     "pcs_id": ""
+     "pcs_id": "Laurence_Pithie"
     },
     {
      "rank": 4,
-     "nom": "4",
+     "nom": "Jay Vine",
      "equipe": "UAE Team Emirates XRG",
-     "pcs_id": ""
+     "pcs_id": "Jay_Vine"
     },
     {
      "rank": 5,
-     "nom": "5",
+     "nom": "Pierre Gautherat",
      "equipe": "Decathlon CMA CGM Team",
-     "pcs_id": ""
+     "pcs_id": "Pierre_Gautherat"
     },
     {
      "rank": 6,
-     "nom": "6",
+     "nom": "Mauro Schmid",
      "equipe": "Team Jayco AlUla",
-     "pcs_id": ""
+     "pcs_id": "Mauro_Schmid"
     },
     {
      "rank": 7,
-     "nom": "7",
+     "nom": "Maikel Zijlaard",
      "equipe": "Tudor Pro Cycling Team",
-     "pcs_id": ""
+     "pcs_id": "Maikel_Zijlaard"
     },
     {
      "rank": 8,
-     "nom": "8",
+     "nom": "Tim Torn Teutenberg",
      "equipe": "Lidl-Trek",
-     "pcs_id": ""
+     "pcs_id": "Tim_Torn_Teutenberg"
     },
     {
      "rank": 9,
-     "nom": "9",
+     "nom": "Oliver Bleddyn",
      "equipe": "Australie",
-     "pcs_id": ""
+     "pcs_id": "Oliver_Bleddyn"
     },
     {
      "rank": 10,
-     "nom": "10",
+     "nom": "Jensen Plowright",
      "equipe": "Alpecin-Premier Tech",
-     "pcs_id": ""
+     "pcs_id": "Jensen_Plowright"
     }
    ],
    "cg": [
     {
      "rank": 1,
-     "nom": "1",
+     "nom": "Samuel Watson",
      "equipe": "Ineos Grenadiers",
-     "pcs_id": ""
+     "pcs_id": "Samuel_Watson_(cyclist)"
     },
     {
      "rank": 2,
-     "nom": "2",
+     "nom": "Ethan Vernon",
      "equipe": "NSN Cycling Team",
-     "pcs_id": ""
+     "pcs_id": "Ethan_Vernon"
     },
     {
      "rank": 3,
-     "nom": "3",
+     "nom": "Laurence Pithie",
      "equipe": "Red Bull-Bora-Hansgrohe",
-     "pcs_id": ""
+     "pcs_id": "Laurence_Pithie"
     },
     {
      "rank": 4,
-     "nom": "4",
+     "nom": "Jay Vine",
      "equipe": "UAE Team Emirates XRG",
-     "pcs_id": ""
+     "pcs_id": "Jay_Vine"
     },
     {
      "rank": 5,
-     "nom": "5",
+     "nom": "Pierre Gautherat",
      "equipe": "Decathlon CMA CGM Team",
-     "pcs_id": ""
+     "pcs_id": "Pierre_Gautherat"
     },
     {
      "rank": 6,
-     "nom": "6",
+     "nom": "Mauro Schmid",
      "equipe": "Team Jayco AlUla",
-     "pcs_id": ""
+     "pcs_id": "Mauro_Schmid"
     },
     {
      "rank": 7,
-     "nom": "7",
+     "nom": "Maikel Zijlaard",
      "equipe": "Tudor Pro Cycling Team",
-     "pcs_id": ""
+     "pcs_id": "Maikel_Zijlaard"
     },
     {
      "rank": 8,
-     "nom": "8",
+     "nom": "Tim Torn Teutenberg",
      "equipe": "Lidl-Trek",
-     "pcs_id": ""
+     "pcs_id": "Tim_Torn_Teutenberg"
     },
     {
      "rank": 9,
-     "nom": "9",
+     "nom": "Oliver Bleddyn",
      "equipe": "Australie",
-     "pcs_id": ""
+     "pcs_id": "Oliver_Bleddyn"
     },
     {
      "rank": 10,
-     "nom": "10",
+     "nom": "Jensen Plowright",
      "equipe": "Alpecin-Premier Tech",
-     "pcs_id": ""
+     "pcs_id": "Jensen_Plowright"
     }
    ]
   },
@@ -949,63 +949,63 @@
   "pts": [
    {
     "rank": 1,
-    "nom": "1",
+    "nom": "Tobias Lund Andresen",
     "equipe": "Decathlon CMA CGM Team",
-    "pcs_id": ""
+    "pcs_id": "Tobias_Lund_Andresen"
    },
    {
     "rank": 2,
-    "nom": "2",
+    "nom": "Matthew Brennan",
     "equipe": "Team Visma | Lease a Bike",
-    "pcs_id": ""
+    "pcs_id": "Matthew_Brennan_(cyclist)"
    },
    {
     "rank": 3,
-    "nom": "3",
+    "nom": "Sam Welsford",
     "equipe": "Ineos Grenadiers",
-    "pcs_id": ""
+    "pcs_id": "Sam_Welsford"
    },
    {
     "rank": 4,
-    "nom": "4",
+    "nom": "Finn Fisher-Black",
     "equipe": "Red Bull-Bora-Hansgrohe",
-    "pcs_id": ""
+    "pcs_id": "Finn_Fisher-Black"
    },
    {
     "rank": 5,
-    "nom": "5",
+    "nom": "Ethan Vernon",
     "equipe": "NSN Cycling Team",
-    "pcs_id": ""
+    "pcs_id": "Ethan_Vernon"
    },
    {
     "rank": 6,
-    "nom": "6",
+    "nom": "Brady Gilmore",
     "equipe": "NSN Cycling Team",
-    "pcs_id": ""
+    "pcs_id": "Brady_Gilmore"
    },
    {
     "rank": 7,
-    "nom": "7",
+    "nom": "Aaron Gate",
     "equipe": "XDS Astana Team",
-    "pcs_id": ""
+    "pcs_id": "Aaron_Gate"
    },
    {
     "rank": 8,
-    "nom": "8",
+    "nom": "Anthon Charmig",
     "equipe": "Uno-X Mobility",
-    "pcs_id": ""
+    "pcs_id": "Anthon_Charmig"
    },
    {
     "rank": 9,
-    "nom": "9",
+    "nom": "Samuel Watson",
     "equipe": "Ineos Grenadiers",
-    "pcs_id": ""
+    "pcs_id": "Samuel_Watson_(cyclist)"
    },
    {
     "rank": 10,
-    "nom": "10",
+    "nom": "Lewis Bower",
     "equipe": "Groupama-FDJ United",
-    "pcs_id": ""
+    "pcs_id": "Lewis_Bower"
    }
   ]
  },
@@ -1030,8 +1030,8 @@
    "out": 5
   },
   {
-   "pcs_id": "Sebastián_Molano",
-   "nom": "Sebastián Molano",
+   "pcs_id": "Juan_Sebastián_Molano",
+   "nom": "Juan Sebastián Molano",
    "equipe": "UAE Team Emirates XRG",
    "out": 6
   },
@@ -1739,7 +1739,7 @@
    "equipe": "Tudor Pro Cycling Team"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Marius_Mayrhofer",
    "nom": "Marius Mayrhofer",
    "equipe": "Tudor Pro Cycling Team",
    "out": 2
@@ -1773,38 +1773,38 @@
   {
    "pcs_id": "",
    "nom": "Damien Howson",
-   "equipe": "ARA Australian Cycling Team"
+   "equipe": "Team Jayco–AlUla"
   },
   {
    "pcs_id": "Chris_Harper_(cyclist)",
    "nom": "Chris Harper",
-   "equipe": "ARA Australian Cycling Team"
+   "equipe": "Team Jayco–AlUla"
   },
   {
-   "pcs_id": "Patrick_Eddy",
-   "nom": "Patrick Eddy",
-   "equipe": "ARA Australian Cycling Team"
+   "pcs_id": "",
+   "nom": "Patrick Eddy (route)",
+   "equipe": "Team Jayco–AlUla"
   },
   {
-   "pcs_id": "Liam_Walsh_(cyclist)",
+   "pcs_id": "",
    "nom": "Liam Walsh",
-   "equipe": "ARA Australian Cycling Team",
+   "equipe": "Team Jayco–AlUla",
    "out": 5
   },
   {
    "pcs_id": "Oliver_Bleddyn",
    "nom": "Oliver Bleddyn",
-   "equipe": "ARA Australian Cycling Team"
+   "equipe": "Team Jayco–AlUla"
   },
   {
    "pcs_id": "",
    "nom": "Matthew Greenwood",
-   "equipe": "ARA Australian Cycling Team"
+   "equipe": "Team Jayco–AlUla"
   },
   {
    "pcs_id": "",
    "nom": "Lucas Stevenson",
-   "equipe": "ARA Australian Cycling Team",
+   "equipe": "Team Jayco–AlUla",
    "out": 6
   }
  ]

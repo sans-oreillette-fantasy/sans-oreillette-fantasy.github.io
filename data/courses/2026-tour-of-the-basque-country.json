@@ -1229,7 +1229,8 @@
   {
    "pcs_id": "Guillaume_Martin",
    "nom": "Guillaume Martin",
-   "equipe": "Groupama–FDJ United"
+   "equipe": "Groupama–FDJ United",
+   "out": 6
   },
   {
    "pcs_id": "Clément_Braz_Afonso",
@@ -1430,85 +1431,85 @@
   {
    "pcs_id": "",
    "nom": "Ander Okamika",
-   "equipe": "Burgos-Burpellet-BH",
+   "equipe": "Burgos Burpellet BH",
    "out": 5
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Lorenzo_Quartucci",
    "nom": "Lorenzo Quartucci",
-   "equipe": "Burgos-Burpellet-BH",
+   "equipe": "Burgos Burpellet BH",
    "out": 7
   },
   {
    "pcs_id": "",
    "nom": "José Luis Faura",
-   "equipe": "Burgos-Burpellet-BH",
+   "equipe": "Burgos Burpellet BH",
    "out": 7
   },
   {
    "pcs_id": "",
-   "nom": "Sinuhé Fernández",
-   "equipe": "Burgos-Burpellet-BH"
+   "nom": "Samuel Fernández",
+   "equipe": "Burgos Burpellet BH"
   },
   {
    "pcs_id": "",
    "nom": "Carlos García Pierna",
-   "equipe": "Burgos-Burpellet-BH"
+   "equipe": "Burgos Burpellet BH"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "José_Manuel_Díaz_(cyclist)",
    "nom": "José Manuel Díaz",
-   "equipe": "Burgos-Burpellet-BH"
+   "equipe": "Burgos Burpellet BH"
   },
   {
    "pcs_id": "",
    "nom": "Adrián Fajardo",
-   "equipe": "Burgos-Burpellet-BH",
+   "equipe": "Burgos Burpellet BH",
    "out": 7
   },
   {
    "pcs_id": "",
    "nom": "Iñigo Elosegui",
-   "equipe": "Kern Pharma",
+   "equipe": "Equipo Kern Pharma",
    "out": 7
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Iván_Cobo",
    "nom": "Iván Cobo",
-   "equipe": "Kern Pharma",
+   "equipe": "Equipo Kern Pharma",
    "out": 1
   },
   {
    "pcs_id": "",
    "nom": "Nil Gimeno",
-   "equipe": "Kern Pharma",
+   "equipe": "Equipo Kern Pharma",
    "out": 7
   },
   {
    "pcs_id": "",
    "nom": "Unai Iribar",
-   "equipe": "Kern Pharma"
+   "equipe": "Equipo Kern Pharma"
   },
   {
    "pcs_id": "",
    "nom": "Unai Ramos",
-   "equipe": "Kern Pharma"
+   "equipe": "Equipo Kern Pharma"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Jorge_Gutiérrez_(cyclist)",
    "nom": "Jorge Gutiérrez",
-   "equipe": "Kern Pharma",
+   "equipe": "Equipo Kern Pharma",
    "out": 7
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Ibon_Ruiz",
    "nom": "Ibon Ruiz",
-   "equipe": "Kern Pharma"
+   "equipe": "Equipo Kern Pharma"
   },
   {
    "pcs_id": "",
    "nom": "Directeur sportif : Jon Armendariz",
-   "equipe": "Kern Pharma"
+   "equipe": "Equipo Kern Pharma"
   },
   {
    "pcs_id": "Cian_Uijtdebroeks",
@@ -1729,13 +1730,13 @@
    "out": 7
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Emanuel_Buchmann",
    "nom": "Emanuel Buchmann",
    "equipe": "Cofidis",
    "out": 4
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Jamie_Meehan",
    "nom": "Jamie Meehan",
    "equipe": "Cofidis"
   },
@@ -1757,7 +1758,7 @@
    "out": 7
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Fernando_Barceló",
    "nom": "Fernando Barceló",
    "equipe": "Caja Rural–Seguros RGA"
   },
@@ -1768,7 +1769,7 @@
   },
   {
    "pcs_id": "",
-   "nom": "Samuel Fernández García",
+   "nom": "Samuel Fernández",
    "equipe": "Caja Rural–Seguros RGA",
    "out": 7
   },
@@ -1802,43 +1803,43 @@
   {
    "pcs_id": "",
    "nom": "Gari Ugarte",
-   "equipe": "Groupama–FDJ United"
+   "equipe": "Euskaltel–Euskadi"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Mikel_Bizkarra",
    "nom": "Mikel Bizkarra",
-   "equipe": "Groupama–FDJ United"
+   "equipe": "Euskaltel–Euskadi"
   },
   {
    "pcs_id": "",
    "nom": "Txomin Juaristi",
-   "equipe": "Groupama–FDJ United"
+   "equipe": "Euskaltel–Euskadi"
   },
   {
    "pcs_id": "",
    "nom": "Jonathan Lastra",
-   "equipe": "Groupama–FDJ United"
+   "equipe": "Euskaltel–Euskadi"
   },
   {
    "pcs_id": "",
    "nom": "Nicolás Alustiza",
-   "equipe": "Groupama–FDJ United"
+   "equipe": "Euskaltel–Euskadi"
   },
   {
    "pcs_id": "Guillaume_Martin",
    "nom": "Guillaume Martin",
-   "equipe": "Groupama–FDJ United",
+   "equipe": "Euskaltel–Euskadi",
    "out": 6
   },
   {
    "pcs_id": "",
    "nom": "Iker Mintegi",
-   "equipe": "Groupama–FDJ United"
+   "equipe": "Euskaltel–Euskadi"
   },
   {
    "pcs_id": "",
    "nom": "Directeur sportif : Jorge Azanza",
-   "equipe": "Groupama–FDJ United"
+   "equipe": "Euskaltel–Euskadi"
   },
   {
    "pcs_id": "Ben_Healy_(cyclist)",

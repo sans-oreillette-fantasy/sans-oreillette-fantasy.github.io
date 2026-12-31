@@ -1039,7 +1039,7 @@
    "equipe": "Team TotalEnergies"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Thomas_Gachignard",
    "nom": "Thomas Gachignard",
    "equipe": "Team TotalEnergies",
    "out": 2
@@ -1081,7 +1081,7 @@
    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Brent_Van_Moer",
    "nom": "Brent Van Moer",
    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
   },
@@ -1091,7 +1091,7 @@
    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Fred_Wright_(cyclist)",
    "nom": "Fred Wright",
    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
   },
@@ -1143,86 +1143,86 @@
    "equipe": "Red Bull–Bora–Hansgrohe"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "José_Manuel_Díaz_(cyclist)",
    "nom": "José Manuel Díaz",
-   "equipe": "Burgos-Burpellet-BH"
+   "equipe": "Burgos Burpellet BH"
   },
   {
    "pcs_id": "",
    "nom": "Mario Aparicio",
-   "equipe": "Burgos-Burpellet-BH"
+   "equipe": "Burgos Burpellet BH"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Josh_Burnett",
    "nom": "Josh Burnett",
-   "equipe": "Burgos-Burpellet-BH"
+   "equipe": "Burgos Burpellet BH"
   },
   {
    "pcs_id": "",
    "nom": "Sergio Chumil",
-   "equipe": "Burgos-Burpellet-BH"
+   "equipe": "Burgos Burpellet BH"
   },
   {
    "pcs_id": "",
    "nom": "Jesús Herrada",
-   "equipe": "Burgos-Burpellet-BH"
+   "equipe": "Burgos Burpellet BH"
   },
   {
    "pcs_id": "",
    "nom": "Ander Okamika",
-   "equipe": "Burgos-Burpellet-BH"
+   "equipe": "Burgos Burpellet BH"
   },
   {
    "pcs_id": "",
    "nom": "Geórgios Boúglas",
-   "equipe": "Burgos-Burpellet-BH"
+   "equipe": "Burgos Burpellet BH"
   },
   {
    "pcs_id": "",
    "nom": "Directeur sportif : Damien Garcia",
-   "equipe": "Burgos-Burpellet-BH"
+   "equipe": "Burgos Burpellet BH"
   },
   {
    "pcs_id": "",
    "nom": "Ibai Azanza",
-   "equipe": "Kern Pharma"
+   "equipe": "Equipo Kern Pharma"
   },
   {
    "pcs_id": "",
    "nom": "Pablo Carrascosa",
-   "equipe": "Kern Pharma",
+   "equipe": "Equipo Kern Pharma",
    "out": 5
   },
   {
    "pcs_id": "",
    "nom": "Nil Gimeno",
-   "equipe": "Kern Pharma"
+   "equipe": "Equipo Kern Pharma"
   },
   {
    "pcs_id": "",
    "nom": "Iker Gómez",
-   "equipe": "Kern Pharma"
+   "equipe": "Equipo Kern Pharma"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Iván_Cobo",
    "nom": "Iván Cobo",
-   "equipe": "Kern Pharma"
+   "equipe": "Equipo Kern Pharma"
   },
   {
    "pcs_id": "",
    "nom": "Unai Iribar",
-   "equipe": "Kern Pharma",
+   "equipe": "Equipo Kern Pharma",
    "out": 2
   },
   {
    "pcs_id": "",
    "nom": "José María Martín",
-   "equipe": "Kern Pharma"
+   "equipe": "Equipo Kern Pharma"
   },
   {
    "pcs_id": "",
    "nom": "Directeur sportif : Mikel Ezkieta, Daniel Navarro",
-   "equipe": "Kern Pharma"
+   "equipe": "Equipo Kern Pharma"
   },
   {
    "pcs_id": "",
@@ -1250,7 +1250,7 @@
    "equipe": "Caja Rural–Seguros RGA"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Joel_Nicolau",
    "nom": "Joel Nicolau",
    "equipe": "Caja Rural–Seguros RGA",
    "out": 4
@@ -1264,128 +1264,128 @@
   {
    "pcs_id": "",
    "nom": "Jon Agirre",
-   "equipe": "Groupama–FDJ United"
+   "equipe": "Euskaltel–Euskadi"
   },
   {
    "pcs_id": "Guillaume_Martin",
    "nom": "Guillaume Martin",
-   "equipe": "Groupama–FDJ United"
+   "equipe": "Euskaltel–Euskadi"
   },
   {
    "pcs_id": "",
    "nom": "Iker Mintegi",
-   "equipe": "Groupama–FDJ United",
+   "equipe": "Euskaltel–Euskadi",
    "out": 2
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Mikel_Bizkarra",
    "nom": "Mikel Bizkarra",
-   "equipe": "Groupama–FDJ United"
+   "equipe": "Euskaltel–Euskadi"
   },
   {
    "pcs_id": "",
    "nom": "Gari Ugarte",
-   "equipe": "Groupama–FDJ United"
+   "equipe": "Euskaltel–Euskadi"
   },
   {
    "pcs_id": "",
    "nom": "Jokin Murguialday",
-   "equipe": "Groupama–FDJ United",
+   "equipe": "Euskaltel–Euskadi",
    "out": 3
   },
   {
    "pcs_id": "",
    "nom": "Nicolás Alustiza",
-   "equipe": "Groupama–FDJ United"
+   "equipe": "Euskaltel–Euskadi"
   },
   {
    "pcs_id": "",
    "nom": "Directeur sportif : Jorge Azanza, Rubén Pérez",
-   "equipe": "Groupama–FDJ United"
+   "equipe": "Euskaltel–Euskadi"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Tom_Crabbe",
    "nom": "Tom Crabbe",
-   "equipe": "Team Flanders-Baloise"
+   "equipe": "Team Flanders–Baloise"
   },
   {
    "pcs_id": "",
    "nom": "Michiel Lambrecht",
-   "equipe": "Team Flanders-Baloise"
+   "equipe": "Team Flanders–Baloise"
   },
   {
    "pcs_id": "",
    "nom": "Milan Lanhove",
-   "equipe": "Team Flanders-Baloise"
+   "equipe": "Team Flanders–Baloise"
   },
   {
    "pcs_id": "",
    "nom": "Senne Thonnon",
-   "equipe": "Team Flanders-Baloise"
+   "equipe": "Team Flanders–Baloise"
   },
   {
    "pcs_id": "",
    "nom": "Vincent Van Hemelen",
-   "equipe": "Team Flanders-Baloise"
+   "equipe": "Team Flanders–Baloise"
   },
   {
    "pcs_id": "",
    "nom": "Henri Vandenabeele",
-   "equipe": "Team Flanders-Baloise",
+   "equipe": "Team Flanders–Baloise",
    "out": 2
   },
   {
    "pcs_id": "",
    "nom": "Dylan Vandenstorme",
-   "equipe": "Team Flanders-Baloise"
+   "equipe": "Team Flanders–Baloise"
   },
   {
    "pcs_id": "",
    "nom": "Directeur sportif : Hans De Clercq, Dirk Demol",
-   "equipe": "Team Flanders-Baloise"
+   "equipe": "Team Flanders–Baloise"
   },
   {
-   "pcs_id": "",
-   "nom": "Jonathan Caicedo",
-   "equipe": "Petrolike",
+   "pcs_id": "Jonathan_Klever_Caicedo",
+   "nom": "Jonathan Klever Caicedo",
+   "equipe": "Wheeltop Rotor Chengdu Team",
    "out": 2
   },
   {
    "pcs_id": "",
    "nom": "Alejandro Callejas",
-   "equipe": "Petrolike",
+   "equipe": "Wheeltop Rotor Chengdu Team",
    "out": 3
   },
   {
    "pcs_id": "",
    "nom": "Andrii Ponomar",
-   "equipe": "Petrolike",
+   "equipe": "Wheeltop Rotor Chengdu Team",
    "out": 3
   },
   {
    "pcs_id": "",
    "nom": "Giosuè Epis",
-   "equipe": "Petrolike"
+   "equipe": "Wheeltop Rotor Chengdu Team"
   },
   {
    "pcs_id": "",
    "nom": "José Antonio Prieto",
-   "equipe": "Petrolike"
+   "equipe": "Wheeltop Rotor Chengdu Team"
   },
   {
    "pcs_id": "",
    "nom": "Michael Zarate",
-   "equipe": "Petrolike"
+   "equipe": "Wheeltop Rotor Chengdu Team"
   },
   {
    "pcs_id": "",
    "nom": "Juan Diego Quintero",
-   "equipe": "Petrolike"
+   "equipe": "Wheeltop Rotor Chengdu Team"
   },
   {
    "pcs_id": "",
    "nom": "Directeur sportif : Omar Mendoza, Andrea Peschi",
-   "equipe": "Petrolike"
+   "equipe": "Wheeltop Rotor Chengdu Team"
   },
   {
    "pcs_id": "Clément_Braz_Afonso",
@@ -1448,7 +1448,7 @@
    "equipe": "Cofidis"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Dylan_Teuns",
    "nom": "Dylan Teuns",
    "equipe": "Cofidis"
   },
@@ -1525,7 +1525,7 @@
    "equipe": "Modern Adventure Pro Cycling"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Ben_Oliver_(cyclist)",
    "nom": "Ben Oliver",
    "equipe": "Modern Adventure Pro Cycling"
   },
@@ -1567,7 +1567,7 @@
    "equipe": "MBH Bank CSB Telecom Fort"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Marcin_Budziński_(cyclist)",
    "nom": "Marcin Budziński",
    "equipe": "MBH Bank CSB Telecom Fort"
   },
@@ -1577,7 +1577,7 @@
    "equipe": "MBH Bank CSB Telecom Fort"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Alessandro_Fancellu",
    "nom": "Alessandro Fancellu",
    "equipe": "MBH Bank CSB Telecom Fort"
   },

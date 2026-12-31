@@ -77,7 +77,7 @@
    "equipe": "Cofidis"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Jenthe_Biermans",
    "nom": "Jenthe Biermans",
    "equipe": "Cofidis"
   },
@@ -102,8 +102,8 @@
    "equipe": "Cofidis"
   },
   {
-   "pcs_id": "",
-   "nom": "Émilien Jeannière",
+   "pcs_id": "Emilien_Jeannière",
+   "nom": "Emilien Jeannière",
    "equipe": "Team TotalEnergies"
   },
   {
@@ -117,7 +117,7 @@
    "equipe": "Team TotalEnergies"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Florian_Dauphin",
    "nom": "Florian Dauphin",
    "equipe": "Team TotalEnergies"
   },
@@ -192,7 +192,7 @@
    "equipe": "Team Polti VisitMalta"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Manuel_Peñalver",
    "nom": "Manuel Peñalver",
    "equipe": "Team Polti VisitMalta"
   },
@@ -242,7 +242,7 @@
    "equipe": "Movistar Team"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Marco_Haller_(cyclist)",
    "nom": "Marco Haller",
    "equipe": "Tudor Pro Cycling Team"
   },
@@ -342,7 +342,7 @@
    "equipe": "Caja Rural–Seguros RGA"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Iúri_Leitão",
    "nom": "Iúri Leitão",
    "equipe": "Caja Rural–Seguros RGA"
   },
@@ -407,12 +407,12 @@
    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Brent_Van_Moer",
    "nom": "Brent Van Moer",
    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Fred_Wright_(cyclist)",
    "nom": "Fred Wright",
    "equipe": "Pinarello–Q36.5 Pro Cycling Team"
   },
@@ -522,39 +522,39 @@
    "equipe": "Groupama–FDJ United"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Paul_Hennequin",
    "nom": "Paul Hennequin",
-   "equipe": "Euskaltel-Euskadi"
+   "equipe": "Euskaltel–Euskadi"
   },
   {
    "pcs_id": "",
    "nom": "Yago Aguirre",
-   "equipe": "Euskaltel-Euskadi"
+   "equipe": "Euskaltel–Euskadi"
   },
   {
    "pcs_id": "",
    "nom": "Nicolás Alustiza",
-   "equipe": "Euskaltel-Euskadi"
+   "equipe": "Euskaltel–Euskadi"
   },
   {
    "pcs_id": "",
-   "nom": "Samuel Fernández Heres",
-   "equipe": "Euskaltel-Euskadi"
+   "nom": "Samuel Fernández",
+   "equipe": "Euskaltel–Euskadi"
   },
   {
    "pcs_id": "",
    "nom": "Louis Sutton",
-   "equipe": "Euskaltel-Euskadi"
+   "equipe": "Euskaltel–Euskadi"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Axel_van_der_Tuuk",
    "nom": "Axel van der Tuuk",
-   "equipe": "Euskaltel-Euskadi"
+   "equipe": "Euskaltel–Euskadi"
   },
   {
    "pcs_id": "",
    "nom": "Danny van der Tuuk",
-   "equipe": "Euskaltel-Euskadi"
+   "equipe": "Euskaltel–Euskadi"
   },
   {
    "pcs_id": "",
@@ -582,7 +582,7 @@
    "equipe": "Bardiani–CSF 7 Saber"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Filippo_Turconi",
    "nom": "Filippo Turconi",
    "equipe": "Bardiani–CSF 7 Saber"
   },
@@ -592,7 +592,7 @@
    "equipe": "Bardiani–CSF 7 Saber"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Daniel_Cavia",
    "nom": "Daniel Cavia",
    "equipe": "Burgos Burpellet BH"
   },
@@ -692,7 +692,7 @@
    "equipe": "Unibet Rose Rockets"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Wessel_Mouris",
    "nom": "Wessel Mouris",
    "equipe": "Unibet Rose Rockets"
   },
@@ -702,12 +702,12 @@
    "equipe": "MBH Bank CSB Telecom Fort"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Christian_Bagatin",
    "nom": "Christian Bagatin",
    "equipe": "MBH Bank CSB Telecom Fort"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Marcin_Budziński_(cyclist)",
    "nom": "Marcin Budziński",
    "equipe": "MBH Bank CSB Telecom Fort"
   },
@@ -727,7 +727,7 @@
    "equipe": "MBH Bank CSB Telecom Fort"
   },
   {
-   "pcs_id": "",
+   "pcs_id": "Alessandro_Fancellu",
    "nom": "Alessandro Fancellu",
    "equipe": "MBH Bank CSB Telecom Fort"
   }
